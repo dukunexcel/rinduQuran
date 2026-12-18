@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <meta name="theme-color" content="#071739" />
+  <link rel="manifest" href="manifest.json" />
+  <title>Fun Tahfidh — BUQ Betengan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/theme.css" />
+  <link rel="stylesheet" href="assets/css/layout.css" />
+  <link rel="stylesheet" href="assets/css/modes.css" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Fun Tahfidh" />
+  <link rel="apple-touch-icon" href="icon-192.png" />
+</head>
+<body>
+
+<div class="mihrab-bg"><div class="mihrab-arch"></div></div>
+
+<main>
+  <!-- VIEW 0: PEMILIHAN & PEMBUATAN PROFIL (AVATAR DARI KEYBOARD PERANGKAT) -->
+  <section id="view-profile" class="hidden">
+    <div class="top-bar">
+      <button type="button" class="icon-btn" id="closeProfileBtn" onclick="app.openHub()">‹</button>
+      <div style="font-size:1.1rem;font-weight:800;color:var(--navy-deep);">Profil Santri</div>
+      <button type="button" class="icon-btn" onclick="app.openInfoPage()" title="Info & Pembaruan">ℹ</button>
+    </div>
+
+    <div class="clean-card" id="existingProfilesCard">
+      <h2 class="card-heading">Pilih Profil Kamu</h2>
+      <p class="card-sub">Progres tersimpan terpisah per mode, level, dan halaman.</p>
+      <div class="profiles-list" id="profilesList"></div>
+    </div>
+
+    <div class="clean-card">
+      <h2 class="card-heading">+ Buat Profil Baru</h2>
+      <p class="card-sub">Ketuk kolom emoji untuk memilih dari keyboard HP/perangkatmu.</p>
+      <div class="profile-form-row">
+        <input
+          type="text"
+          id="profileEmojiInput"
+          class="input-emoji"
+          value="🙂"
+          maxlength="4"
+          aria-label="Emoji avatar dari keyboard perangkat"
+          title="Ketuk untuk memilih emoji dari keyboard perangkat"
+        />
+        <input
+          type="text"
+          id="profileNameInput"
+          class="input-name"
+          placeholder="Ketik nama santri..."
+          maxlength="18"
+        />
+      </div>
+      <button type="button" class="btn-primary-navy" onclick="app.createProfile()">Simpan &amp; Masuk Menu</button>
+    </div>
+  </section>
+
+  <!-- VIEW 1: HUB MENU UTAMA (BARIS TOMBOL KE BAWAH) -->
+  <section id="view-hub" class="hidden">
+    <div class="top-bar">
+      <button type="button" class="pill" onclick="app.openProfilePage()">
+        <span id="hubAvatar" style="font-size:1.15rem;">🙂</span>
+        <span id="hubProfileName">-</span>
+      </button>
+      <div style="display:flex;gap:6px;align-items:center;">
+        <div class="pill pill-tikrar" title="Total tikrar terselesaikan">
+          <span>🔁</span>
+          <span id="hubTikrarCount">0x</span>
+        </div>
+        <div class="pill pill-star" title="Total bintang terkumpul">
+          <span class="star-glyph">★</span>
+          <span id="hubStarsCount">0</span>
+        </div>
+        <button type="button" class="icon-btn" onclick="app.openInfoPage()" title="Info & Pembaruan">ℹ</button>
+      </div>
+    </div>
+
+    <div class="offline-banner hidden" id="offlineBanner">
+      <span>⚠️</span>
+      <span>Mode Offline aktif: fitur suara/audio daring dinonaktifkan; data yang sudah tersimpan tetap dapat digunakan.</span>
+    </div>
+
+    <div class="monument-header">
+      <div class="monument-sign">🕌 BUQ BETENGAN</div>
+      <div style="font-size:1.38rem;font-weight:800;color:var(--navy-deep);">Fun Tahfidh</div>
+      <div class="surah-sub">Pilih menu latihan atau muraja'ah harian</div>
+    </div>
+
+    <div class="hub-stack">
+      <button type="button" class="hub-btn primary-mode" onclick="app.selectHubMode('baca')">
+        <div class="hub-btn-left">
+          <div class="hub-icon">📖</div>
+          <div>
+            <div class="hub-title">Baca &amp; Tikrar</div>
+            <div class="hub-desc">Mushaf 15 baris • sorotan • arti/tafsir • loop • counter tikrar</div>
+          </div>
+        </div>
+        <div class="hub-right-meta">
+          <span class="hub-badge">UTAMA</span>
+          <span>›</span>
+        </div>
+      </button>
+
+      <button type="button" class="hub-btn" onclick="app.selectHubMode('ayat')">
+        <div class="hub-btn-left">
+          <div class="hub-icon">🧩</div>
+          <div>
+            <div class="hub-title">Susun Ayat</div>
+            <div class="hub-desc">Rangkai potongan kata • Level 1 (Bayangan) &amp; Level 2 (Polos)</div>
+          </div>
+        </div>
+        <div class="hub-right-meta">
+          <span class="hub-badge">L1 / L2</span>
+          <span>›</span>
+        </div>
+      </button>
+
+      <button type="button" class="hub-btn" id="hubSuaraBtn" onclick="app.selectHubMode('suara')">
+        <div class="hub-btn-left">
+          <div class="hub-icon">🎙️</div>
+          <div>
+            <div class="hub-title">Tasmi' Suara</div>
+            <div class="hub-desc">Setor hafalan lewat suara • Level 1 &amp; Level 2</div>
+          </div>
+        </div>
+        <div class="hub-right-meta">
+          <span class="mode-offline-tag hidden" id="suaraOfflineTag">ONLINE</span>
+          <span class="hub-badge">L1 / L2</span>
+          <span>›</span>
+        </div>
+      </button>
+
+      <button type="button" class="hub-btn" onclick="app.selectHubMode('sambung')">
+        <div class="hub-btn-left">
+          <div class="hub-icon">🔗</div>
+          <div>
+            <div class="hub-title">Sambung Hal.</div>
+            <div class="hub-desc">Hubungkan akhir halaman ke awal halaman • Level 1 &amp; Level 2</div>
+          </div>
+        </div>
+        <div class="hub-right-meta">
+          <span class="hub-badge">L1 / L2</span>
+          <span>›</span>
+        </div>
+      </button>
+    </div>
+
+    <div class="hub-section-label">Menu Bonus &amp; Pendamping</div>
+    <div class="bonus-list">
+      <button type="button" class="hub-btn" onclick="app.openBonusSection('khotmil')">
+        <div class="hub-btn-left">
+          <div class="hub-icon">🤲</div>
+          <div>
+            <div class="hub-title">Doa Khotmil Qur'an</div>
+            <div class="hub-desc">Bacaan doa penutup khataman Al-Qur'an</div>
+          </div>
+        </div>
+        <div class="hub-right-meta"><span>›</span></div>
+      </button>
+
+      <button type="button" class="hub-btn" onclick="app.openBonusSection('yasin')">
+        <div class="hub-btn-left">
+          <div class="hub-icon">🌿</div>
+          <div>
+            <div class="hub-title">Surah Yasin</div>
+            <div class="hub-desc">Menu tambahan untuk bacaan &amp; muraja'ah Yasin</div>
+          </div>
+        </div>
+        <div class="hub-right-meta"><span class="hub-badge">BONUS</span><span>›</span></div>
+      </button>
+
+      <button type="button" class="hub-btn" onclick="app.openBonusSection('tahlil')">
+        <div class="hub-btn-left">
+          <div class="hub-icon">📿</div>
+          <div>
+            <div class="hub-title">Tahlil</div>
+            <div class="hub-desc">Susunan bacaan tahlil &amp; dzikir bersama</div>
+          </div>
+        </div>
+        <div class="hub-right-meta"><span class="hub-badge">BONUS</span><span>›</span></div>
+      </button>
+
+      <button type="button" class="hub-btn" onclick="app.openBonusSection('doa')">
+        <div class="hub-btn-left">
+          <div class="hub-icon">✨</div>
+          <div>
+            <div class="hub-title">Doa-doa Harian</div>
+            <div class="hub-desc">Kumpulan doa sehari-hari santri</div>
+          </div>
+        </div>
+        <div class="hub-right-meta"><span class="hub-badge">BONUS</span><span>›</span></div>
+      </button>
+    </div>
+  </section>
+
+  <!-- VIEW 2: BERANDA MODE (PILIH JUZ, LEVEL 1/2 UNTUK GAME, & GRID HALAMAN) -->
+  <section id="view-home" class="hidden">
+    <div class="top-bar">
+      <button type="button" class="icon-btn" onclick="app.openHub()" title="Kembali ke Menu Utama">‹</button>
+      <button type="button" class="pill" onclick="app.openProfilePage()">
+        <span id="topAvatar" style="font-size:1.1rem;">🙂</span>
+        <span id="topProfileName">-</span>
+      </button>
+      <div class="pill pill-timer" title="Akumulasi waktu belajar">
+        <span>⏱️</span>
+        <span id="totalStudyTimeTop">00:00</span>
+      </div>
+      <div class="pill pill-star" title="Total bintang">
+        <span class="star-glyph">★</span>
+        <span id="totalStarsTop">0</span>
+      </div>
+    </div>
+
+    <div id="homeContentArea">
+      <div class="monument-header" id="juzHeaderBlock">
+        <div class="monument-sign">🕌 BUQ BETENGAN</div>
+        <div class="juz-row">
+          <button type="button" class="icon-btn" onclick="app.changeJuz(-1)" title="Juz Sebelumnya">‹</button>
+
+          <div class="juz-center-slot">
+            <div class="juz-trigger-box" id="juzTitleTrigger" onclick="app.toggleJuzWheel(event)" title="Ketuk untuk memilih Juz">
+              <div class="juz-title"><span id="homeJuzTitle">Juz -</span> <span class="juz-caret">▾</span></div>
+              <div class="surah-sub" id="homeSurahSubtitle">-</div>
+            </div>
+
+            <div class="juz-wheel-popover hidden" id="juzWheelPopover" onclick="event.stopPropagation()">
+              <div class="juz-wheel-wrap">
+                <div class="juz-wheel-line-top"></div>
+                <div class="juz-wheel-line-bottom"></div>
+                <div class="juz-wheel-stage" id="juzWheelStage" onscroll="app.onJuzWheelScroll()">
+                  <div class="juz-wheel-spacer"></div>
+                  <div id="juzWheelItems"></div>
+                  <div class="juz-wheel-spacer"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <button type="button" class="icon-btn" onclick="app.changeJuz(1)" title="Juz Berikutnya">›</button>
+        </div>
+      </div>
+
+      <!-- LEVEL 1 & LEVEL 2 (HANYA MUNCUL UNTUK MODE GAME; BACA & TIKRAR TANPA LEVEL GHOST/BLIND) -->
+      <div class="segmented" id="levelSegmentedControl">
+        <div class="seg-item active" id="lvl1Card" onclick="app.setLevel(1)">
+          <strong>⛅ Level 1</strong>
+          <span>Dengan bayangan ayat</span>
+        </div>
+        <div class="seg-item" id="lvl2Card" onclick="app.setLevel(2)">
+          <strong>🌙 Level 2</strong>
+          <span>Tanpa bayangan ayat</span>
+        </div>
+      </div>
+
+      <div class="surah-bar">
+        <span class="title" id="stripSurahName">-</span>
+        <span class="ar arabic" id="stripSurahAr">-</span>
+      </div>
+
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:8px;">
+        <button type="button" class="bulb-pill" id="downloadJuzBtn" onclick="app.downloadCurrentJuz()">⬇ Simpan Offline</button>
+        <button type="button" class="btn-reset-pill" onclick="app.resetCurrentJuzProgress()">↻ Reset Juz</button>
+      </div>
+
+      <div id="sambungJumpContainer" class="hidden"></div>
+      <div class="pages-grid" id="pagesGrid"></div>
+
+      <div style="text-align:center;">
+        <div class="total-stars-pill">
+          <span class="star-glyph">★</span>
+          <span id="juzStarsCounter">0/60</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIEW 3: ARENA MUSHAF 15 BARIS (BACA & TIKRAR / SUSUN AYAT / TASMI' SUARA) -->
+  <section id="view-arena" class="hidden" style="flex:1;min-height:0;display:flex;flex-direction:column;">
+    <div class="arena-header">
+      <button type="button" class="icon-btn" id="arenaExitBtn" onclick="app.handleArenaTopLeftBtn()" title="Tutup">✕</button>
+      <button type="button" class="icon-btn" id="arenaNextBtn" onclick="app.games.stepPage(1)" title="Halaman Berikutnya">‹</button>
+      <div class="arena-title-center">
+        <div class="arena-surah-hal" id="arenaHeaderTitle">-</div>
+        <div class="arena-surah-ar arabic" id="arenaHeaderAr">-</div>
+      </div>
+      <button type="button" class="icon-btn" id="arenaPrevBtn" onclick="app.games.stepPage(-1)" title="Halaman Sebelumnya">›</button>
+      <div class="pill pill-star" style="padding:5px 10px;">
+        <span class="star-glyph">★</span>
+        <span id="arenaStarsTop">0</span>
+      </div>
+    </div>
+
+    <div class="arena-status-row">
+      <div class="hearts-box" id="heartsDisplay">❤️❤️❤️❤️❤️</div>
+      <div class="pill pill-timer" id="arenaTimerPill" style="padding:4px 12px;font-size:0.82rem;">
+        <span>⏱️</span>
+        <span id="arenaTimerDisplay">00:00</span>
+      </div>
+      <button type="button" class="btn-reset-pill" onclick="app.games.resetCurrentPage()">↻ Reset</button>
+    </div>
+
+    <div class="mushaf-15-frame" id="mushafCard"></div>
+    <div class="bottom-dock" id="bottomDock"></div>
+  </section>
+
+  <!-- VIEW 4: SAMBUNG HALAMAN -->
+  <section id="view-sambung" class="hidden" style="flex:1;min-height:0;display:flex;flex-direction:column;">
+    <div class="arena-header">
+      <button type="button" class="icon-btn" id="sambungExitBtn" onclick="app.handleSambungTopLeftBtn()" title="Tutup">✕</button>
+      <button type="button" class="icon-btn" onclick="app.stepSambungJuz(1)" title="Juz Berikutnya">‹</button>
+      <div class="arena-title-center">
+        <div class="arena-surah-hal" id="sambungHeaderTitle">Sambung Halaman</div>
+        <div class="arena-surah-ar arabic" id="sambungHeaderAr">-</div>
+      </div>
+      <button type="button" class="icon-btn" onclick="app.stepSambungJuz(-1)" title="Juz Sebelumnya">›</button>
+      <div class="pill pill-timer" id="sambungTimerPill" style="padding:4px 10px;font-size:0.78rem;">
+        <span>⏱️</span>
+        <span id="sambungTimerDisplay">00:00</span>
+      </div>
+    </div>
+
+    <div class="arena-status-row">
+      <div class="hearts-box" id="sambungHeartsDisplay">❤️❤️❤️❤️❤️</div>
+      <div style="font-size:0.78rem;font-weight:700;color:var(--slate-blue);" id="sambungProgressText">0/0 halaman</div>
+      <button type="button" class="btn-reset-pill" onclick="app.games.resetSambungHalaman()">↻ Reset</button>
+    </div>
+
+    <div id="sambungErrorArea" class="hidden"></div>
+
+    <div id="sambungBodyArea" style="flex:1;min-height:0;display:flex;flex-direction:column;">
+      <div class="nadhom-sheet">
+        <div class="nadhom-caption">
+          <div>← Akhir Halaman (Petunjuk)</div>
+          <div>Hal</div>
+          <div>Awal Halaman (Soal) →</div>
+        </div>
+        <div id="matrixBody" style="display:flex;flex-direction:column;gap:3px;"></div>
+      </div>
+
+      <div class="bottom-dock">
+        <div class="dock-top">
+          <div class="dock-hint-text" id="sambungPromptLabel">Lengkapi ayat awal halaman aktif:</div>
+          <button type="button" class="bulb-pill" onclick="app.games.useSambungHint()" title="Buka ayat aktif">💡 ∞</button>
+        </div>
+        <div class="tiles-grid" id="sambungChoicesGrid"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIEW 5: HALAMAN INFO DEVELOPER, RILIS FITUR & KARTU INFO/IKLAN -->
+  <section id="view-info" class="hidden">
+    <div class="top-bar">
+      <button type="button" class="icon-btn" onclick="app.openHub()" title="Kembali ke Menu Utama">‹</button>
+      <div style="font-size:1.05rem;font-weight:800;color:var(--navy-deep);">Info &amp; Pembaruan</div>
+      <div style="width:38px;"></div>
+    </div>
+
+    <div class="info-hero-card" id="infoHeroContent"></div>
+    <div class="info-feed-list" id="infoFeedList"></div>
+    <div id="infoPromoArea"></div>
+  </section>
+</main>
+
+<script src="js/utils.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/data-loader.js"></script>
+<script src="js/offline-manager.js"></script>
+<script src="js/audio-voice.js"></script>
+<script src="js/mode-baca.js"></script>
+<script src="js/mode-games.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

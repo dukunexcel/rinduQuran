@@ -1,0 +1,31 @@
+{
+  "name": "Fun Tahfidh — BUQ Betengan",
+  "short_name": "Fun Tahfidh",
+  "description": "Aplikasi belajar tahfidh Al-Qur'an interaktif Mushaf 15 Baris",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F3ECE1",
+  "theme_color": "#071739",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
