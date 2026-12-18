@@ -18,9 +18,7 @@ function createBacaTikrarController(deps) {
     getJuzMap,
     getSurahData,
     getDoaData,
-    showView,
-    jumpToToken,
-    stepCursor
+    showView
   } = deps;
 
   function resolveVerseAudioUrl(sess, targetKey, sNum, aNum) {
@@ -640,6 +638,8 @@ function createBacaTikrarController(deps) {
     triggerVerseRepeat,
     stopRepeatLoop,
     advanceCursor,
+    jumpToToken,
+    stepCursor,
     handleVoiceTranscript,
     startNewTikrarRound
   };
