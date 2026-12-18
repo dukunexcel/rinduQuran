@@ -264,15 +264,30 @@ function createGamesController(deps) {
     renderArena();
   }
 
-  function renderArena() {
+function renderArena() {
     const ar = state.arena;
     if (!ar || ar.isBacaTikrar) return;
     const activeLevel = ar.level || state.level;
     const hideStyle = activeLevel === 2 ? 'blind' : 'ghost';
     const profile = getActiveProfile();
 
-    document.getElementById('arenaStarsTop').textContent = storage.getTotalStars(profile);
-    document.getElementById('heartsDisplay').textContent = '❤️'.repeat(ar.hearts) + '🤍'.repeat(5 - ar.hearts);
+    const statusRow = document.querySelector('#view-arena .arena-status-row');
+    if (statusRow && !document.getElementById('heartsDisplay')) {
+      statusRow.innerHTML = `
+        <div class="hearts-box" id="heartsDisplay">❤️❤️❤️❤️❤️</div>
+        <div class="pill pill-timer" id="arenaTimerPill" style="padding:4px 12px;font-size:0.82rem;">
+          <span>⏱️</span>
+          <span id="arenaTimerDisplay">${formatMMSS(state.elapsedSeconds)}</span>
+        </div>
+        <button type="button" class="btn-reset-pill" onclick="app.games.resetCurrentPage()">↻ Reset</button>
+      `;
+    }
+
+    const starsTop = document.getElementById('arenaStarsTop');
+    if (starsTop) starsTop.textContent = storage.getTotalStars(profile);
+
+    const heartsEl = document.getElementById('heartsDisplay');
+    if (heartsEl) heartsEl.textContent = '❤️'.repeat(ar.hearts) + '🤍'.repeat(5 - ar.hearts);
 
     const frame = document.getElementById('mushafCard');
     frame.classList.remove('arti-mode');
