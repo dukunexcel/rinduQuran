@@ -90,33 +90,49 @@ function createBacaTikrarController(deps) {
       if (pageEntry.surahAr) headerAr = pageEntry.surahAr;
       audioMap = pageEntry.audioMap || {};
 
+      let activeSurah = juzObj.surahNum;
+      let activeAyah = null;
+
       (pageEntry.lines || []).forEach((ln, idx) => {
         const lineNum = Number(ln.line) || (idx + 1);
         if (ln.type === 'header' || ln.type === 'bismillah') {
+          if (ln.type === 'header' && ln.s) {
+            activeSurah = ln.s;
+            activeAyah = 1;
+          }
           renderedLines.push({ line: lineNum, type: ln.type, text: ln.text, wordIndices: [] });
           return;
         }
 
-        const sNum = ln.s || juzObj.surahNum;
-        const aNum = ln.a || 1;
-        const verseKey = `${sNum}:${aNum}`;
-        const surahObj = surahDataMap[String(sNum)];
-        const ayObj = surahObj && Array.isArray(surahObj.ayat)
-          ? surahObj.ayat.find(item => Number(item.n) === Number(aNum))
-          : null;
+        if (ln.s && ln.s !== activeSurah) {
+          activeSurah = ln.s;
+          activeAyah = ln.a || 1;
+        } else if (activeAyah === null) {
+          activeAyah = ln.a || 1;
+        }
 
         const words = String(ln.text || '').trim().split(/\s+/).filter(Boolean);
         const wordIndices = [];
         words.forEach(w => {
           if (w.startsWith('۝') || isWaqafOrOrnament(w)) {
             wordIndices.push({ isOrnament: true, isWaqaf: !w.startsWith('۝'), text: w });
+            // Jika ketemu tanda akhir ayat ۝, naikkan nomor ayat untuk kata berikutnya
+            if (w.startsWith('۝')) {
+              activeAyah = Number(activeAyah || 1) + 1;
+            }
           } else {
+            const verseKey = `${activeSurah}:${activeAyah}`;
+            const surahObj = surahDataMap[String(activeSurah)];
+            const ayObj = surahObj && Array.isArray(surahObj.ayat)
+              ? surahObj.ayat.find(item => Number(item.n) === Number(activeAyah))
+              : null;
+
             const tokenIdx = tokens.length;
             tokens.push({
               text: w,
               line: lineNum,
-              surah: sNum,
-              ayah: aNum,
+              surah: activeSurah,
+              ayah: activeAyah,
               verseKey,
               translationId: (ayObj && ayObj.id) || '',
               tafsirShort: (ayObj && (ayObj.tafsir || ayObj.id)) || ''
