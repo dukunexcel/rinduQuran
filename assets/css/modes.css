@@ -555,3 +555,16 @@
   }
 }
 
+.mushaf-word.clear-word {
+  color: var(--navy-deep); /* Hitam jelas, bukan ghost/abu-abu */
+  opacity: 1;
+}
+
+.mushaf-word.active-word-cursor {
+  color: var(--navy-deep);
+  background: rgba(200, 159, 132, 0.28);
+  border: 1.5px solid var(--terracotta);
+  border-radius: 6px;
+  padding: 0 4px;
+}
+
