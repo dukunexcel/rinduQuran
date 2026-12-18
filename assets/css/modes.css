@@ -164,8 +164,8 @@
 }
 
 .m-word.selected-ayah {
-  background: rgba(75, 99, 130, 0.18);
-  box-shadow: 0 0 0 1px var(--slate-blue);
+  background: transparent;
+  box-shadow: none;
   color: var(--navy-deep);
 }
 
@@ -553,18 +553,5 @@
   .combo-toast {
     transition: none;
   }
-}
-
-.mushaf-word.clear-word {
-  color: var(--navy-deep); /* Hitam jelas, bukan ghost/abu-abu */
-  opacity: 1;
-}
-
-.mushaf-word.active-word-cursor {
-  color: var(--navy-deep);
-  background: rgba(200, 159, 132, 0.28);
-  border: 1.5px solid var(--terracotta);
-  border-radius: 6px;
-  padding: 0 4px;
 }
 
