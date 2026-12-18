@@ -92,35 +92,32 @@ function createOfflineManager(state, callbacks) {
 
     const cache = await caches.open(OFFLINE_CACHE_NAME);
     const key = pad2(juzObj.juz);
-    const urlsToCache = [
-      `data/juz-map/juz-${key}.json`,
-      `data/sambung-halaman/sh-juz-${key}.json`
-    ];
+    const bundleUrl = `data/juz/juz-${key}.json`;
+    const urlsToCache = [];
 
-    const juzRes = await fetch(`data/juz-map/juz-${key}.json`, { cache: 'no-store' });
-    if (juzRes.ok) {
-      const juzJson = await juzRes.clone().json();
-      await cache.put(`data/juz-map/juz-${key}.json`, juzRes);
-
-      const surahNums = new Set();
-      const audioUrls = new Set();
-      (juzJson.pages || []).forEach(pg => {
-        (pg.lines || []).forEach(ln => {
-          if (ln.s) surahNums.add(ln.s);
-          if (ln.s && ln.a) {
-            const vKey = `${ln.s}:${ln.a}`;
-            const mapped = pg.audioMap && pg.audioMap[vKey];
-            audioUrls.add(mapped || `https://verses.quran.com/Alafasy/mp3/${pad3(ln.s)}${pad3(ln.a)}.mp3`);
-          }
-        });
-      });
-
-      surahNums.forEach(sNum => urlsToCache.push(`data/surah/${pad3(sNum)}.json`));
-      audioUrls.forEach(u => urlsToCache.push(u));
+    const juzRes = await fetch(bundleUrl, { cache: 'no-store' });
+    if (!juzRes.ok) {
+      throw new Error(`File ${bundleUrl} tidak ditemukan.`);
     }
 
+    const juzJson = await juzRes.clone().json();
+    await cache.put(bundleUrl, juzRes);
+
+    const audioUrls = new Set();
+    (juzJson.pages || []).forEach(pg => {
+      (pg.lines || []).forEach(ln => {
+        if (ln.s && ln.a) {
+          const vKey = `${ln.s}:${ln.a}`;
+          const mapped = pg.audioMap && pg.audioMap[vKey];
+          audioUrls.add(mapped || `https://verses.quran.com/Alafasy/mp3/${pad3(ln.s)}${pad3(ln.a)}.mp3`);
+        }
+      });
+    });
+
+    audioUrls.forEach(u => urlsToCache.push(u));
     const uniqueUrls = Array.from(new Set(urlsToCache));
     let done = 0;
+
     for (const url of uniqueUrls) {
       try {
         const resp = await fetch(url, { mode: 'cors' });

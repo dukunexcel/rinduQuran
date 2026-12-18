@@ -453,12 +453,8 @@ function createBacaTikrarController(deps) {
 
         const tok = sess.tokens[item.tokenIdx];
         const classes = ['m-word', 'read-plain'];
-        // Sorotan HANYA 1 kata aktif seperti Mode Tasmi', tanpa ghost/blind pada kata lain
         if (item.tokenIdx === sess.cursor && sess.cursor < sess.tokens.length) {
           classes.push('read-highlight');
-        }
-        if (selectedKey && tok.verseKey === selectedKey) {
-          classes.push('selected-ayah');
         }
 
         return `<span id="aw-${item.tokenIdx}" class="${classes.join(' ')}" onclick="app.baca.selectVerse('${tok.verseKey}')">${tok.text}</span>`;

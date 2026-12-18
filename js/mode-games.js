@@ -16,6 +16,7 @@ function createGamesController(deps) {
     getJuzPageSpec,
     getPageLabelFromSys,
     getJuzMap,
+    getSambungJuzData,
     getDoaData,
     showView
   } = deps;
@@ -493,17 +494,9 @@ function createGamesController(deps) {
     const bodyBox = document.getElementById('sambungBodyArea');
 
     try {
-      const res = await fetch(`data/sambung-halaman/sh-juz-${key}.json?v=${Date.now()}`, { cache: 'no-store' });
-      if (!res.ok) {
-        throw new Error(
-          refreshOnlineFlag()
-            ? `File data/sambung-halaman/sh-juz-${key}.json belum tersedia`
-            : `Data sambung halaman belum tersimpan di perangkat (butuh koneksi internet)`
-        );
-      }
-      const data = await res.json();
+      const data = await getSambungJuzData(juzObj.juz);
       if (!data.rows || data.rows.length === 0) {
-        throw new Error(`Array "rows" pada sh-juz-${key}.json masih kosong`);
+        throw new Error(`Array "rows" pada juz-${key}.json masih kosong`);
       }
 
       const rows = data.rows.map((r, idx) => ({
