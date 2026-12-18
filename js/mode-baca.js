@@ -21,597 +21,383 @@ function createBacaTikrarController(deps) {
     showView
   } = deps;
 
-  function buildReadSession(juzObj, seqNum, sysPage, labelPage, isDoa, pageEntry, surahDataMap, doaData, saved) {
-    const tokens = [];
-    const renderedLines = [];
-    let audioMap = {};
-    let headerTitle = isDoa
-      ? `${(doaData && doaData.title) || "Doa Khotmil Qur'an"} • Juz ${juzObj.juz}`
-      : `${juzObj.surahName} • hal ${labelPage}`;
-    let headerAr = isDoa
-      ? (doaData && doaData.titleAr) || 'دُعَاءُ خَتْمِ الْقُرْآنِ'
-      : juzObj.surahAr;
+  function buildQariAudioUrl(surahNum, ayahNum, pageAudioMap = {}) {
+    const verseKey = `${surahNum}:${ayahNum}`;
+    const p = getActiveProfile();
+    const activeQariId = (p && p.activeQariId) || state.activeQariId || null;
 
-    if (isDoa) {
-      const rawLines = Array.isArray(doaData && doaData.lines) ? doaData.lines : [];
-      rawLines.forEach((ln, idx) => {
-        const lineObj = typeof ln === 'string'
-          ? { line: idx + 1, type: 'text', text: ln }
-          : ln;
-        const lineNum = Number(lineObj.line) || (idx + 1);
-
-        if (lineObj.type === 'header' || lineObj.type === 'bismillah') {
-          renderedLines.push({
-            line: lineNum,
-            type: lineObj.type,
-            text: lineObj.text,
-            wordIndices: []
-          });
-          return;
-        }
-
-        const words = String(lineObj.text || '').trim().split(/\s+/).filter(Boolean);
-        const wordIndices = [];
-        words.forEach(w => {
-          if (w.startsWith('۝') || isWaqafOrOrnament(w)) {
-            wordIndices.push({
-              isOrnament: true,
-              isWaqaf: !w.startsWith('۝'),
-              text: w
-            });
-          } else {
-            const tokenIdx = tokens.length;
-            tokens.push({
-              text: w,
-              line: lineNum,
-              surah: 0,
-              ayah: lineNum,
-              verseKey: `doa:${lineNum}`,
-              translationId: lineObj.arti || '',
-              tafsirShort: lineObj.tafsir || lineObj.arti || ''
-            });
-            wordIndices.push({ isOrnament: false, tokenIdx });
-          }
-        });
-
-        renderedLines.push({
-          line: lineNum,
-          type: 'text',
-          wordIndices
-        });
-      });
-    } else {
-      if (pageEntry.surahTitle) headerTitle = `${pageEntry.surahTitle} • hal ${labelPage}`;
-      if (pageEntry.surahAr) headerAr = pageEntry.surahAr;
-      audioMap = pageEntry.audioMap || {};
-
-      (pageEntry.lines || []).forEach((ln, idx) => {
-        const lineNum = Number(ln.line) || (idx + 1);
-        if (ln.type === 'header' || ln.type === 'bismillah') {
-          renderedLines.push({
-            line: lineNum,
-            type: ln.type,
-            text: ln.text,
-            wordIndices: []
-          });
-          return;
-        }
-
-        const sNum = ln.s || juzObj.surahNum;
-        const aNum = ln.a || 1;
-        const verseKey = `${sNum}:${aNum}`;
-        const surahObj = surahDataMap[String(sNum)];
-        const ayObj = surahObj && Array.isArray(surahObj.ayat)
-          ? surahObj.ayat.find(item => Number(item.n) === Number(aNum))
-          : null;
-
-        const words = String(ln.text || '').trim().split(/\s+/).filter(Boolean);
-        const wordIndices = [];
-        words.forEach(w => {
-          if (w.startsWith('۝') || isWaqafOrOrnament(w)) {
-            wordIndices.push({
-              isOrnament: true,
-              isWaqaf: !w.startsWith('۝'),
-              text: w
-            });
-          } else {
-            const tokenIdx = tokens.length;
-            tokens.push({
-              text: w,
-              line: lineNum,
-              surah: sNum,
-              ayah: aNum,
-              verseKey,
-              translationId: (ayObj && ayObj.id) || '',
-              tafsirShort: (ayObj && (ayObj.tafsir || ayObj.id)) || ''
-            });
-            wordIndices.push({ isOrnament: false, tokenIdx });
-          }
-        });
-
-        renderedLines.push({
-          line: lineNum,
-          type: 'text',
-          wordIndices
-        });
-      });
+    // 1. Prioritaskan pilihan qari aktif dari data/qaris.json (jika sudah dimuat)
+    if (state.qarisConfig && Array.isArray(state.qarisConfig.qaris) && activeQariId) {
+      const found = state.qarisConfig.qaris.find(q => q.id === activeQariId);
+      if (found && found.baseUrl) {
+        const base = found.baseUrl.endsWith('/') ? found.baseUrl : `${found.baseUrl}/`;
+        return `${base}${pad3(surahNum)}${pad3(ayahNum)}.mp3`;
+      }
     }
 
-    const totalLines = Math.max(1, renderedLines.filter(r => r.type === 'text').length);
-    const startCursor = saved && typeof saved.cursor === 'number' && saved.cursor >= 0 && saved.cursor < tokens.length
-      ? saved.cursor
-      : 0;
-    const defaultVerseKey = tokens[startCursor]
-      ? tokens[startCursor].verseKey
-      : (tokens[0] ? tokens[0].verseKey : null);
+    // 2. Fallback ke audioMap halaman dari juz-XX.json
+    if (pageAudioMap && pageAudioMap[verseKey]) {
+      return pageAudioMap[verseKey];
+    }
+
+    // 3. Fallback default Alafasy
+    return `https://verses.quran.com/Alafasy/mp3/${pad3(surahNum)}${pad3(ayahNum)}.mp3`;
+  }
+
+  function isOrnamentToken(word) {
+    const clean = String(word || '').trim();
+    if (!clean) return true;
+    return /^۝/.test(clean) || /^[٠-٩۰-۹]+$/.test(clean) || /^[۞۩ۖۗۘۙۚۛۜ]+$/.test(clean);
+  }
+
+  function buildReadSession(pageObj) {
+    const lines = Array.isArray(pageObj.lines) ? pageObj.lines : [];
+    const tokens = [];
+    const renderLines = [];
+    const audioMap = pageObj.audioMap || {};
+
+    lines.forEach((ln, lineIdx) => {
+      if (ln.type === 'header' || ln.type === 'bismillah') {
+        renderLines.push({
+          type: ln.type,
+          text: ln.text || ''
+        });
+        return;
+      }
+
+      const rawWords = String(ln.text || '').trim().split(/\s+/).filter(Boolean);
+      const lineTokens = [];
+
+      rawWords.forEach(w => {
+        const ornament = isOrnamentToken(w);
+        if (ornament) {
+          lineTokens.push({ text: w, isOrnament: true });
+        } else {
+          const idx = tokens.length;
+          const tok = {
+            idx,
+            lineIdx,
+            s: Number(ln.s) || 1,
+            a: Number(ln.a) || 1,
+            text: w,
+            norm: normalizeArabicForMatch(w),
+            isOrnament: false
+          };
+          tokens.push(tok);
+          lineTokens.push(tok);
+        }
+      });
+
+      renderLines.push({
+        type: 'text',
+        lineIdx,
+        s: Number(ln.s) || 1,
+        a: Number(ln.a) || 1,
+        tokens: lineTokens
+      });
+    });
 
     return {
-      isBacaTikrar: true,
-      isDoa,
-      seqNum,
-      pageNum: sysPage,
-      labelPage,
-      juzObj,
-      headerTitle,
-      headerAr,
-      audioMap,
-      renderedLines,
+      renderLines,
       tokens,
-      totalLines,
-      cursor: startCursor,
-      completedLines: saved && typeof saved.completedLines === 'number' ? saved.completedLines : 0,
-      lastAwardedStarMilestone: saved && typeof saved.lastAwardedStarMilestone === 'number' ? saved.lastAwardedStarMilestone : 0,
-      selectedVerseKey: (saved && saved.selectedVerseKey) || defaultVerseKey,
-      infoTab: (saved && saved.infoTab) || 'arti',
-      repeatTarget: (saved && saved.repeatTarget) || 1,
-      repeatRemaining: 0,
-      isRepeatingVerse: false
+      audioMap,
+      totalTextLines: renderLines.filter(l => l.type === 'text').length
     };
-  }
-
-  function getCompletedLinesFromCursor(sess) {
-    if (!sess || sess.tokens.length === 0) return 0;
-    if (sess.cursor >= sess.tokens.length) return Math.min(15, sess.totalLines);
-
-    const activeTok = sess.tokens[sess.cursor];
-    const currentLineNum = activeTok ? activeTok.line : 1;
-    const textLines = sess.renderedLines
-      .filter(r => r.type === 'text')
-      .map(r => r.line)
-      .sort((a, b) => a - b);
-
-    const idx = textLines.indexOf(currentLineNum);
-    const doneCount = idx >= 0 ? idx : 0;
-    return Math.min(15, Math.max(sess.completedLines || 0, doneCount));
-  }
-
-  function syncLinePointsAndStars(sess, forceComplete = false) {
-    const profile = getActiveProfile();
-    if (!profile || !sess) return;
-
-    const linesDone = forceComplete ? 15 : Math.min(15, getCompletedLinesFromCursor(sess));
-    sess.completedLines = linesDone;
-
-    const milestone = Math.floor(linesDone / 5);
-    if (milestone > sess.lastAwardedStarMilestone && !forceComplete) {
-      sess.lastAwardedStarMilestone = milestone;
-      showComboToast(milestone * 2, `${milestone * 5} Baris Tuntas • +1 ★!`);
-    }
-
-    storage.updateBacaLineProgress(profile, sess.pageNum, linesDone, forceComplete);
-    storage.savePageState(profile, 'baca', 1, sess.pageNum, {
-      cursor: sess.cursor,
-      completedLines: sess.completedLines,
-      lastAwardedStarMilestone: sess.lastAwardedStarMilestone,
-      selectedVerseKey: sess.selectedVerseKey,
-      infoTab: sess.infoTab,
-      repeatTarget: sess.repeatTarget,
-      elapsedSeconds: state.elapsedSeconds
-    });
-    syncProfileUI();
-  }
-
-  function advanceCursor(sess, steps = 1) {
-    if (!sess || sess.tokens.length === 0) return;
-    startPageTimerIfNeeded('arena');
-
-    const prevLines = getCompletedLinesFromCursor(sess);
-    sess.cursor = Math.min(sess.tokens.length, sess.cursor + Math.max(1, steps));
-
-    const nextTok = sess.tokens[Math.min(sess.cursor, sess.tokens.length - 1)];
-    if (nextTok && !sess.isRepeatingVerse) {
-      sess.selectedVerseKey = nextTok.verseKey;
-    }
-
-    const nowLines = sess.cursor >= sess.tokens.length ? 15 : getCompletedLinesFromCursor(sess);
-    if (nowLines > prevLines) {
-      showComboToast(2, `Baris ${Math.min(15, nowLines)} Tuntas • +1 Poin`);
-    }
-
-    if (sess.cursor >= sess.tokens.length) {
-      syncLinePointsAndStars(sess, true);
-      showComboToast(4, '1 Tikrar Selesai • +3 ★!');
-      stopVoiceRecognition();
-    } else {
-      syncLinePointsAndStars(sess, false);
-    }
-
-    render();
-  }
-
-  function selectVerse(verseKey) {
-    const sess = state.arena;
-    if (!sess || !sess.isBacaTikrar || !verseKey) return;
-    sess.selectedVerseKey = verseKey;
-    render();
-  }
-
-  function setInfoTab(tab) {
-    const sess = state.arena;
-    if (!sess || !sess.isBacaTikrar) return;
-    sess.infoTab = tab === 'tafsir' ? 'tafsir' : 'arti';
-    render();
-  }
-
-  function setRepeatCount(count) {
-    const sess = state.arena;
-    if (!sess || !sess.isBacaTikrar) return;
-    sess.repeatTarget = count;
-    render();
-  }
-
-  function triggerVerseRepeat() {
-    const sess = state.arena;
-    if (!sess || !sess.isBacaTikrar || sess.isDoa) return;
-    if (!refreshOnlineFlag()) {
-      syncConnectivityUI();
-      return;
-    }
-
-    const targetKey = sess.selectedVerseKey || (sess.tokens[sess.cursor] && sess.tokens[sess.cursor].verseKey);
-    if (!targetKey) return;
-
-    const matchingIndices = sess.tokens
-      .map((t, idx) => (t.verseKey === targetKey ? idx : -1))
-      .filter(idx => idx >= 0);
-
-    if (matchingIndices.length === 0) return;
-
-    startPageTimerIfNeeded('arena');
-    stopQariAudio();
-
-    sess.selectedVerseKey = targetKey;
-    sess.cursor = matchingIndices[0];
-    sess.isRepeatingVerse = true;
-    sess.repeatRemaining = sess.repeatTarget === 'inf' ? Infinity : Math.max(1, Number(sess.repeatTarget) || 1);
-
-    const firstTok = sess.tokens[matchingIndices[0]];
-    const sNum = firstTok.surah || sess.juzObj.surahNum;
-    const aNum = firstTok.ayah || 1;
-    const audioUrl = (sess.audioMap && sess.audioMap[targetKey])
-      ? sess.audioMap[targetKey]
-      : `https://verses.quran.com/Alafasy/mp3/${pad3(sNum)}${pad3(aNum)}.mp3`;
-
-    const playOnce = () => {
-      if (!state.arena || !state.arena.isBacaTikrar || !sess.isRepeatingVerse) return;
-      const audio = new Audio(audioUrl);
-      state.qariAudio = audio;
-      state.isPlayingQari = true;
-      syncConnectivityUI();
-
-      audio.play().catch(() => {
-        stopRepeatLoop();
-      });
-
-      audio.onended = () => {
-        if (!sess.isRepeatingVerse) {
-          stopQariAudio();
-          return;
-        }
-        if (sess.repeatTarget === 'inf') {
-          playOnce();
-          return;
-        }
-        sess.repeatRemaining = Math.max(0, sess.repeatRemaining - 1);
-        if (sess.repeatRemaining > 0) {
-          playOnce();
-        } else {
-          stopRepeatLoop();
-        }
-      };
-    };
-
-    render();
-    playOnce();
-  }
-
-  function stopRepeatLoop() {
-    const sess = state.arena;
-    if (sess) {
-      sess.isRepeatingVerse = false;
-      sess.repeatRemaining = 0;
-    }
-    stopQariAudio();
-    render();
-  }
-
-  function handleVoiceTranscript(latestTranscript) {
-    const sess = state.arena;
-    if (!sess || !sess.isBacaTikrar || sess.cursor >= sess.tokens.length) return;
-
-    while (sess.cursor < sess.tokens.length && normalizeArabic(sess.tokens[sess.cursor].text) === '') {
-      sess.cursor++;
-    }
-
-    const liveBox = document.getElementById('liveTranscriptBox');
-    if (liveBox && latestTranscript.trim()) {
-      liveBox.textContent = latestTranscript.trim();
-    }
-
-    const fullSpokenNorm = normalizeArabic(latestTranscript);
-    const spokenWords = fullSpokenNorm.split(/\s+/).filter(Boolean);
-    let stepsMatched = 0;
-    let tempCursor = sess.cursor;
-
-    if (tempCursor < sess.tokens.length) {
-      const currentTargetNorm = normalizeArabic(sess.tokens[tempCursor].text);
-      if (matchMuqattaat(currentTargetNorm, fullSpokenNorm)) {
-        tempCursor++;
-        stepsMatched++;
-      }
-    }
-
-    for (const spoken of spokenWords) {
-      while (tempCursor < sess.tokens.length && normalizeArabic(sess.tokens[tempCursor].text) === '') {
-        tempCursor++;
-      }
-      if (tempCursor >= sess.tokens.length) break;
-
-      const targetNorm = normalizeArabic(sess.tokens[tempCursor].text);
-      if (isWordMatched(spoken, targetNorm, fullSpokenNorm)) {
-        tempCursor++;
-        stepsMatched++;
-      }
-    }
-
-    if (stepsMatched > 0) {
-      advanceCursor(sess, stepsMatched);
-    }
-  }
-
-  function render() {
-    const sess = state.arena;
-    if (!sess || !sess.isBacaTikrar) return;
-
-    const profile = getActiveProfile();
-    const entry = storage.getPageEntry(profile, 'baca', 1, sess.pageNum);
-    const currentLines = sess.cursor >= sess.tokens.length ? 15 : getCompletedLinesFromCursor(sess);
-    const activeStars = Math.max(entry.stars || 0, Math.floor(currentLines / 5));
-
-    document.getElementById('arenaHeaderTitle').textContent = sess.headerTitle;
-    document.getElementById('arenaHeaderAr').textContent = sess.headerAr;
-    document.getElementById('arenaStarsTop').textContent = storage.getTotalStars(profile);
-
-    const statusRow = document.querySelector('#view-arena .arena-status-row');
-    if (statusRow) {
-      statusRow.innerHTML = `
-        <div class="pill pill-tikrar" title="Jumlah putaran tikrar halaman ini">
-          <span>🔁</span>
-          <span>Tikrar: ${entry.tikrarCount || 0}x</span>
-        </div>
-        <div class="pill pill-star" title="Poin baris & bintang (1 ★ tiap 5 baris)">
-          <span class="star-glyph">${'★'.repeat(activeStars)}${'★'.repeat(3 - activeStars).replace(/★/g, '<span style="color:var(--mist-gray)">★</span>')}</span>
-          <span>${currentLines}/15 baris</span>
-        </div>
-        <div class="pill pill-timer ${state.timerStarted && state.timerTarget === 'arena' ? 'running' : ''}" id="arenaTimerPill" style="padding:4px 10px;font-size:0.8rem;">
-          <span>⏱️</span>
-          <span id="arenaTimerDisplay">${formatMMSS(state.elapsedSeconds)}</span>
-        </div>
-      `;
-    }
-
-    const activeToken = sess.tokens[Math.min(sess.cursor, Math.max(0, sess.tokens.length - 1))];
-    const activeVerseKey = activeToken ? activeToken.verseKey : null;
-    const selectedKey = sess.selectedVerseKey || activeVerseKey;
-
-    const frame = document.getElementById('mushafCard');
-    frame.classList.remove('arti-mode');
-    frame.classList.toggle('doa-scroll-mode', Boolean(sess.isDoa));
-
-    frame.innerHTML = sess.renderedLines.map(ln => {
-      if (ln.type === 'header') {
-        return `<div class="mushaf-line-row mushaf-line-header arabic">${ln.text}</div>`;
-      }
-      if (ln.type === 'bismillah') {
-        return `<div class="mushaf-line-row mushaf-line-bismillah arabic">${ln.text}</div>`;
-      }
-
-      const wordsHtml = ln.wordIndices.map(item => {
-        if (item.isOrnament) {
-          if (item.isWaqaf) {
-            return `<span style="color:var(--terracotta);margin:0 1px;">${item.text}</span>`;
-          }
-          return `<span class="ayah-end-mark">${item.text.replace('۝', '')}</span>`;
-        }
-
-        const tok = sess.tokens[item.tokenIdx];
-        const classes = ['m-word', 'read-plain'];
-        if (activeVerseKey && tok.verseKey === activeVerseKey && sess.cursor < sess.tokens.length) {
-          classes.push('read-highlight');
-        }
-        if (selectedKey && tok.verseKey === selectedKey) {
-          classes.push('selected-ayah');
-        }
-
-        return `<span id="aw-${item.tokenIdx}" class="${classes.join(' ')}" onclick="app.baca.selectVerse('${tok.verseKey}')">${tok.text}</span>`;
-      }).join(' ');
-
-      return `<div class="mushaf-line-row arabic">${wordsHtml}</div>`;
-    }).join('');
-
-    renderBottomDock(sess, selectedKey, entry);
-    syncConnectivityUI();
-  }
-
-  function renderBottomDock(sess, selectedKey, entry) {
-    const dock = document.getElementById('bottomDock');
-    if (!dock) return;
-
-    const sampleTok = sess.tokens.find(t => t.verseKey === selectedKey) || sess.tokens[0] || {};
-    const verseLabel = selectedKey && selectedKey.startsWith('doa:')
-      ? `Baris ${selectedKey.replace('doa:', '')}`
-      : (selectedKey || '-');
-    const detailText = sess.infoTab === 'tafsir'
-      ? (sampleTok.tafsirShort || sampleTok.translationId || 'Tafsir ringkas untuk ayat ini belum tersedia.')
-      : (sampleTok.translationId || 'Terjemahan ayat ini belum tersedia.');
-
-    const isFinished = sess.cursor >= sess.tokens.length;
-    const loopLabel = sess.repeatTarget === 'inf' ? '∞' : `${sess.repeatTarget}x`;
-    const repeatActiveText = sess.isRepeatingVerse
-      ? `⏹ Stop Ulang (${sess.repeatTarget === 'inf' ? '∞' : sess.repeatRemaining + 'x'})`
-      : `🔁 Ulang ${loopLabel}`;
-
-    dock.innerHTML = `
-      <div class="ayah-detail-box" id="ayahDetailBox">
-        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:2px;gap:6px;">
-          <strong style="color:var(--teak);font-size:0.74rem;">Ayat ${verseLabel} • ${sess.infoTab === 'tafsir' ? 'Tafsir Ringkas' : 'Arti Ayat'}</strong>
-          <div style="display:inline-flex;gap:4px;">
-            <button type="button" class="loop-chip ${sess.infoTab === 'arti' ? 'active' : ''}" onclick="app.baca.setInfoTab('arti')">Arti</button>
-            <button type="button" class="loop-chip ${sess.infoTab === 'tafsir' ? 'active' : ''}" onclick="app.baca.setInfoTab('tafsir')">Tafsir</button>
-          </div>
-        </div>
-        <div>${detailText}</div>
-      </div>
-
-      <div class="ayah-action-row" style="margin-bottom:6px;">
-        <div class="loop-group" title="Pilih jumlah ulang ayat">
-          <button type="button" class="loop-chip ${sess.repeatTarget === 1 ? 'active' : ''}" onclick="app.baca.setRepeatCount(1)">1x</button>
-          <button type="button" class="loop-chip ${sess.repeatTarget === 2 ? 'active' : ''}" onclick="app.baca.setRepeatCount(2)">2x</button>
-          <button type="button" class="loop-chip ${sess.repeatTarget === 'inf' ? 'active' : ''}" onclick="app.baca.setRepeatCount('inf')">∞</button>
-        </div>
-        ${
-          sess.isDoa
-            ? ''
-            : `<button type="button" class="bulb-pill" onclick="${sess.isRepeatingVerse ? 'app.baca.stopRepeatLoop()' : 'app.baca.triggerVerseRepeat()'}">${repeatActiveText}</button>`
-        }
-        <button type="button" class="bulb-pill" onclick="app.baca.advanceCursor(app.state.arena, 1)" title="Maju 1 kata / simak">▶ Maju</button>
-      </div>
-
-      ${
-        isFinished
-          ? `
-            <div style="text-align:center;padding:4px 2px;">
-              <div style="font-size:0.95rem;font-weight:800;color:var(--navy-deep);margin-bottom:4px;">
-                🎉 1 Tikrar Tuntas! Total Tikrar Hal ${sess.labelPage}: ${entry.tikrarCount || 1}x • ★★★
-              </div>
-              <div style="display:flex;gap:8px;justify-content:center;">
-                <button type="button" class="btn-primary-navy" style="width:auto;padding:7px 14px;font-size:0.82rem;" onclick="app.baca.startNewTikrarRound()">🔁 Ulang Tikrar Lagi</button>
-                <button type="button" class="btn-reset-pill" style="padding:7px 12px;" onclick="showView('home');renderHome(false);">Kembali</button>
-              </div>
-            </div>
-          `
-          : `
-            <div class="voice-panel">
-              <button type="button" class="mic-btn-big ${state.isListening ? 'listening' : ''}" id="micToggleBtn" onclick="app.toggleVoiceRecognition()">
-                ${state.isListening ? '⏹️ Sedang Mendengarkan... (Ketuk untuk Stop)' : '🎙️ Baca dengan Suara (Sorotan Jalan Otomatis)'}
-              </button>
-              <div class="live-transcript-box arabic" id="liveTranscriptBox">...</div>
-            </div>
-          `
-      }
-    `;
-  }
-
-  function startNewTikrarRound() {
-    const sess = state.arena;
-    if (!sess || !sess.isBacaTikrar) return;
-    stopQariAudio();
-    stopVoiceRecognition();
-    resetPageTimer(0, 'arena');
-    sess.cursor = 0;
-    sess.completedLines = 0;
-    sess.lastAwardedStarMilestone = 0;
-    sess.isRepeatingVerse = false;
-    sess.repeatRemaining = 0;
-    sess.selectedVerseKey = sess.tokens[0] ? sess.tokens[0].verseKey : null;
-    render();
   }
 
   async function openPage(seqNum, sysPage, isDoa = false) {
     stopQariAudio();
     stopVoiceRecognition();
-    requestWakeLock();
+    stopPageTimer();
 
-    const profile = getActiveProfile();
     const juzObj = state.juzList[state.juzIndex];
-    if (!juzObj || !profile) return;
+    if (!juzObj) return;
 
-    const saved = storage.getSavedPageState(profile, 'baca', 1, sysPage);
-    resetPageTimer(saved ? (saved.elapsedSeconds || 0) : 0, 'arena');
-
-    const labelPage = isDoa ? 'Doa' : getPageLabelFromSys(juzObj, sysPage, seqNum);
+    const spec = getJuzPageSpec(juzObj);
+    const labelPage = getPageLabelFromSys(juzObj, sysPage, seqNum);
     showView('arena');
-    syncProfileUI();
 
-    document.getElementById('arenaHeaderTitle').textContent = isDoa
-      ? `Doa Khotmil Qur'an • Juz ${juzObj.juz}`
-      : `${juzObj.surahName} • hal ${labelPage}`;
-    document.getElementById('arenaHeaderAr').textContent = isDoa ? 'دُعَاءُ خَتْمِ الْقُرْآنِ' : juzObj.surahAr;
-    document.getElementById('mushafCard').innerHTML = `<div style="text-align:center;padding:40px 10px;color:var(--slate-blue);font-weight:600;">Memuat halaman mushaf...</div>`;
+    const boardEl = document.getElementById('mushafBoard');
+    if (boardEl) {
+      boardEl.innerHTML = `<div style="text-align:center;padding:30px;color:var(--slate-blue);font-weight:700;">Memuat halaman ${isDoa ? 'Doa Khotmil Qur\'an' : labelPage}...</div>`;
+    }
 
     try {
+      let pageObj = null;
       if (isDoa) {
-        const doaData = await getDoaData();
-        const sess = buildReadSession(juzObj, seqNum, sysPage, labelPage, true, null, {}, doaData, saved);
-        state.arena = sess;
-        render();
-        return;
+        pageObj = await getDoaData();
+      } else {
+        const juzMap = await getJuzMap(juzObj.juz);
+        const pages = Array.isArray(juzMap.pages) ? juzMap.pages : [];
+        pageObj = pages.find(p => Number(p.page) === Number(sysPage)) || pages[seqNum - 1];
       }
 
-      const juzMap = await getJuzMap(juzObj.juz);
-      const pageEntry = (juzMap.pages || []).find(p => p.page === sysPage);
-      if (!pageEntry) {
-        throw new Error(`Halaman sistem ${sysPage} (label hal ${labelPage}) belum dipetakan pada Juz ${juzObj.juz}.`);
+      if (!pageObj) {
+        throw new Error(`Halaman ${labelPage} belum tersedia.`);
       }
 
-      const surahNums = [];
-      (pageEntry.lines || []).forEach(ln => {
-        if (ln.s && !surahNums.includes(ln.s)) surahNums.push(ln.s);
-      });
+      const session = buildReadSession(pageObj);
+      const profile = getActiveProfile();
+      const saved = !isDoa ? storage.getSavedPageState(profile, 'baca', 1, sysPage) : null;
 
-      const surahDataMap = {};
-      for (const sNum of surahNums) {
-        try {
-          surahDataMap[String(sNum)] = await getSurahData(sNum);
-        } catch (e) {
-          // Terjemah opsional jika file surah belum tersedia
+      state.arena = {
+        isBacaTikrar: true,
+        isDoa,
+        juzObj,
+        spec,
+        seqNum,
+        sysPage,
+        labelPage,
+        pageObj,
+        session,
+        currentTokenIdx: saved && typeof saved.currentTokenIdx === 'number' ? saved.currentTokenIdx : 0,
+        completedLines: saved && Array.isArray(saved.completedLines) ? saved.completedLines : [],
+        repeatMode: 1, // 1 | 2 | 'inf'
+        repeatLeft: 1,
+        selectedAyahKey: null,
+        selectedAyahTrans: 'Ketuk kata/ayat untuk melihat arti & tafsir.'
+      };
+
+      resetPageTimer(saved && saved.elapsedSeconds ? saved.elapsedSeconds : 0, 'arena');
+      requestWakeLock();
+      render();
+      syncConnectivityUI();
+
+      // Muat terjemahan ayat pertama di latar belakang
+      if (session.tokens.length > 0 && !isDoa) {
+        const firstTok = session.tokens[state.arena.currentTokenIdx] || session.tokens[0];
+        loadAyahTranslation(firstTok.s, firstTok.a);
+      }
+    } catch (err) {
+      if (boardEl) {
+        boardEl.innerHTML = `<div class="json-notice"><h3>Gagal Memuat Halaman</h3><p>${err.message}</p></div>`;
+      }
+    }
+  }
+
+  async function loadAyahTranslation(surahNum, ayahNum) {
+    const a = state.arena;
+    if (!a || !a.isBacaTikrar) return;
+    const key = `${surahNum}:${ayahNum}`;
+    a.selectedAyahKey = key;
+
+    try {
+      const sData = await getSurahData(surahNum);
+      const ayatArr = Array.isArray(sData.ayat) ? sData.ayat : [];
+      const found = ayatArr.find(x => Number(x.n) === Number(ayahNum));
+      a.selectedAyahTrans = found ? (found.id || found.tafsir || 'Terjemahan belum tersedia.') : 'Terjemahan belum tersedia.';
+    } catch (e) {
+      a.selectedAyahTrans = 'Terjemahan belum tersimpan untuk surah ini.';
+    }
+
+    const titleEl = document.getElementById('bacaTransTitle');
+    const bodyEl = document.getElementById('bacaTransBody');
+    if (titleEl) titleEl.textContent = `Ayat ${key} • Arti Ayat`;
+    if (bodyEl) bodyEl.textContent = a.selectedAyahTrans;
+  }
+
+  function render() {
+    const a = state.arena;
+    if (!a || !a.isBacaTikrar) return;
+
+    const { juzObj, pageObj, session, labelPage, isDoa, currentTokenIdx } = a;
+    const profile = getActiveProfile();
+    const tikrarCount = storage.getTikrarForPage(profile, 'baca', 1, a.sysPage);
+    const stars = storage.getStarsForPage(profile, 'baca', 1, a.sysPage);
+
+    const setElText = (id, txt) => {
+      const el = document.getElementById(id);
+      if (el) el.textContent = txt;
+    };
+
+    setElText('arenaTitle', isDoa ? 'Doa Khotmil Qur\'an' : `${pageObj.surahTitle || juzObj.surahName} • hal ${labelPage}`);
+    setElText('arenaSubtitle', isDoa ? 'Penutup' : (pageObj.surahAr || juzObj.surahAr));
+    setElText('arenaTikrarBadge', `🔁 Tikrar: ${tikrarCount}x`);
+    setElText('arenaLineProgress', `${Math.min(a.completedLines.length, session.totalTextLines)}/${session.totalTextLines} baris`);
+
+    const boardEl = document.getElementById('mushafBoard');
+    if (boardEl) {
+      boardEl.innerHTML = session.renderLines.map(ln => {
+        if (ln.type === 'header') {
+          return `<div class="mushaf-header-line">${ln.text}</div>`;
+        }
+        if (ln.type === 'bismillah') {
+          return `<div class="mushaf-bismillah-line">${ln.text}</div>`;
+        }
+
+        const tokensHtml = ln.tokens.map(tok => {
+          if (tok.isOrnament) {
+            return `<span class="mushaf-ornament">${tok.text}</span>`;
+          }
+          // PERBAIKAN UTAMA: Sorot HANYA 1 kata aktif seperti Mode Tasmi',
+          // sementara kata lain tetap hitam jelas (tidak ghost & tidak blind).
+          const isActive = tok.idx === currentTokenIdx;
+          const cls = isActive ? 'mushaf-word active-word-cursor' : 'mushaf-word clear-word';
+          return `<span class="${cls}" data-tok="${tok.idx}" onclick="app.baca.onWordTap(${tok.idx})">${tok.text}</span>`;
+        }).join(' ');
+
+        return `<div class="mushaf-line" data-line="${ln.lineIdx}">${tokensHtml}</div>`;
+      }).join('');
+    }
+
+    const panelEl = document.getElementById('arenaBottomPanel');
+    if (panelEl) {
+      const currentTok = session.tokens[currentTokenIdx];
+      const activeKey = currentTok ? `${currentTok.s}:${currentTok.a}` : (a.selectedAyahKey || '-');
+      const repLabel = a.repeatMode === 'inf' ? '∞' : `${a.repeatMode}x`;
+
+      panelEl.innerHTML = `
+        <div class="baca-trans-box">
+          <div class="baca-trans-head">
+            <strong id="bacaTransTitle">Ayat ${activeKey} • Arti Ayat</strong>
+          </div>
+          <div id="bacaTransBody" class="baca-trans-body">${a.selectedAyahTrans}</div>
+        </div>
+        <div class="baca-controls-row">
+          <div class="baca-repeat-group">
+            <button type="button" class="mini-pill ${a.repeatMode === 1 ? 'active' : ''}" onclick="app.baca.setRepeatMode(1)">1x</button>
+            <button type="button" class="mini-pill ${a.repeatMode === 2 ? 'active' : ''}" onclick="app.baca.setRepeatMode(2)">2x</button>
+            <button type="button" class="mini-pill ${a.repeatMode === 'inf' ? 'active' : ''}" onclick="app.baca.setRepeatMode('inf')">∞</button>
+          </div>
+          <button type="button" class="btn-secondary-pill" onclick="app.baca.playCurrentAyah()">🔁 Ulang ${repLabel}</button>
+          <button type="button" class="btn-secondary-pill" onclick="app.baca.advanceWord(1)">▶ Maju</button>
+        </div>
+        <button type="button" class="btn-primary-navy" onclick="app.toggleVoiceRecognition()">
+          🎙️ ${state.isListening ? 'Mendengarkan... (Ketuk untuk Stop)' : 'Baca dengan Suara (Sorotan Jalan Otomatis)'}
+        </button>
+      `;
+    }
+
+    syncProfileUI();
+  }
+
+  function updateCursorDOM() {
+    const a = state.arena;
+    if (!a || !a.isBacaTikrar) return;
+    const words = document.querySelectorAll('#mushafBoard .mushaf-word');
+    words.forEach(el => {
+      const idx = Number(el.getAttribute('data-tok'));
+      el.classList.toggle('active-word-cursor', idx === a.currentTokenIdx);
+    });
+  }
+
+  function onWordTap(tokIdx) {
+    const a = state.arena;
+    if (!a || !a.isBacaTikrar) return;
+    const tok = a.session.tokens[tokIdx];
+    if (!tok) return;
+
+    a.currentTokenIdx = tokIdx;
+    updateCursorDOM();
+    loadAyahTranslation(tok.s, tok.a);
+    startPageTimerIfNeeded('arena');
+  }
+
+  function setRepeatMode(mode) {
+    const a = state.arena;
+    if (!a) return;
+    a.repeatMode = mode;
+    a.repeatLeft = mode === 'inf' ? 999999 : Number(mode);
+    render();
+  }
+
+  function playCurrentAyah() {
+    const a = state.arena;
+    if (!a || !a.isBacaTikrar) return;
+    if (!refreshOnlineFlag()) {
+      syncConnectivityUI();
+      return;
+    }
+    const tok = a.session.tokens[a.currentTokenIdx] || a.session.tokens[0];
+    if (!tok) return;
+
+    stopQariAudio();
+    const url = buildQariAudioUrl(tok.s, tok.a, a.session.audioMap);
+    const audio = new Audio(url);
+    state.qariAudio = audio;
+    state.isPlayingQari = true;
+    a.repeatLeft = a.repeatMode === 'inf' ? 999999 : Number(a.repeatMode || 1);
+
+    audio.onended = () => {
+      a.repeatLeft -= 1;
+      if (a.repeatLeft > 0 && state.qariAudio === audio) {
+        audio.currentTime = 0;
+        audio.play().catch(() => {});
+      } else {
+        state.isPlayingQari = false;
+      }
+    };
+    audio.play().catch(() => {
+      state.isPlayingQari = false;
+    });
+    startPageTimerIfNeeded('arena');
+  }
+
+  function advanceWord(step = 1) {
+    const a = state.arena;
+    if (!a || !a.isBacaTikrar) return;
+    const total = a.session.tokens.length;
+    if (total === 0) return;
+
+    const prevTok = a.session.tokens[a.currentTokenIdx];
+    const nextIdx = Math.min(total, a.currentTokenIdx + step);
+
+    if (prevTok && !a.completedLines.includes(prevTok.lineIdx)) {
+      const stillInLine = a.session.tokens.slice(nextIdx).some(t => t.lineIdx === prevTok.lineIdx);
+      if (!stillInLine) {
+        a.completedLines.push(prevTok.lineIdx);
+        const starsNow = Math.min(3, Math.floor(a.completedLines.length / 5));
+        const profile = getActiveProfile();
+        if (profile && starsNow > storage.getStarsForPage(profile, 'baca', 1, a.sysPage)) {
+          storage.setStarsForPage(profile, 'baca', 1, a.sysPage, starsNow);
         }
       }
+    }
 
-      const sess = buildReadSession(juzObj, seqNum, sysPage, labelPage, false, pageEntry, surahDataMap, null, saved);
-      state.arena = sess;
+    if (nextIdx >= total) {
+      const profile = getActiveProfile();
+      if (profile) {
+        storage.incrementTikrarForPage(profile, 'baca', 1, a.sysPage);
+        storage.setStarsForPage(profile, 'baca', 1, a.sysPage, 3);
+        storage.clearSavedPageState(profile, 'baca', 1, a.sysPage);
+      }
+      a.currentTokenIdx = 0;
+      a.completedLines = [];
       render();
-    } catch (err) {
-      document.getElementById('mushafCard').innerHTML = `
-        <div class="json-notice">
-          <h3 style="color:var(--red-alert);margin-bottom:6px;">${refreshOnlineFlag() ? 'Data Belum Tersedia' : 'Tidak Ada Koneksi Internet'}</h3>
-          <p style="font-size:0.86rem;color:var(--slate-blue);">${err.message}</p>
-        </div>
-      `;
-      document.getElementById('bottomDock').innerHTML = '';
+      showComboToast(3, 'Selesai 1x Tikrar! MasyaAllah');
+      return;
+    }
+
+    a.currentTokenIdx = nextIdx;
+    const nextTok = a.session.tokens[a.currentTokenIdx];
+    updateCursorDOM();
+    if (prevTok && nextTok && (prevTok.s !== nextTok.s || prevTok.a !== nextTok.a)) {
+      loadAyahTranslation(nextTok.s, nextTok.a);
+    }
+    startPageTimerIfNeeded('arena');
+  }
+
+  function handleVoiceTranscript(transcript) {
+    const a = state.arena;
+    if (!a || !a.isBacaTikrar) return;
+    const targetTok = a.session.tokens[a.currentTokenIdx];
+    if (!targetTok) return;
+
+    const spokenNorm = normalizeArabicForMatch(transcript);
+    if (!spokenNorm) return;
+
+    if (spokenNorm.includes(targetTok.norm) || targetTok.norm.includes(spokenNorm.split(' ').pop())) {
+      advanceWord(1);
     }
   }
 
   return {
     openPage,
     render,
-    selectVerse,
-    setInfoTab,
-    setRepeatCount,
-    triggerVerseRepeat,
-    stopRepeatLoop,
-    advanceCursor,
-    handleVoiceTranscript,
-    startNewTikrarRound
+    onWordTap,
+    setRepeatMode,
+    playCurrentAyah,
+    advanceWord,
+    handleVoiceTranscript
   };
 }
