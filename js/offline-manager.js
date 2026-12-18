@@ -49,7 +49,7 @@ function createOfflineManager(state, callbacks) {
       btn.disabled = !online;
       if (!online) {
         btn.classList.remove('playing');
-        btn.textContent = '🔇';
+        btn.textContent = '🔇Offline';
       } else if (!state.isPlayingQari) {
         btn.textContent = '🔊 Play';
       }
