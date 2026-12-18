@@ -152,6 +152,14 @@ function createDataLoader(state, refreshOnlineFlag) {
     return json;
   }
 
+  async function fetchQarisConfig() {
+    const res = await fetch(`data/qaris.json?v=${Date.now()}`, { cache: 'no-store' });
+    if (!res.ok) {
+      throw new Error('data/qaris.json tidak ditemukan');
+    }
+    return res.json();
+  }
+
   return {
     fetchMasterIndex,
     fetchPageLabels,
@@ -160,6 +168,7 @@ function createDataLoader(state, refreshOnlineFlag) {
     getSurahData,
     getDoaData,
     getSambungJuzData,
-    getInfoUpdates
+    getInfoUpdates,
+    fetchQarisConfig
   };
 }

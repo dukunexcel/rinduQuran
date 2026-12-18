@@ -26,6 +26,9 @@ const app = {
     arena: null,
     sambung: null,
 
+    qarisConfig: null,
+    activeQariId: null,
+
     qariAudio: null,
     isPlayingQari: false,
     recognition: null,
@@ -195,6 +198,7 @@ const app = {
     this.state.activeProfileId = id;
     this.storage.saveProfiles();
     this.syncProfileUI();
+    this.renderQariSelect();
     this.openHub();
   },
 
@@ -221,6 +225,8 @@ const app = {
     setText('hubProfileName', p.name);
     setText('hubTikrarCount', `${totalTikrar}x`);
     setText('hubStarsCount', totalStars);
+
+    this.renderQariSelect();
   },
 
   openHub() {
@@ -825,7 +831,6 @@ const app = {
       getJuzMap: (jn) => this.loader.getJuzMap(jn),
       getSambungJuzData: (jn) => this.loader.getSambungJuzData(jn),
       getSurahData: (sn) => this.loader.getSurahData(sn),
-      getSurahData: (sn) => this.loader.getSurahData(sn),
       getDoaData: () => this.loader.getDoaData(),
       showView: (v) => this.showView(v)
     };
@@ -836,6 +841,18 @@ const app = {
     this.offline.setupListeners();
     this.storage.loadProfiles();
     await Promise.all([this.loader.fetchMasterIndex(), this.loader.fetchPageLabels()]);
+
+    try {
+      this.state.qarisConfig = await this.loader.fetchQarisConfig();
+      const profile = this.getActiveProfile();
+      const defaultId = (this.state.qarisConfig && this.state.qarisConfig.defaultQariId)
+        || (this.state.qarisConfig && this.state.qarisConfig.qaris && this.state.qarisConfig.qaris[0] && this.state.qarisConfig.qaris[0].id)
+        || null;
+      this.state.activeQariId = (profile && profile.activeQariId) || defaultId;
+      this.renderQariSelect();
+    } catch (e) {
+      // Opsional: fallback ke Alafasy jika data/qaris.json belum tersedia
+    }
 
     if (this.state.juzList.length > 0) {
       const idx30 = this.state.juzList.findIndex(j => j.juz === 30);
@@ -848,6 +865,40 @@ const app = {
     } else {
       this.syncProfileUI();
       this.openHub();
+    }
+  },
+
+  renderQariSelect() {
+    const sel = document.getElementById('qariSelect');
+    if (!sel) return;
+    const cfg = this.state.qarisConfig;
+    const list = (cfg && Array.isArray(cfg.qaris)) ? cfg.qaris : [];
+    if (list.length === 0) {
+      sel.innerHTML = `<option value="">Alafasy (Default)</option>`;
+      return;
+    }
+    const profile = this.getActiveProfile();
+    const activeId = (profile && profile.activeQariId) || this.state.activeQariId || list[0].id;
+    sel.innerHTML = list.map(q => `
+      <option value="${q.id}" ${q.id === activeId ? 'selected' : ''}>${q.name}</option>
+    `).join('');
+  },
+
+  setActiveQari(qariId) {
+    if (!qariId) return;
+    this.state.activeQariId = qariId;
+    const profile = this.getActiveProfile();
+    if (profile) {
+      profile.activeQariId = qariId;
+      if (this.storage && typeof this.storage.saveProfiles === 'function') {
+        this.storage.saveProfiles();
+      }
+    }
+    if (this.audioVoice) {
+      this.audioVoice.stopQariAudio();
+    }
+    if (this.state.arena && this.state.arena.isBacaTikrar) {
+      this.baca.render();
     }
   }
 };
