@@ -39,6 +39,8 @@ function createOfflineManager(state, callbacks) {
     }
 
     const isDoa = Boolean(state.arena && state.arena.isDoa);
+    const isBaca = Boolean(state.arena && state.arena.isBacaTikrar);
+
     document.querySelectorAll('#qariPlayBtn, .qari-pill').forEach(btn => {
       if (isDoa) {
         btn.classList.add('hidden');
@@ -49,9 +51,9 @@ function createOfflineManager(state, callbacks) {
       btn.disabled = !online;
       if (!online) {
         btn.classList.remove('playing');
-        btn.textContent = '🔇Offline';
-      } else if (!state.isPlayingQari) {
-        btn.textContent = '🔊 Play';
+        btn.textContent = isBaca ? '🔇 Offline' : '🔇 Dengarkan';
+      } else if (!isBaca && !state.isPlayingQari) {
+        btn.textContent = '🔊 Dengarkan';
       }
     });
 
@@ -62,8 +64,8 @@ function createOfflineManager(state, callbacks) {
       if (!online) {
         micBtn.innerHTML = '🚫 Suara Butuh Internet';
       } else if (!state.isListening) {
-        micBtn.innerHTML = state.arena && state.arena.isBacaTikrar
-          ? '🎙️ Baca dengan Suara (Sorotan Jalan Otomatis)'
+        micBtn.innerHTML = isBaca
+          ? '🎙️ Baca dengan Suara'
           : '🎙️ Mulai Baca Halaman Ini';
       }
     }
