@@ -482,6 +482,7 @@ function createBacaTikrarController(deps) {
     sess.playQueue = verseKeys;
     sess.playQueueIdx = 0;
     sess.isRepeatingVerse = true;
+    sess.isPausedAudio = false;
     sess.repeatRemaining = sess.repeatTarget === 'inf' ? Infinity : Math.max(1, Number(sess.repeatTarget) || 1);
 
     const playCurrentInQueue = () => {
@@ -503,11 +504,12 @@ function createBacaTikrarController(deps) {
       const aNum = tok.ayah || 1;
       const audioUrl = resolveVerseAudioUrl(sess, currentKey, sNum, aNum);
 
-      render();
-
       const audio = new Audio(audioUrl);
       state.qariAudio = audio;
       state.isPlayingQari = true;
+      sess.isPausedAudio = false;
+
+      render();
       syncConnectivityUI();
 
       audio.play().catch(() => {
