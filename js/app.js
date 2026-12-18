@@ -239,6 +239,11 @@ const app = {
       this.offline.syncConnectivityUI();
       return;
     }
+    this.audioVoice.stopQariAudio();
+    this.audioVoice.stopVoiceRecognition();
+    this.stopPageTimer();
+    this.state.arena = null;
+    this.state.sambung = null;
     this.state.gameMode = mode;
     this.showView('home');
     this.renderHome(false);
