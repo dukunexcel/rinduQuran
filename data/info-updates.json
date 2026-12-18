@@ -1,0 +1,37 @@
+{
+  "appVersion": "v1.2.0 • BUQ Betengan",
+  "developerNote": "Aplikasi latihan membaca, tikrar, menyusun ayat, tasmi' suara, dan menyambung halaman mushaf 15 baris yang disesuaikan dengan penomoran ganda Qur'an Kudus (0–603 & 1/20 per juz).",
+  "announcements": [
+    {
+      "id": "upd-2026-12-18",
+      "badge": "RILIS AWAL",
+      "title": "Paket Data Terpadu per Juz & Multi-Qari",
+      "date": "18 Desember 2026",
+      "body": "Data mushaf 15 baris, sambung halaman, dan terjemahan kini disatukan dalam data/juz/juz-XX.json. Pilihan qari murottal dikelola terpisah melalui data/qaris.json sehingga mudah diganti."
+    },
+    {
+      "id": "upd-2026-12-17",
+      "badge": "FITUR",
+      "title": "Baca & Tikrar + Counter Pengulangan",
+      "date": "Desember 2026",
+      "body": "Sorotan berjalan di mushaf 15 baris, ketuk ayat untuk melihat arti/tafsir & ulang 1x/2x/∞, poin per baris, bintang tiap 5 baris, serta counter tikrar per halaman."
+    },
+    {
+      "id": "upd-2026-12-16",
+      "badge": "STRUKTUR",
+      "title": "Progres Terpisah per Mode, Level & Halaman",
+      "date": "Desember 2026",
+      "body": "Setiap mode (Baca & Tikrar, Susun Ayat, Tasmi' Suara, Sambung Hal.), Level 1/2, dan halaman menyimpan progresnya masing-masing secara lokal di perangkat."
+    }
+  ],
+  "promos": [
+    {
+      "id": "promo-1",
+      "tag": "INFO DEVELOPER",
+      "title": "Fun Tahfidh — BUQ Betengan",
+      "subtitle": "Gunakan kartu ini untuk membagikan informasi kegiatan tahfidh, jadwal setoran, atau tautan penting lainnya bagi santri.",
+      "ctaText": "Kembali ke Hub Menu",
+      "url": ""
+    }
+  ]
+}

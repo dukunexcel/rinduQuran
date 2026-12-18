@@ -1,0 +1,19 @@
+{
+  "defaultQariId": "reciter_7",
+  "qaris": [
+    {
+      "id": "reciter_3",
+      "reciterId": 3,
+      "name": "Abdur-Rahman as-Sudais",
+      "style": "Murattal",
+      "baseUrl": "https://verses.quran.com/Sudais/mp3/"
+    },
+    {
+      "id": "reciter_7",
+      "reciterId": 7,
+      "name": "Mishari Rashid al-`Afasy",
+      "style": "Murattal",
+      "baseUrl": "https://verses.quran.com/Alafasy/mp3/"
+    }
+  ]
+}
