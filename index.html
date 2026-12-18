@@ -288,12 +288,12 @@
   <section id="view-arena" class="hidden" style="flex:1;min-height:0;display:flex;flex-direction:column;">
     <div class="arena-header">
       <button type="button" class="icon-btn" id="arenaExitBtn" onclick="app.handleArenaTopLeftBtn()" title="Tutup">✕</button>
-      <button type="button" class="icon-btn" id="arenaNextBtn" onclick="app.games.stepPage(1)" title="Halaman Berikutnya">‹</button>
+      <button type="button" class="icon-btn" id="arenaNextBtn" onclick="app.stepArenaPage(1)" title="Halaman Berikutnya">‹</button>
       <div class="arena-title-center">
         <div class="arena-surah-hal" id="arenaHeaderTitle">-</div>
         <div class="arena-surah-ar arabic" id="arenaHeaderAr">-</div>
       </div>
-      <button type="button" class="icon-btn" id="arenaPrevBtn" onclick="app.games.stepPage(-1)" title="Halaman Sebelumnya">›</button>
+      <button type="button" class="icon-btn" id="arenaPrevBtn" onclick="app.stepArenaPage(-1)" title="Halaman Sebelumnya">›</button>
       <div class="pill pill-star" style="padding:5px 10px;">
         <span class="star-glyph">★</span>
         <span id="arenaStarsTop">0</span>
