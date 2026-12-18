@@ -51,7 +51,7 @@ function createOfflineManager(state, callbacks) {
         btn.classList.remove('playing');
         btn.textContent = '🔇';
       } else if (!state.isPlayingQari) {
-        btn.textContent = '🔊';
+        btn.textContent = '🔊 Play';
       }
     });
 
