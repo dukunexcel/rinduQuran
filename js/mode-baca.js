@@ -18,7 +18,9 @@ function createBacaTikrarController(deps) {
     getJuzMap,
     getSurahData,
     getDoaData,
-    showView
+    showView,
+    jumpToToken,
+    stepCursor
   } = deps;
 
   function resolveVerseAudioUrl(sess, targetKey, sNum, aNum) {
@@ -257,6 +259,28 @@ function createBacaTikrarController(deps) {
     render();
   }
 
+  function jumpToToken(tokenIdx) {
+    const sess = state.arena;
+    if (!sess || !sess.isBacaTikrar) return;
+    if (tokenIdx < 0 || tokenIdx >= sess.tokens.length) return;
+    sess.cursor = tokenIdx;
+    sess.selectedVerseKey = sess.tokens[tokenIdx].verseKey;
+    render();
+  }
+
+  function stepCursor(delta) {
+    const sess = state.arena;
+    if (!sess || !sess.isBacaTikrar || sess.tokens.length === 0) return;
+    if (delta < 0) {
+      sess.cursor = Math.max(0, sess.cursor + delta);
+      const tok = sess.tokens[sess.cursor];
+      if (tok) sess.selectedVerseKey = tok.verseKey;
+      render();
+      return;
+    }
+    advanceCursor(sess, delta);
+  }
+
   function selectVerse(verseKey) {
     const sess = state.arena;
     if (!sess || !sess.isBacaTikrar || !verseKey) return;
@@ -367,33 +391,20 @@ function createBacaTikrarController(deps) {
     }
 
     const fullSpokenNorm = normalizeArabic(latestTranscript);
+    if (!fullSpokenNorm) return;
+
     const spokenWords = fullSpokenNorm.split(/\s+/).filter(Boolean);
-    let stepsMatched = 0;
-    let tempCursor = sess.cursor;
+    const recentWords = spokenWords.slice(-2); // Fokus hanya pada 2 kata terakhir agar tidak meloncat
+    const currentTargetNorm = normalizeArabic(sess.tokens[sess.cursor].text);
 
-    if (tempCursor < sess.tokens.length) {
-      const currentTargetNorm = normalizeArabic(sess.tokens[tempCursor].text);
-      if (matchMuqattaat(currentTargetNorm, fullSpokenNorm)) {
-        tempCursor++;
-        stepsMatched++;
-      }
+    if (matchMuqattaat(currentTargetNorm, fullSpokenNorm)) {
+      advanceCursor(sess, 1);
+      return;
     }
 
-    for (const spoken of spokenWords) {
-      while (tempCursor < sess.tokens.length && normalizeArabic(sess.tokens[tempCursor].text) === '') {
-        tempCursor++;
-      }
-      if (tempCursor >= sess.tokens.length) break;
-
-      const targetNorm = normalizeArabic(sess.tokens[tempCursor].text);
-      if (isWordMatched(spoken, targetNorm, fullSpokenNorm)) {
-        tempCursor++;
-        stepsMatched++;
-      }
-    }
-
-    if (stepsMatched > 0) {
-      advanceCursor(sess, stepsMatched);
+    const matched = recentWords.some(spoken => isWordMatched(spoken, currentTargetNorm, fullSpokenNorm));
+    if (matched) {
+      advanceCursor(sess, 1);
     }
   }
 
@@ -415,16 +426,17 @@ function createBacaTikrarController(deps) {
       statusRow.innerHTML = `
         <div class="pill pill-tikrar" title="Jumlah putaran tikrar halaman ini">
           <span>🔁</span>
-          <span>Tikrar: ${entry.tikrarCount || 0}x</span>
+          <span>${entry.tikrarCount || 0}x</span>
         </div>
         <div class="pill pill-star" title="Poin baris & bintang (1 ★ tiap 5 baris)">
           <span class="star-glyph">${'★'.repeat(activeStars)}${'★'.repeat(3 - activeStars).replace(/★/g, '<span style="color:var(--mist-gray)">★</span>')}</span>
-          <span>${currentLines}/15 baris</span>
+          <span>${currentLines}/15</span>
         </div>
-        <div class="pill pill-timer ${state.timerStarted && state.timerTarget === 'arena' ? 'running' : ''}" id="arenaTimerPill" style="padding:4px 10px;font-size:0.8rem;">
+        <div class="pill pill-timer ${state.timerStarted && state.timerTarget === 'arena' ? 'running' : ''}" id="arenaTimerPill" style="padding:4px 9px;font-size:0.78rem;">
           <span>⏱️</span>
           <span id="arenaTimerDisplay">${formatMMSS(state.elapsedSeconds)}</span>
         </div>
+        <button type="button" class="btn-reset-pill" onclick="app.baca.startNewTikrarRound()" title="Ulang halaman dari awal">↻ Reset</button>
       `;
     }
 
@@ -457,7 +469,7 @@ function createBacaTikrarController(deps) {
           classes.push('read-highlight');
         }
 
-        return `<span id="aw-${item.tokenIdx}" class="${classes.join(' ')}" onclick="app.baca.selectVerse('${tok.verseKey}')">${tok.text}</span>`;
+        return `<span id="aw-${item.tokenIdx}" class="${classes.join(' ')}" onclick="app.baca.jumpToToken(${item.tokenIdx})">${tok.text}</span>`;
       }).join(' ');
 
       return `<div class="mushaf-line-row arabic">${wordsHtml}</div>`;
@@ -506,9 +518,12 @@ function createBacaTikrarController(deps) {
         ${
           sess.isDoa
             ? ''
-            : `<button type="button" class="bulb-pill" onclick="${sess.isRepeatingVerse ? 'app.baca.stopRepeatLoop()' : 'app.baca.triggerVerseRepeat()'}">${repeatActiveText}</button>`
+            : `<button type="button" class="bulb-pill qari-pill" id="qariPlayBtn" onclick="${sess.isRepeatingVerse ? 'app.baca.stopRepeatLoop()' : 'app.baca.triggerVerseRepeat()'}">${sess.isRepeatingVerse ? '⏹ Stop' : '🔊 Dengarkan'}</button>`
         }
-        <button type="button" class="bulb-pill" onclick="app.baca.advanceCursor(app.state.arena, 1)" title="Maju 1 kata / simak">▶ Maju</button>
+        <div style="display:inline-flex;gap:4px;">
+          <button type="button" class="bulb-pill" onclick="app.baca.stepCursor(-1)" title="Mundur 1 kata">◀</button>
+          <button type="button" class="bulb-pill" onclick="app.baca.stepCursor(1)" title="Maju 1 kata">▶</button>
+        </div>
       </div>
 
       ${
