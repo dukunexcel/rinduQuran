@@ -179,7 +179,8 @@ function createBacaTikrarController(deps) {
       playQueueIdx: 0,
       repeatTarget: (saved && saved.repeatTarget) || 1,
       repeatRemaining: 0,
-      isRepeatingVerse: false
+      isRepeatingVerse: false,
+      isPausedAudio: false
     };
   }
 
@@ -265,14 +266,24 @@ function createBacaTikrarController(deps) {
   function stepCursor(delta) {
     const sess = state.arena;
     if (!sess || !sess.isBacaTikrar || sess.tokens.length === 0) return;
-    if (delta < 0) {
-      sess.cursor = Math.max(0, sess.cursor + delta);
-      const tok = sess.tokens[sess.cursor];
-      if (tok) sess.selectedVerseKey = tok.verseKey;
-      render();
-      return;
+
+    const keys = getUniqueVerseKeys(sess);
+    if (keys.length === 0) return;
+
+    const currentKey = sess.selectedVerseKey || (sess.tokens[sess.cursor] && sess.tokens[sess.cursor].verseKey) || keys[0];
+    let currentIdx = keys.indexOf(currentKey);
+    if (currentIdx < 0) currentIdx = 0;
+
+    const nextIdx = Math.max(0, Math.min(keys.length - 1, currentIdx + delta));
+    const nextKey = keys[nextIdx];
+    const firstTokenIdx = sess.tokens.findIndex(t => t.verseKey === nextKey);
+
+    if (firstTokenIdx >= 0) {
+      sess.cursor = firstTokenIdx;
+      sess.selectedVerseKey = nextKey;
     }
-    advanceCursor(sess, delta);
+
+    render();
   }
 
   function selectVerse(verseKey) {
@@ -370,10 +381,39 @@ function createBacaTikrarController(deps) {
     playOnce();
   }
 
+  function togglePlayPausePage() {
+    const sess = state.arena;
+    if (!sess || !sess.isBacaTikrar || sess.isDoa) return;
+
+    // Jika sedang memutar -> Pause
+    if (sess.isRepeatingVerse && !sess.isPausedAudio && state.qariAudio) {
+      state.qariAudio.pause();
+      sess.isPausedAudio = true;
+      state.isPlayingQari = false;
+      syncConnectivityUI();
+      render();
+      return;
+    }
+
+    // Jika sedang di-pause -> Resume
+    if (sess.isRepeatingVerse && sess.isPausedAudio && state.qariAudio) {
+      sess.isPausedAudio = false;
+      state.isPlayingQari = true;
+      state.qariAudio.play().catch(() => stopRepeatLoop());
+      syncConnectivityUI();
+      render();
+      return;
+    }
+
+    // Jika belum berjalan -> Mulai putar 1 halaman penuh
+    triggerPageRepeat();
+  }
+
   function stopRepeatLoop() {
     const sess = state.arena;
     if (sess) {
       sess.isRepeatingVerse = false;
+      sess.isPausedAudio = false;
       sess.repeatRemaining = 0;
       sess.playQueue = [];
       sess.playQueueIdx = 0;
@@ -609,7 +649,7 @@ function createBacaTikrarController(deps) {
 
         const tok = sess.tokens[item.tokenIdx];
         const classes = ['m-word', 'read-plain'];
-        if (item.tokenIdx === sess.cursor && sess.cursor < sess.tokens.length) {
+        if (tok.verseKey === selectedKey && sess.cursor < sess.tokens.length) {
           classes.push('read-highlight');
         }
 
@@ -688,27 +728,34 @@ function createBacaTikrarController(deps) {
       ${infoBoxHtml}
       ${rangeBoxHtml}
 
-      <div class="ayah-action-row" style="margin-bottom:6px;">
-        <div class="loop-group" title="Pilih jumlah ulang">
-          <button type="button" class="loop-chip ${sess.repeatTarget === 1 ? 'active' : ''}" onclick="app.baca.setRepeatCount(1)">1x</button>
-          <button type="button" class="loop-chip ${sess.repeatTarget === 2 ? 'active' : ''}" onclick="app.baca.setRepeatCount(2)">2x</button>
-          <button type="button" class="loop-chip ${sess.repeatTarget === 'inf' ? 'active' : ''}" onclick="app.baca.setRepeatCount('inf')">∞</button>
+      <div class="ayah-action-row" style="margin-bottom:6px;display:flex;justify-content:space-between;align-items:center;gap:4px;flex-wrap:wrap;">
+        <div style="display:inline-flex;align-items:center;gap:4px;flex-wrap:wrap;">
+          ${qariSelectHtml}
+          ${
+            sess.isDoa
+              ? ''
+              : `
+                <button type="button" class="bulb-pill qari-pill" id="qariPlayBtn" onclick="app.baca.togglePlayPausePage()">
+                  ${sess.isRepeatingVerse ? (sess.isPausedAudio ? '▶ Play' : '⏸ Pause') : '▶ Play'}
+                </button>
+                ${
+                  sess.isRepeatingVerse
+                    ? `<button type="button" class="bulb-pill" onclick="app.baca.stopRepeatLoop()" title="Berhenti">⏹ Stop</button>`
+                    : ''
+                }
+              `
+          }
+          <div class="loop-group" title="Pilih jumlah ulang">
+            <button type="button" class="loop-chip ${sess.repeatTarget === 1 ? 'active' : ''}" onclick="app.baca.setRepeatCount(1)">1x</button>
+            <button type="button" class="loop-chip ${sess.repeatTarget === 2 ? 'active' : ''}" onclick="app.baca.setRepeatCount(2)">2x</button>
+            <button type="button" class="loop-chip ${sess.repeatTarget === 'inf' ? 'active' : ''}" onclick="app.baca.setRepeatCount('inf')">∞</button>
+          </div>
         </div>
-        <button type="button" class="bulb-pill ${sess.showInfoPanel ? 'active' : ''}" onclick="app.baca.toggleInfoPanel()">📖 Arti</button>
-        ${
-          sess.isDoa
-            ? ''
-            : `
-              <button type="button" class="bulb-pill ${sess.showRangePanel ? 'active' : ''}" onclick="app.baca.toggleRangePanel()">Rentang</button>
-              <div style="display:inline-flex;align-items:center;gap:4px;">
-                <button type="button" class="bulb-pill qari-pill" id="qariPlayBtn" onclick="${sess.isRepeatingVerse ? 'app.baca.stopRepeatLoop()' : 'app.baca.triggerPageRepeat()'}">${sess.isRepeatingVerse ? '⏹ Stop' : '🔊 Hal'}</button>
-                ${qariSelectHtml}
-              </div>
-            `
-        }
-        <div style="display:inline-flex;gap:4px;">
-          <button type="button" class="bulb-pill" onclick="app.baca.stepCursor(1)" title="Maju 1 kata">◀</button>
-          <button type="button" class="bulb-pill" onclick="app.baca.stepCursor(-1)" title="Mundur 1 kata">▶</button>
+
+        <div style="display:inline-flex;align-items:center;gap:4px;">
+          <button type="button" class="bulb-pill ${sess.showInfoPanel ? 'active' : ''}" onclick="app.baca.toggleInfoPanel()" title="Arti & Tafsir">🌐</button>
+          <button type="button" class="bulb-pill" onclick="app.baca.stepCursor(1)" title="Ayat berikutnya">◀</button>
+          <button type="button" class="bulb-pill" onclick="app.baca.stepCursor(-1)" title="Ayat sebelumnya">▶</button>
         </div>
       </div>
 
@@ -829,6 +876,7 @@ function createBacaTikrarController(deps) {
     triggerVerseRepeat,
     triggerPageRepeat,
     triggerRangeRepeat,
+    togglePlayPausePage,
     stopRepeatLoop,
     advanceCursor,
     jumpToToken,
