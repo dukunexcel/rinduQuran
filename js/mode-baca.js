@@ -59,12 +59,7 @@ function createBacaTikrarController(deps) {
         const lineNum = Number(lineObj.line) || (idx + 1);
 
         if (lineObj.type === 'header' || lineObj.type === 'bismillah') {
-          renderedLines.push({
-            line: lineNum,
-            type: lineObj.type,
-            text: lineObj.text,
-            wordIndices: []
-          });
+          renderedLines.push({ line: lineNum, type: lineObj.type, text: lineObj.text, wordIndices: [] });
           return;
         }
 
@@ -72,11 +67,7 @@ function createBacaTikrarController(deps) {
         const wordIndices = [];
         words.forEach(w => {
           if (w.startsWith('۝') || isWaqafOrOrnament(w)) {
-            wordIndices.push({
-              isOrnament: true,
-              isWaqaf: !w.startsWith('۝'),
-              text: w
-            });
+            wordIndices.push({ isOrnament: true, isWaqaf: !w.startsWith('۝'), text: w });
           } else {
             const tokenIdx = tokens.length;
             tokens.push({
@@ -92,11 +83,7 @@ function createBacaTikrarController(deps) {
           }
         });
 
-        renderedLines.push({
-          line: lineNum,
-          type: 'text',
-          wordIndices
-        });
+        renderedLines.push({ line: lineNum, type: 'text', wordIndices });
       });
     } else {
       if (pageEntry.surahTitle) headerTitle = `${pageEntry.surahTitle} • hal ${labelPage}`;
@@ -106,12 +93,7 @@ function createBacaTikrarController(deps) {
       (pageEntry.lines || []).forEach((ln, idx) => {
         const lineNum = Number(ln.line) || (idx + 1);
         if (ln.type === 'header' || ln.type === 'bismillah') {
-          renderedLines.push({
-            line: lineNum,
-            type: ln.type,
-            text: ln.text,
-            wordIndices: []
-          });
+          renderedLines.push({ line: lineNum, type: ln.type, text: ln.text, wordIndices: [] });
           return;
         }
 
@@ -127,11 +109,7 @@ function createBacaTikrarController(deps) {
         const wordIndices = [];
         words.forEach(w => {
           if (w.startsWith('۝') || isWaqafOrOrnament(w)) {
-            wordIndices.push({
-              isOrnament: true,
-              isWaqaf: !w.startsWith('۝'),
-              text: w
-            });
+            wordIndices.push({ isOrnament: true, isWaqaf: !w.startsWith('۝'), text: w });
           } else {
             const tokenIdx = tokens.length;
             tokens.push({
@@ -147,11 +125,7 @@ function createBacaTikrarController(deps) {
           }
         });
 
-        renderedLines.push({
-          line: lineNum,
-          type: 'text',
-          wordIndices
-        });
+        renderedLines.push({ line: lineNum, type: 'text', wordIndices });
       });
     }
 
@@ -181,6 +155,7 @@ function createBacaTikrarController(deps) {
       lastAwardedStarMilestone: saved && typeof saved.lastAwardedStarMilestone === 'number' ? saved.lastAwardedStarMilestone : 0,
       selectedVerseKey: (saved && saved.selectedVerseKey) || defaultVerseKey,
       infoTab: (saved && saved.infoTab) || 'arti',
+      showInfoPanel: false,
       repeatTarget: (saved && saved.repeatTarget) || 1,
       repeatRemaining: 0,
       isRepeatingVerse: false
@@ -290,6 +265,14 @@ function createBacaTikrarController(deps) {
     const sess = state.arena;
     if (!sess || !sess.isBacaTikrar) return;
     sess.infoTab = tab === 'tafsir' ? 'tafsir' : 'arti';
+    sess.showInfoPanel = true;
+    render();
+  }
+
+  function toggleInfoPanel() {
+    const sess = state.arena;
+    if (!sess || !sess.isBacaTikrar) return;
+    sess.showInfoPanel = !sess.showInfoPanel;
     render();
   }
 
@@ -386,13 +369,14 @@ function createBacaTikrarController(deps) {
     const liveBox = document.getElementById('liveTranscriptBox');
     if (liveBox && latestTranscript.trim()) {
       liveBox.textContent = latestTranscript.trim();
+      liveBox.scrollLeft = liveBox.scrollWidth;
     }
 
     const fullSpokenNorm = normalizeArabic(latestTranscript);
     if (!fullSpokenNorm) return;
 
     const spokenWords = fullSpokenNorm.split(/\s+/).filter(Boolean);
-    const recentWords = spokenWords.slice(-2); // Fokus hanya pada 2 kata terakhir agar tidak meloncat
+    const recentWords = spokenWords.slice(-2);
     const currentTargetNorm = normalizeArabic(sess.tokens[sess.cursor].text);
 
     if (matchMuqattaat(currentTargetNorm, fullSpokenNorm)) {
@@ -490,22 +474,25 @@ function createBacaTikrarController(deps) {
       : (sampleTok.translationId || 'Terjemahan ayat ini belum tersedia.');
 
     const isFinished = sess.cursor >= sess.tokens.length;
-    const loopLabel = sess.repeatTarget === 'inf' ? '∞' : `${sess.repeatTarget}x`;
-    const repeatActiveText = sess.isRepeatingVerse
-      ? `⏹ Stop Ulang (${sess.repeatTarget === 'inf' ? '∞' : sess.repeatRemaining + 'x'})`
-      : `🔁 Ulang ${loopLabel}`;
+
+    const infoBoxHtml = sess.showInfoPanel
+      ? `
+        <div class="ayah-detail-box" id="ayahDetailBox">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:2px;gap:6px;">
+            <strong style="color:var(--teak);font-size:0.74rem;">Ayat ${verseLabel} • ${sess.infoTab === 'tafsir' ? 'Tafsir Ringkas' : 'Arti Ayat'}</strong>
+            <div style="display:inline-flex;gap:4px;">
+              <button type="button" class="loop-chip ${sess.infoTab === 'arti' ? 'active' : ''}" onclick="app.baca.setInfoTab('arti')">Arti</button>
+              <button type="button" class="loop-chip ${sess.infoTab === 'tafsir' ? 'active' : ''}" onclick="app.baca.setInfoTab('tafsir')">Tafsir</button>
+              <button type="button" class="loop-chip" onclick="app.baca.toggleInfoPanel()" title="Tutup">✕</button>
+            </div>
+          </div>
+          <div>${detailText}</div>
+        </div>
+      `
+      : '';
 
     dock.innerHTML = `
-      <div class="ayah-detail-box" id="ayahDetailBox">
-        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:2px;gap:6px;">
-          <strong style="color:var(--teak);font-size:0.74rem;">Ayat ${verseLabel} • ${sess.infoTab === 'tafsir' ? 'Tafsir Ringkas' : 'Arti Ayat'}</strong>
-          <div style="display:inline-flex;gap:4px;">
-            <button type="button" class="loop-chip ${sess.infoTab === 'arti' ? 'active' : ''}" onclick="app.baca.setInfoTab('arti')">Arti</button>
-            <button type="button" class="loop-chip ${sess.infoTab === 'tafsir' ? 'active' : ''}" onclick="app.baca.setInfoTab('tafsir')">Tafsir</button>
-          </div>
-        </div>
-        <div>${detailText}</div>
-      </div>
+      ${infoBoxHtml}
 
       <div class="ayah-action-row" style="margin-bottom:6px;">
         <div class="loop-group" title="Pilih jumlah ulang ayat">
@@ -513,6 +500,7 @@ function createBacaTikrarController(deps) {
           <button type="button" class="loop-chip ${sess.repeatTarget === 2 ? 'active' : ''}" onclick="app.baca.setRepeatCount(2)">2x</button>
           <button type="button" class="loop-chip ${sess.repeatTarget === 'inf' ? 'active' : ''}" onclick="app.baca.setRepeatCount('inf')">∞</button>
         </div>
+        <button type="button" class="bulb-pill ${sess.showInfoPanel ? 'active' : ''}" onclick="app.baca.toggleInfoPanel()">📖 Arti</button>
         ${
           sess.isDoa
             ? ''
@@ -533,14 +521,14 @@ function createBacaTikrarController(deps) {
               </div>
               <div style="display:flex;gap:8px;justify-content:center;">
                 <button type="button" class="btn-primary-navy" style="width:auto;padding:7px 14px;font-size:0.82rem;" onclick="app.baca.startNewTikrarRound()">🔁 Ulang Tikrar Lagi</button>
-                <button type="button" class="btn-reset-pill" style="padding:7px 12px;" onclick="showView('home');renderHome(false);">Kembali</button>
+                <button type="button" class="btn-reset-pill" style="padding:7px 12px;" onclick="app.showView('home');app.renderHome(false);">Kembali</button>
               </div>
             </div>
           `
           : `
             <div class="voice-panel">
               <button type="button" class="mic-btn-big ${state.isListening ? 'listening' : ''}" id="micToggleBtn" onclick="app.toggleVoiceRecognition()">
-                ${state.isListening ? '⏹️ Sedang Mendengarkan... (Ketuk untuk Stop)' : '🎙️ Baca dengan Suara (Sorotan Jalan Otomatis)'}
+                ${state.isListening ? '⏹️ Stop Mendengarkan' : '🎙️ Baca dengan Suara'}
               </button>
               <div class="live-transcript-box arabic" id="liveTranscriptBox">...</div>
             </div>
@@ -634,6 +622,7 @@ function createBacaTikrarController(deps) {
     render,
     selectVerse,
     setInfoTab,
+    toggleInfoPanel,
     setRepeatCount,
     triggerVerseRepeat,
     stopRepeatLoop,

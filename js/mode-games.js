@@ -138,7 +138,7 @@ function createGamesController(deps) {
         const juzMap = await getJuzMap(juzObj.juz);
         const pageEntry = (juzMap.pages || []).find(p => p.page === sysPage);
         if (!pageEntry) {
-          throw new Error(`Halaman sistem ${sysPage} (label hal ${labelPage}) belum dipetakan di data/juz-map/juz-${pad2(juzObj.juz)}.json`);
+          throw new Error(`Halaman sistem ${sysPage} (label hal ${labelPage}) belum dipetakan di data/juz/juz-${pad2(juzObj.juz)}.json`);
         }
 
         if (pageEntry.surahTitle) {
@@ -416,41 +416,25 @@ function createGamesController(deps) {
     const liveBox = document.getElementById('liveTranscriptBox');
     if (liveBox && latestTranscript.trim()) {
       liveBox.textContent = latestTranscript.trim();
+      liveBox.scrollLeft = liveBox.scrollWidth;
     }
 
     const fullSpokenNorm = normalizeArabic(latestTranscript);
+    if (!fullSpokenNorm) return;
+
     const spokenWords = fullSpokenNorm.split(/\s+/).filter(Boolean);
-    let advanced = false;
-    let matchedCount = 0;
+    const recentWords = spokenWords.slice(-2);
+    const currentTargetNorm = normalizeArabic(ar.tokens[ar.cursor].text);
 
-    if (ar.cursor < ar.tokens.length) {
-      const currentTargetNorm = normalizeArabic(ar.tokens[ar.cursor].text);
-      if (matchMuqattaat(currentTargetNorm, fullSpokenNorm)) {
-        ar.tokens[ar.cursor].revealed = true;
-        ar.cursor++;
-        advanced = true;
-        matchedCount++;
-      }
+    let matched = matchMuqattaat(currentTargetNorm, fullSpokenNorm);
+    if (!matched) {
+      matched = recentWords.some(spoken => isWordMatched(spoken, currentTargetNorm, fullSpokenNorm));
     }
 
-    for (const spoken of spokenWords) {
-      while (ar.cursor < ar.tokens.length && normalizeArabic(ar.tokens[ar.cursor].text) === '') {
-        ar.tokens[ar.cursor].revealed = true;
-        ar.cursor++;
-      }
-      if (ar.cursor >= ar.tokens.length) break;
-
-      const targetNorm = normalizeArabic(ar.tokens[ar.cursor].text);
-      if (isWordMatched(spoken, targetNorm, fullSpokenNorm)) {
-        ar.tokens[ar.cursor].revealed = true;
-        ar.cursor++;
-        advanced = true;
-        matchedCount++;
-      }
-    }
-
-    if (advanced) {
-      ar.comboStreak = (ar.comboStreak || 0) + matchedCount;
+    if (matched) {
+      ar.tokens[ar.cursor].revealed = true;
+      ar.cursor++;
+      ar.comboStreak = (ar.comboStreak || 0) + 1;
       if (ar.comboStreak >= 2) {
         showComboToast(ar.comboStreak);
       }
