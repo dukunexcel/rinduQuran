@@ -156,6 +156,11 @@ function createBacaTikrarController(deps) {
       selectedVerseKey: (saved && saved.selectedVerseKey) || defaultVerseKey,
       infoTab: (saved && saved.infoTab) || 'arti',
       showInfoPanel: false,
+      showRangePanel: false,
+      rangeStartKey: defaultVerseKey,
+      rangeEndKey: defaultVerseKey,
+      playQueue: [],
+      playQueueIdx: 0,
       repeatTarget: (saved && saved.repeatTarget) || 1,
       repeatRemaining: 0,
       isRepeatingVerse: false
@@ -273,6 +278,9 @@ function createBacaTikrarController(deps) {
     const sess = state.arena;
     if (!sess || !sess.isBacaTikrar) return;
     sess.showInfoPanel = !sess.showInfoPanel;
+    if (sess.showInfoPanel) {
+      sess.showRangePanel = false;
+    }
     render();
   }
 
@@ -351,11 +359,149 @@ function createBacaTikrarController(deps) {
     if (sess) {
       sess.isRepeatingVerse = false;
       sess.repeatRemaining = 0;
+      sess.playQueue = [];
+      sess.playQueueIdx = 0;
     }
     state.isPlayingQari = false;
     stopQariAudio();
     syncConnectivityUI();
     render();
+  }
+
+  function getUniqueVerseKeys(sess) {
+    const keys = [];
+    if (!sess || !Array.isArray(sess.tokens)) return keys;
+    sess.tokens.forEach(tok => {
+      if (tok.verseKey && !tok.verseKey.startsWith('doa:') && !keys.includes(tok.verseKey)) {
+        keys.push(tok.verseKey);
+      }
+    });
+    return keys;
+  }
+
+  function toggleRangePanel() {
+    const sess = state.arena;
+    if (!sess || !sess.isBacaTikrar || sess.isDoa) return;
+    sess.showRangePanel = !sess.showRangePanel;
+    if (sess.showRangePanel) {
+      sess.showInfoPanel = false;
+      const keys = getUniqueVerseKeys(sess);
+      if (keys.length > 0) {
+        if (!keys.includes(sess.rangeStartKey)) sess.rangeStartKey = keys[0];
+        if (!keys.includes(sess.rangeEndKey)) sess.rangeEndKey = keys[keys.length - 1];
+      }
+    }
+    render();
+  }
+
+  function setRangeBoundary(which, verseKey) {
+    const sess = state.arena;
+    if (!sess || !sess.isBacaTikrar) return;
+    const keys = getUniqueVerseKeys(sess);
+    if (!keys.includes(verseKey)) return;
+    if (which === 'start') {
+      sess.rangeStartKey = verseKey;
+      if (keys.indexOf(sess.rangeEndKey) < keys.indexOf(verseKey)) {
+        sess.rangeEndKey = verseKey;
+      }
+    } else {
+      sess.rangeEndKey = verseKey;
+      if (keys.indexOf(sess.rangeStartKey) > keys.indexOf(verseKey)) {
+        sess.rangeStartKey = verseKey;
+      }
+    }
+    render();
+  }
+
+  function startAudioQueue(sess, verseKeys) {
+    if (!sess || sess.isDoa || !Array.isArray(verseKeys) || verseKeys.length === 0) return;
+    if (!refreshOnlineFlag()) {
+      syncConnectivityUI();
+      return;
+    }
+
+    startPageTimerIfNeeded('arena');
+    stopQariAudio();
+
+    sess.playQueue = verseKeys;
+    sess.playQueueIdx = 0;
+    sess.isRepeatingVerse = true;
+    sess.repeatRemaining = sess.repeatTarget === 'inf' ? Infinity : Math.max(1, Number(sess.repeatTarget) || 1);
+
+    const playCurrentInQueue = () => {
+      if (!state.arena || !state.arena.isBacaTikrar || !sess.isRepeatingVerse) return;
+      const currentKey = sess.playQueue[sess.playQueueIdx];
+      if (!currentKey) {
+        stopRepeatLoop();
+        return;
+      }
+
+      const firstIdx = sess.tokens.findIndex(t => t.verseKey === currentKey);
+      if (firstIdx >= 0) {
+        sess.cursor = firstIdx;
+        sess.selectedVerseKey = currentKey;
+      }
+
+      const tok = firstIdx >= 0 ? sess.tokens[firstIdx] : {};
+      const sNum = tok.surah || sess.juzObj.surahNum;
+      const aNum = tok.ayah || 1;
+      const audioUrl = resolveVerseAudioUrl(sess, currentKey, sNum, aNum);
+
+      render();
+
+      const audio = new Audio(audioUrl);
+      state.qariAudio = audio;
+      state.isPlayingQari = true;
+      syncConnectivityUI();
+
+      audio.play().catch(() => {
+        stopRepeatLoop();
+      });
+
+      audio.onended = () => {
+        if (!sess.isRepeatingVerse) {
+          stopRepeatLoop();
+          return;
+        }
+        // Lanjut ke ayat berikutnya dalam antrean
+        if (sess.playQueueIdx + 1 < sess.playQueue.length) {
+          sess.playQueueIdx++;
+          playCurrentInQueue();
+          return;
+        }
+        // Antrean selesai 1 putaran: cek ulang 1x / 2x / ∞
+        if (sess.repeatTarget === 'inf') {
+          sess.playQueueIdx = 0;
+          playCurrentInQueue();
+          return;
+        }
+        sess.repeatRemaining = Math.max(0, sess.repeatRemaining - 1);
+        if (sess.repeatRemaining > 0) {
+          sess.playQueueIdx = 0;
+          playCurrentInQueue();
+        } else {
+          stopRepeatLoop();
+        }
+      };
+    };
+
+    playCurrentInQueue();
+  }
+
+  function triggerPageRepeat() {
+    const sess = state.arena;
+    if (!sess || !sess.isBacaTikrar || sess.isDoa) return;
+    const keys = getUniqueVerseKeys(sess);
+    startAudioQueue(sess, keys);
+  }
+
+  function triggerRangeRepeat() {
+    const sess = state.arena;
+    if (!sess || !sess.isBacaTikrar || sess.isDoa) return;
+    const keys = getUniqueVerseKeys(sess);
+    const startIdx = Math.max(0, keys.indexOf(sess.rangeStartKey));
+    const endIdx = Math.max(startIdx, keys.indexOf(sess.rangeEndKey));
+    startAudioQueue(sess, keys.slice(startIdx, endIdx + 1));
   }
 
   function handleVoiceTranscript(latestTranscript) {
@@ -491,11 +637,33 @@ function createBacaTikrarController(deps) {
       `
       : '';
 
-    dock.innerHTML = `
+    const allKeys = getUniqueVerseKeys(sess);
+    const rangeBoxHtml = (!sess.isDoa && sess.showRangePanel && allKeys.length > 0)
+      ? `
+        <div class="ayah-detail-box" id="rangeSelectBox">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;">
+            <strong style="color:var(--teak);font-size:0.74rem;">Rentang Ayat</strong>
+            <div style="display:inline-flex;align-items:center;gap:4px;">
+              <select class="loop-chip" onchange="app.baca.setRangeBoundary('start', this.value)">
+                ${allKeys.map(k => `<option value="${k}" ${k === sess.rangeStartKey ? 'selected' : ''}>${k}</option>`).join('')}
+              </select>
+              <span style="font-size:0.72rem;font-weight:700;">s.d.</span>
+              <select class="loop-chip" onchange="app.baca.setRangeBoundary('end', this.value)">
+                ${allKeys.map(k => `<option value="${k}" ${k === sess.rangeEndKey ? 'selected' : ''}>${k}</option>`).join('')}
+              </select>
+              <button type="button" class="loop-chip active" onclick="app.baca.triggerRangeRepeat()">▶ Putar</button>
+              <button type="button" class="loop-chip" onclick="app.baca.toggleRangePanel()" title="Tutup">✕</button>
+            </div>
+          </div>
+        </div>
+      `
+      : '';
+      dock.innerHTML = `
       ${infoBoxHtml}
+      ${rangeBoxHtml}
 
       <div class="ayah-action-row" style="margin-bottom:6px;">
-        <div class="loop-group" title="Pilih jumlah ulang ayat">
+        <div class="loop-group" title="Pilih jumlah ulang">
           <button type="button" class="loop-chip ${sess.repeatTarget === 1 ? 'active' : ''}" onclick="app.baca.setRepeatCount(1)">1x</button>
           <button type="button" class="loop-chip ${sess.repeatTarget === 2 ? 'active' : ''}" onclick="app.baca.setRepeatCount(2)">2x</button>
           <button type="button" class="loop-chip ${sess.repeatTarget === 'inf' ? 'active' : ''}" onclick="app.baca.setRepeatCount('inf')">∞</button>
@@ -504,11 +672,14 @@ function createBacaTikrarController(deps) {
         ${
           sess.isDoa
             ? ''
-            : `<button type="button" class="bulb-pill qari-pill" id="qariPlayBtn" onclick="${sess.isRepeatingVerse ? 'app.baca.stopRepeatLoop()' : 'app.baca.triggerVerseRepeat()'}">${sess.isRepeatingVerse ? '⏹ Stop' : '🔊 Dengarkan'}</button>`
+            : `
+              <button type="button" class="bulb-pill ${sess.showRangePanel ? 'active' : ''}" onclick="app.baca.toggleRangePanel()">Rentang</button>
+              <button type="button" class="bulb-pill qari-pill" id="qariPlayBtn" onclick="${sess.isRepeatingVerse ? 'app.baca.stopRepeatLoop()' : 'app.baca.triggerPageRepeat()'}">${sess.isRepeatingVerse ? '⏹ Stop' : '🔊 Hal'}</button>
+            `
         }
         <div style="display:inline-flex;gap:4px;">
-          <button type="button" class="bulb-pill" onclick="app.baca.stepCursor(1)" title="Maju 1 kata">◀</button>
-          <button type="button" class="bulb-pill" onclick="app.baca.stepCursor(-1)" title="Mundur 1 kata">▶</button>
+          <button type="button" class="bulb-pill" onclick="app.baca.stepCursor(-1)" title="Mundur 1 kata">◀</button>
+          <button type="button" class="bulb-pill" onclick="app.baca.stepCursor(1)" title="Maju 1 kata">▶</button>
         </div>
       </div>
 
@@ -623,8 +794,12 @@ function createBacaTikrarController(deps) {
     selectVerse,
     setInfoTab,
     toggleInfoPanel,
+    toggleRangePanel,
+    setRangeBoundary,
     setRepeatCount,
     triggerVerseRepeat,
+    triggerPageRepeat,
+    triggerRangeRepeat,
     stopRepeatLoop,
     advanceCursor,
     jumpToToken,
