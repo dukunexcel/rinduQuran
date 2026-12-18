@@ -1,0 +1,858 @@
+const app = {
+  state: {
+    profiles: [],
+    activeProfileId: null,
+
+    juzList: [],
+    pageLabelsConfig: {},
+    juzBundleCache: {},
+    surahCache: {},
+    juzMapCache: {},
+    sambungCache: {},
+    doaCache: null,
+    infoCache: null,
+
+    juzIndex: 29,
+    wheelDraftIndex: 29,
+    wheelRafId: null,
+    wheelScrollTimer: null,
+
+    level: 1,
+    gameMode: 'baca',
+
+    forcedOffline: false,
+    isOnline: true,
+
+    arena: null,
+    sambung: null,
+
+    qariAudio: null,
+    isPlayingQari: false,
+    recognition: null,
+    isListening: false,
+
+    timerInterval: null,
+    elapsedSeconds: 0,
+    timerStarted: false,
+    timerTarget: 'arena',
+
+    wakeLock: null
+  },
+
+  storage: null,
+  loader: null,
+  offline: null,
+  audioVoice: null,
+  baca: null,
+  games: null,
+
+  getActiveProfile() {
+    return this.storage ? this.storage.getActiveProfile() : null;
+  },
+
+  showView(viewName) {
+    ['profile', 'hub', 'home', 'arena', 'sambung', 'info'].forEach(id => {
+      const el = document.getElementById(`view-${id}`);
+      if (el) el.classList.add('hidden');
+    });
+    const active = document.getElementById(`view-${viewName}`);
+    if (active) active.classList.remove('hidden');
+
+    if (this.offline) {
+      this.offline.syncConnectivityUI();
+    }
+  },
+
+  getJuzPageSpec(juzObj) {
+    const juzNum = juzObj.juz;
+    const cfg = this.state.pageLabelsConfig && this.state.pageLabelsConfig[String(juzNum)];
+    let totalPages = juzObj.totalPages || 20;
+
+    if (cfg && typeof cfg.totalPages === 'number') {
+      totalPages = cfg.totalPages;
+    } else if (juzNum === 1) {
+      totalPages = 21;
+    } else if (juzNum === 30) {
+      totalPages = 23;
+    } else if (juzNum >= 2 && juzNum <= 29) {
+      totalPages = 20;
+    }
+
+    const pages = [];
+    for (let i = 0; i < totalPages; i++) {
+      const sysPage = juzObj.startPage + i;
+      let labelPage;
+      if (cfg && Array.isArray(cfg.labels) && i < cfg.labels.length) {
+        labelPage = cfg.labels[i];
+      } else if (cfg && typeof cfg.offset === 'number') {
+        labelPage = sysPage + cfg.offset;
+      } else {
+        labelPage = sysPage - 1;
+      }
+      pages.push({
+        seqNum: i + 1,
+        totalJuzPages: totalPages,
+        sysPage,
+        labelPage,
+        isDoa: false
+      });
+    }
+
+    if (juzNum === 30) {
+      pages.push({
+        seqNum: totalPages + 1,
+        totalJuzPages: totalPages,
+        sysPage: DOA_SYS_PAGE,
+        labelPage: 'Doa',
+        isDoa: true
+      });
+    }
+
+    return { juzNum, totalPages, pages };
+  },
+
+  getPageLabelFromSys(juzObj, sysPage, seqNum = null) {
+    const spec = this.getJuzPageSpec(juzObj);
+    const found = spec.pages.find(item => item.sysPage === sysPage || (seqNum && item.seqNum === seqNum));
+    return found ? found.labelPage : (sysPage - 1);
+  },
+
+  openProfilePage(isFirstTime = false) {
+    const closeBtn = document.getElementById('closeProfileBtn');
+    if (closeBtn) {
+      closeBtn.classList.toggle('hidden', isFirstTime || !this.getActiveProfile());
+    }
+    this.renderProfilePage();
+    this.showView('profile');
+  },
+
+  renderProfilePage() {
+    const existingCard = document.getElementById('existingProfilesCard');
+    const listEl = document.getElementById('profilesList');
+    const emojiInput = document.getElementById('profileEmojiInput');
+
+    if (emojiInput && !emojiInput.value.trim()) {
+      emojiInput.value = '🙂';
+    }
+
+    if (!existingCard || !listEl) return;
+
+    if (this.state.profiles.length === 0) {
+      existingCard.classList.add('hidden');
+    } else {
+      existingCard.classList.remove('hidden');
+      listEl.innerHTML = this.state.profiles.map(p => {
+        const totalStars = this.storage.getTotalStars(p);
+        const totalTikrar = this.storage.getTotalTikrar(p);
+        const totalTimeStr = formatAccumulatedTime(p.totalSeconds || 0);
+        return `
+          <div class="prof-item ${p.id === this.state.activeProfileId ? 'active' : ''}" onclick="app.selectProfile('${p.id}')">
+            <div class="prof-avatar-big">${p.avatar || '🙂'}</div>
+            <div style="font-size:0.96rem;font-weight:800;color:var(--navy-deep);">${p.name}</div>
+            <div style="font-size:0.72rem;font-weight:700;color:var(--navy-deep);margin-top:3px;">
+              <span class="star-glyph">★</span> ${totalStars} • 🔁 ${totalTikrar}x • ⏱️ ${totalTimeStr}
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+  },
+
+  createProfile() {
+    const nameInput = document.getElementById('profileNameInput');
+    const emojiInput = document.getElementById('profileEmojiInput');
+    const name = nameInput ? nameInput.value.trim() : '';
+    const rawEmoji = emojiInput ? emojiInput.value.trim() : '';
+    const avatar = rawEmoji || '🙂';
+
+    if (!name) {
+      if (nameInput) nameInput.focus();
+      alert('Ketik nama kamu terlebih dahulu.');
+      return;
+    }
+
+    const newProf = {
+      id: 'prof_' + Date.now(),
+      name,
+      avatar,
+      totalSeconds: 0,
+      progressByMode: createEmptyProgressByMode(),
+      savedArenaByMode: createEmptySavedArenaByMode(),
+      savedSambungByJuz: {}
+    };
+
+    this.state.profiles.push(newProf);
+    this.state.activeProfileId = newProf.id;
+    if (nameInput) nameInput.value = '';
+    if (emojiInput) emojiInput.value = '🙂';
+
+    this.storage.saveProfiles();
+    this.syncProfileUI();
+    this.openHub();
+  },
+
+  selectProfile(id) {
+    this.state.activeProfileId = id;
+    this.storage.saveProfiles();
+    this.syncProfileUI();
+    this.openHub();
+  },
+
+  syncProfileUI() {
+    const p = this.getActiveProfile();
+    if (!p) return;
+
+    const totalStars = this.storage.getTotalStars(p);
+    const totalTikrar = this.storage.getTotalTikrar(p);
+    const timeStr = formatAccumulatedTime(p.totalSeconds || 0);
+
+    const setText = (id, val) => {
+      const el = document.getElementById(id);
+      if (el) el.textContent = val;
+    };
+
+    setText('topAvatar', p.avatar || '🙂');
+    setText('topProfileName', p.name);
+    setText('totalStudyTimeTop', timeStr);
+    setText('totalStarsTop', totalStars);
+    setText('arenaStarsTop', totalStars);
+
+    setText('hubAvatar', p.avatar || '🙂');
+    setText('hubProfileName', p.name);
+    setText('hubTikrarCount', `${totalTikrar}x`);
+    setText('hubStarsCount', totalStars);
+  },
+
+  openHub() {
+    this.syncProfileUI();
+    this.showView('hub');
+  },
+
+  selectHubMode(mode) {
+    if (mode === 'suara' && !this.offline.refreshOnlineFlag()) {
+      this.offline.syncConnectivityUI();
+      return;
+    }
+    this.state.gameMode = mode;
+    this.showView('home');
+    this.renderHome(false);
+  },
+
+  openBonusSection(kind) {
+    if (kind === 'khotmil') {
+      const juz30Idx = this.state.juzList.findIndex(j => j.juz === 30);
+      if (juz30Idx >= 0) this.state.juzIndex = juz30Idx;
+      this.state.gameMode = 'baca';
+      this.baca.openPage(24, DOA_SYS_PAGE, true);
+      return;
+    }
+
+    this.openInfoPage({
+      badge: 'MENU BONUS',
+      title: kind === 'yasin' ? 'Surah Yasin' : (kind === 'tahlil' ? 'Bacaan Tahlil' : 'Doa-doa Harian'),
+      date: 'Segera Hadir',
+      body: `Modul ${kind === 'yasin' ? 'Surah Yasin' : (kind === 'tahlil' ? 'Bacaan Tahlil' : 'Doa-doa Harian')} disiapkan sebagai konten tambahan di bawah menu latihan utama Fun Tahfidh.`
+    });
+  },
+
+  async openInfoPage(highlightedItem = null) {
+    this.showView('info');
+    const heroEl = document.getElementById('infoHeroContent');
+    const listEl = document.getElementById('infoFeedList');
+    const promoEl = document.getElementById('infoPromoArea');
+
+    if (listEl) {
+      listEl.innerHTML = `<div class="info-update-card"><div class="info-update-body">Memuat informasi pembaruan...</div></div>`;
+    }
+
+    let infoData = null;
+    try {
+      infoData = await this.loader.getInfoUpdates();
+    } catch (e) {
+      infoData = {
+        appVersion: 'v1.2.0 • BUQ Betengan',
+        developerNote: 'Aplikasi latihan membaca, tikrar, menyusun ayat, tasmi\' suara, dan menyambung halaman mushaf 15 baris.',
+        announcements: [
+          {
+            id: 'upd-1',
+            badge: 'FITUR BARU',
+            title: 'Baca & Tikrar + Counter Pengulangan',
+            date: 'Desember 2026',
+            body: 'Sorotan berjalan di mushaf 15 baris, pilih ayat untuk melihat arti/tafsir & ulang 1x/2x/∞, poin per baris, bintang tiap 5 baris, serta counter tikrar.'
+          },
+          {
+            id: 'upd-2',
+            badge: 'STRUKTUR',
+            title: 'Progres Terpisah per Mode, Level & Halaman',
+            date: 'Desember 2026',
+            body: 'Setiap mode (Baca & Tikrar, Susun Ayat, Tasmi\' Suara, Sambung Hal.), Level 1/2, dan halaman menyimpan progresnya masing-masing.'
+          }
+        ],
+        promos: [
+          {
+            id: 'promo-1',
+            tag: 'INFO DEVELOPER',
+            title: 'Fun Tahfidh — BUQ Betengan',
+            subtitle: 'Gunakan halaman info ini untuk membagikan catatan rilis fitur, jadwal kegiatan, atau informasi lembaga.',
+            ctaText: 'Kembali ke Hub Menu',
+            url: ''
+          }
+        ]
+      };
+    }
+
+    if (heroEl) {
+      heroEl.innerHTML = `
+        <div class="info-version-row">
+          <strong style="font-size:1rem;color:var(--navy-deep);">Catatan Developer</strong>
+          <span class="info-version-pill">${infoData.appVersion || 'v1.2.0'}</span>
+        </div>
+        <div class="info-dev-note">${infoData.developerNote || ''}</div>
+      `;
+    }
+
+    const items = Array.isArray(infoData.announcements) ? [...infoData.announcements] : [];
+    if (highlightedItem) {
+      items.unshift(highlightedItem);
+    }
+
+    if (listEl) {
+      listEl.innerHTML = items.map(item => `
+        <div class="info-update-card">
+          <div class="info-card-meta">
+            <span class="info-badge">${item.badge || 'INFO'}</span>
+            <span class="info-date">${item.date || ''}</span>
+          </div>
+          <div class="info-update-title">${item.title || ''}</div>
+          <div class="info-update-body">${item.body || ''}</div>
+        </div>
+      `).join('');
+    }
+
+    if (promoEl) {
+      const promos = Array.isArray(infoData.promos) ? infoData.promos : [];
+      promoEl.innerHTML = promos.map(pr => `
+        <div class="info-promo-card">
+          <span class="info-promo-tag">${pr.tag || 'INFO'}</span>
+          <div class="info-promo-title">${pr.title || ''}</div>
+          <div class="info-promo-sub">${pr.subtitle || ''}</div>
+          ${
+            pr.url
+              ? `<a class="info-cta-btn" href="${pr.url}" target="_blank" rel="noopener noreferrer">${pr.ctaText || 'Buka Tautan'}</a>`
+              : `<button type="button" class="info-cta-btn" onclick="app.openHub()">${pr.ctaText || 'Kembali ke Hub'}</button>`
+          }
+        </div>
+      `).join('');
+    }
+  },
+
+  toggleJuzWheel(event) {
+    if (event) event.stopPropagation();
+    if (this.state.juzList.length === 0) return;
+
+    const pop = document.getElementById('juzWheelPopover');
+    const trigger = document.getElementById('juzTitleTrigger');
+    if (!pop || !trigger) return;
+
+    if (!pop.classList.contains('hidden')) {
+      this.hideJuzWheel(true);
+      return;
+    }
+
+    this.state.wheelDraftIndex = this.state.juzIndex;
+    const itemsEl = document.getElementById('juzWheelItems');
+    if (itemsEl) {
+      itemsEl.innerHTML = this.state.juzList.map((jz, idx) => `
+        <div class="juz-wheel-item ${idx === this.state.juzIndex ? 'selected' : ''}" data-idx="${idx}" onclick="app.selectWheelItem(${idx})">
+          <div>Juz ${jz.juz}</div>
+          <div class="juz-wheel-sub">${jz.surahName}</div>
+        </div>
+      `).join('');
+    }
+
+    trigger.classList.add('hidden');
+    pop.classList.remove('hidden');
+
+    requestAnimationFrame(() => {
+      const stage = document.getElementById('juzWheelStage');
+      if (stage) {
+        stage.scrollTop = this.state.juzIndex * WHEEL_ITEM_HEIGHT;
+      }
+    });
+  },
+
+  hideJuzWheel(applySelection = true) {
+    if (this.state.wheelScrollTimer) {
+      clearTimeout(this.state.wheelScrollTimer);
+      this.state.wheelScrollTimer = null;
+    }
+    const pop = document.getElementById('juzWheelPopover');
+    const trigger = document.getElementById('juzTitleTrigger');
+    if (pop) pop.classList.add('hidden');
+    if (trigger) trigger.classList.remove('hidden');
+
+    if (applySelection && this.state.wheelDraftIndex !== this.state.juzIndex) {
+      this.state.juzIndex = this.state.wheelDraftIndex;
+      this.renderHome(false);
+    }
+  },
+
+  onJuzWheelScroll() {
+    if (!this.state.wheelRafId) {
+      this.state.wheelRafId = requestAnimationFrame(() => {
+        this.state.wheelRafId = null;
+        const stage = document.getElementById('juzWheelStage');
+        if (!stage) return;
+        const maxIdx = Math.max(0, this.state.juzList.length - 1);
+        const idx = Math.max(0, Math.min(maxIdx, Math.round(stage.scrollTop / WHEEL_ITEM_HEIGHT)));
+        this.state.wheelDraftIndex = idx;
+        const items = stage.querySelectorAll('.juz-wheel-item');
+        items.forEach((el, i) => el.classList.toggle('selected', i === idx));
+      });
+    }
+
+    if (this.state.wheelScrollTimer) clearTimeout(this.state.wheelScrollTimer);
+    this.state.wheelScrollTimer = setTimeout(() => {
+      if (this.state.wheelDraftIndex !== this.state.juzIndex) {
+        this.hideJuzWheel(true);
+      }
+    }, 650);
+  },
+
+  selectWheelItem(idx) {
+    this.state.wheelDraftIndex = idx;
+    this.state.juzIndex = idx;
+    this.hideJuzWheel(false);
+    this.renderHome(false);
+  },
+
+  changeJuz(delta) {
+    const len = this.state.juzList.length;
+    if (len === 0) return;
+    this.state.juzIndex = (this.state.juzIndex + delta + len) % len;
+    this.renderHome(false);
+  },
+
+  setLevel(lvl) {
+    this.state.level = lvl === 2 ? 2 : 1;
+    const lvl1 = document.getElementById('lvl1Card');
+    const lvl2 = document.getElementById('lvl2Card');
+    if (lvl1) lvl1.classList.toggle('active', this.state.level === 1);
+    if (lvl2) lvl2.classList.toggle('active', this.state.level === 2);
+
+    if (this.state.arena && !this.state.arena.isBacaTikrar) {
+      this.state.arena.level = this.state.level;
+      this.games.renderArena();
+      return;
+    }
+
+    this.renderHome(true);
+  },
+
+  resetCurrentJuzProgress() {
+    const juzObj = this.state.juzList[this.state.juzIndex];
+    const profile = this.getActiveProfile();
+    if (!juzObj || !profile) return;
+
+    const mode = this.state.gameMode;
+    const lvl = mode === 'baca' ? 1 : this.state.level;
+    const label = mode === 'baca' ? MODE_LABELS.baca : `${MODE_LABELS[mode]} (Level ${lvl})`;
+    if (!confirm(`Kosongkan progres ${label} pada Juz ${juzObj.juz}?`)) return;
+
+    const spec = this.getJuzPageSpec(juzObj);
+    this.storage.resetModeJuzProgress(profile, spec.pages, mode, lvl, juzObj.juz);
+    this.renderHome(false);
+  },
+
+  async downloadCurrentJuz() {
+    const juzObj = this.state.juzList[this.state.juzIndex];
+    if (!juzObj) return;
+    const btn = document.getElementById('downloadJuzBtn');
+    const spec = this.getJuzPageSpec(juzObj);
+
+    try {
+      if (btn) {
+        btn.disabled = true;
+        btn.textContent = '⬇ Mengunduh...';
+      }
+      await this.offline.downloadJuzPackage(juzObj, spec.pages, (done, total) => {
+        if (btn) btn.textContent = `⬇ ${done}/${total}`;
+      });
+      if (btn) {
+        btn.textContent = '✓ Offline Siap';
+      }
+      showComboToast(2, `Juz ${juzObj.juz} Tersimpan Offline!`);
+    } catch (err) {
+      alert(err.message);
+    } finally {
+      if (btn) {
+        setTimeout(() => {
+          btn.disabled = false;
+          btn.textContent = '⬇ Simpan Offline';
+        }, 1800);
+      }
+    }
+  },
+
+  buildPageCardMeta(pgItem, profile, activeMode, activeLevel, tracker) {
+    const { seqNum, totalJuzPages, sysPage, labelPage, isDoa } = pgItem;
+    const stars = this.storage.getStarsForPage(profile, activeMode, activeLevel, sysPage);
+    const tikrarCount = this.storage.getTikrarForPage(profile, activeMode, activeLevel, sysPage);
+    const savedArena = this.storage.getSavedPageState(profile, activeMode, activeLevel, sysPage);
+
+    const isNewCard = (!isDoa && stars === 0 && tikrarCount === 0 && !savedArena && !tracker.firstUncompletedFound);
+    if (isNewCard) tracker.firstUncompletedFound = true;
+
+    let cardClass = 'page-card' + (isDoa ? ' doa-card' : '');
+    let middleContent = '';
+
+    if (savedArena) {
+      cardClass += ' paused-card';
+      middleContent = `<div class="paused-tag">⏸ JEDA</div>`;
+    } else if (isNewCard) {
+      cardClass += ' current-new';
+      middleContent = `<div class="new-tag">MULAI</div>`;
+    } else if (activeMode === 'baca') {
+      middleContent = `
+        <div class="stars">${'★'.repeat(stars)}${'★'.repeat(3 - stars).replace(/★/g, '<span style="color:var(--mist-gray)">★</span>')}</div>
+        <div class="tikrar-tag">${tikrarCount > 0 ? `🔁 ${tikrarCount}x` : '0x tikrar'}</div>
+      `;
+    } else if (stars > 0) {
+      cardClass += ' completed';
+      middleContent = `<div class="stars">${'★'.repeat(stars)}${'★'.repeat(3 - stars).replace(/★/g, '<span style="color:var(--mist-gray)">★</span>')}</div>`;
+    } else if (isDoa) {
+      middleContent = `<div class="doa-tag">KHOTMIL</div>`;
+    } else {
+      middleContent = `<div class="stars">${'<span style="color:var(--mist-gray)">★</span>'.repeat(3)}</div>`;
+    }
+
+    const subLabel = isDoa ? 'penutup' : `ke-${seqNum}/${totalJuzPages}`;
+    const clickAction = activeMode === 'baca'
+      ? `app.baca.openPage(${seqNum}, ${sysPage}, ${isDoa ? 'true' : 'false'})`
+      : `app.games.openPageArena(${seqNum}, ${sysPage}, ${isDoa ? 'true' : 'false'})`;
+
+    return {
+      cardClass,
+      clickAction,
+      innerHtml: `
+        <div class="num">${isDoa ? '🤲 Doa' : labelPage}</div>
+        ${middleContent}
+        <div class="hal">${subLabel}</div>
+      `
+    };
+  },
+
+  renderHome(updateOnly = false) {
+    this.syncProfileUI();
+    this.offline.syncConnectivityUI();
+
+    const pop = document.getElementById('juzWheelPopover');
+    const trigger = document.getElementById('juzTitleTrigger');
+    if (pop) pop.classList.add('hidden');
+    if (trigger) trigger.classList.remove('hidden');
+
+    const container = document.getElementById('homeContentArea');
+    if (this.state.juzList.length === 0) {
+      if (container) {
+        container.innerHTML = `
+          <div class="json-notice">
+            <h3 style="margin-bottom:6px;">Menunggu Daftar Juz</h3>
+            <p style="font-size:0.86rem;color:var(--slate-blue);">Siapkan file daftar juz pada:</p>
+            <code>data/master-index.json</code>
+          </div>
+        `;
+      }
+      return;
+    }
+
+    const juzObj = this.state.juzList[this.state.juzIndex];
+    const profile = this.getActiveProfile();
+    const activeMode = this.state.gameMode;
+    const activeLevel = activeMode === 'baca' ? 1 : this.state.level;
+
+    document.getElementById('homeJuzTitle').textContent = `Juz ${juzObj.juz}`;
+    document.getElementById('homeSurahSubtitle').textContent = `${MODE_LABELS[activeMode]} • ${juzObj.surahName}`;
+    document.getElementById('stripSurahName').textContent = `${juzObj.surahNum}. ${juzObj.surahName}`;
+    document.getElementById('stripSurahAr').textContent = juzObj.surahAr;
+
+    const levelSeg = document.getElementById('levelSegmentedControl');
+    if (levelSeg) {
+      levelSeg.classList.toggle('hidden', activeMode === 'baca');
+      document.getElementById('lvl1Card').classList.toggle('active', activeLevel === 1);
+      document.getElementById('lvl2Card').classList.toggle('active', activeLevel === 2);
+    }
+
+    const spec = this.getJuzPageSpec(juzObj);
+    const pagesGridEl = document.getElementById('pagesGrid');
+    const sambungJumpEl = document.getElementById('sambungJumpContainer');
+
+    let totalStarsEarned = 0;
+    let totalJuzTikrar = 0;
+    spec.pages.forEach(pgItem => {
+      totalStarsEarned += this.storage.getStarsForPage(profile, activeMode, activeLevel, pgItem.sysPage);
+      totalJuzTikrar += this.storage.getTikrarForPage(profile, activeMode, activeLevel, pgItem.sysPage);
+    });
+
+    if (activeMode === 'sambung') {
+      pagesGridEl.classList.add('hidden');
+      pagesGridEl.innerHTML = '';
+      if (sambungJumpEl) {
+        const savedSambung = this.storage.getSavedSambungState(profile, juzObj.juz);
+        const hasPaused = savedSambung && savedSambung.activeRowIdx > 0;
+        const lvlLabel = activeLevel === 1 ? 'Level 1 (Dengan Bayangan)' : 'Level 2 (Tanpa Bayangan)';
+        sambungJumpEl.classList.remove('hidden');
+        sambungJumpEl.innerHTML = `
+          <div class="sambung-jump-box">
+            <div class="sambung-jump-juz">Juz ${juzObj.juz} • ${juzObj.surahName}</div>
+            <div class="sambung-jump-desc">${lvlLabel} — ${
+              hasPaused
+                ? `Tersimpan jeda pada baris ke-${savedSambung.activeRowIdx + 1}.`
+                : `Hubungkan akhir halaman ke awal halaman berikutnya dalam Juz ${juzObj.juz}.`
+            }</div>
+            <button type="button" class="btn-primary-navy" onclick="app.games.openSambungHalaman()">
+              ${hasPaused ? `▶ Lanjutkan Juz ${juzObj.juz}` : `🔗 Mulai Sambung Juz ${juzObj.juz}`}
+            </button>
+          </div>
+        `;
+      }
+      document.getElementById('juzStarsCounter').textContent = `Sambung Hal. (L${activeLevel}): ${totalStarsEarned}/${spec.pages.length * 3}`;
+      return;
+    }
+
+    pagesGridEl.classList.remove('hidden');
+    if (sambungJumpEl) {
+      sambungJumpEl.classList.add('hidden');
+      sambungJumpEl.innerHTML = '';
+    }
+
+    const tracker = { firstUncompletedFound: false };
+    if (updateOnly && pagesGridEl.children.length === spec.pages.length) {
+      spec.pages.forEach((pgItem, idx) => {
+        const cardEl = pagesGridEl.children[idx];
+        if (!cardEl) return;
+        const meta = this.buildPageCardMeta(pgItem, profile, activeMode, activeLevel, tracker);
+        cardEl.className = meta.cardClass;
+        cardEl.setAttribute('onclick', meta.clickAction);
+        cardEl.innerHTML = meta.innerHtml;
+      });
+    } else {
+      pagesGridEl.innerHTML = spec.pages.map(pgItem => {
+        const meta = this.buildPageCardMeta(pgItem, profile, activeMode, activeLevel, tracker);
+        return `
+          <div class="${meta.cardClass}" onclick="${meta.clickAction}">
+            ${meta.innerHtml}
+          </div>
+        `;
+      }).join('');
+    }
+
+    const counterText = activeMode === 'baca'
+      ? `Baca & Tikrar: ★ ${totalStarsEarned}/${spec.pages.length * 3} • 🔁 ${totalJuzTikrar}x`
+      : `${MODE_LABELS[activeMode]} (L${activeLevel}): ★ ${totalStarsEarned}/${spec.pages.length * 3}`;
+    document.getElementById('juzStarsCounter').textContent = counterText;
+  },
+
+  updateTopLeftBtn(btnId, isRunning) {
+    const btn = document.getElementById(btnId);
+    if (!btn) return;
+    if (isRunning) {
+      btn.textContent = '⏸';
+      btn.title = 'Jeda & Simpan Progres';
+      btn.classList.add('pause-active');
+    } else {
+      btn.textContent = '✕';
+      btn.title = 'Kembali ke Beranda Mode';
+      btn.classList.remove('pause-active');
+    }
+  },
+
+  syncPauseButtons() {
+    const runningArena = this.state.timerStarted && this.state.timerTarget === 'arena';
+    const runningSambung = this.state.timerStarted && this.state.timerTarget === 'sambung';
+    this.updateTopLeftBtn('arenaExitBtn', runningArena);
+    this.updateTopLeftBtn('sambungExitBtn', runningSambung);
+  },
+
+  resetPageTimer(initialSeconds = 0, target = 'arena') {
+    if (this.state.timerInterval) {
+      clearInterval(this.state.timerInterval);
+      this.state.timerInterval = null;
+    }
+    this.state.elapsedSeconds = initialSeconds;
+    this.state.timerStarted = false;
+    this.state.timerTarget = target;
+
+    const dispId = target === 'sambung' ? 'sambungTimerDisplay' : 'arenaTimerDisplay';
+    const pillId = target === 'sambung' ? 'sambungTimerPill' : 'arenaTimerPill';
+    const disp = document.getElementById(dispId);
+    const pill = document.getElementById(pillId);
+    if (disp) disp.textContent = formatMMSS(initialSeconds);
+    if (pill) pill.classList.remove('running');
+    this.syncPauseButtons();
+  },
+
+  startPageTimerIfNeeded(target = 'arena') {
+    this.offline.requestWakeLock();
+    this.state.timerTarget = target;
+    if (this.state.timerStarted) return;
+    this.state.timerStarted = true;
+
+    const pillId = target === 'sambung' ? 'sambungTimerPill' : 'arenaTimerPill';
+    const pill = document.getElementById(pillId);
+    if (pill) pill.classList.add('running');
+    this.syncPauseButtons();
+
+    this.state.timerInterval = setInterval(() => {
+      this.state.elapsedSeconds++;
+      const dispId = this.state.timerTarget === 'sambung' ? 'sambungTimerDisplay' : 'arenaTimerDisplay';
+      const disp = document.getElementById(dispId);
+      if (disp) disp.textContent = formatMMSS(this.state.elapsedSeconds);
+
+      const p = this.getActiveProfile();
+      if (p) {
+        p.totalSeconds = (p.totalSeconds || 0) + 1;
+        this.storage.saveProfiles();
+      }
+    }, 1000);
+  },
+
+  stopPageTimer() {
+    if (this.state.timerInterval) {
+      clearInterval(this.state.timerInterval);
+      this.state.timerInterval = null;
+    }
+    this.state.timerStarted = false;
+    ['arenaTimerPill', 'sambungTimerPill'].forEach(id => {
+      const pill = document.getElementById(id);
+      if (pill) pill.classList.remove('running');
+    });
+    this.syncPauseButtons();
+  },
+
+  handleArenaTopLeftBtn() {
+    this.audioVoice.stopQariAudio();
+    this.audioVoice.stopVoiceRecognition();
+
+    if (this.state.timerStarted && this.state.timerTarget === 'arena') {
+      this.stopPageTimer();
+      this.games.saveCurrentArenaState();
+      return;
+    }
+
+    this.showView('home');
+    this.renderHome(false);
+  },
+
+  handleSambungTopLeftBtn() {
+    if (this.state.timerStarted && this.state.timerTarget === 'sambung') {
+      this.stopPageTimer();
+      this.games.saveCurrentSambungState();
+      return;
+    }
+    this.showView('home');
+    this.renderHome(false);
+  },
+
+  stepSambungJuz(delta) {
+    if (this.state.timerStarted && this.state.timerTarget === 'sambung') {
+      this.stopPageTimer();
+      this.games.saveCurrentSambungState();
+    }
+    this.changeJuz(delta);
+    this.games.openSambungHalaman(0);
+  },
+
+  playCurrentAyahAudio() {
+    this.audioVoice.playCurrentAyahAudio();
+  },
+
+  toggleVoiceRecognition() {
+    this.audioVoice.toggleVoiceRecognition();
+  },
+
+  async init() {
+    this.storage = createStorageManager(this.state);
+    this.loader = createDataLoader(this.state, () => this.offline.refreshOnlineFlag());
+
+    this.offline = createOfflineManager(this.state, {
+      onConnectivityChange: (isOnline) => {
+        if (!isOnline) {
+          this.audioVoice.stopQariAudio();
+          this.audioVoice.stopVoiceRecognition();
+          if (this.state.gameMode === 'suara') {
+            this.state.gameMode = 'baca';
+          }
+        }
+        this.renderHome(true);
+      },
+      onOutsideTap: (ev) => {
+        const pop = document.getElementById('juzWheelPopover');
+        const trigger = document.getElementById('juzTitleTrigger');
+        if (!pop || pop.classList.contains('hidden')) return;
+        const insidePop = ev && ev.target && pop.contains(ev.target);
+        const insideTrigger = ev && ev.target && trigger && trigger.contains(ev.target);
+        if (!ev || (!insidePop && !insideTrigger)) {
+          this.hideJuzWheel(true);
+        }
+      }
+    });
+
+    this.audioVoice = createAudioVoiceController({
+      state: this.state,
+      refreshOnlineFlag: () => this.offline.refreshOnlineFlag(),
+      syncConnectivityUI: () => this.offline.syncConnectivityUI(),
+      startPageTimerIfNeeded: (t) => this.startPageTimerIfNeeded(t),
+      onBacaTranscript: (txt) => this.baca.handleVoiceTranscript(txt),
+      onGameTranscript: (txt) => this.games.handleVoiceTranscript(txt)
+    });
+
+    const sharedDeps = {
+      state: this.state,
+      storage: this.storage,
+      getActiveProfile: () => this.getActiveProfile(),
+      syncProfileUI: () => this.syncProfileUI(),
+      renderHome: (u) => this.renderHome(u),
+      startPageTimerIfNeeded: (t) => this.startPageTimerIfNeeded(t),
+      stopPageTimer: () => this.stopPageTimer(),
+      resetPageTimer: (s, t) => this.resetPageTimer(s, t),
+      requestWakeLock: () => this.offline.requestWakeLock(),
+      refreshOnlineFlag: () => this.offline.refreshOnlineFlag(),
+      syncConnectivityUI: () => this.offline.syncConnectivityUI(),
+      stopQariAudio: () => this.audioVoice.stopQariAudio(),
+      stopVoiceRecognition: () => this.audioVoice.stopVoiceRecognition(),
+      getJuzPageSpec: (j) => this.getJuzPageSpec(j),
+      getPageLabelFromSys: (j, sp, sq) => this.getPageLabelFromSys(j, sp, sq),
+      getJuzMap: (jn) => this.loader.getJuzMap(jn),
+      getSurahData: (sn) => this.loader.getSurahData(sn),
+      getDoaData: () => this.loader.getDoaData(),
+      showView: (v) => this.showView(v)
+    };
+
+    this.baca = createBacaTikrarController(sharedDeps);
+    this.games = createGamesController(sharedDeps);
+
+    this.offline.setupListeners();
+    this.storage.loadProfiles();
+    await Promise.all([this.loader.fetchMasterIndex(), this.loader.fetchPageLabels()]);
+
+    if (this.state.juzList.length > 0) {
+      const idx30 = this.state.juzList.findIndex(j => j.juz === 30);
+      this.state.juzIndex = idx30 >= 0 ? idx30 : 0;
+      this.state.wheelDraftIndex = this.state.juzIndex;
+    }
+
+    if (!this.state.activeProfileId || !this.getActiveProfile()) {
+      this.openProfilePage(true);
+    } else {
+      this.syncProfileUI();
+      this.openHub();
+    }
+  }
+};
+
+window.addEventListener('DOMContentLoaded', () => app.init());
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./sw.js').catch(() => {});
+  });
+}

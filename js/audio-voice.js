@@ -1,0 +1,159 @@
+function createAudioVoiceController(deps) {
+  const {
+    state,
+    refreshOnlineFlag,
+    syncConnectivityUI,
+    startPageTimerIfNeeded,
+    onBacaTranscript,
+    onGameTranscript
+  } = deps;
+
+  function stopQariAudio() {
+    if (state.arena && state.arena.isBacaTikrar) {
+      state.arena.isRepeatingVerse = false;
+      state.arena.repeatRemaining = 0;
+    }
+    if (state.qariAudio) {
+      state.qariAudio.pause();
+      state.qariAudio = null;
+    }
+    state.isPlayingQari = false;
+    syncConnectivityUI();
+  }
+
+  function playCurrentAyahAudio() {
+    if (state.arena && state.arena.isDoa) return;
+    if (!refreshOnlineFlag()) {
+      syncConnectivityUI();
+      return;
+    }
+
+    const ar = state.arena;
+    if (!ar || !Array.isArray(ar.tokens) || ar.tokens.length === 0) return;
+
+    if (state.isPlayingQari) {
+      stopQariAudio();
+      return;
+    }
+
+    const activeTok = ar.tokens[Math.min(ar.cursor, ar.tokens.length - 1)];
+    const sNum = activeTok.surah || (ar.juzObj && ar.juzObj.surahNum) || 1;
+    const aNum = activeTok.ayah || 1;
+    const verseKey = `${sNum}:${aNum}`;
+
+    const audioUrl = (ar.audioMap && ar.audioMap[verseKey])
+      ? ar.audioMap[verseKey]
+      : `https://verses.quran.com/Alafasy/mp3/${pad3(sNum)}${pad3(aNum)}.mp3`;
+
+    const audio = new Audio(audioUrl);
+    state.qariAudio = audio;
+    state.isPlayingQari = true;
+    syncConnectivityUI();
+
+    const btn = document.getElementById('qariPlayBtn');
+    if (btn) {
+      btn.classList.add('playing');
+      btn.textContent = '⏸️ Hentikan';
+    }
+
+    audio.play().catch(() => {
+      stopQariAudio();
+    });
+    audio.onended = () => {
+      stopQariAudio();
+    };
+  }
+
+  function stopVoiceRecognition() {
+    if (state.recognition) {
+      try {
+        state.recognition.stop();
+      } catch (e) {
+        // Abaikan jika sudah berhenti
+      }
+      state.recognition = null;
+    }
+    state.isListening = false;
+    syncConnectivityUI();
+  }
+
+  function toggleVoiceRecognition() {
+    if (!refreshOnlineFlag()) {
+      syncConnectivityUI();
+      return;
+    }
+
+    if (state.isListening) {
+      stopVoiceRecognition();
+      return;
+    }
+
+    const SpeechRec = window.SpeechRecognition || window.webkitSpeechRecognition;
+    if (!SpeechRec) {
+      alert('Browser Anda belum mendukung pengenal suara. Silakan gunakan Google Chrome di HP Android atau laptop.');
+      return;
+    }
+
+    startPageTimerIfNeeded('arena');
+    stopQariAudio();
+
+    const rec = new SpeechRec();
+    rec.lang = 'ar-SA';
+    rec.continuous = true;
+    rec.interimResults = true;
+
+    state.recognition = rec;
+    state.isListening = true;
+    syncConnectivityUI();
+
+    const micBtn = document.getElementById('micToggleBtn');
+    if (micBtn) {
+      micBtn.classList.add('listening');
+      micBtn.innerHTML = '⏹️ Sedang Mendengarkan... (Ketuk untuk Stop)';
+    }
+
+    rec.onresult = (event) => {
+      const ar = state.arena;
+      if (!ar || ar.cursor >= ar.tokens.length) return;
+
+      let latestTranscript = '';
+      for (let i = event.resultIndex; i < event.results.length; i++) {
+        latestTranscript += ' ' + event.results[i][0].transcript;
+      }
+
+      if (ar.isBacaTikrar) {
+        if (typeof onBacaTranscript === 'function') {
+          onBacaTranscript(latestTranscript);
+        }
+      } else if (typeof onGameTranscript === 'function') {
+        onGameTranscript(latestTranscript);
+      }
+    };
+
+    rec.onerror = (ev) => {
+      if (ev.error === 'not-allowed') {
+        alert('Izin mikrofon ditolak. Mohon izinkan akses mikrofon pada pengaturan browser Anda.');
+      }
+      stopVoiceRecognition();
+    };
+
+    rec.onend = () => {
+      if (state.isListening && state.arena && state.arena.cursor < state.arena.tokens.length) {
+        try {
+          rec.start();
+        } catch (e) {
+          // Abaikan jika sedang restart
+        }
+      }
+    };
+
+    rec.start();
+  }
+
+  return {
+    stopQariAudio,
+    playCurrentAyahAudio,
+    stopVoiceRecognition,
+    toggleVoiceRecognition
+  };
+}
