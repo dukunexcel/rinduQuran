@@ -674,6 +674,16 @@ function createBacaTikrarController(deps) {
         </div>
       `
       : '';
+    const profile = getActiveProfile();
+    const qariList = (state.qarisConfig && Array.isArray(state.qarisConfig.qaris)) ? state.qarisConfig.qaris : [];
+    const activeQariId = (profile && profile.activeQariId) || state.activeQariId || (qariList[0] ? qariList[0].id : '');
+    const qariSelectHtml = (!sess.isDoa && qariList.length > 0)
+      ? `
+        <select class="bulb-pill" onchange="app.setActiveQari(this.value)" title="Pilih Qari" style="padding:3px 6px;max-width:118px;font-size:0.72rem;">
+          ${qariList.map(q => `<option value="${q.id}" ${q.id === activeQariId ? 'selected' : ''}>${q.name}</option>`).join('')}
+        </select>
+      `
+      : '';
       dock.innerHTML = `
       ${infoBoxHtml}
       ${rangeBoxHtml}
@@ -690,12 +700,15 @@ function createBacaTikrarController(deps) {
             ? ''
             : `
               <button type="button" class="bulb-pill ${sess.showRangePanel ? 'active' : ''}" onclick="app.baca.toggleRangePanel()">Rentang</button>
-              <button type="button" class="bulb-pill qari-pill" id="qariPlayBtn" onclick="${sess.isRepeatingVerse ? 'app.baca.stopRepeatLoop()' : 'app.baca.triggerPageRepeat()'}">${sess.isRepeatingVerse ? '⏹ Stop' : '🔊 Hal'}</button>
+              <div style="display:inline-flex;align-items:center;gap:4px;">
+                <button type="button" class="bulb-pill qari-pill" id="qariPlayBtn" onclick="${sess.isRepeatingVerse ? 'app.baca.stopRepeatLoop()' : 'app.baca.triggerPageRepeat()'}">${sess.isRepeatingVerse ? '⏹ Stop' : '🔊 Hal'}</button>
+                ${qariSelectHtml}
+              </div>
             `
         }
         <div style="display:inline-flex;gap:4px;">
-          <button type="button" class="bulb-pill" onclick="app.baca.stepCursor(-1)" title="Mundur 1 kata">◀</button>
-          <button type="button" class="bulb-pill" onclick="app.baca.stepCursor(1)" title="Maju 1 kata">▶</button>
+          <button type="button" class="bulb-pill" onclick="app.baca.stepCursor(1)" title="Maju 1 kata">◀</button>
+          <button type="button" class="bulb-pill" onclick="app.baca.stepCursor(-1)" title="Mundur 1 kata">▶</button>
         </div>
       </div>
 
