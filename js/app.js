@@ -905,6 +905,32 @@ const app = {
     if (this.state.arena && this.state.arena.isBacaTikrar) {
       this.baca.render();
     }
+  },
+
+  stepArenaPage(delta) {
+    const activeArena = this.state.arena;
+    if (!activeArena) return;
+
+    const juzObj = this.state.juzList[this.state.juzIndex];
+    if (!juzObj) return;
+
+    const spec = this.getJuzPageSpec(juzObj);
+    const currentIdx = spec.pages.findIndex(p => p.sysPage === activeArena.pageNum);
+    if (currentIdx < 0) return;
+
+    const nextIdx = currentIdx + delta;
+    if (nextIdx < 0 || nextIdx >= spec.pages.length) return;
+
+    const nextPg = spec.pages[nextIdx];
+    this.audioVoice.stopQariAudio();
+    this.audioVoice.stopVoiceRecognition();
+    this.stopPageTimer();
+
+    if (this.state.gameMode === 'baca' || activeArena.isBacaTikrar) {
+      this.baca.openPage(nextPg.seqNum, nextPg.sysPage, nextPg.isDoa);
+    } else {
+      this.games.openPageArena(nextPg.seqNum, nextPg.sysPage, nextPg.isDoa);
+    }
   }
 };
 
