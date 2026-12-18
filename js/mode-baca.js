@@ -507,8 +507,8 @@ function createBacaTikrarController(deps) {
             : `<button type="button" class="bulb-pill qari-pill" id="qariPlayBtn" onclick="${sess.isRepeatingVerse ? 'app.baca.stopRepeatLoop()' : 'app.baca.triggerVerseRepeat()'}">${sess.isRepeatingVerse ? '⏹ Stop' : '🔊 Dengarkan'}</button>`
         }
         <div style="display:inline-flex;gap:4px;">
-          <button type="button" class="bulb-pill" onclick="app.baca.stepCursor(-1)" title="Mundur 1 kata">◀</button>
-          <button type="button" class="bulb-pill" onclick="app.baca.stepCursor(1)" title="Maju 1 kata">▶</button>
+          <button type="button" class="bulb-pill" onclick="app.baca.stepCursor(1)" title="Maju 1 kata">◀</button>
+          <button type="button" class="bulb-pill" onclick="app.baca.stepCursor(-1)" title="Mundur 1 kata">▶</button>
         </div>
       </div>
 
