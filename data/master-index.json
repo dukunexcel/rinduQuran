@@ -1,6 +1,238 @@
 {
   "juzList": [
     {
+      "juz": 1,
+      "startPage": 1,
+      "totalPages": 21,
+      "surahNum": 1,
+      "surahName": "Al-Fatihah",
+      "surahAr": "الفاتحة"
+    },
+    {
+      "juz": 2,
+      "startPage": 22,
+      "totalPages": 20,
+      "surahNum": 2,
+      "surahName": "Al-Baqarah",
+      "surahAr": "البقرة"
+    },
+    {
+      "juz": 3,
+      "startPage": 42,
+      "totalPages": 20,
+      "surahNum": 2,
+      "surahName": "Al-Baqarah",
+      "surahAr": "البقرة"
+    },
+    {
+      "juz": 4,
+      "startPage": 62,
+      "totalPages": 20,
+      "surahNum": 3,
+      "surahName": "Ali 'Imran",
+      "surahAr": "آل عمران"
+    },
+    {
+      "juz": 5,
+      "startPage": 82,
+      "totalPages": 20,
+      "surahNum": 4,
+      "surahName": "An-Nisa",
+      "surahAr": "النساء"
+    },
+    {
+      "juz": 6,
+      "startPage": 102,
+      "totalPages": 19,
+      "surahNum": 4,
+      "surahName": "An-Nisa",
+      "surahAr": "النساء"
+    },
+    {
+      "juz": 7,
+      "startPage": 121,
+      "totalPages": 21,
+      "surahNum": 5,
+      "surahName": "Al-Ma'idah",
+      "surahAr": "المائدة"
+    },
+    {
+      "juz": 8,
+      "startPage": 142,
+      "totalPages": 20,
+      "surahNum": 6,
+      "surahName": "Al-An'am",
+      "surahAr": "الأنعام"
+    },
+    {
+      "juz": 9,
+      "startPage": 162,
+      "totalPages": 20,
+      "surahNum": 7,
+      "surahName": "Al-A'raf",
+      "surahAr": "الأعراف"
+    },
+    {
+      "juz": 10,
+      "startPage": 182,
+      "totalPages": 19,
+      "surahNum": 8,
+      "surahName": "Al-Anfal",
+      "surahAr": "الأنفال"
+    },
+    {
+      "juz": 11,
+      "startPage": 201,
+      "totalPages": 21,
+      "surahNum": 9,
+      "surahName": "At-Tawbah",
+      "surahAr": "التوبة"
+    },
+    {
+      "juz": 12,
+      "startPage": 222,
+      "totalPages": 20,
+      "surahNum": 11,
+      "surahName": "Hud",
+      "surahAr": "هود"
+    },
+    {
+      "juz": 13,
+      "startPage": 242,
+      "totalPages": 20,
+      "surahNum": 12,
+      "surahName": "Yusuf",
+      "surahAr": "يوسف"
+    },
+    {
+      "juz": 14,
+      "startPage": 262,
+      "totalPages": 20,
+      "surahNum": 15,
+      "surahName": "Al-Hijr",
+      "surahAr": "الحجر"
+    },
+    {
+      "juz": 15,
+      "startPage": 282,
+      "totalPages": 20,
+      "surahNum": 17,
+      "surahName": "Al-Isra",
+      "surahAr": "الإسراء"
+    },
+    {
+      "juz": 16,
+      "startPage": 302,
+      "totalPages": 20,
+      "surahNum": 18,
+      "surahName": "Al-Kahf",
+      "surahAr": "الكهف"
+    },
+    {
+      "juz": 17,
+      "startPage": 322,
+      "totalPages": 20,
+      "surahNum": 21,
+      "surahName": "Al-Anbya",
+      "surahAr": "الأنبياء"
+    },
+    {
+      "juz": 18,
+      "startPage": 342,
+      "totalPages": 20,
+      "surahNum": 23,
+      "surahName": "Al-Mu'minun",
+      "surahAr": "المؤمنون"
+    },
+    {
+      "juz": 19,
+      "startPage": 362,
+      "totalPages": 20,
+      "surahNum": 25,
+      "surahName": "Al-Furqan",
+      "surahAr": "الفرقان"
+    },
+    {
+      "juz": 20,
+      "startPage": 382,
+      "totalPages": 20,
+      "surahNum": 27,
+      "surahName": "An-Naml",
+      "surahAr": "النمل"
+    },
+    {
+      "juz": 21,
+      "startPage": 402,
+      "totalPages": 20,
+      "surahNum": 29,
+      "surahName": "Al-'Ankabut",
+      "surahAr": "العنكبوت"
+    },
+    {
+      "juz": 22,
+      "startPage": 422,
+      "totalPages": 20,
+      "surahNum": 33,
+      "surahName": "Al-Ahzab",
+      "surahAr": "الأحزاب"
+    },
+    {
+      "juz": 23,
+      "startPage": 442,
+      "totalPages": 20,
+      "surahNum": 36,
+      "surahName": "Ya-Sin",
+      "surahAr": "يس"
+    },
+    {
+      "juz": 24,
+      "startPage": 462,
+      "totalPages": 20,
+      "surahNum": 39,
+      "surahName": "Az-Zumar",
+      "surahAr": "الزمر"
+    },
+    {
+      "juz": 25,
+      "startPage": 482,
+      "totalPages": 20,
+      "surahNum": 41,
+      "surahName": "Fussilat",
+      "surahAr": "فصلت"
+    },
+    {
+      "juz": 26,
+      "startPage": 502,
+      "totalPages": 20,
+      "surahNum": 45,
+      "surahName": "Al-Jathiyah — Al-Ahqaf",
+      "surahAr": "الجاثية - الأحقاف"
+    },
+    {
+      "juz": 27,
+      "startPage": 522,
+      "totalPages": 20,
+      "surahNum": 51,
+      "surahName": "Adh-Dhariyat",
+      "surahAr": "الذاريات"
+    },
+    {
+      "juz": 28,
+      "startPage": 542,
+      "totalPages": 20,
+      "surahNum": 58,
+      "surahName": "Al-Mujadila",
+      "surahAr": "المجادلة"
+    },
+    {
+      "juz": 29,
+      "startPage": 562,
+      "totalPages": 20,
+      "surahNum": 67,
+      "surahName": "Al-Mulk",
+      "surahAr": "الملك"
+    },
+    {
       "juz": 30,
       "startPage": 582,
       "totalPages": 23,

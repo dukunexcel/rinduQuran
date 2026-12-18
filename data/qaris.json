@@ -2,6 +2,20 @@
   "defaultQariId": "reciter_7",
   "qaris": [
     {
+      "id": "reciter_2",
+      "reciterId": 2,
+      "name": "AbdulBaset AbdulSamad",
+      "style": "Murattal",
+      "baseUrl": "https://verses.quran.com/Abdul_Basit_Murattal_192kbps/"
+    },
+    {
+      "id": "reciter_1",
+      "reciterId": 1,
+      "name": "AbdulBaset AbdulSamad",
+      "style": "Mujawwad",
+      "baseUrl": "https://verses.quran.com/Alafasy/mp3/"
+    },
+    {
       "id": "reciter_3",
       "reciterId": 3,
       "name": "Abdur-Rahman as-Sudais",
@@ -9,9 +23,65 @@
       "baseUrl": "https://verses.quran.com/Sudais/mp3/"
     },
     {
+      "id": "reciter_4",
+      "reciterId": 4,
+      "name": "Abu Bakr al-Shatri",
+      "style": "Murattal",
+      "baseUrl": "https://verses.quran.com/Alafasy/mp3/"
+    },
+    {
+      "id": "reciter_5",
+      "reciterId": 5,
+      "name": "Hani ar-Rifai",
+      "style": "Murattal",
+      "baseUrl": "https://verses.quran.com/Alafasy/mp3/"
+    },
+    {
+      "id": "reciter_12",
+      "reciterId": 12,
+      "name": "Mahmoud Khalil Al-Husary",
+      "style": "Muallim",
+      "baseUrl": "https://verses.quran.com/Alafasy/mp3/"
+    },
+    {
+      "id": "reciter_6",
+      "reciterId": 6,
+      "name": "Mahmoud Khalil Al-Husary",
+      "style": "Murattal",
+      "baseUrl": "https://verses.quran.com/Husary/mp3/"
+    },
+    {
       "id": "reciter_7",
       "reciterId": 7,
       "name": "Mishari Rashid al-`Afasy",
+      "style": "Murattal",
+      "baseUrl": "https://verses.quran.com/Alafasy/mp3/"
+    },
+    {
+      "id": "reciter_9",
+      "reciterId": 9,
+      "name": "Mohamed Siddiq al-Minshawi",
+      "style": "Murattal",
+      "baseUrl": "https://verses.quran.com/Alafasy/mp3/"
+    },
+    {
+      "id": "reciter_8",
+      "reciterId": 8,
+      "name": "Mohamed Siddiq al-Minshawi",
+      "style": "Mujawwad",
+      "baseUrl": "https://verses.quran.com/Alafasy/mp3/"
+    },
+    {
+      "id": "reciter_10",
+      "reciterId": 10,
+      "name": "Sa`ud ash-Shuraym",
+      "style": "Murattal",
+      "baseUrl": "https://verses.quran.com/Alafasy/mp3/"
+    },
+    {
+      "id": "reciter_11",
+      "reciterId": 11,
+      "name": "Mohamed al-Tablawi",
       "style": "Murattal",
       "baseUrl": "https://verses.quran.com/Alafasy/mp3/"
     }
