@@ -49,9 +49,9 @@ function createOfflineManager(state, callbacks) {
       btn.disabled = !online;
       if (!online) {
         btn.classList.remove('playing');
-        btn.textContent = '🔇 Dengarkan';
+        btn.textContent = '🔇';
       } else if (!state.isPlayingQari) {
-        btn.textContent = '🔊 Dengarkan';
+        btn.textContent = '🔊';
       }
     });
 
