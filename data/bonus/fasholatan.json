@@ -1,0 +1,156 @@
+{
+  "title": "Fasholatan",
+  "titleAr": "فَصْلُ الصَّلَاةِ",
+  "items": [
+    {
+      "id": "doa-akan-berwudlu",
+      "title": "Doa Akan Berwudlu",
+      "titleAr": "",
+      "lines": []
+    },
+    {
+      "id": "niat-wudlu",
+      "title": "Niat Wudlu",
+      "titleAr": "",
+      "lines": []
+    },
+    {
+      "id": "doa-sesudah-berwudlu",
+      "title": "Doa Sesudah Berwudlu",
+      "titleAr": "",
+      "lines": []
+    },
+    {
+      "id": "niat-sholat-shubuh",
+      "title": "Niat Sholat Shubuh",
+      "titleAr": "",
+      "lines": []
+    },
+    {
+      "id": "niat-sholat-dhuhur",
+      "title": "Niat Sholat Dhuhur",
+      "titleAr": "",
+      "lines": []
+    },
+    {
+      "id": "niat-sholat-ashar",
+      "title": "Niat Sholat 'Ashar",
+      "titleAr": "",
+      "lines": []
+    },
+    {
+      "id": "niat-sholat-maghrib",
+      "title": "Niat Sholat Maghrib",
+      "titleAr": "",
+      "lines": []
+    },
+    {
+      "id": "niat-sholat-isya",
+      "title": "Niat Sholat 'Isya'",
+      "titleAr": "",
+      "lines": []
+    },
+    {
+      "id": "takbiratul-ihram",
+      "title": "Takbiratul Ihram",
+      "titleAr": "",
+      "lines": []
+    },
+    {
+      "id": "doa-iftitah",
+      "title": "Doa Iftitah",
+      "titleAr": "",
+      "lines": []
+    },
+    {
+      "id": "taawwudz-sholat",
+      "title": "Ta'awwudz",
+      "titleAr": "",
+      "lines": []
+    },
+    {
+      "id": "surat-al-fatihah",
+      "title": "Surat Al-Fatihah",
+      "titleAr": "",
+      "lines": []
+    },
+    {
+      "id": "surat-al-ikhlash",
+      "title": "Surat Al-Ikhlash",
+      "titleAr": "",
+      "lines": []
+    },
+    {
+      "id": "bacaan-ruku",
+      "title": "Bacaan Ruku'",
+      "titleAr": "",
+      "lines": []
+    },
+    {
+      "id": "bacaan-bangun-dari-ruku",
+      "title": "Bacaan Bangun dari Ruku'",
+      "titleAr": "",
+      "lines": []
+    },
+    {
+      "id": "bacaan-itidal",
+      "title": "Bacaan I'tidal",
+      "titleAr": "",
+      "lines": []
+    },
+    {
+      "id": "doa-qunut",
+      "title": "Doa Qunut",
+      "titleAr": "",
+      "lines": []
+    },
+    {
+      "id": "bacaan-ketika-sujud",
+      "title": "Bacaan Ketika Sujud",
+      "titleAr": "",
+      "lines": []
+    },
+    {
+      "id": "bacaan-duduk-antara-dua-sujud",
+      "title": "Bacaan Duduk antara Dua Sujud",
+      "titleAr": "",
+      "lines": []
+    },
+    {
+      "id": "tasyahhud-tahiyyat-awwal",
+      "title": "Tasyahhud/Tahiyyat Awwal",
+      "titleAr": "",
+      "lines": []
+    },
+    {
+      "id": "tasyahhud-tahiyyat-akhir",
+      "title": "Tasyahhud/Tahiyyat Akhir",
+      "titleAr": "",
+      "lines": []
+    },
+    {
+      "id": "doa-sebelum-salam",
+      "title": "Doa Sebelum Salam",
+      "titleAr": "",
+      "lines": []
+    },
+    {
+      "id": "salam",
+      "title": "Salam",
+      "titleAr": "",
+      "lines": []
+    },
+    {
+      "id": "wirid-sesudah-sholat",
+      "title": "Wirid Sesudah Sholat",
+      "titleAr": "",
+      "lines": []
+    }
+    {
+      "id": "Doa-sesudah-wirid-sholat",
+      "title": "Doa sesudah wirid sholat",
+      "titleAr": "",
+      "lines": []
+    }
+  ]
+}

@@ -1,24 +1,198 @@
 {
   "title": "Doa-doa Harian",
-  "titleAr": "الأَدْعِيَةُ الْيَوْمِيَّةُ",
+  "titleAr": "الأَدْعِيَةُ اليَوْمِيَّةُ",
   "items": [
     {
-      "id": "doa-tidur",
-      "title": "Doa Sebelum Tidur",
-      "titleAr": "دُعَاءُ قَبْلَ النَّوْمِ",
-      "lines": [
-        { "line": 1, "type": "header", "text": "دُعَاءُ قَبْلَ النَّوْمِ" },
-        { "line": 2, "type": "text", "text": "بِاسْمِكَ اللّٰهُمَّ أَمُوْتُ وَأَحْيَا", "arti": "Dengan nama-Mu ya Allah aku mati dan aku hidup." }
-      ]
+      "id": "taawwudz",
+      "title": "Ta'awwudz",
+      "titleAr": "",
+      "lines": []
     },
     {
-      "id": "doa-bangun",
+      "id": "basmalah",
+      "title": "Basmalah",
+      "titleAr": "",
+      "lines": []
+    },
+    {
+      "id": "syahadatain",
+      "title": "Syahadatain",
+      "titleAr": "",
+      "lines": []
+    },
+    {
+      "id": "tasbih",
+      "title": "Tasbih",
+      "titleAr": "",
+      "lines": []
+    },
+    {
+      "id": "hamdalah",
+      "title": "Hamdalah",
+      "titleAr": "",
+      "lines": []
+    },
+    {
+      "id": "tahlil",
+      "title": "Tahlil",
+      "titleAr": "",
+      "lines": []
+    },
+    {
+      "id": "takbir",
+      "title": "Takbir",
+      "titleAr": "",
+      "lines": []
+    },
+    {
+      "id": "hauqolah",
+      "title": "Hauqolah",
+      "titleAr": "",
+      "lines": []
+    },
+    {
+      "id": "istirja",
+      "title": "Istirja'",
+      "titleAr": "",
+      "lines": []
+    },
+    {
+      "id": "doa-sebelum-belajar",
+      "title": "Doa Sebelum Belajar",
+      "titleAr": "",
+      "lines": []
+    },
+    {
+      "id": "doa-sesudah-belajar",
+      "title": "Doa Sesudah Belajar",
+      "titleAr": "",
+      "lines": []
+    },
+    {
+      "id": "doa-sesudah-membaca-al-quran",
+      "title": "Doa Sesudah Membaca Al-Qur'an",
+      "titleAr": "",
+      "lines": []
+    },
+    {
+      "id": "doa-sebelum-makan-dan-minum",
+      "title": "Doa Sebelum Makan dan Minum",
+      "titleAr": "",
+      "lines": []
+    },
+    {
+      "id": "doa-sesudah-makan-dan-minum",
+      "title": "Doa Sesudah Makan dan Minum",
+      "titleAr": "",
+      "lines": []
+    },
+    {
+      "id": "doa-sebelum-tidur",
+      "title": "Doa Sebelum Tidur",
+      "titleAr": "",
+      "lines": []
+    },
+    {
+      "id": "doa-bangun-tidur",
       "title": "Doa Bangun Tidur",
-      "titleAr": "دُعَاءُ الِاسْتِيْقَاظِ",
-      "lines": [
-        { "line": 1, "type": "header", "text": "دُعَاءُ الِاسْتِيْقَاظِ" },
-        { "line": 2, "type": "text", "text": "الْحَمْدُ لِلّٰهِ الَّذِيْ أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُوْرُ", "arti": "Segala puji bagi Allah yang telah menghidupkan kami setelah mematikan kami, dan kepada-Nya kami dikembalikan." }
-      ]
+      "titleAr": "",
+      "lines": []
+    },
+    {
+      "id": "doa-ketika-bersin",
+      "title": "Doa Ketika Bersin",
+      "titleAr": "",
+      "lines": []
+    },
+    {
+      "id": "doa-masuk-masjid-atau-musholla",
+      "title": "Doa Masuk Masjid atau Musholla",
+      "titleAr": "",
+      "lines": []
+    },
+    {
+      "id": "doa-keluar-masjid-atau-musholla",
+      "title": "Doa Keluar Masjid atau Musholla",
+      "titleAr": "",
+      "lines": []
+    },
+    {
+      "id": "doa-untuk-kedua-orang-tua",
+      "title": "Doa untuk Kedua Orang Tua",
+      "titleAr": "",
+      "lines": []
+    },
+    {
+      "id": "doa-masuk-wc-atau-kamar-mandi",
+      "title": "Doa Masuk WC atau Kamar Mandi",
+      "titleAr": "",
+      "lines": []
+    },
+    {
+      "id": "doa-keluar-wc-atau-kamar-mandi",
+      "title": "Doa Keluar WC atau Kamar Mandi",
+      "titleAr": "",
+      "lines": []
+    },
+    {
+      "id": "doa-berpakaian",
+      "title": "Doa Berpakaian",
+      "titleAr": "",
+      "lines": []
+    },
+    {
+      "id": "doa-melepas-baju",
+      "title": "Doa Melepas Baju",
+      "titleAr": "",
+      "lines": []
+    },
+    {
+      "id": "doa-bercermin",
+      "title": "Doa Bercermin",
+      "titleAr": "",
+      "lines": []
+    },
+    {
+      "id": "doa-naik-kendaraan",
+      "title": "Doa Naik Kendaraan",
+      "titleAr": "",
+      "lines": []
+    },
+    {
+      "id": "doa-masuk-rumah",
+      "title": "Doa Masuk Rumah",
+      "titleAr": "",
+      "lines": []
+    },
+    {
+      "id": "doa-keluar-rumah",
+      "title": "Doa Keluar Rumah",
+      "titleAr": "",
+      "lines": []
+    },
+    {
+      "id": "doa-kebaikan-dunia-akhirat",
+      "title": "Doa Kebaikan Dunia Akhirat",
+      "titleAr": "",
+      "lines": []
+    },
+    {
+      "id": "doa-ketika-mendapat-nikmat",
+      "title": "Doa Ketika Mendapat Nikmat",
+      "titleAr": "",
+      "lines": []
+    },
+    {
+      "id": "doa-ketika-ditimpa-musibah",
+      "title": "Doa Ketika Ditimpa Musibah",
+      "titleAr": "",
+      "lines": []
+    },
+    {
+      "id": "doa-sesudah-adzan",
+      "title": "Doa Sesudah Adzan",
+      "titleAr": "",
+      "lines": []
     }
   ]
 }
