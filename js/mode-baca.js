@@ -39,6 +39,51 @@ function createBacaTikrarController(deps) {
     return fallbackUrl;
   }
 
+  function shuffleList(arr) {
+    const copy = arr.slice();
+    for (let i = copy.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [copy[i], copy[j]] = [copy[j], copy[i]];
+    }
+    return copy;
+  }
+
+  function buildBonusArtiWords(doaData) {
+    const rawLines = Array.isArray(doaData && doaData.lines) ? doaData.lines : [];
+    const parts = [];
+    rawLines.forEach(ln => {
+      if (ln && typeof ln === 'object' && ln.arti) {
+        parts.push(String(ln.arti).trim());
+      }
+    });
+    const fullText = parts.join(' ').trim();
+    if (!fullText) return [];
+    const words = fullText.split(/\s+/).filter(Boolean);
+    if (words.length > 10) {
+      const chunks = [];
+      for (let i = 0; i < words.length; i += 2) {
+        chunks.push(words.slice(i, i + 2).join(' '));
+      }
+      return chunks;
+    }
+    return words;
+  }
+
+  function buildBonusTiles(sess) {
+    if (sess.bonusPhase === 'arti') {
+      const remaining = sess.artiWords.slice(sess.artiCursor).map((text, idx) => ({
+        text,
+        targetIdx: sess.artiCursor + idx
+      }));
+      return shuffleList(remaining.slice(0, 12));
+    }
+    const remaining = sess.tokens.slice(sess.cursor).map((tok, idx) => ({
+      text: tok.text,
+      targetIdx: sess.cursor + idx
+    }));
+    return shuffleList(remaining.slice(0, 12));
+  }
+
   function buildReadSession(juzObj, seqNum, sysPage, labelPage, isDoa, pageEntry, surahDataMap, doaData, saved) {
     const tokens = [];
     const renderedLines = [];
@@ -49,7 +94,7 @@ function createBacaTikrarController(deps) {
           : `${(doaData && doaData.title) || "Doa Khotmil Qur'an"} • Juz ${juzObj.juz}`)
       : `${juzObj.surahName} • hal ${labelPage}`;
     let headerAr = isDoa
-      ? (doaData && doaData.titleAr) || 'دُعَاءُ خَتْمِ الْقُرْآنِ'
+      ? (doaData && doaData.titleAr) || (state.activeBonusMeta && state.activeBonusMeta.titleAr) || 'دُعَاءُ خَتْمِ الْقُرْآنِ'
       : juzObj.surahAr;
 
     if (isDoa) {
@@ -118,7 +163,6 @@ function createBacaTikrarController(deps) {
         words.forEach(w => {
           if (w.startsWith('۝') || isWaqafOrOrnament(w)) {
             wordIndices.push({ isOrnament: true, isWaqaf: !w.startsWith('۝'), text: w });
-            // Jika ketemu tanda akhir ayat ۝, naikkan nomor ayat untuk kata berikutnya
             if (w.startsWith('۝')) {
               activeAyah = Number(activeAyah || 1) + 1;
             }
@@ -155,7 +199,11 @@ function createBacaTikrarController(deps) {
       ? tokens[startCursor].verseKey
       : (tokens[0] ? tokens[0].verseKey : null);
 
-    return {
+    const isBonusDoa = Boolean(isDoa && state.activeBonusMeta);
+    const bonusLevel = isBonusDoa ? (state.bonusLevel || 1) : 1;
+    const artiWords = isBonusDoa ? buildBonusArtiWords(doaData) : [];
+
+    const newSess = {
       isBacaTikrar: true,
       isDoa,
       seqNum,
@@ -168,7 +216,7 @@ function createBacaTikrarController(deps) {
       renderedLines,
       tokens,
       totalLines,
-      cursor: startCursor,
+      cursor: (isBonusDoa && (bonusLevel === 2 || bonusLevel === 4)) ? 0 : startCursor,
       completedLines: saved && typeof saved.completedLines === 'number' ? saved.completedLines : 0,
       lastAwardedStarMilestone: saved && typeof saved.lastAwardedStarMilestone === 'number' ? saved.lastAwardedStarMilestone : 0,
       selectedVerseKey: (saved && saved.selectedVerseKey) || defaultVerseKey,
@@ -182,8 +230,21 @@ function createBacaTikrarController(deps) {
       repeatTarget: (saved && saved.repeatTarget) || 1,
       repeatRemaining: 0,
       isRepeatingVerse: false,
-      isPausedAudio: false
+      isPausedAudio: false,
+
+      isBonusDoa,
+      bonusLevel,
+      bonusPhase: 'arab',
+      artiWords,
+      artiCursor: 0,
+      bonusTiles: []
     };
+
+    if (isBonusDoa && (bonusLevel === 2 || bonusLevel === 4)) {
+      newSess.bonusTiles = buildBonusTiles(newSess);
+    }
+
+    return newSess;
   }
 
   function getCompletedLinesFromCursor(sess) {
@@ -206,6 +267,7 @@ function createBacaTikrarController(deps) {
     const profile = getActiveProfile();
     if (!profile || !sess) return;
 
+    const lvl = sess.isBonusDoa ? sess.bonusLevel : 1;
     const linesDone = forceComplete ? 15 : Math.min(15, getCompletedLinesFromCursor(sess));
     sess.completedLines = linesDone;
 
@@ -215,8 +277,19 @@ function createBacaTikrarController(deps) {
       showComboToast(milestone * 2, `${milestone * 5} Baris Tuntas • +1 ★!`);
     }
 
-    storage.updateBacaLineProgress(profile, sess.pageNum, linesDone, forceComplete);
-    storage.savePageState(profile, 'baca', 1, sess.pageNum, {
+    if (sess.isBonusDoa) {
+      const entry = storage.getPageEntry(profile, 'baca', lvl, sess.pageNum);
+      entry.linesDone = Math.max(entry.linesDone || 0, linesDone);
+      entry.stars = forceComplete ? 3 : Math.max(entry.stars || 0, Math.floor(linesDone / 5));
+      if (forceComplete) {
+        entry.tikrarCount = (entry.tikrarCount || 0) + 1;
+      }
+      storage.saveProfiles();
+    } else {
+      storage.updateBacaLineProgress(profile, sess.pageNum, linesDone, forceComplete);
+    }
+
+    storage.savePageState(profile, 'baca', lvl, sess.pageNum, {
       cursor: sess.cursor,
       completedLines: sess.completedLines,
       lastAwardedStarMilestone: sess.lastAwardedStarMilestone,
@@ -259,6 +332,7 @@ function createBacaTikrarController(deps) {
   function jumpToToken(tokenIdx) {
     const sess = state.arena;
     if (!sess || !sess.isBacaTikrar) return;
+    if (sess.isBonusDoa && (sess.bonusLevel === 2 || sess.bonusLevel === 4)) return;
     if (tokenIdx < 0 || tokenIdx >= sess.tokens.length) return;
     sess.cursor = tokenIdx;
     sess.selectedVerseKey = sess.tokens[tokenIdx].verseKey;
@@ -269,7 +343,6 @@ function createBacaTikrarController(deps) {
     const sess = state.arena;
     if (!sess || !sess.isBacaTikrar || sess.tokens.length === 0) return;
 
-    // Halaman Doa: geser per kata
     if (sess.isDoa) {
       const nextIdx = Math.max(0, Math.min(sess.tokens.length - 1, sess.cursor + delta));
       sess.cursor = nextIdx;
@@ -278,7 +351,6 @@ function createBacaTikrarController(deps) {
       return;
     }
 
-    // Halaman Al-Qur'an: geser per ayat
     const keys = getUniqueVerseKeys(sess);
     if (keys.length === 0) return;
 
@@ -295,6 +367,90 @@ function createBacaTikrarController(deps) {
       sess.selectedVerseKey = nextKey;
     }
 
+    render();
+  }
+
+  function tapBonusTile(tileIdx) {
+    const sess = state.arena;
+    if (!sess || !sess.isBonusDoa || !sess.bonusTiles[tileIdx]) return;
+    startPageTimerIfNeeded('arena');
+
+    const chosen = sess.bonusTiles[tileIdx];
+
+    if (sess.bonusPhase === 'arab') {
+      const expected = sess.tokens[sess.cursor];
+      if (!expected) return;
+      if (normalizeArabic(chosen.text) === normalizeArabic(expected.text)) {
+        sess.cursor++;
+        if (sess.cursor >= sess.tokens.length) {
+          if (sess.artiWords.length > 0) {
+            sess.bonusPhase = 'arti';
+            sess.artiCursor = 0;
+            showComboToast(2, 'Arab Tuntas! Lanjut Susun Arti');
+          } else {
+            sess.bonusPhase = 'done';
+            syncLinePointsAndStars(sess, true);
+            showComboToast(4, 'Selesai! +3 ★');
+          }
+        }
+        sess.bonusTiles = buildBonusTiles(sess);
+        render();
+      } else {
+        const btn = document.getElementById(`bt-${tileIdx}`);
+        if (btn) {
+          btn.classList.add('wrong-shake');
+          setTimeout(() => btn.classList.remove('wrong-shake'), 320);
+        }
+      }
+      return;
+    }
+
+    if (sess.bonusPhase === 'arti') {
+      const expected = sess.artiWords[sess.artiCursor];
+      if (!expected) return;
+      if (chosen.text === expected) {
+        sess.artiCursor++;
+        if (sess.artiCursor >= sess.artiWords.length) {
+          sess.bonusPhase = 'done';
+          syncLinePointsAndStars(sess, true);
+          showComboToast(4, 'Arab & Arti Tuntas! +3 ★');
+        }
+        sess.bonusTiles = buildBonusTiles(sess);
+        render();
+      } else {
+        const btn = document.getElementById(`bt-${tileIdx}`);
+        if (btn) {
+          btn.classList.add('wrong-shake');
+          setTimeout(() => btn.classList.remove('wrong-shake'), 320);
+        }
+      }
+    }
+  }
+
+  function useBonusHint() {
+    const sess = state.arena;
+    if (!sess || !sess.isBonusDoa) return;
+    startPageTimerIfNeeded('arena');
+
+    if (sess.bonusPhase === 'arab' && sess.cursor < sess.tokens.length) {
+      sess.cursor++;
+      if (sess.cursor >= sess.tokens.length) {
+        if (sess.artiWords.length > 0) {
+          sess.bonusPhase = 'arti';
+          sess.artiCursor = 0;
+        } else {
+          sess.bonusPhase = 'done';
+          syncLinePointsAndStars(sess, true);
+        }
+      }
+    } else if (sess.bonusPhase === 'arti' && sess.artiCursor < sess.artiWords.length) {
+      sess.artiCursor++;
+      if (sess.artiCursor >= sess.artiWords.length) {
+        sess.bonusPhase = 'done';
+        syncLinePointsAndStars(sess, true);
+      }
+    }
+    sess.bonusTiles = buildBonusTiles(sess);
     render();
   }
 
@@ -397,7 +553,6 @@ function createBacaTikrarController(deps) {
     const sess = state.arena;
     if (!sess || !sess.isBacaTikrar || sess.isDoa) return;
 
-    // Jika sedang memutar -> Pause
     if (sess.isRepeatingVerse && !sess.isPausedAudio && state.qariAudio) {
       state.qariAudio.pause();
       sess.isPausedAudio = true;
@@ -407,7 +562,6 @@ function createBacaTikrarController(deps) {
       return;
     }
 
-    // Jika sedang di-pause -> Resume
     if (sess.isRepeatingVerse && sess.isPausedAudio && state.qariAudio) {
       sess.isPausedAudio = false;
       state.isPlayingQari = true;
@@ -417,7 +571,6 @@ function createBacaTikrarController(deps) {
       return;
     }
 
-    // Jika belum berjalan -> Mulai putar 1 halaman penuh
     triggerPageRepeat();
   }
 
@@ -533,13 +686,11 @@ function createBacaTikrarController(deps) {
           stopRepeatLoop();
           return;
         }
-        // Lanjut ke ayat berikutnya dalam antrean
         if (sess.playQueueIdx + 1 < sess.playQueue.length) {
           sess.playQueueIdx++;
           playCurrentInQueue();
           return;
         }
-        // Antrean selesai 1 putaran: cek ulang 1x / 2x / ∞
         if (sess.repeatTarget === 'inf') {
           sess.playQueueIdx = 0;
           playCurrentInQueue();
@@ -577,6 +728,7 @@ function createBacaTikrarController(deps) {
   function handleVoiceTranscript(latestTranscript) {
     const sess = state.arena;
     if (!sess || !sess.isBacaTikrar || sess.cursor >= sess.tokens.length) return;
+    if (sess.isBonusDoa && (sess.bonusLevel === 2 || sess.bonusLevel === 4)) return;
 
     while (sess.cursor < sess.tokens.length && normalizeArabic(sess.tokens[sess.cursor].text) === '') {
       sess.cursor++;
@@ -611,7 +763,8 @@ function createBacaTikrarController(deps) {
     if (!sess || !sess.isBacaTikrar) return;
 
     const profile = getActiveProfile();
-    const entry = storage.getPageEntry(profile, 'baca', 1, sess.pageNum);
+    const lvl = sess.isBonusDoa ? sess.bonusLevel : 1;
+    const entry = storage.getPageEntry(profile, 'baca', lvl, sess.pageNum);
     const currentLines = sess.cursor >= sess.tokens.length ? 15 : getCompletedLinesFromCursor(sess);
     const activeStars = Math.max(entry.stars || 0, Math.floor(currentLines / 5));
 
@@ -638,12 +791,54 @@ function createBacaTikrarController(deps) {
       `;
     }
 
-    const activeToken = sess.tokens[Math.min(sess.cursor, Math.max(0, sess.tokens.length - 1))];
-    const selectedKey = sess.selectedVerseKey || (activeToken ? activeToken.verseKey : null);
-
     const frame = document.getElementById('mushafCard');
     frame.classList.remove('arti-mode');
     frame.classList.toggle('doa-scroll-mode', Boolean(sess.isDoa));
+
+    if (sess.isBonusDoa) {
+      const headerHtml = sess.renderedLines
+        .filter(ln => ln.type === 'header' || ln.type === 'bismillah')
+        .map(ln => `<div class="mushaf-line-row mushaf-line-${ln.type} arabic">${ln.text}</div>`)
+        .join('');
+
+      const wordsHtml = sess.tokens.map((tok, idx) => {
+        const classes = ['m-word', 'read-plain'];
+        const isSolved = idx < sess.cursor || sess.bonusPhase === 'arti' || sess.bonusPhase === 'done';
+        if (sess.bonusLevel === 1) {
+          if (idx === sess.cursor && sess.cursor < sess.tokens.length) classes.push('read-highlight');
+        } else if (sess.bonusLevel === 2 || sess.bonusLevel === 3) {
+          if (!isSolved) {
+            classes.push('bonus-ghost');
+            if (sess.bonusLevel === 3 && idx === sess.cursor) classes.push('read-highlight');
+          }
+        } else if (sess.bonusLevel === 4) {
+          if (!isSolved) classes.push('bonus-blind');
+        }
+        return `<span id="aw-${idx}" class="${classes.join(' ')}" onclick="app.baca.jumpToToken(${idx})">${tok.text}</span>`;
+      }).join(' ');
+
+      let artiHtml = '';
+      if (sess.artiWords.length > 0) {
+        const artiWordsHtml = sess.artiWords.map((w, idx) => {
+          const isSolvedArti = sess.bonusPhase === 'done' || (sess.bonusPhase === 'arti' && idx < sess.artiCursor);
+          let cls = 'arti-word';
+          if (sess.bonusLevel === 2 && !isSolvedArti) cls += ' arti-ghost';
+          else if (sess.bonusLevel === 4 && !isSolvedArti) cls += ' arti-blind';
+          else cls += ' arti-solved';
+          return `<span class="${cls}">${w}</span>`;
+        }).join(' ');
+
+        artiHtml = `<div class="doa-arti-block"><span class="arti-prefix">Artinya:</span> ${artiWordsHtml}</div>`;
+      }
+
+      frame.innerHTML = `${headerHtml}<div class="doa-justify-block arabic">${wordsHtml}</div>${artiHtml}`;
+      renderBonusBottomDock(sess, entry);
+      syncConnectivityUI();
+      return;
+    }
+
+    const activeToken = sess.tokens[Math.min(sess.cursor, Math.max(0, sess.tokens.length - 1))];
+    const selectedKey = sess.selectedVerseKey || (activeToken ? activeToken.verseKey : null);
 
     frame.innerHTML = sess.renderedLines.map(ln => {
       if (ln.type === 'header') {
@@ -742,7 +937,7 @@ function createBacaTikrarController(deps) {
         </select>
       `
       : '';
-      dock.innerHTML = `
+    dock.innerHTML = `
       ${infoBoxHtml}
       ${rangeBoxHtml}
 
@@ -802,6 +997,58 @@ function createBacaTikrarController(deps) {
     `;
   }
 
+  function renderBonusBottomDock(sess, entry) {
+    const dock = document.getElementById('bottomDock');
+    if (!dock) return;
+
+    const isDone = sess.bonusPhase === 'done' || (sess.bonusLevel !== 2 && sess.bonusLevel !== 4 && sess.cursor >= sess.tokens.length);
+    if (isDone) {
+      dock.innerHTML = `
+        <div style="text-align:center;padding:6px 2px;">
+          <div style="font-size:0.92rem;font-weight:800;color:var(--navy-deep);margin-bottom:6px;">
+            🎉 Tuntas Lv.${sess.bonusLevel}! Total: ${entry.tikrarCount || 1}x • ★★★
+          </div>
+          <div style="display:flex;gap:8px;justify-content:center;">
+            <button type="button" class="btn-primary-navy" style="width:auto;padding:7px 14px;font-size:0.82rem;" onclick="app.baca.startNewTikrarRound()">🔁 Ulang Lagi</button>
+            <button type="button" class="btn-reset-pill" style="padding:7px 12px;" onclick="app.handleArenaTopLeftBtn()">Kembali</button>
+          </div>
+        </div>
+      `;
+      return;
+    }
+
+    if (sess.bonusLevel === 2 || sess.bonusLevel === 4) {
+      const phaseLabel = sess.bonusPhase === 'arti'
+        ? `Fase 2/2: Susun Arti (${sess.artiCursor}/${sess.artiWords.length})`
+        : `Fase 1/2: Susun Arab (${sess.cursor}/${sess.tokens.length})`;
+      const isArabicPhase = sess.bonusPhase === 'arab';
+
+      dock.innerHTML = `
+        <div class="bonus-susun-header">
+          <span>${phaseLabel}</span>
+          <button type="button" class="bulb-pill" onclick="app.baca.useBonusHint()" title="Buka kata berikutnya">💡 Hint</button>
+        </div>
+        <div class="bonus-tiles-grid">
+          ${sess.bonusTiles.map((t, i) => `
+            <button type="button" id="bt-${i}" class="bonus-tile ${isArabicPhase ? 'arabic' : ''}" onclick="app.baca.tapBonusTile(${i})">${t.text}</button>
+          `).join('')}
+        </div>
+      `;
+      return;
+    }
+
+    dock.innerHTML = `
+      <div class="bonus-mic-row">
+        <button type="button" class="bulb-pill nav-sq-btn" onclick="app.baca.stepCursor(1)" title="Kata berikutnya">◀</button>
+        <button type="button" class="mic-btn-big ${state.isListening ? 'listening' : ''}" id="micToggleBtn" onclick="app.toggleVoiceRecognition()">
+          ${state.isListening ? '⏹️ Stop' : '🎙️ Baca dengan Suara'}
+        </button>
+        <button type="button" class="bulb-pill nav-sq-btn" onclick="app.baca.stepCursor(-1)" title="Kata sebelumnya">▶</button>
+      </div>
+      <div class="live-transcript-box arabic" id="liveTranscriptBox">...</div>
+    `;
+  }
+
   function startNewTikrarRound() {
     const sess = state.arena;
     if (!sess || !sess.isBacaTikrar) return;
@@ -814,6 +1061,11 @@ function createBacaTikrarController(deps) {
     sess.isRepeatingVerse = false;
     sess.repeatRemaining = 0;
     sess.selectedVerseKey = sess.tokens[0] ? sess.tokens[0].verseKey : null;
+    sess.bonusPhase = 'arab';
+    sess.artiCursor = 0;
+    if (sess.isBonusDoa && (sess.bonusLevel === 2 || sess.bonusLevel === 4)) {
+      sess.bonusTiles = buildBonusTiles(sess);
+    }
     render();
   }
 
@@ -826,7 +1078,9 @@ function createBacaTikrarController(deps) {
     const juzObj = state.juzList[state.juzIndex];
     if (!juzObj || !profile) return;
 
-    const saved = storage.getSavedPageState(profile, 'baca', 1, sysPage);
+    const isBonusDoa = Boolean(isDoa && state.activeBonusMeta);
+    const activeLvl = isBonusDoa ? (state.bonusLevel || 1) : 1;
+    const saved = storage.getSavedPageState(profile, 'baca', activeLvl, sysPage);
     resetPageTimer(saved ? (saved.elapsedSeconds || 0) : 0, 'arena');
 
     const labelPage = isDoa ? 'Doa' : getPageLabelFromSys(juzObj, sysPage, seqNum);
@@ -834,9 +1088,13 @@ function createBacaTikrarController(deps) {
     syncProfileUI();
 
     document.getElementById('arenaHeaderTitle').textContent = isDoa
-      ? `Doa Khotmil Qur'an • Juz ${juzObj.juz}`
+      ? (state.activeBonusMeta
+          ? `${state.activeBonusMeta.title} • BONUS`
+          : `Doa Khotmil Qur'an • Juz ${juzObj.juz}`)
       : `${juzObj.surahName} • hal ${labelPage}`;
-    document.getElementById('arenaHeaderAr').textContent = isDoa ? 'دُعَاءُ خَتْمِ الْقُرْآنِ' : juzObj.surahAr;
+    document.getElementById('arenaHeaderAr').textContent = isDoa
+      ? (state.activeBonusMeta && state.activeBonusMeta.titleAr) || 'دُعَاءُ خَتْمِ الْقُرْآنِ'
+      : juzObj.surahAr;
     document.getElementById('mushafCard').innerHTML = `<div style="text-align:center;padding:40px 10px;color:var(--slate-blue);font-weight:600;">Memuat halaman mushaf...</div>`;
 
     try {
@@ -900,6 +1158,8 @@ function createBacaTikrarController(deps) {
     jumpToToken,
     stepCursor,
     handleVoiceTranscript,
-    startNewTikrarRound
+    startNewTikrarRound,
+    tapBonusTile,
+    useBonusHint
   };
 }

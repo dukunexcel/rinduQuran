@@ -12,6 +12,7 @@ const app = {
     doaCache: null,
     bonusMenuItems: [],
     bonusContentCache: {},
+    bonusLevel: 1,
     infoCache: null,
 
     juzIndex: 29,
@@ -339,6 +340,41 @@ const app = {
     });
   },
 
+  setBonusLevel(lvl) {
+    this.state.bonusLevel = Math.max(1, Math.min(4, Number(lvl) || 1));
+    this.renderBonusCollectionHome();
+  },
+
+  async reloadBonusCollection() {
+    const col = this.state.activeBonusCollection;
+    if (!col || !col.meta || !col.meta.dataUrl) return;
+    const btn = document.getElementById('downloadJuzBtn');
+    try {
+      if (btn) {
+        btn.disabled = true;
+        btn.textContent = '↻ Memuat...';
+      }
+      if (this.state.bonusContentCache) {
+        delete this.state.bonusContentCache[col.meta.id];
+      }
+      const fresh = await this.loader.fetchBonusContent(col.meta.id, col.meta.dataUrl);
+      col.title = fresh.title || col.title;
+      col.titleAr = fresh.titleAr || col.titleAr;
+      col.items = Array.isArray(fresh.items) ? fresh.items : [];
+      this.renderBonusCollectionHome();
+      showComboToast(2, `${col.title} Tersimpan Offline!`);
+    } catch (e) {
+      alert(e.message || 'Gagal memuat ulang data.');
+    } finally {
+      if (btn) {
+        setTimeout(() => {
+          btn.disabled = false;
+          btn.textContent = '↻ muat ulang';
+        }, 1200);
+      }
+    }
+  },
+
   renderBonusCollectionHome() {
     const col = this.state.activeBonusCollection;
     if (!col) return;
@@ -353,14 +389,36 @@ const app = {
     const dlBtn = document.getElementById('downloadJuzBtn');
 
     if (levelSeg) levelSeg.classList.add('hidden');
-    if (dlBtn) dlBtn.classList.add('hidden');
+    if (dlBtn) {
+      dlBtn.classList.remove('hidden');
+      dlBtn.textContent = '↻ muat ulang';
+      dlBtn.setAttribute('onclick', 'app.reloadBonusCollection()');
+    }
+
+    const activeLvl = this.state.bonusLevel || 1;
+    const levelLabels = [
+      { n: 1, title: 'Lv. 1 • Baca', desc: 'Teks penuh & sorotan' },
+      { n: 2, title: 'Lv. 2 • Susun', desc: 'Ghost text + susun arti' },
+      { n: 3, title: 'Lv. 3 • Baca', desc: 'Ghost text (via suara)' },
+      { n: 4, title: 'Lv. 4 • Susun', desc: 'Blind text + blind arti' }
+    ];
+
     if (sambungJumpEl) {
-      sambungJumpEl.classList.add('hidden');
-      sambungJumpEl.innerHTML = '';
+      sambungJumpEl.classList.remove('hidden');
+      sambungJumpEl.innerHTML = `
+        <div class="bonus-level-grid">
+          ${levelLabels.map(lv => `
+            <button type="button" class="bonus-level-card ${lv.n === activeLvl ? 'active' : ''}" onclick="app.setBonusLevel(${lv.n})">
+              <strong>${lv.title}</strong>
+              <span>${lv.desc}</span>
+            </button>
+          `).join('')}
+        </div>
+      `;
     }
 
     document.getElementById('homeJuzTitle').textContent = col.title;
-    document.getElementById('homeSurahSubtitle').textContent = `Koleksi Bonus • ${col.items.length} bacaan`;
+    document.getElementById('homeSurahSubtitle').textContent = `Koleksi Bonus • ${col.items.length} bacaan • Lv. ${activeLvl}`;
     document.getElementById('stripSurahName').textContent = col.title;
     document.getElementById('stripSurahAr').textContent = col.titleAr || '';
 
@@ -370,8 +428,8 @@ const app = {
     pagesGridEl.classList.remove('hidden');
     pagesGridEl.innerHTML = col.items.map((doaItem, idx) => {
       const sysPage = col.baseSysPage + idx;
-      const stars = this.storage.getStarsForPage(profile, 'baca', 1, sysPage);
-      const tikrarCount = this.storage.getTikrarForPage(profile, 'baca', 1, sysPage);
+      const stars = this.storage.getStarsForPage(profile, 'baca', activeLvl, sysPage);
+      const tikrarCount = this.storage.getTikrarForPage(profile, 'baca', activeLvl, sysPage);
       totalStarsEarned += stars;
       totalTikrar += tikrarCount;
 
@@ -384,7 +442,7 @@ const app = {
       `;
     }).join('');
 
-    document.getElementById('juzStarsCounter').textContent = `${col.title}: ★ ${totalStarsEarned}/${col.items.length * 3} • 🔁 ${totalTikrar}x`;
+    document.getElementById('juzStarsCounter').textContent = `${col.title} (Lv.${activeLvl}): ★ ${totalStarsEarned}/${col.items.length * 3} • 🔁 ${totalTikrar}x`;
   },
 
   openBonusCollectionItem(idx) {
@@ -1070,7 +1128,10 @@ const app = {
     }
 
     const dlBtn = document.getElementById('downloadJuzBtn');
-    if (dlBtn) dlBtn.classList.remove('hidden');
+    if (dlBtn) {
+      dlBtn.classList.remove('hidden');
+      dlBtn.setAttribute('onclick', 'app.downloadCurrentJuz()');
+    }
 
     pagesGridEl.classList.remove('hidden');
     if (sambungJumpEl) {
