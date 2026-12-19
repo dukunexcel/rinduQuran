@@ -20,6 +20,15 @@
       "dataUrl": "data/bonus/doa-harian.json"
     },
     {
+      "id": "fasholatan",
+      "icon": "🕌",
+      "title": "Fasholatan",
+      "desc": "Niat, doa & bacaan wudlu hingga wirid sholat",
+      "badge": "BONUS",
+      "type": "collection",
+      "dataUrl": "data/bonus/fasholatan.json"
+    },
+    {
       "id": "tahlil",
       "icon": "📿",
       "title": "Tahlil",
