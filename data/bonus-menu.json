@@ -1,0 +1,33 @@
+{
+  "title": "Menu Bonus & Pendamping",
+  "items": [
+    {
+      "id": "khotmil",
+      "icon": "🤲",
+      "title": "Doa Khotmil Qur'an",
+      "desc": "Bacaan doa penutup khataman Al-Qur'an",
+      "badge": ""
+    },
+    {
+      "id": "yasin",
+      "icon": "🌿",
+      "title": "Surah Yasin",
+      "desc": "Bacaan & muraja'ah Surah Yasin",
+      "badge": "BONUS"
+    },
+    {
+      "id": "tahlil",
+      "icon": "📿",
+      "title": "Tahlil",
+      "desc": "Susunan bacaan tahlil & dzikir bersama",
+      "badge": "BONUS"
+    },
+    {
+      "id": "doa",
+      "icon": "✨",
+      "title": "Doa-doa Harian",
+      "desc": "Kumpulan doa sehari-hari santri",
+      "badge": "BONUS"
+    }
+  ]
+}
