@@ -805,18 +805,30 @@
   width: 100% !important;
   max-width: 100% !important;
   flex: 1 1 100% !important;
-  text-align: center !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
   justify-content: center !important;
+  text-align: center !important;
+  margin: 0 auto !important;
 }
 
 .bonus-title-wide #homeJuzTitle {
+  width: 100%;
+  text-align: center;
   white-space: nowrap;
   font-size: 1.45rem;
 }
 
 .bonus-title-wide #homeSurahSubtitle {
+  width: 100%;
+  text-align: center;
   white-space: nowrap;
   overflow: visible;
   text-overflow: unset;
 }
-```[cite: 12]
+
+.bonus-title-wide .dropdown-caret,
+.bonus-title-wide .wheel-caret {
+  display: none !important;
+}
