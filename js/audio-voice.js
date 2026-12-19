@@ -98,7 +98,8 @@ function createAudioVoiceController(deps) {
     stopQariAudio();
 
     const rec = new SpeechRec();
-    rec.lang = 'ar-SA';
+    const isArtiPhase = state.arena && state.arena.isBonusDoa && state.arena.bonusPhase === 'arti';
+    rec.lang = isArtiPhase ? 'id-ID' : 'ar-SA';
     rec.continuous = true;
     rec.interimResults = true;
 
@@ -109,12 +110,16 @@ function createAudioVoiceController(deps) {
     const micBtn = document.getElementById('micToggleBtn');
     if (micBtn) {
       micBtn.classList.add('listening');
-      micBtn.innerHTML = '⏹️ Sedang Mendengarkan... (Ketuk untuk Stop)';
+      micBtn.innerHTML = (state.arena && state.arena.isBonusDoa)
+        ? '⏹️ Stop'
+        : '⏹️ Sedang Mendengarkan... (Ketuk untuk Stop)';
     }
 
     rec.onresult = (event) => {
       const ar = state.arena;
-      if (!ar || ar.cursor >= ar.tokens.length) return;
+      if (!ar) return;
+      if (!isArtiPhase && ar.cursor >= ar.tokens.length) return;
+      if (isArtiPhase && ar.artiCursor >= ar.artiWords.length) return;
 
       let latestTranscript = '';
       for (let i = event.resultIndex; i < event.results.length; i++) {
@@ -138,7 +143,13 @@ function createAudioVoiceController(deps) {
     };
 
     rec.onend = () => {
-      if (state.isListening && state.arena && state.arena.cursor < state.arena.tokens.length) {
+      const ar = state.arena;
+      const stillHasMore = ar && (
+        isArtiPhase
+          ? ar.artiCursor < ar.artiWords.length
+          : ar.cursor < ar.tokens.length
+      );
+      if (state.isListening && stillHasMore) {
         try {
           rec.start();
         } catch (e) {

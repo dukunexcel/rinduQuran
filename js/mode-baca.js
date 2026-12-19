@@ -84,6 +84,22 @@ function createBacaTikrarController(deps) {
     return shuffleList(remaining.slice(0, 12));
   }
 
+  const PRAISE_WORDS = [
+    'Bagus!',
+    'Mantap!',
+    'MasyaAllah!',
+    'Excellent!',
+    'Luar Biasa!',
+    'Keren!',
+    'Mumtaz!'
+  ];
+
+  function pickPraise(streak) {
+    if (streak >= 5) return `🔥 Combo x${streak}! MasyaAllah!`;
+    if (streak >= 3) return `⚡ Combo x${streak}! ${PRAISE_WORDS[Math.floor(Math.random() * PRAISE_WORDS.length)]}`;
+    return `✨ ${PRAISE_WORDS[Math.floor(Math.random() * PRAISE_WORDS.length)]}`;
+  }
+
   function buildReadSession(juzObj, seqNum, sysPage, labelPage, isDoa, pageEntry, surahDataMap, doaData, saved) {
     const tokens = [];
     const renderedLines = [];
@@ -235,6 +251,7 @@ function createBacaTikrarController(deps) {
       isBonusDoa,
       bonusLevel,
       bonusPhase: 'arab',
+      streak: 0,
       artiWords,
       artiCursor: 0,
       bonusTiles: []
@@ -382,6 +399,7 @@ function createBacaTikrarController(deps) {
       if (!expected) return;
       if (normalizeArabic(chosen.text) === normalizeArabic(expected.text)) {
         sess.cursor++;
+        sess.streak = (sess.streak || 0) + 1;
         if (sess.cursor >= sess.tokens.length) {
           if (sess.artiWords.length > 0) {
             sess.bonusPhase = 'arti';
@@ -392,10 +410,13 @@ function createBacaTikrarController(deps) {
             syncLinePointsAndStars(sess, true);
             showComboToast(4, 'Selesai! +3 ★');
           }
+        } else if (sess.streak === 1 || sess.streak % 2 === 0 || sess.streak >= 3) {
+          showComboToast(Math.min(4, Math.ceil(sess.streak / 2)), pickPraise(sess.streak));
         }
         sess.bonusTiles = buildBonusTiles(sess);
         render();
       } else {
+        sess.streak = 0;
         const btn = document.getElementById(`bt-${tileIdx}`);
         if (btn) {
           btn.classList.add('wrong-shake');
@@ -410,14 +431,18 @@ function createBacaTikrarController(deps) {
       if (!expected) return;
       if (chosen.text === expected) {
         sess.artiCursor++;
+        sess.streak = (sess.streak || 0) + 1;
         if (sess.artiCursor >= sess.artiWords.length) {
           sess.bonusPhase = 'done';
           syncLinePointsAndStars(sess, true);
           showComboToast(4, 'Arab & Arti Tuntas! +3 ★');
+        } else if (sess.streak === 1 || sess.streak % 2 === 0 || sess.streak >= 3) {
+          showComboToast(Math.min(4, Math.ceil(sess.streak / 2)), pickPraise(sess.streak));
         }
         sess.bonusTiles = buildBonusTiles(sess);
         render();
       } else {
+        sess.streak = 0;
         const btn = document.getElementById(`bt-${tileIdx}`);
         if (btn) {
           btn.classList.add('wrong-shake');
@@ -727,8 +752,41 @@ function createBacaTikrarController(deps) {
 
   function handleVoiceTranscript(latestTranscript) {
     const sess = state.arena;
-    if (!sess || !sess.isBacaTikrar || sess.cursor >= sess.tokens.length) return;
+    if (!sess || !sess.isBacaTikrar) return;
     if (sess.isBonusDoa && (sess.bonusLevel === 2 || sess.bonusLevel === 4)) return;
+
+    // Lv. 3 Fase Arti: cocokkan suara Bahasa Indonesia
+    if (sess.isBonusDoa && sess.bonusLevel === 3 && sess.bonusPhase === 'arti') {
+      const liveBox = document.getElementById('liveTranscriptBox');
+      if (liveBox && latestTranscript.trim()) {
+        liveBox.textContent = latestTranscript.trim();
+        liveBox.scrollLeft = liveBox.scrollWidth;
+      }
+      const expected = String(sess.artiWords[sess.artiCursor] || '')
+        .toLowerCase()
+        .replace(/[^a-z0-9\s]/g, '')
+        .trim();
+      const spoken = latestTranscript
+        .toLowerCase()
+        .replace(/[^a-z0-9\s]/g, '')
+        .trim();
+      const firstExpectedWord = expected.split(/\s+/)[0] || '';
+      if (firstExpectedWord && spoken.includes(firstExpectedWord)) {
+        sess.artiCursor++;
+        sess.streak = (sess.streak || 0) + 1;
+        showComboToast(Math.min(4, Math.ceil(sess.streak / 2)), pickPraise(sess.streak));
+        if (sess.artiCursor >= sess.artiWords.length) {
+          sess.bonusPhase = 'done';
+          syncLinePointsAndStars(sess, true);
+          stopVoiceRecognition();
+          showComboToast(4, '🎉 Arab & Arti Tuntas! +3 ★');
+        }
+        render();
+      }
+      return;
+    }
+
+    if (sess.cursor >= sess.tokens.length) return;
 
     while (sess.cursor < sess.tokens.length && normalizeArabic(sess.tokens[sess.cursor].text) === '') {
       sess.cursor++;

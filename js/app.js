@@ -395,6 +395,13 @@ const app = {
       dlBtn.setAttribute('onclick', 'app.reloadBonusCollection()');
     }
 
+    // Sembunyikan panah ganti Juz di header saat mode koleksi bonus
+    document.querySelectorAll('#view-home button').forEach(btn => {
+      if (btn.getAttribute('onclick') && btn.getAttribute('onclick').includes('changeJuz')) {
+        btn.classList.add('hidden');
+      }
+    });
+
     const activeLvl = this.state.bonusLevel || 1;
     const levelLabels = [
       { n: 1, title: 'Lv. 1 • Baca', desc: 'Teks penuh & sorotan' },
@@ -419,8 +426,20 @@ const app = {
 
     document.getElementById('homeJuzTitle').textContent = col.title;
     document.getElementById('homeSurahSubtitle').textContent = `Koleksi Bonus • ${col.items.length} bacaan • Lv. ${activeLvl}`;
-    document.getElementById('stripSurahName').textContent = col.title;
-    document.getElementById('stripSurahAr').textContent = col.titleAr || '';
+
+    // Isi strip judul dengan deretan chip judul doa dari JSON
+    const stripNameEl = document.getElementById('stripSurahName');
+    const stripArEl = document.getElementById('stripSurahAr');
+    if (stripNameEl) {
+      stripNameEl.innerHTML = `
+        <div class="bonus-quick-strip">
+          ${col.items.map((d, i) => `
+            <button type="button" class="bonus-quick-chip" onclick="app.openBonusCollectionItem(${i})">${d.title}</button>
+          `).join('')}
+        </div>
+      `;
+    }
+    if (stripArEl) stripArEl.textContent = '';
 
     let totalStarsEarned = 0;
     let totalTikrar = 0;
@@ -1053,6 +1072,13 @@ const app = {
     }
     this.syncProfileUI();
     this.offline.syncConnectivityUI();
+
+    // Munculkan kembali panah ganti Juz saat kembali ke mode Juz
+    document.querySelectorAll('#view-home button').forEach(btn => {
+      if (btn.getAttribute('onclick') && btn.getAttribute('onclick').includes('changeJuz')) {
+        btn.classList.remove('hidden');
+      }
+    });
 
     const pop = document.getElementById('juzWheelPopover');
     const trigger = document.getElementById('juzTitleTrigger');
