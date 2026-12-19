@@ -28,6 +28,11 @@ const app = {
     arena: null,
     sambung: null,
 
+    activeBonusData: null,
+    activeBonusMeta: null,
+    activeBonusCollection: null,
+    activeBonusCollectionIdx: -1,
+
     qarisConfig: null,
     activeQariId: null,
 
@@ -236,6 +241,8 @@ const app = {
     this.showView('hub');
     this.state.activeBonusData = null;
     this.state.activeBonusMeta = null;
+    this.state.activeBonusCollection = null;
+    this.state.activeBonusCollectionIdx = -1;
   },
 
   selectHubMode(mode) {
@@ -253,12 +260,48 @@ const app = {
     this.renderHome(false);
     this.state.activeBonusData = null;
     this.state.activeBonusMeta = null;
+    this.state.activeBonusCollection = null;
+    this.state.activeBonusCollectionIdx = -1;
   },
 
   async openBonusSection(id) {
     const item = (this.state.bonusMenuItems || []).find(it => it.id === id);
 
-    // Jika item punya dataUrl dan bertipe reader, muat mandiri tanpa menyentuh Juz 30
+    // 1. Jika bertipe collection (banyak doa dalam 1 JSON -> tampilkan Grid di #view-home)
+    if (item && item.type === 'collection' && item.dataUrl) {
+      try {
+        const colData = await this.loader.fetchBonusContent(item.id, item.dataUrl);
+        this.audioVoice.stopQariAudio();
+        this.audioVoice.stopVoiceRecognition();
+        this.stopPageTimer();
+
+        this.state.gameMode = 'baca';
+        this.state.activeBonusCollection = {
+          meta: item,
+          title: colData.title || item.title,
+          titleAr: colData.titleAr || '',
+          items: Array.isArray(colData.items) ? colData.items : [],
+          baseSysPage: 9100 + Math.max(0, this.state.bonusMenuItems.indexOf(item)) * 200
+        };
+        this.state.activeBonusCollectionIdx = -1;
+        this.state.activeBonusData = null;
+        this.state.activeBonusMeta = null;
+
+        this.showView('home');
+        this.renderBonusCollectionHome();
+        return;
+      } catch (e) {
+        this.openInfoPage({
+          badge: 'MENU BONUS',
+          title: item.title || 'Koleksi Bonus',
+          date: 'Segera Hadir',
+          body: `File bacaan (${item.dataUrl}) belum tersedia di server.`
+        });
+        return;
+      }
+    }
+
+    // 2. Jika bertipe reader (1 bacaan mandiri -> langsung buka Reader)
     if (item && item.type === 'reader' && item.dataUrl) {
       try {
         const bonusData = await this.loader.fetchBonusContent(item.id, item.dataUrl);
@@ -267,11 +310,11 @@ const app = {
         this.stopPageTimer();
 
         this.state.gameMode = 'baca';
+        this.state.activeBonusCollection = null;
+        this.state.activeBonusCollectionIdx = -1;
         this.state.activeBonusData = bonusData;
         this.state.activeBonusMeta = item;
 
-        // Buka di mode baca dengan flag isDoa = true (sorotan per kata)
-        // dan sysPage unik khusus bonus agar progres tidak tabrakan dengan Juz 30
         const bonusSysPage = 9000 + Math.max(0, this.state.bonusMenuItems.indexOf(item));
         this.baca.openPage(1, bonusSysPage, true);
         return;
@@ -286,7 +329,7 @@ const app = {
       }
     }
 
-    // Fallback jika dataUrl masih kosong (Yasin, Tahlil, Doa Harian, dll.)
+    // 3. Fallback jika dataUrl masih kosong
     const title = item ? item.title : (id === 'yasin' ? 'Surah Yasin' : (id === 'tahlil' ? 'Bacaan Tahlil' : 'Doa-doa Harian'));
     this.openInfoPage({
       badge: 'MENU BONUS',
@@ -294,6 +337,71 @@ const app = {
       date: 'Segera Hadir',
       body: `Modul ${title} disiapkan sebagai konten tambahan di bawah menu latihan utama Fun Tahfidh.`
     });
+  },
+
+  renderBonusCollectionHome() {
+    const col = this.state.activeBonusCollection;
+    if (!col) return;
+
+    this.syncProfileUI();
+    this.offline.syncConnectivityUI();
+
+    const profile = this.getActiveProfile();
+    const pagesGridEl = document.getElementById('pagesGrid');
+    const sambungJumpEl = document.getElementById('sambungJumpContainer');
+    const levelSeg = document.getElementById('levelSegmentedControl');
+    const dlBtn = document.getElementById('downloadJuzBtn');
+
+    if (levelSeg) levelSeg.classList.add('hidden');
+    if (dlBtn) dlBtn.classList.add('hidden');
+    if (sambungJumpEl) {
+      sambungJumpEl.classList.add('hidden');
+      sambungJumpEl.innerHTML = '';
+    }
+
+    document.getElementById('homeJuzTitle').textContent = col.title;
+    document.getElementById('homeSurahSubtitle').textContent = `Koleksi Bonus • ${col.items.length} bacaan`;
+    document.getElementById('stripSurahName').textContent = col.title;
+    document.getElementById('stripSurahAr').textContent = col.titleAr || '';
+
+    let totalStarsEarned = 0;
+    let totalTikrar = 0;
+
+    pagesGridEl.classList.remove('hidden');
+    pagesGridEl.innerHTML = col.items.map((doaItem, idx) => {
+      const sysPage = col.baseSysPage + idx;
+      const stars = this.storage.getStarsForPage(profile, 'baca', 1, sysPage);
+      const tikrarCount = this.storage.getTikrarForPage(profile, 'baca', 1, sysPage);
+      totalStarsEarned += stars;
+      totalTikrar += tikrarCount;
+
+      return `
+        <div class="page-card doa-card" onclick="app.openBonusCollectionItem(${idx})">
+          <div class="num" style="font-size:0.78rem;line-height:1.2;">${doaItem.title}</div>
+          <div class="stars">${'★'.repeat(stars)}${'★'.repeat(3 - stars).replace(/★/g, '<span style="color:var(--mist-gray)">★</span>')}</div>
+          <div class="tikrar-tag">${tikrarCount > 0 ? `🔁 ${tikrarCount}x` : `ke-${idx + 1}`}</div>
+        </div>
+      `;
+    }).join('');
+
+    document.getElementById('juzStarsCounter').textContent = `${col.title}: ★ ${totalStarsEarned}/${col.items.length * 3} • 🔁 ${totalTikrar}x`;
+  },
+
+  openBonusCollectionItem(idx) {
+    const col = this.state.activeBonusCollection;
+    if (!col || !col.items[idx]) return;
+
+    const doaItem = col.items[idx];
+    const sysPage = col.baseSysPage + idx;
+
+    this.state.activeBonusCollectionIdx = idx;
+    this.state.activeBonusData = doaItem;
+    this.state.activeBonusMeta = {
+      title: doaItem.title,
+      titleAr: doaItem.titleAr || col.titleAr || ''
+    };
+
+    this.baca.openPage(idx + 1, sysPage, true);
   },
 
   async openInfoPage(highlightedItem = null) {
@@ -583,116 +691,6 @@ const app = {
     };
   },
 
-  renderHome(updateOnly = false) {
-    this.syncProfileUI();
-    this.offline.syncConnectivityUI();
-
-    const pop = document.getElementById('juzWheelPopover');
-    const trigger = document.getElementById('juzTitleTrigger');
-    if (pop) pop.classList.add('hidden');
-    if (trigger) trigger.classList.remove('hidden');
-
-    const container = document.getElementById('homeContentArea');
-    if (this.state.juzList.length === 0) {
-      if (container) {
-        container.innerHTML = `
-          <div class="json-notice">
-            <h3 style="margin-bottom:6px;">Menunggu Daftar Juz</h3>
-            <p style="font-size:0.86rem;color:var(--slate-blue);">Siapkan file daftar juz pada:</p>
-            <code>data/master-index.json</code>
-          </div>
-        `;
-      }
-      return;
-    }
-
-    const juzObj = this.state.juzList[this.state.juzIndex];
-    const profile = this.getActiveProfile();
-    const activeMode = this.state.gameMode;
-    const activeLevel = activeMode === 'baca' ? 1 : this.state.level;
-
-    document.getElementById('homeJuzTitle').textContent = `Juz ${juzObj.juz}`;
-    document.getElementById('homeSurahSubtitle').textContent = `${MODE_LABELS[activeMode]} • ${juzObj.surahName}`;
-    document.getElementById('stripSurahName').textContent = `${juzObj.surahNum}. ${juzObj.surahName}`;
-    document.getElementById('stripSurahAr').textContent = juzObj.surahAr;
-
-    const levelSeg = document.getElementById('levelSegmentedControl');
-    if (levelSeg) {
-      levelSeg.classList.toggle('hidden', activeMode === 'baca');
-      document.getElementById('lvl1Card').classList.toggle('active', activeLevel === 1);
-      document.getElementById('lvl2Card').classList.toggle('active', activeLevel === 2);
-    }
-
-    const spec = this.getJuzPageSpec(juzObj);
-    const pagesGridEl = document.getElementById('pagesGrid');
-    const sambungJumpEl = document.getElementById('sambungJumpContainer');
-
-    let totalStarsEarned = 0;
-    let totalJuzTikrar = 0;
-    spec.pages.forEach(pgItem => {
-      totalStarsEarned += this.storage.getStarsForPage(profile, activeMode, activeLevel, pgItem.sysPage);
-      totalJuzTikrar += this.storage.getTikrarForPage(profile, activeMode, activeLevel, pgItem.sysPage);
-    });
-
-    if (activeMode === 'sambung') {
-      pagesGridEl.classList.add('hidden');
-      pagesGridEl.innerHTML = '';
-      if (sambungJumpEl) {
-        const savedSambung = this.storage.getSavedSambungState(profile, juzObj.juz);
-        const hasPaused = savedSambung && savedSambung.activeRowIdx > 0;
-        const lvlLabel = activeLevel === 1 ? 'Level 1 (Dengan Bayangan)' : 'Level 2 (Tanpa Bayangan)';
-        sambungJumpEl.classList.remove('hidden');
-        sambungJumpEl.innerHTML = `
-          <div class="sambung-jump-box">
-            <div class="sambung-jump-juz">Juz ${juzObj.juz} • ${juzObj.surahName}</div>
-            <div class="sambung-jump-desc">${lvlLabel} — ${
-              hasPaused
-                ? `Tersimpan jeda pada baris ke-${savedSambung.activeRowIdx + 1}.`
-                : `Hubungkan akhir halaman ke awal halaman berikutnya dalam Juz ${juzObj.juz}.`
-            }</div>
-            <button type="button" class="btn-primary-navy" onclick="app.games.openSambungHalaman()">
-              ${hasPaused ? `▶ Lanjutkan Juz ${juzObj.juz}` : `🔗 Mulai Sambung Juz ${juzObj.juz}`}
-            </button>
-          </div>
-        `;
-      }
-      document.getElementById('juzStarsCounter').textContent = `Sambung Hal. (L${activeLevel}): ${totalStarsEarned}/${spec.pages.length * 3}`;
-      return;
-    }
-
-    pagesGridEl.classList.remove('hidden');
-    if (sambungJumpEl) {
-      sambungJumpEl.classList.add('hidden');
-      sambungJumpEl.innerHTML = '';
-    }
-
-    const tracker = { firstUncompletedFound: false };
-    if (updateOnly && pagesGridEl.children.length === spec.pages.length) {
-      spec.pages.forEach((pgItem, idx) => {
-        const cardEl = pagesGridEl.children[idx];
-        if (!cardEl) return;
-        const meta = this.buildPageCardMeta(pgItem, profile, activeMode, activeLevel, tracker);
-        cardEl.className = meta.cardClass;
-        cardEl.setAttribute('onclick', meta.clickAction);
-        cardEl.innerHTML = meta.innerHtml;
-      });
-    } else {
-      pagesGridEl.innerHTML = spec.pages.map(pgItem => {
-        const meta = this.buildPageCardMeta(pgItem, profile, activeMode, activeLevel, tracker);
-        return `
-          <div class="${meta.cardClass}" onclick="${meta.clickAction}">
-            ${meta.innerHtml}
-          </div>
-        `;
-      }).join('');
-    }
-
-    const counterText = activeMode === 'baca'
-      ? `Baca & Tikrar: ★ ${totalStarsEarned}/${spec.pages.length * 3} • 🔁 ${totalJuzTikrar}x`
-      : `${MODE_LABELS[activeMode]} (L${activeLevel}): ★ ${totalStarsEarned}/${spec.pages.length * 3}`;
-    document.getElementById('juzStarsCounter').textContent = counterText;
-  },
-
   updateTopLeftBtn(btnId, isRunning) {
     const btn = document.getElementById(btnId);
     if (!btn) return;
@@ -781,7 +779,11 @@ const app = {
     }
 
     this.showView('home');
+  if (this.state.activeBonusCollection) {
+    this.renderBonusCollectionHome();
+  } else {
     this.renderHome(false);
+  }
   },
 
   handleSambungTopLeftBtn() {
@@ -985,8 +987,136 @@ const app = {
       this.baca.render();
     }
   },
+  
+  renderHome(updateOnly = false) {
+    if (this.state.activeBonusCollection) {
+      this.renderBonusCollectionHome();
+      return;
+    }
+    this.syncProfileUI();
+    this.offline.syncConnectivityUI();
+
+    const pop = document.getElementById('juzWheelPopover');
+    const trigger = document.getElementById('juzTitleTrigger');
+    if (pop) pop.classList.add('hidden');
+    if (trigger) trigger.classList.remove('hidden');
+
+    const container = document.getElementById('homeContentArea');
+    if (this.state.juzList.length === 0) {
+      if (container) {
+        container.innerHTML = `
+          <div class="json-notice">
+            <h3 style="margin-bottom:6px;">Menunggu Daftar Juz</h3>
+            <p style="font-size:0.86rem;color:var(--slate-blue);">Siapkan file daftar juz pada:</p>
+            <code>data/master-index.json</code>
+          </div>
+        `;
+      }
+      return;
+    }
+
+    const juzObj = this.state.juzList[this.state.juzIndex];
+    const profile = this.getActiveProfile();
+    const activeMode = this.state.gameMode;
+    const activeLevel = activeMode === 'baca' ? 1 : this.state.level;
+
+    document.getElementById('homeJuzTitle').textContent = `Juz ${juzObj.juz}`;
+    document.getElementById('homeSurahSubtitle').textContent = `${MODE_LABELS[activeMode]} • ${juzObj.surahName}`;
+    document.getElementById('stripSurahName').textContent = `${juzObj.surahNum}. ${juzObj.surahName}`;
+    document.getElementById('stripSurahAr').textContent = juzObj.surahAr;
+
+    const levelSeg = document.getElementById('levelSegmentedControl');
+    if (levelSeg) {
+      levelSeg.classList.toggle('hidden', activeMode === 'baca');
+      document.getElementById('lvl1Card').classList.toggle('active', activeLevel === 1);
+      document.getElementById('lvl2Card').classList.toggle('active', activeLevel === 2);
+    }
+
+    const spec = this.getJuzPageSpec(juzObj);
+    const pagesGridEl = document.getElementById('pagesGrid');
+    const sambungJumpEl = document.getElementById('sambungJumpContainer');
+
+    let totalStarsEarned = 0;
+    let totalJuzTikrar = 0;
+    spec.pages.forEach(pgItem => {
+      totalStarsEarned += this.storage.getStarsForPage(profile, activeMode, activeLevel, pgItem.sysPage);
+      totalJuzTikrar += this.storage.getTikrarForPage(profile, activeMode, activeLevel, pgItem.sysPage);
+    });
+
+    if (activeMode === 'sambung') {
+      pagesGridEl.classList.add('hidden');
+      pagesGridEl.innerHTML = '';
+      if (sambungJumpEl) {
+        const savedSambung = this.storage.getSavedSambungState(profile, juzObj.juz);
+        const hasPaused = savedSambung && savedSambung.activeRowIdx > 0;
+        const lvlLabel = activeLevel === 1 ? 'Level 1 (Dengan Bayangan)' : 'Level 2 (Tanpa Bayangan)';
+        sambungJumpEl.classList.remove('hidden');
+        sambungJumpEl.innerHTML = `
+          <div class="sambung-jump-box">
+            <div class="sambung-jump-juz">Juz ${juzObj.juz} • ${juzObj.surahName}</div>
+            <div class="sambung-jump-desc">${lvlLabel} — ${
+              hasPaused
+                ? `Tersimpan jeda pada baris ke-${savedSambung.activeRowIdx + 1}.`
+                : `Hubungkan akhir halaman ke awal halaman berikutnya dalam Juz ${juzObj.juz}.`
+            }</div>
+            <button type="button" class="btn-primary-navy" onclick="app.games.openSambungHalaman()">
+              ${hasPaused ? `▶ Lanjutkan Juz ${juzObj.juz}` : `🔗 Mulai Sambung Juz ${juzObj.juz}`}
+            </button>
+          </div>
+        `;
+      }
+      document.getElementById('juzStarsCounter').textContent = `Sambung Hal. (L${activeLevel}): ${totalStarsEarned}/${spec.pages.length * 3}`;
+      return;
+    }
+
+    const dlBtn = document.getElementById('downloadJuzBtn');
+    if (dlBtn) dlBtn.classList.remove('hidden');
+
+    pagesGridEl.classList.remove('hidden');
+    if (sambungJumpEl) {
+      sambungJumpEl.classList.add('hidden');
+      sambungJumpEl.innerHTML = '';
+    }
+
+    const tracker = { firstUncompletedFound: false };
+    if (updateOnly && pagesGridEl.children.length === spec.pages.length) {
+      spec.pages.forEach((pgItem, idx) => {
+        const cardEl = pagesGridEl.children[idx];
+        if (!cardEl) return;
+        const meta = this.buildPageCardMeta(pgItem, profile, activeMode, activeLevel, tracker);
+        cardEl.className = meta.cardClass;
+        cardEl.setAttribute('onclick', meta.clickAction);
+        cardEl.innerHTML = meta.innerHtml;
+      });
+    } else {
+      pagesGridEl.innerHTML = spec.pages.map(pgItem => {
+        const meta = this.buildPageCardMeta(pgItem, profile, activeMode, activeLevel, tracker);
+        return `
+          <div class="${meta.cardClass}" onclick="${meta.clickAction}">
+            ${meta.innerHtml}
+          </div>
+        `;
+      }).join('');
+    }
+
+    const counterText = activeMode === 'baca'
+      ? `Baca & Tikrar: ★ ${totalStarsEarned}/${spec.pages.length * 3} • 🔁 ${totalJuzTikrar}x`
+      : `${MODE_LABELS[activeMode]} (L${activeLevel}): ★ ${totalStarsEarned}/${spec.pages.length * 3}`;
+    document.getElementById('juzStarsCounter').textContent = counterText;
+  },
 
   stepArenaPage(delta) {
+    if (this.state.activeBonusCollection) {
+      const col = this.state.activeBonusCollection;
+      const nextIdx = this.state.activeBonusCollectionIdx + delta;
+      if (nextIdx >= 0 && nextIdx < col.items.length) {
+        this.audioVoice.stopQariAudio();
+        this.audioVoice.stopVoiceRecognition();
+        this.stopPageTimer();
+        this.openBonusCollectionItem(nextIdx);
+      }
+      return;
+    }
     const activeArena = this.state.arena;
     if (!activeArena) return;
 
