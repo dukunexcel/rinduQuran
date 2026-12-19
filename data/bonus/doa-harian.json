@@ -1,0 +1,24 @@
+{
+  "title": "Doa-doa Harian",
+  "titleAr": "الأَدْعِيَةُ الْيَوْمِيَّةُ",
+  "items": [
+    {
+      "id": "doa-tidur",
+      "title": "Doa Sebelum Tidur",
+      "titleAr": "دُعَاءُ قَبْلَ النَّوْمِ",
+      "lines": [
+        { "line": 1, "type": "header", "text": "دُعَاءُ قَبْلَ النَّوْمِ" },
+        { "line": 2, "type": "text", "text": "بِاسْمِكَ اللّٰهُمَّ أَمُوْتُ وَأَحْيَا", "arti": "Dengan nama-Mu ya Allah aku mati dan aku hidup." }
+      ]
+    },
+    {
+      "id": "doa-bangun",
+      "title": "Doa Bangun Tidur",
+      "titleAr": "دُعَاءُ الِاسْتِيْقَاظِ",
+      "lines": [
+        { "line": 1, "type": "header", "text": "دُعَاءُ الِاسْتِيْقَاظِ" },
+        { "line": 2, "type": "text", "text": "الْحَمْدُ لِلّٰهِ الَّذِيْ أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُوْرُ", "arti": "Segala puji bagi Allah yang telah menghidupkan kami setelah mematikan kami, dan kepada-Nya kami dikembalikan." }
+      ]
+    }
+  ]
+}
