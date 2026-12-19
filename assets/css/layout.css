@@ -243,6 +243,7 @@ main {
   color: var(--teak);
   margin: 4px 2px 8px;
   text-transform: uppercase;
+  text-align: center;
 }
 
 .bonus-list {
