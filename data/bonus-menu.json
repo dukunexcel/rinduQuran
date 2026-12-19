@@ -7,7 +7,7 @@
       "title": "Doa Khotmil Qur'an",
       "desc": "Bacaan doa penutup khataman Al-Qur'an",
       "badge": "BONUS",
-      "type": "reader",
+      "type": "collection",
       "dataUrl": "data/bonus/doa-khotmil.json"
     },
     {
