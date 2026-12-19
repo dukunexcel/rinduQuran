@@ -10,6 +10,8 @@ const app = {
     juzMapCache: {},
     sambungCache: {},
     doaCache: null,
+    bonusMenuItems: [],
+    bonusContentCache: {},
     infoCache: null,
 
     juzIndex: 29,
@@ -232,6 +234,8 @@ const app = {
   openHub() {
     this.syncProfileUI();
     this.showView('hub');
+    this.state.activeBonusData = null;
+    this.state.activeBonusMeta = null;
   },
 
   selectHubMode(mode) {
@@ -247,22 +251,48 @@ const app = {
     this.state.gameMode = mode;
     this.showView('home');
     this.renderHome(false);
+    this.state.activeBonusData = null;
+    this.state.activeBonusMeta = null;
   },
 
-  openBonusSection(kind) {
-    if (kind === 'khotmil') {
-      const juz30Idx = this.state.juzList.findIndex(j => j.juz === 30);
-      if (juz30Idx >= 0) this.state.juzIndex = juz30Idx;
-      this.state.gameMode = 'baca';
-      this.baca.openPage(24, DOA_SYS_PAGE, true);
-      return;
+  async openBonusSection(id) {
+    const item = (this.state.bonusMenuItems || []).find(it => it.id === id);
+
+    // Jika item punya dataUrl dan bertipe reader, muat mandiri tanpa menyentuh Juz 30
+    if (item && item.type === 'reader' && item.dataUrl) {
+      try {
+        const bonusData = await this.loader.fetchBonusContent(item.id, item.dataUrl);
+        this.audioVoice.stopQariAudio();
+        this.audioVoice.stopVoiceRecognition();
+        this.stopPageTimer();
+
+        this.state.gameMode = 'baca';
+        this.state.activeBonusData = bonusData;
+        this.state.activeBonusMeta = item;
+
+        // Buka di mode baca dengan flag isDoa = true (sorotan per kata)
+        // dan sysPage unik khusus bonus agar progres tidak tabrakan dengan Juz 30
+        const bonusSysPage = 9000 + Math.max(0, this.state.bonusMenuItems.indexOf(item));
+        this.baca.openPage(1, bonusSysPage, true);
+        return;
+      } catch (e) {
+        this.openInfoPage({
+          badge: 'MENU BONUS',
+          title: item.title || 'Konten Bonus',
+          date: 'Segera Hadir',
+          body: `File bacaan (${item.dataUrl}) belum tersedia di server.`
+        });
+        return;
+      }
     }
 
+    // Fallback jika dataUrl masih kosong (Yasin, Tahlil, Doa Harian, dll.)
+    const title = item ? item.title : (id === 'yasin' ? 'Surah Yasin' : (id === 'tahlil' ? 'Bacaan Tahlil' : 'Doa-doa Harian'));
     this.openInfoPage({
       badge: 'MENU BONUS',
-      title: kind === 'yasin' ? 'Surah Yasin' : (kind === 'tahlil' ? 'Bacaan Tahlil' : 'Doa-doa Harian'),
+      title,
       date: 'Segera Hadir',
-      body: `Modul ${kind === 'yasin' ? 'Surah Yasin' : (kind === 'tahlil' ? 'Bacaan Tahlil' : 'Doa-doa Harian')} disiapkan sebagai konten tambahan di bawah menu latihan utama Fun Tahfidh.`
+      body: `Modul ${title} disiapkan sebagai konten tambahan di bawah menu latihan utama Fun Tahfidh.`
     });
   },
 
@@ -836,7 +866,12 @@ const app = {
       getJuzMap: (jn) => this.loader.getJuzMap(jn),
       getSambungJuzData: (jn) => this.loader.getSambungJuzData(jn),
       getSurahData: (sn) => this.loader.getSurahData(sn),
-      getDoaData: () => this.loader.getDoaData(),
+      getDoaData: () => {
+        if (this.state.activeBonusData) {
+          return Promise.resolve(this.state.activeBonusData);
+        }
+        return this.loader.getDoaData();
+      },
       showView: (v) => this.showView(v)
     };
 
@@ -901,11 +936,20 @@ const app = {
       if (labelEl && data.title) labelEl.textContent = data.title;
       items = Array.isArray(data.items) ? data.items : [];
     } catch (e) {
-      // Fallback ringan jika belum ada bonus-menu.json atau sedang offline pertama kali
       items = [
-        { id: 'khotmil', icon: '🤲', title: "Doa Khotmil Qur'an", desc: "Bacaan doa penutup khataman Al-Qur'an", badge: '' }
+        {
+          id: 'khotmil',
+          icon: '🤲',
+          title: "Doa Khotmil Qur'an",
+          desc: "Bacaan doa penutup khataman Al-Qur'an",
+          badge: 'BONUS',
+          type: 'reader',
+          dataUrl: 'data/bonus/doa-khotmil.json'
+        }
       ];
     }
+
+    this.state.bonusMenuItems = items;
 
     listEl.innerHTML = items.map(item => `
       <button type="button" class="hub-btn" onclick="app.openBonusSection('${item.id}')">

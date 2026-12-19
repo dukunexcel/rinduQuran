@@ -44,7 +44,9 @@ function createBacaTikrarController(deps) {
     const renderedLines = [];
     let audioMap = {};
     let headerTitle = isDoa
-      ? `${(doaData && doaData.title) || "Doa Khotmil Qur'an"} • Juz ${juzObj.juz}`
+      ? (state.activeBonusMeta
+          ? `${state.activeBonusMeta.title} • BONUS`
+          : `${(doaData && doaData.title) || "Doa Khotmil Qur'an"} • Juz ${juzObj.juz}`)
       : `${juzObj.surahName} • hal ${labelPage}`;
     let headerAr = isDoa
       ? (doaData && doaData.titleAr) || 'دُعَاءُ خَتْمِ الْقُرْآنِ'

@@ -152,17 +152,30 @@ function createDataLoader(state, refreshOnlineFlag) {
     return json;
   }
 
+  // Simpan cache konten bonus agar tidak fetch ulang
+  if (!state.bonusContentCache) state.bonusContentCache = {};
+
   async function fetchBonusMenu() {
     const res = await fetch(`data/bonus-menu.json?v=${Date.now()}`, { cache: 'no-store' });
     if (!res.ok) throw new Error('data/bonus-menu.json tidak ditemukan');
     return res.json();
   }
 
+  async function fetchBonusContent(id, dataUrl) {
+    if (!dataUrl) throw new Error('File JSON konten bonus belum diatur.');
+    if (state.bonusContentCache[id]) {
+      return state.bonusContentCache[id];
+    }
+    const res = await fetch(`${dataUrl}?v=${Date.now()}`, { cache: 'no-store' });
+    if (!res.ok) throw new Error(`Gagal memuat ${dataUrl}`);
+    const json = await res.json();
+    state.bonusContentCache[id] = json;
+    return json;
+  }
+
   async function fetchQarisConfig() {
     const res = await fetch(`data/qaris.json?v=${Date.now()}`, { cache: 'no-store' });
-    if (!res.ok) {
-      throw new Error('data/qaris.json tidak ditemukan');
-    }
+    if (!res.ok) throw new Error('data/qaris.json tidak ditemukan');
     return res.json();
   }
 
@@ -176,6 +189,7 @@ function createDataLoader(state, refreshOnlineFlag) {
     getSambungJuzData,
     getInfoUpdates,
     fetchBonusMenu,
+    fetchBonusContent,
     fetchQarisConfig
   };
 }
