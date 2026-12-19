@@ -800,32 +800,35 @@
   margin: 0;
 }
 
-/* Judul Koleksi Bonus (Doa-doa Harian) rata tengah penuh */
+/* Paksa kontainer header Juz menjadi 1 kolom penuh rata tengah */
 .bonus-title-wide {
+  grid-column: 1 / -1 !important;
   width: 100% !important;
   max-width: 100% !important;
-  flex: 1 1 100% !important;
-  display: flex !important;
-  flex-direction: column !important;
-  align-items: center !important;
-  justify-content: center !important;
+  display: block !important;
   text-align: center !important;
   margin: 0 auto !important;
+  padding: 0 !important;
+  position: relative !important;
+  left: 0 !important;
+  right: 0 !important;
 }
 
 .bonus-title-wide #homeJuzTitle {
-  width: 100%;
-  text-align: center;
-  white-space: nowrap;
-  font-size: 1.45rem;
+  display: block !important;
+  width: 100% !important;
+  text-align: center !important;
+  margin: 0 auto !important;
+  white-space: nowrap !important;
+  font-size: 1.45rem !important;
 }
 
 .bonus-title-wide #homeSurahSubtitle {
-  width: 100%;
-  text-align: center;
-  white-space: nowrap;
-  overflow: visible;
-  text-overflow: unset;
+  display: block !important;
+  width: 100% !important;
+  text-align: center !important;
+  margin: 2px auto 0 !important;
+  white-space: nowrap !important;
 }
 
 .bonus-title-wide .dropdown-caret,
