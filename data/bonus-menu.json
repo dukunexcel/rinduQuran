@@ -34,8 +34,8 @@
       "title": "Doa-doa Harian",
       "desc": "Kumpulan doa sehari-hari santri",
       "badge": "BONUS",
-      "type": "reader",
-      "dataUrl": ""
+      "type": "collection",
+      "dataUrl": "data/bonus/doa-harian.json"
     }
   ]
 }
