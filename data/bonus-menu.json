@@ -6,28 +6,36 @@
       "icon": "🤲",
       "title": "Doa Khotmil Qur'an",
       "desc": "Bacaan doa penutup khataman Al-Qur'an",
-      "badge": ""
+      "badge": "BONUS",
+      "type": "reader",
+      "dataUrl": "data/bonus/doa-khotmil.json"
     },
     {
       "id": "yasin",
       "icon": "🌿",
       "title": "Surah Yasin",
       "desc": "Bacaan & muraja'ah Surah Yasin",
-      "badge": "BONUS"
+      "badge": "BONUS",
+      "type": "reader",
+      "dataUrl": ""
     },
     {
       "id": "tahlil",
       "icon": "📿",
       "title": "Tahlil",
       "desc": "Susunan bacaan tahlil & dzikir bersama",
-      "badge": "BONUS"
+      "badge": "BONUS",
+      "type": "reader",
+      "dataUrl": ""
     },
     {
       "id": "doa",
       "icon": "✨",
       "title": "Doa-doa Harian",
       "desc": "Kumpulan doa sehari-hari santri",
-      "badge": "BONUS"
+      "badge": "BONUS",
+      "type": "reader",
+      "dataUrl": ""
     }
   ]
 }
