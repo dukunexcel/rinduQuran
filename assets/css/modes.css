@@ -585,3 +585,199 @@
   padding: 0 4px;
 }
 
+/* =========================================================
+   BONUS KOLEKSI DOA: 4 LEVEL, JUSTIFY-CENTER & GAME ARTI
+   ========================================================= */
+.bonus-level-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.bonus-level-card {
+  background: rgba(255, 255, 255, 0.72);
+  border: 1.5px solid rgba(7, 23, 57, 0.12);
+  border-radius: 12px;
+  padding: 7px 10px;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.bonus-level-card strong {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: var(--navy-deep);
+}
+
+.bonus-level-card span {
+  display: block;
+  font-size: 0.66rem;
+  font-weight: 600;
+  color: var(--slate-blue);
+  margin-top: 1px;
+}
+
+.bonus-level-card.active {
+  background: var(--navy-deep);
+  border-color: var(--navy-deep);
+  box-shadow: 0 4px 12px rgba(7, 23, 57, 0.22);
+}
+
+.bonus-level-card.active strong {
+  color: #fff;
+}
+
+.bonus-level-card.active span {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* Teks Arab Doa: justify dengan baris terakhir tepat di tengah */
+.doa-justify-block {
+  text-align: justify;
+  text-align-last: center;
+  direction: rtl;
+  line-height: 2.25;
+  font-size: 1.55rem;
+  padding: 12px 10px 6px;
+}
+
+.doa-justify-block .m-word {
+  display: inline;
+  margin: 0 2px;
+}
+
+/* Efek Ghost (Lv. 2 & Lv. 3) dan Blind (Lv. 4) */
+.m-word.bonus-ghost {
+  opacity: 0.22;
+  filter: blur(0.2px);
+}
+
+.m-word.bonus-blind {
+  color: transparent !important;
+  text-shadow: none !important;
+  background: rgba(7, 23, 57, 0.09);
+  border-radius: 6px;
+  padding: 0 3px;
+  user-select: none;
+}
+
+/* Blok Terjemahan / Artinya: murni rata tengah */
+.doa-arti-block {
+  text-align: center;
+  direction: ltr;
+  font-style: italic;
+  font-size: 0.88rem;
+  line-height: 1.65;
+  color: var(--navy-deep);
+  padding: 12px 14px 16px;
+  margin-top: 10px;
+  border-top: 1px dashed rgba(7, 23, 57, 0.16);
+}
+
+.doa-arti-block .arti-prefix {
+  font-style: normal;
+  font-weight: 800;
+  color: var(--teak, #6b4f35);
+  margin-right: 4px;
+}
+
+.arti-word {
+  display: inline;
+  transition: all 0.15s ease;
+}
+
+.arti-word.arti-ghost {
+  opacity: 0.26;
+}
+
+.arti-word.arti-blind {
+  color: transparent;
+  background: rgba(7, 23, 57, 0.09);
+  border-radius: 4px;
+  padding: 0 2px;
+  user-select: none;
+}
+
+.arti-word.arti-solved {
+  opacity: 1;
+  color: var(--navy-deep);
+  background: transparent;
+}
+
+/* 1 Baris Tombol Navigasi + Mic di bottomDock */
+.bonus-mic-row {
+  display: flex;
+  align-items: stretch;
+  gap: 6px;
+  margin-bottom: 6px;
+}
+
+.bonus-mic-row .nav-sq-btn {
+  flex: 0 0 42px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  font-size: 0.95rem;
+  padding: 0;
+}
+
+.bonus-mic-row .mic-btn-big {
+  flex: 1;
+  margin: 0;
+}
+
+/* Grid Potongan Kata (Tiles) Susun Arab / Susun Arti */
+.bonus-susun-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 6px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--navy-deep);
+}
+
+.bonus-tiles-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  max-height: 150px;
+  overflow-y: auto;
+  padding: 2px 0;
+}
+
+.bonus-tile {
+  background: #fff;
+  border: 1.5px solid rgba(7, 23, 57, 0.16);
+  border-radius: 10px;
+  padding: 6px 12px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--navy-deep);
+  cursor: pointer;
+  box-shadow: 0 2px 0 rgba(7, 23, 57, 0.1);
+  transition: transform 0.1s ease, background 0.15s ease;
+}
+
+.bonus-tile.arabic {
+  font-family: 'Amiri Quran', serif;
+  font-size: 1.25rem;
+  padding: 3px 11px;
+  line-height: 1.6;
+}
+
+.bonus-tile:active {
+  transform: translateY(1px);
+}
+
+.bonus-tile.wrong-shake {
+  background: #fdecec;
+  border-color: var(--red-alert, #c62828);
+  color: var(--red-alert, #c62828);
+}
