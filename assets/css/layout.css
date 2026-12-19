@@ -140,19 +140,21 @@ main {
 }
 
 /* HUB MENU UTAMA (BARIS TOMBOL KE BAWAH) */
-.hub-stack {
+.hub-stack,
+.bonus-list {
   display: flex;
   flex-direction: column;
-  gap: 9px;
-  margin-bottom: 14px;
+  gap: 7px;
+  max-width: 88%;        /* Memberi ruang kiri-kanan agar pintu masjid terlihat */
+  margin: 0 auto;
 }
 
 .hub-btn {
   width: 100%;
   background: var(--surface);
   border: 1.5px solid var(--mist-gray);
-  border-radius: 16px;
-  padding: 12px 14px;
+  border-radius: 14px;
+  padding: 8px 12px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -187,8 +189,9 @@ main {
 }
 
 .hub-icon {
-  width: 40px;
-  height: 40px;
+  width: 34px;
+  height: 34px;
+  padding: 8px 12px;
   border-radius: 12px;
   background: rgba(75, 99, 130, 0.14);
   display: flex;
