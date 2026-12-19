@@ -844,3 +844,87 @@
   text-align: center !important;
   white-space: nowrap !important;
 }
+
+/* Mode Koleksi Bonus: Tampilkan ulang Wheel & Caret untuk pilih Doa */
+.juz-row:has(.bonus-title-wide) .juz-caret {
+  display: inline-block !important;
+}
+.juz-row:has(.bonus-title-wide) #juzWheelPopover {
+  display: block !important;
+}
+
+/* Sembunyikan strip shortcut chip di atas level saat mode koleksi */
+.bonus-hide-strip {
+  display: none !important;
+}
+
+/* Ubah Grid Doa 4 kolom menjadi List Vertikal 1 kolom yang efisien */
+.pages-grid.bonus-list-mode {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 7px !important;
+}
+
+.bonus-list-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  background: var(--surface, #fff);
+  border: 1px solid rgba(7, 23, 57, 0.12);
+  border-radius: 12px;
+  padding: 10px 12px;
+  cursor: pointer;
+  transition: transform 0.1s ease, background 0.15s ease;
+}
+
+.bonus-list-row:active {
+  transform: scale(0.99);
+  background: var(--cream, #f8f4ec);
+}
+
+.bonus-list-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  flex: 1;
+}
+
+.bonus-list-num {
+  flex: 0 0 28px;
+  height: 28px;
+  border-radius: 8px;
+  background: rgba(7, 23, 57, 0.08);
+  color: var(--navy-deep);
+  font-size: 0.76rem;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bonus-list-title {
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--navy-deep);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.bonus-list-right {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--slate-blue);
+}
+
+.bonus-list-stars {
+  color: var(--star-yellow, #f5b301);
+  letter-spacing: 1px;
+  font-size: 0.82rem;
+}
