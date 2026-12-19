@@ -11,13 +11,13 @@
       "dataUrl": "data/bonus/doa-khotmil.json"
     },
     {
-      "id": "yasin",
-      "icon": "🌿",
-      "title": "Surah Yasin",
-      "desc": "Bacaan & muraja'ah Surah Yasin",
+      "id": "doa",
+      "icon": "✨",
+      "title": "Doa-doa Harian",
+      "desc": "Kumpulan doa sehari-hari santri",
       "badge": "BONUS",
-      "type": "reader",
-      "dataUrl": ""
+      "type": "collection",
+      "dataUrl": "data/bonus/doa-harian.json"
     },
     {
       "id": "tahlil",
@@ -27,15 +27,6 @@
       "badge": "BONUS",
       "type": "reader",
       "dataUrl": ""
-    },
-    {
-      "id": "doa",
-      "icon": "✨",
-      "title": "Doa-doa Harian",
-      "desc": "Kumpulan doa sehari-hari santri",
-      "badge": "BONUS",
-      "type": "collection",
-      "dataUrl": "data/bonus/doa-harian.json"
     }
   ]
 }
