@@ -57,20 +57,20 @@
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  overflow-y: auto;       
+  overflow-y: auto;
 }
 
 .mushaf-line-row {
   flex: 1;
-  min-height: 24px;       
+  min-height: 24px;
   border-bottom: 1px solid rgba(164, 181, 196, 0.35);
   display: flex;
   align-items: center;
   justify-content: space-between;
   direction: rtl;
   padding: 0 2px;
-  font-size: clamp(0.86rem, 3.2vw, 1.16rem); 
-  line-height: 1.32;      
+  font-size: clamp(0.86rem, 3.2vw, 1.16rem);
+  line-height: 1.32;
   white-space: nowrap;
   color: var(--navy-deep);
 }
@@ -151,7 +151,7 @@
   animation: popIn 0.2s ease-out;
 }
 
-/* MODE BACA & TIKRAR: TEKS HITAM JELAS + SOROTAN BERJALAN + AYAT TERPILIH */
+/* MODE BACA & TIKRAR */
 .m-word.read-plain {
   color: var(--navy-deep);
   cursor: pointer;
@@ -189,12 +189,12 @@
   background: var(--cream);
   border: 1px solid var(--terracotta);
   border-radius: 12px;
-  padding: 5px 8px;       
-  margin-bottom: 5px;     
-  font-size: 0.74rem;     
-  line-height: 1.35;      
+  padding: 5px 8px;
+  margin-bottom: 5px;
+  font-size: 0.74rem;
+  line-height: 1.35;
   color: var(--navy-deep);
-  max-height: 64px;       
+  max-height: 64px;
   overflow-y: auto;
 }
 
@@ -651,7 +651,7 @@
   user-select: none;
 }
 
-/* Blok Terjemahan / Artinya: murni rata tengah */
+/* Blok Terjemahan / Artinya */
 .doa-arti-block {
   text-align: center;
   direction: ltr;
@@ -712,6 +712,15 @@
   padding: 0;
 }
 
+.bonus-mic-row .mic-btn-big {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  margin: 0;
+}
+
 /* Grid Potongan Kata (Tiles) Susun Arab / Susun Arti */
 .bonus-susun-header {
   display: flex;
@@ -764,52 +773,14 @@
   color: var(--red-alert, #c62828);
 }
 
-/* Strip chip judul doa di dashboard koleksi bonus */
-.bonus-quick-strip {
-  display: flex;
-  gap: 6px;
-  overflow-x: auto;
-  padding: 4px 2px 6px;
-  scrollbar-width: none;
-}
-.bonus-quick-strip::-webkit-scrollbar {
-  display: none;
-}
-.bonus-quick-chip {
-  flex: 0 0 auto;
-  background: rgba(255, 255, 255, 0.85);
-  border: 1px solid rgba(7, 23, 57, 0.14);
-  border-radius: 999px;
-  padding: 5px 12px;
-  font-size: 0.72rem;
-  font-weight: 700;
-  color: var(--navy-deep);
-  cursor: pointer;
-  white-space: nowrap;
-}
-.bonus-quick-chip:active {
-  background: var(--navy-deep);
-  color: #fff;
-}
-.bonus-mic-row .mic-btn-big {
-  flex: 1 1 auto;
-  min-width: 0;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-  margin: 0;
-}
-
-/* Judul Koleksi Bonus (Doa-doa Harian) rata tengah penuh */
+/* =========================================================
+   HEADER & LIST MODE KOLEKSI BONUS
+   ========================================================= */
 .juz-row:has(.bonus-title-wide) {
   display: flex !important;
   justify-content: center !important;
   align-items: center !important;
   width: 100% !important;
-}
-
-.juz-row:has(.bonus-title-wide) #juzWheelPopover {
-  display: none !important;
 }
 
 .juz-row:has(.bonus-title-wide) .juz-center-slot {
@@ -818,6 +789,10 @@
   flex: 1 1 100% !important;
   display: flex !important;
   justify-content: center !important;
+}
+
+.juz-row:has(.bonus-title-wide) #juzWheelPopover:not(.hidden) {
+  display: block !important;
 }
 
 .bonus-title-wide {
@@ -837,7 +812,7 @@
 }
 
 .bonus-title-wide .juz-caret {
-  display: none !important;
+  display: inline-block !important;
 }
 
 .bonus-title-wide #homeSurahSubtitle {
@@ -845,20 +820,11 @@
   white-space: nowrap !important;
 }
 
-/* Mode Koleksi Bonus: Tampilkan ulang Wheel & Caret untuk pilih Doa */
-.juz-row:has(.bonus-title-wide) .juz-caret {
-  display: inline-block !important;
-}
-.juz-row:has(.bonus-title-wide) #juzWheelPopover {
-  display: block !important;
-}
-
-/* Sembunyikan strip shortcut chip di atas level saat mode koleksi */
 .bonus-hide-strip {
   display: none !important;
 }
 
-/* Ubah Grid Doa 4 kolom menjadi List Vertikal 1 kolom yang efisien */
+/* List Vertikal 1 kolom untuk Koleksi Bonus */
 .pages-grid.bonus-list-mode {
   display: flex !important;
   flex-direction: column !important;
