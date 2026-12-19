@@ -808,6 +808,10 @@
   width: 100% !important;
 }
 
+.juz-row:has(.bonus-title-wide) #juzWheelPopover {
+  display: none !important;
+}
+
 .juz-row:has(.bonus-title-wide) .juz-center-slot {
   width: 100% !important;
   max-width: 100% !important;
