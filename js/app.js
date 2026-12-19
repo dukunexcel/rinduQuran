@@ -376,7 +376,6 @@ const app = {
   },
 
   renderBonusCollectionHome() {
-    const pop = document.getElementById('juzWheelPopover'); if (pop) pop.classList.add('hidden');
     const col = this.state.activeBonusCollection;
     if (!col) return;
 
@@ -388,23 +387,30 @@ const app = {
     const sambungJumpEl = document.getElementById('sambungJumpContainer');
     const levelSeg = document.getElementById('levelSegmentedControl');
     const dlBtn = document.getElementById('downloadJuzBtn');
+    const surahBar = document.querySelector('#view-home .surah-bar');
 
     if (levelSeg) levelSeg.classList.add('hidden');
+    if (surahBar) surahBar.classList.add('bonus-hide-strip');
+
     if (dlBtn) {
       dlBtn.classList.remove('hidden');
       dlBtn.textContent = '↻ muat ulang';
       dlBtn.setAttribute('onclick', 'app.reloadBonusCollection()');
     }
 
-    // Sembunyikan panah ganti Juz & lebarkan judul koleksi ke tengah penuh
     document.querySelectorAll('#view-home button').forEach(btn => {
       if (btn.getAttribute('onclick') && btn.getAttribute('onclick').includes('changeJuz')) {
         btn.style.display = 'none';
       }
     });
 
+    const pop = document.getElementById('juzWheelPopover');
     const triggerEl = document.getElementById('juzTitleTrigger');
-    if (triggerEl) triggerEl.classList.add('bonus-title-wide');
+    if (pop) pop.classList.add('hidden');
+    if (triggerEl) {
+      triggerEl.classList.remove('hidden');
+      triggerEl.classList.add('bonus-title-wide');
+    }
 
     const activeLvl = this.state.bonusLevel || 1;
     const levelLabels = [
@@ -431,24 +437,11 @@ const app = {
     document.getElementById('homeJuzTitle').textContent = col.title;
     document.getElementById('homeSurahSubtitle').textContent = `Koleksi Bonus • ${col.items.length} bacaan • Lv. ${activeLvl}`;
 
-    // Isi strip judul dengan deretan chip judul doa dari JSON
-    const stripNameEl = document.getElementById('stripSurahName');
-    const stripArEl = document.getElementById('stripSurahAr');
-    if (stripNameEl) {
-      stripNameEl.innerHTML = `
-        <div class="bonus-quick-strip">
-          ${col.items.map((d, i) => `
-            <button type="button" class="bonus-quick-chip" onclick="app.openBonusCollectionItem(${i})">${d.title}</button>
-          `).join('')}
-        </div>
-      `;
-    }
-    if (stripArEl) stripArEl.textContent = '';
-
     let totalStarsEarned = 0;
     let totalTikrar = 0;
 
     pagesGridEl.classList.remove('hidden');
+    pagesGridEl.classList.add('bonus-list-mode');
     pagesGridEl.innerHTML = col.items.map((doaItem, idx) => {
       const sysPage = col.baseSysPage + idx;
       const stars = this.storage.getStarsForPage(profile, 'baca', activeLvl, sysPage);
@@ -457,10 +450,15 @@ const app = {
       totalTikrar += tikrarCount;
 
       return `
-        <div class="page-card doa-card" onclick="app.openBonusCollectionItem(${idx})">
-          <div class="num" style="font-size:0.78rem;line-height:1.2;">${doaItem.title}</div>
-          <div class="stars">${'★'.repeat(stars)}${'★'.repeat(3 - stars).replace(/★/g, '<span style="color:var(--mist-gray)">★</span>')}</div>
-          <div class="tikrar-tag">${tikrarCount > 0 ? `🔁 ${tikrarCount}x` : `ke-${idx + 1}`}</div>
+        <div class="bonus-list-row" onclick="app.openBonusCollectionItem(${idx})">
+          <div class="bonus-list-left">
+            <span class="bonus-list-num">${idx + 1}</span>
+            <span class="bonus-list-title">${doaItem.title}</span>
+          </div>
+          <div class="bonus-list-right">
+            <span class="bonus-list-stars">${'★'.repeat(stars)}${'★'.repeat(3 - stars).replace(/★/g, '<span style="color:var(--mist-gray)">★</span>')}</span>
+            <span>${tikrarCount > 0 ? `🔁 ${tikrarCount}x` : '›'}</span>
+          </div>
         </div>
       `;
     }).join('');
@@ -577,10 +575,9 @@ const app = {
   },
 
   toggleJuzWheel(event) {
-    if (this.state.activeBonusCollection) return;
     if (event) event.stopPropagation();
-    if (this.state.juzList.length === 0) return;
 
+    const col = this.state.activeBonusCollection;
     const pop = document.getElementById('juzWheelPopover');
     const trigger = document.getElementById('juzTitleTrigger');
     if (!pop || !trigger) return;
@@ -590,8 +587,22 @@ const app = {
       return;
     }
 
-    this.state.wheelDraftIndex = this.state.juzIndex;
     const itemsEl = document.getElementById('juzWheelItems');
+    if (col) {
+      if (itemsEl) {
+        itemsEl.innerHTML = col.items.map((d, idx) => `
+          <div class="juz-wheel-item" data-idx="${idx}" onclick="app.hideJuzWheel(false);app.openBonusCollectionItem(${idx})">
+            <div style="font-size:0.86rem;">${idx + 1}. ${d.title}</div>
+          </div>
+        `).join('');
+      }
+      trigger.classList.add('hidden');
+      pop.classList.remove('hidden');
+      return;
+    }
+
+    if (this.state.juzList.length === 0) return;
+    this.state.wheelDraftIndex = this.state.juzIndex;
     if (itemsEl) {
       itemsEl.innerHTML = this.state.juzList.map((jz, idx) => `
         <div class="juz-wheel-item ${idx === this.state.juzIndex ? 'selected' : ''}" data-idx="${idx}" onclick="app.selectWheelItem(${idx})">
@@ -1087,6 +1098,12 @@ const app = {
         btn.style.display = '';
       }
     });
+
+    const surahBar = document.querySelector('#view-home .surah-bar');
+    if (surahBar) surahBar.classList.remove('bonus-hide-strip');
+
+    const pagesGridEl = document.getElementById('pagesGrid');
+    if (pagesGridEl) pagesGridEl.classList.remove('bonus-list-mode');
 
     const pop = document.getElementById('juzWheelPopover');
     const trigger = document.getElementById('juzTitleTrigger');
