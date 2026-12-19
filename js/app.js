@@ -1102,8 +1102,8 @@ const app = {
     const surahBar = document.querySelector('#view-home .surah-bar');
     if (surahBar) surahBar.classList.remove('bonus-hide-strip');
 
-    const pagesGridEl = document.getElementById('pagesGrid');
-    if (pagesGridEl) pagesGridEl.classList.remove('bonus-list-mode');
+    const gridResetEl = document.getElementById('pagesGrid');
+    if (gridResetEl) gridResetEl.classList.remove('bonus-list-mode');
 
     const pop = document.getElementById('juzWheelPopover');
     const trigger = document.getElementById('juzTitleTrigger');
