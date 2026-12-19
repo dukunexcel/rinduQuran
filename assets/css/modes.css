@@ -572,19 +572,6 @@
   }
 }
 
-.mushaf-word.clear-word {
-  color: var(--navy-deep); /* Hitam jelas, bukan ghost/abu-abu */
-  opacity: 1;
-}
-
-.mushaf-word.active-word-cursor {
-  color: var(--navy-deep);
-  background: rgba(200, 159, 132, 0.28);
-  border: 1.5px solid var(--terracotta);
-  border-radius: 6px;
-  padding: 0 4px;
-}
-
 /* =========================================================
    BONUS KOLEKSI DOA: 4 LEVEL, JUSTIFY-CENTER & GAME ARTI
    ========================================================= */
@@ -725,11 +712,6 @@
   padding: 0;
 }
 
-.bonus-mic-row .mic-btn-big {
-  flex: 1;
-  margin: 0;
-}
-
 /* Grid Potongan Kata (Tiles) Susun Arab / Susun Arti */
 .bonus-susun-header {
   display: flex;
@@ -817,3 +799,24 @@
   white-space: nowrap;
   margin: 0;
 }
+
+/* Judul Koleksi Bonus (Doa-doa Harian) rata tengah penuh */
+.bonus-title-wide {
+  width: 100% !important;
+  max-width: 100% !important;
+  flex: 1 1 100% !important;
+  text-align: center !important;
+  justify-content: center !important;
+}
+
+.bonus-title-wide #homeJuzTitle {
+  white-space: nowrap;
+  font-size: 1.45rem;
+}
+
+.bonus-title-wide #homeSurahSubtitle {
+  white-space: nowrap;
+  overflow: visible;
+  text-overflow: unset;
+}
+```[cite: 12]
