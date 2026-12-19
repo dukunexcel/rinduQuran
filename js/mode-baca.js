@@ -267,6 +267,16 @@ function createBacaTikrarController(deps) {
     const sess = state.arena;
     if (!sess || !sess.isBacaTikrar || sess.tokens.length === 0) return;
 
+    // Halaman Doa: geser per kata
+    if (sess.isDoa) {
+      const nextIdx = Math.max(0, Math.min(sess.tokens.length - 1, sess.cursor + delta));
+      sess.cursor = nextIdx;
+      sess.selectedVerseKey = sess.tokens[nextIdx].verseKey;
+      render();
+      return;
+    }
+
+    // Halaman Al-Qur'an: geser per ayat
     const keys = getUniqueVerseKeys(sess);
     if (keys.length === 0) return;
 
@@ -651,7 +661,11 @@ function createBacaTikrarController(deps) {
 
         const tok = sess.tokens[item.tokenIdx];
         const classes = ['m-word', 'read-plain'];
-        if (tok.verseKey === selectedKey && sess.cursor < sess.tokens.length) {
+        const isActive = sess.isDoa
+          ? item.tokenIdx === sess.cursor
+          : tok.verseKey === selectedKey;
+
+        if (isActive && sess.cursor < sess.tokens.length) {
           classes.push('read-highlight');
         }
 
