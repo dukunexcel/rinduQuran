@@ -376,6 +376,7 @@ const app = {
   },
 
   renderBonusCollectionHome() {
+    const pop = document.getElementById('juzWheelPopover'); if (pop) pop.classList.add('hidden');
     const col = this.state.activeBonusCollection;
     if (!col) return;
 
@@ -576,6 +577,7 @@ const app = {
   },
 
   toggleJuzWheel(event) {
+    if (this.state.activeBonusCollection) return;
     if (event) event.stopPropagation();
     if (this.state.juzList.length === 0) return;
 
@@ -858,12 +860,15 @@ const app = {
       return;
     }
 
-    this.showView('home');
-  if (this.state.activeBonusCollection) {
-    this.renderBonusCollectionHome();
-  } else {
-    this.renderHome(false);
-  }
+    if (this.state.activeBonusCollection) {
+      this.showView('home');
+      this.renderBonusCollectionHome();
+    } else if (this.state.activeBonusMeta) {
+      this.openHub(); 
+    } else {
+      this.showView('home');
+      this.renderHome(false);
+    }
   },
 
   handleSambungTopLeftBtn() {
