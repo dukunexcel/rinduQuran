@@ -395,12 +395,15 @@ const app = {
       dlBtn.setAttribute('onclick', 'app.reloadBonusCollection()');
     }
 
-    // Sembunyikan panah ganti Juz di header saat mode koleksi bonus
+    // Sembunyikan panah ganti Juz & lebarkan judul koleksi ke tengah penuh
     document.querySelectorAll('#view-home button').forEach(btn => {
       if (btn.getAttribute('onclick') && btn.getAttribute('onclick').includes('changeJuz')) {
-        btn.classList.add('hidden');
+        btn.style.display = 'none';
       }
     });
+
+    const triggerEl = document.getElementById('juzTitleTrigger');
+    if (triggerEl) triggerEl.classList.add('bonus-title-wide');
 
     const activeLvl = this.state.bonusLevel || 1;
     const levelLabels = [
@@ -1073,17 +1076,20 @@ const app = {
     this.syncProfileUI();
     this.offline.syncConnectivityUI();
 
-    // Munculkan kembali panah ganti Juz saat kembali ke mode Juz
+    // Munculkan kembali panah ganti Juz & kembalikan lebar judul normal
     document.querySelectorAll('#view-home button').forEach(btn => {
       if (btn.getAttribute('onclick') && btn.getAttribute('onclick').includes('changeJuz')) {
-        btn.classList.remove('hidden');
+        btn.style.display = '';
       }
     });
 
     const pop = document.getElementById('juzWheelPopover');
     const trigger = document.getElementById('juzTitleTrigger');
     if (pop) pop.classList.add('hidden');
-    if (trigger) trigger.classList.remove('hidden');
+    if (trigger) {
+      trigger.classList.remove('hidden');
+      trigger.classList.remove('bonus-title-wide');
+    }
 
     const container = document.getElementById('homeContentArea');
     if (this.state.juzList.length === 0) {
