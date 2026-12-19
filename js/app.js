@@ -499,7 +499,7 @@ const app = {
       if (btn) {
         setTimeout(() => {
           btn.disabled = false;
-          btn.textContent = '⬇ Simpan Offline';
+          btn.textContent = '↻ muat ulang';
         }, 1800);
       }
     }
@@ -846,6 +846,7 @@ const app = {
     this.offline.setupListeners();
     this.storage.loadProfiles();
     await Promise.all([this.loader.fetchMasterIndex(), this.loader.fetchPageLabels()]);
+    this.renderBonusMenu();
 
     try {
       this.state.qarisConfig = await this.loader.fetchQarisConfig();
@@ -886,6 +887,40 @@ const app = {
     const activeId = (profile && profile.activeQariId) || this.state.activeQariId || list[0].id;
     sel.innerHTML = list.map(q => `
       <option value="${q.id}" ${q.id === activeId ? 'selected' : ''}>${q.name}</option>
+    `).join('');
+  },
+
+  async renderBonusMenu() {
+    const listEl = document.getElementById('bonusMenuList');
+    const labelEl = document.getElementById('bonusSectionLabel');
+    if (!listEl) return;
+
+    let items = [];
+    try {
+      const data = await this.loader.fetchBonusMenu();
+      if (labelEl && data.title) labelEl.textContent = data.title;
+      items = Array.isArray(data.items) ? data.items : [];
+    } catch (e) {
+      // Fallback ringan jika belum ada bonus-menu.json atau sedang offline pertama kali
+      items = [
+        { id: 'khotmil', icon: '🤲', title: "Doa Khotmil Qur'an", desc: "Bacaan doa penutup khataman Al-Qur'an", badge: '' }
+      ];
+    }
+
+    listEl.innerHTML = items.map(item => `
+      <button type="button" class="hub-btn" onclick="app.openBonusSection('${item.id}')">
+        <div class="hub-btn-left">
+          <div class="hub-icon">${item.icon || '📄'}</div>
+          <div>
+            <div class="hub-title">${item.title}</div>
+            <div class="hub-desc">${item.desc || ''}</div>
+          </div>
+        </div>
+        <div class="hub-right-meta">
+          ${item.badge ? `<span class="hub-badge">${item.badge}</span>` : ''}
+          <span>›</span>
+        </div>
+      </button>
     `).join('');
   },
 

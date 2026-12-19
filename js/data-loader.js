@@ -152,6 +152,12 @@ function createDataLoader(state, refreshOnlineFlag) {
     return json;
   }
 
+  async function fetchBonusMenu() {
+    const res = await fetch(`data/bonus-menu.json?v=${Date.now()}`, { cache: 'no-store' });
+    if (!res.ok) throw new Error('data/bonus-menu.json tidak ditemukan');
+    return res.json();
+  }
+
   async function fetchQarisConfig() {
     const res = await fetch(`data/qaris.json?v=${Date.now()}`, { cache: 'no-store' });
     if (!res.ok) {
@@ -169,6 +175,7 @@ function createDataLoader(state, refreshOnlineFlag) {
     getDoaData,
     getSambungJuzData,
     getInfoUpdates,
+    fetchBonusMenu,
     fetchQarisConfig
   };
 }
