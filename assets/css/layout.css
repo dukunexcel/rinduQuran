@@ -13,6 +13,8 @@ main {
 
 #view-profile,
 #view-hub,
+#view-games,
+#view-bonus,
 #view-home {
   overflow-y: auto;
   flex: 1;
@@ -23,6 +25,8 @@ main {
 
 #view-profile::-webkit-scrollbar,
 #view-hub::-webkit-scrollbar,
+#view-games::-webkit-scrollbar,
+#view-bonus::-webkit-scrollbar,
 #view-home::-webkit-scrollbar {
   display: none;
 }
@@ -145,8 +149,16 @@ main {
   display: flex;
   flex-direction: column;
   gap: 7px;
-  max-width: 88%;        /* Memberi ruang kiri-kanan agar pintu masjid terlihat */
+  max-width: 88%;
   margin: 0 auto;
+}
+
+.desktop-only-shortcuts {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 88%;
+  margin: 10px auto 0;
 }
 
 .hub-btn {
@@ -803,6 +815,7 @@ main {
   margin: 6px auto 14px;
   text-align: center;
 }
+
 .profile-app-logo {
   width: 84px;
   height: 84px;
@@ -812,6 +825,7 @@ main {
   border: 3px solid #fff;
   background: #fff;
 }
+
 .profile-logo-caption {
   margin-top: 8px;
   font-size: 0.92rem;
@@ -825,8 +839,10 @@ main {
    ========================================================= */
 .bonus-search-wrap {
   position: relative;
-  margin: 4px 0 10px;
+  max-width: 88%;
+  margin: 4px auto 10px;
 }
+
 .bonus-search-input {
   width: 100%;
   box-sizing: border-box;
@@ -841,10 +857,12 @@ main {
   outline: none;
   transition: border-color 0.2s, box-shadow 0.2s;
 }
+
 .bonus-search-input:focus {
   border-color: var(--navy-deep);
   box-shadow: 0 0 0 3px rgba(7, 23, 57, 0.08);
 }
+
 .bonus-search-icon {
   position: absolute;
   left: 12px;
@@ -854,6 +872,7 @@ main {
   opacity: 0.65;
   pointer-events: none;
 }
+
 .bonus-search-clear {
   position: absolute;
   right: 8px;
@@ -872,9 +891,11 @@ main {
   align-items: center;
   justify-content: center;
 }
+
 .bonus-search-clear.hidden {
   display: none;
 }
+
 .bonus-empty-state {
   text-align: center;
   padding: 16px 12px;
@@ -890,13 +911,16 @@ main {
    MOBILE BOTTOM DECK MENU (HANYA ANDROID / IOS)
    ========================================================= */
 .mobile-deck-nav,
-.mobile-games-sheet-backdrop,
 .floating-juz-btn,
 .juz-dial-backdrop {
   display: none;
 }
 
 @media (max-width: 768px), (hover: none) and (pointer: coarse) {
+  .desktop-only-shortcuts {
+    display: none;
+  }
+
   body.has-mobile-deck main {
     padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px));
   }
@@ -918,6 +942,7 @@ main {
     box-shadow: 0 10px 28px rgba(7, 23, 57, 0.28);
     border: 1px solid rgba(255, 255, 255, 0.12);
   }
+
   .mobile-deck-nav.hidden {
     display: none !important;
   }
@@ -939,77 +964,19 @@ main {
     cursor: pointer;
     transition: background 0.18s, color 0.18s, transform 0.12s;
   }
+
   .deck-item .deck-ico {
     font-size: 1.15rem;
     line-height: 1;
   }
+
   .deck-item.active {
     background: rgba(255, 255, 255, 0.16);
     color: #fff;
   }
+
   .deck-item:active {
     transform: scale(0.95);
-  }
-
-  /* Sheet pilihan Games */
-  .mobile-games-sheet-backdrop {
-    position: fixed;
-    inset: 0;
-    z-index: 950;
-    background: rgba(7, 23, 57, 0.48);
-    backdrop-filter: blur(3px);
-    display: flex;
-    align-items: flex-end;
-    justify-content: center;
-    padding: 12px 12px calc(78px + env(safe-area-inset-bottom, 0px));
-  }
-  .mobile-games-sheet-backdrop.hidden {
-    display: none !important;
-  }
-  .mobile-games-sheet {
-    width: 100%;
-    max-width: 420px;
-    background: #fff;
-    border-radius: 22px;
-    padding: 14px;
-    box-shadow: 0 18px 40px rgba(7, 23, 57, 0.25);
-  }
-  .games-sheet-title {
-    font-size: 0.92rem;
-    font-weight: 800;
-    color: var(--navy-deep);
-    margin-bottom: 10px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-  }
-  .games-sheet-grid {
-    display: grid;
-    gap: 8px;
-  }
-  .games-sheet-btn {
-    width: 100%;
-    border: 1px solid rgba(7, 23, 57, 0.1);
-    background: #f8f6f2;
-    border-radius: 14px;
-    padding: 11px 12px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    font-family: inherit;
-    color: var(--navy-deep);
-    cursor: pointer;
-    text-align: left;
-  }
-  .games-sheet-btn strong {
-    display: block;
-    font-size: 0.88rem;
-  }
-  .games-sheet-btn span {
-    display: block;
-    font-size: 0.72rem;
-    color: var(--slate-blue);
-    margin-top: 2px;
   }
 
   /* Tombol Melayang (iPhone AssistiveTouch style) untuk Pilih Juz */
@@ -1035,12 +1002,15 @@ main {
     cursor: pointer;
     transition: transform 0.15s;
   }
+
   .floating-juz-btn.hidden {
     display: none !important;
   }
+
   .floating-juz-btn:active {
     transform: scale(0.92);
   }
+
   .floating-juz-btn .fj-lbl {
     font-size: 0.56rem;
     font-weight: 700;
@@ -1048,6 +1018,7 @@ main {
     opacity: 0.8;
     line-height: 1;
   }
+
   .floating-juz-btn .fj-num {
     font-size: 1.05rem;
     font-weight: 800;
@@ -1067,9 +1038,11 @@ main {
     justify-content: center;
     padding: 16px;
   }
+
   .juz-dial-backdrop.hidden {
     display: none !important;
   }
+
   .juz-dial-card {
     width: 316px;
     max-width: 92vw;
@@ -1079,6 +1052,7 @@ main {
     box-shadow: 0 20px 50px rgba(7, 23, 57, 0.34);
     text-align: center;
   }
+
   .juz-dial-header {
     display: flex;
     justify-content: space-between;
@@ -1088,6 +1062,7 @@ main {
     font-weight: 800;
     color: var(--navy-deep);
   }
+
   .juz-clock-face {
     position: relative;
     width: 280px;
@@ -1098,6 +1073,7 @@ main {
     border: 2px solid rgba(7, 23, 57, 0.12);
     box-shadow: inset 0 4px 14px rgba(7, 23, 57, 0.08);
   }
+
   .juz-clock-center {
     position: absolute;
     left: 50%;
@@ -1115,16 +1091,19 @@ main {
     box-shadow: 0 6px 16px rgba(7, 23, 57, 0.28);
     pointer-events: none;
   }
+
   .juz-clock-center small {
     font-size: 0.62rem;
     opacity: 0.78;
     font-weight: 700;
   }
+
   .juz-clock-center strong {
     font-size: 1.45rem;
     font-weight: 800;
     line-height: 1.1;
   }
+
   .juz-dial-node {
     position: absolute;
     width: 28px;
@@ -1144,6 +1123,7 @@ main {
     cursor: pointer;
     padding: 0;
   }
+
   .juz-dial-node.active {
     background: var(--navy-deep);
     color: #fff;
@@ -1151,12 +1131,14 @@ main {
     box-shadow: 0 4px 12px rgba(7, 23, 57, 0.34);
     z-index: 2;
   }
+
   .juz-dial-node.ring-inner {
     background: #f0ece4;
     width: 26px;
     height: 26px;
     font-size: 0.66rem;
   }
+
   .juz-dial-node.ring-inner.active {
     background: var(--navy-deep);
     color: #fff;
