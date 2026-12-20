@@ -1392,3 +1392,25 @@ main {
   font-weight: 600;
   color: #7A5C12;
 }
+
+/* Warna Bintang di KPI selalu emas cerah */
+.daily-stat-item .star-glyph {
+  color: var(--star-bright, #FFB300);
+  text-shadow: 0 1px 3px rgba(212, 136, 6, 0.35);
+  font-size: 1.25rem;
+  line-height: 1;
+}
+
+/* Samakan warna Tikrar menjadi merah (atau ubah hex sesuai selera) */
+.tikrar-glyph {
+  display: inline-block;
+  filter: hue-rotate(310deg) saturate(1.9) brightness(0.95);
+}
+
+/* Pastikan judul di tengah seragam di Beranda, Games, & Bonus */
+#view-hub .hub-title-hero,
+#view-games .hub-title-hero,
+#view-bonus .hub-title-hero {
+  margin: 12dvh 0 14px;
+  text-align: center;
+}

@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200" width="800" height="1200">
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#faf7ed"/>
+      <stop offset=".48" stop-color="#fff9ec"/>
+      <stop offset="1" stop-color="#f8efdf"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d8e8f0"/>
+      <stop offset=".28" stop-color="#e7eff0"/>
+      <stop offset=".55" stop-color="#fff0d5"/>
+      <stop offset="1" stop-color="#f8e6c9"/>
+    </linearGradient>
+    <linearGradient id="goldLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c9ae7c"/>
+      <stop offset=".5" stop-color="#e7d4ae"/>
+      <stop offset="1" stop-color="#c9ae7c"/>
+    </linearGradient>
+    <linearGradient id="blueLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8baec2"/>
+      <stop offset=".5" stop-color="#b1cbd7"/>
+      <stop offset="1" stop-color="#8baec2"/>
+    </linearGradient>
+    <linearGradient id="silhouette" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d8b98c" stop-opacity=".82"/>
+      <stop offset=".55" stop-color="#e8d0aa" stop-opacity=".58"/>
+      <stop offset="1" stop-color="#f7e9d0" stop-opacity=".05"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbf3e3" stop-opacity="0"/>
+      <stop offset=".28" stop-color="#fbf3e3" stop-opacity=".78"/>
+      <stop offset=".62" stop-color="#fbf3e3" stop-opacity=".98"/>
+      <stop offset="1" stop-color="#fbf3e3"/>
+    </linearGradient>
+    <filter id="blur20" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <filter id="blur8" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+    <clipPath id="inside">
+      <path d="M39 1200V431 Q39 405 58 389 C39 337 57 274 94 222 C137 162 204 128 278 101 Q350 75 400 43 Q450 75 522 101 C596 128 663 162 706 222 C743 274 761 337 742 389 Q761 405 761 431V1200Z"/>
+    </clipPath>
+    <g id="minaret" fill="url(#silhouette)">
+      <path d="M-13 425V320h26v105z"/>
+      <path d="M-17 322h34v-7h-34z"/>
+      <path d="M-12 315v-25q0-17 12-24 12 7 12 24v25z"/>
+      <path d="M-18 290l18-23 18 23z"/>
+      <path d="M0 267v-12" fill="none" stroke="#d8b98c" stroke-width="2"/>
+      <circle cy="254" r="2.5"/>
+      <path d="M-9 302h18M-9 309h18" fill="none" stroke="#f8ecd6" stroke-width="2" opacity=".7"/>
+      <path d="M-5 325v18M5 325v18" fill="none" stroke="#f8ecd6" stroke-width="2" opacity=".65"/>
+    </g>
+    <g id="smallDome" fill="url(#silhouette)">
+      <path d="M-39 435v-26q0-9 8-16l31-24 31 24q8 7 8 16v26z"/>
+      <path d="M-4 371q4-10 4-15 0 5 4 15" fill="none" stroke="#d8b98c" stroke-width="2"/>
+      <circle cy="354" r="2.3"/>
+    </g>
+    <g id="sideDome" fill="url(#silhouette)">
+      <path d="M-48 432v-29q0-13 10-22l38-28 38 28q10 9 10 22v29z"/>
+      <path d="M-4 354q4-9 4-15 0 6 4 15" fill="none" stroke="#d8b98c" stroke-width="2"/>
+      <path d="M-10 344q-4-10 3-15-2 8 6 10" fill="none" stroke="#d8b98c" stroke-width="2"/>
+    </g>
+  </defs>
+
+  <rect width="800" height="1200" fill="url(#paper)"/>
+
+  <g clip-path="url(#inside)">
+    <rect width="800" height="1200" fill="url(#sky)"/>
+    <!-- Soft clouds and warm horizon glow -->
+    <g fill="#fff" opacity=".48" filter="url(#blur8)">
+      <ellipse cx="150" cy="230" rx="90" ry="30"/>
+      <ellipse cx="210" cy="244" rx="52" ry="24"/>
+      <ellipse cx="650" cy="228" rx="92" ry="30"/>
+      <ellipse cx="590" cy="244" rx="55" ry="24"/>
+      <ellipse cx="400" cy="295" rx="260" ry="82" fill="#fff0d2" opacity=".65"/>
+    </g>
+    <ellipse cx="400" cy="350" rx="310" ry="130" fill="#fff0d5" opacity=".5" filter="url(#blur20)"/>
+
+    <!-- Distant mosque silhouette -->
+    <g>
+      <use href="#smallDome" transform="translate(133 0)"/>
+      <use href="#smallDome" transform="translate(667 0)"/>
+      <use href="#minaret" transform="translate(197 0)"/>
+      <use href="#minaret" transform="translate(603 0)"/>
+      <use href="#sideDome" transform="translate(286 0)"/>
+      <use href="#sideDome" transform="translate(514 0)"/>
+      <!-- central prayer hall and large dome -->
+      <path d="M326 420V382q0-17 12-26h124q12 9 12 26v38z" fill="url(#silhouette)"/>
+      <path d="M334 361c0-44 28-73 66-92 38 19 66 48 66 92v21H334z" fill="url(#silhouette)"/>
+      <path d="M400 270v-20" stroke="#d8b98c" stroke-width="2" fill="none"/>
+      <path d="M398 250c-13-9-9-22 2-24-4 8 0 14 9 15-3 8-6 10-11 9z" fill="#d8b98c"/>
+      <!-- arcade openings beneath the main dome -->
+      <g fill="#fff2df" opacity=".75">
+        <path d="M344 400v-15a5 5 0 0 1 10 0v15z"/>
+        <path d="M359 400v-17a5 5 0 0 1 10 0v17z"/>
+        <path d="M374 400v-19a5 5 0 0 1 10 0v19z"/>
+        <path d="M389 400v-20a5 5 0 0 1 10 0v20z"/>
+        <path d="M404 400v-20a5 5 0 0 1 10 0v20z"/>
+        <path d="M419 400v-19a5 5 0 0 1 10 0v19z"/>
+        <path d="M434 400v-17a5 5 0 0 1 10 0v17z"/>
+      </g>
+    </g>
+
+    <!-- Atmospheric fade that leaves the large writing area empty -->
+    <rect x="0" y="390" width="800" height="360" fill="url(#fade)"/>
+    <rect x="0" y="550" width="800" height="650" fill="url(#paper)" opacity=".96"/>
+  </g>
+
+  <!-- Outer fine gold contour -->
+  <path d="M19 1200V430q0-30 22-48C20 323 45 256 91 201c48-57 119-92 193-119Q355 57 400 24q45 33 116 58c74 27 145 62 193 119 46 55 71 122 50 181q22 18 22 48v770"
+        fill="none" stroke="#d8c69f" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Broad pale gold border -->
+  <path d="M29 1200V432q0-25 20-43C28 333 54 267 99 215c46-53 113-86 187-113Q354 75 400 42q46 33 114 60c74 27 141 60 187 113 45 52 71 118 50 174q20 18 20 43v768"
+        fill="none" stroke="#e7d6b6" stroke-width="11" stroke-linejoin="round"/>
+  <!-- Blue inner band -->
+  <path d="M32 1200V432q0-23 19-41C31 334 58 270 102 220c45-51 111-83 185-110Q354 82 400 50q46 32 113 60c74 27 140 59 185 110 44 50 71 114 51 171q19 18 19 41v768"
+        fill="none" stroke="url(#blueLine)" stroke-width="6.5" stroke-linejoin="round"/>
+  <!-- Inner gold pinstripe -->
+  <path d="M43 1200V434q0-19 17-36C42 342 68 280 111 233c43-47 105-78 179-104Q355 101 400 69q45 32 110 60c74 26 136 57 179 104 43 47 69 109 51 165q17 17 17 36v766"
+        fill="none" stroke="url(#goldLine)" stroke-width="2.2" stroke-linejoin="round"/>
+</svg>
