@@ -63,7 +63,7 @@
     </div>
   </section>
 
-  <!-- TAB 1: BERANDA UTAMA (BACA & TIKRAR + PROGRES 6 JAM) -->
+  <!-- TAB 1: BERANDA UTAMA -->
   <section id="view-hub" class="hidden">
     <div class="top-bar">
       <button type="button" class="pill" onclick="app.openProfilePage()">
@@ -71,8 +71,6 @@
         <span id="hubProfileName">-</span>
       </button>
       <div style="display:flex;gap:6px;align-items:center;">
-        <div class="pill pill-tikrar" title="Total tikrar"><span>🔁</span><span id="hubTikrarCount">0x</span></div>
-        <div class="pill pill-star" title="Total bintang"><span class="star-glyph">★</span><span id="hubStarsCount">0</span></div>
         <button type="button" class="icon-btn sound-toggle-btn" id="soundToggleBtn" onclick="app.toggleSound()" title="Suara">🔊</button>
         <button type="button" class="icon-btn" onclick="app.openInfoPage()" title="Info & Pembaruan">ℹ</button>
       </div>
@@ -83,16 +81,13 @@
       <span>Mode Offline aktif: fitur suara/audio daring dinonaktifkan; data yang sudah tersimpan tetap dapat digunakan.</span>
     </div>
 
-    <!-- HERO ILUSTRASI BG00.webp -->
-    <div class="hub-hero-banner">
-      <img src="https://raw.githubusercontent.com/dukunexcel/rinduQuran/main/assets/css/BG00.webp" alt="Fun Tahfidh" class="hub-hero-img" />
-      <div class="hub-hero-overlay">
-        <div class="hub-hero-title">Fun Tahfidh</div>
-        <div class="hub-hero-sub">Semangat muraja'ah hari ini!</div>
-      </div>
+    <!-- JUDUL TANPA KOTAK BANNER (BG00.webp JADI LATAR PENUH) -->
+    <div class="monument-header hub-title-hero">
+      <div class="hub-hero-title-clean">Fun Tahfidh</div>
+      <div class="hub-hero-sub-clean">Semangat muraja'ah hari ini!</div>
     </div>
 
-    <!-- KARTU PROGRES BELAJAR HARI INI (TARGET 6 JAM) -->
+    <!-- KARTU PROGRES BELAJAR HARI INI (KPI) -->
     <div class="daily-progress-card">
       <div class="daily-progress-title">Progres Hari Ini</div>
       <div class="daily-progress-grid">
@@ -148,7 +143,7 @@
       </button>
     </div>
 
-    <!-- Shortcut Desktop (Otomatis hilang di HP) -->
+    <!-- Shortcut Desktop -->
     <div class="desktop-only-shortcuts">
       <button type="button" class="hub-btn" onclick="app.showView('games')">
         <div class="hub-btn-left">
