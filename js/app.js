@@ -243,6 +243,15 @@ const app = {
     setText('hubStarsCount', totalStars);
 
     this.renderQariSelect();
+
+    setText('gamesTikrarCount', `${totalTikrar}x`);
+    setText('gamesStarsCount', totalStars);
+    setText('bonusTikrarCount', `${totalTikrar}x`);
+    setText('bonusStarsCount', totalStars);
+    setText('profileTikrarCount', `${totalTikrar}x`);
+    setText('profileStarsCount', totalStars);
+    setText('dailyTikrarStat', `${totalTikrar}x`);
+    setText('dailyStarsStat', totalStars);
   },
 
   openHub() {
@@ -990,6 +999,7 @@ const app = {
     const savedSound = localStorage.getItem('fun_tahfidh_sound');
     this.state.soundEnabled = savedSound !== '0';
     this.syncSoundToggleUI();
+    this.startDailyOpenTracker();
 
     await Promise.all([this.loader.fetchMasterIndex(), this.loader.fetchPageLabels()]);
     this.renderBonusMenu();
@@ -1109,11 +1119,10 @@ const app = {
   },
 
   syncSoundToggleUI() {
-    const btn = document.getElementById('soundToggleBtn');
-    if (btn) {
+    document.querySelectorAll('.sound-toggle-btn').forEach(btn => {
       btn.textContent = this.state.soundEnabled ? '🔊' : '🔇';
       btn.title = this.state.soundEnabled ? 'Suara Notifikasi Aktif' : 'Suara Notifikasi Senyap';
-    }
+    });
   },
 
   playSfx(type = 'tap') {
@@ -1559,6 +1568,46 @@ const app = {
     const input = document.getElementById('bonusSearchInput');
     if (input) input.value = '';
     this.filterBonusMenu('');
+  },
+
+  startDailyOpenTracker() {
+    const TARGET_SECONDS = 6 * 3600; // 6 jam
+    const KEY = 'fun_tahfidh_daily_time';
+    const getToday = () => new Date().toISOString().slice(0, 10);
+
+    const load = () => {
+      try {
+        const raw = JSON.parse(localStorage.getItem(KEY) || 'null');
+        if (raw && raw.date === getToday()) return Number(raw.seconds) || 0;
+      } catch (e) {}
+      return 0;
+    };
+
+    const render = (secs) => {
+      const pct = Math.min(100, Math.round((secs / TARGET_SECONDS) * 100));
+      const h = Math.floor(secs / 3600);
+      const m = Math.floor((secs % 3600) / 60);
+
+      const ring = document.getElementById('dailyTargetRing');
+      const pctEl = document.getElementById('dailyTargetPct');
+      const timeEl = document.getElementById('dailyOpenTime');
+      if (ring) ring.style.setProperty('--pct', `${pct}%`);
+      if (pctEl) pctEl.textContent = `${pct}%`;
+      if (timeEl) timeEl.textContent = `${h}j ${m}m`;
+    };
+
+    let secs = load();
+    render(secs);
+
+    if (this._dailyTrackerTimer) clearInterval(this._dailyTrackerTimer);
+    this._dailyTrackerTimer = setInterval(() => {
+      if (document.hidden) return; // hanya hitung saat aplikasi sedang aktif dibuka
+      const savedRaw = JSON.parse(localStorage.getItem(KEY) || 'null');
+      if (!savedRaw || savedRaw.date !== getToday()) secs = 0; // otomatis reset saat ganti hari
+      secs += 1;
+      localStorage.setItem(KEY, JSON.stringify({ date: getToday(), seconds: secs }));
+      render(secs);
+    }, 1000);
   }
 };
 
