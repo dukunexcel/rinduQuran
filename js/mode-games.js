@@ -40,25 +40,24 @@ function createGamesController(deps) {
     const mode = (state.arena && state.arena.mode) || state.gameMode;
     const isDoa = Boolean(state.arena && state.arena.isDoa);
 
-    const activeQariId = state.activeQariId || 'Alafasy';
-    const qariList = (state.qariList && state.qariList.length)
-      ? state.qariList
-      : [
-          { id: 'Alafasy', name: 'Alafasy' },
-          { id: 'Husary', name: 'Al-Husary' },
-          { id: 'AbdulBaset', name: 'Abdul Basit' }
-        ];
-
-    const qariOptionsHtml = qariList.map(q =>
-      `<option value="${q.id}" ${q.id === activeQariId ? 'selected' : ''}>${q.name}</option>`
-    ).join('');
+    const profile = getActiveProfile();
+    const qariList = (state.qarisConfig && Array.isArray(state.qarisConfig.qaris))
+      ? state.qarisConfig.qaris
+      : [];
+    const activeQariId = (profile && profile.activeQariId)
+      || state.activeQariId
+      || (qariList[0] ? qariList[0].id : '');
 
     const qariControlsHtml = isDoa
       ? ''
       : `
-        <select id="gameQariSelect" class="bulb-pill qari-select-pill" onchange="app.setActiveQari(this.value)" title="Pilih Qari">
-          ${qariOptionsHtml}
-        </select>
+        ${
+          qariList.length > 0
+            ? `<select id="gameQariSelect" class="bulb-pill qari-select-pill" onchange="app.setActiveQari(this.value)" title="Pilih Qari">
+                ${qariList.map(q => `<option value="${q.id}" ${q.id === activeQariId ? 'selected' : ''}>${q.name}</option>`).join('')}
+              </select>`
+            : ''
+        }
         <button type="button" class="bulb-pill qari-pill" id="qariPlayBtn" onclick="app.playCurrentAyahAudio()">🔊 Dengarkan</button>
       `;
 
