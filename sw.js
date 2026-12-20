@@ -1,4 +1,4 @@
-const CACHE_NAME = 'fun-tahfidh-v8';
+const CACHE_NAME = 'fun-tahfidh-v11';
 const CORE_ASSETS = [
   './',
   './index.html',
