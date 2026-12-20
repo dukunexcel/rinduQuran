@@ -1018,7 +1018,7 @@ const app = {
     localStorage.setItem('fun_tahfidh_sound', this.state.soundEnabled ? '1' : '0');
     this.syncSoundToggleUI();
     if (this.state.soundEnabled) {
-      this.playSfx('tap');
+      this.('tap');
     }
   },
 
@@ -1041,7 +1041,7 @@ const app = {
       const ctx = this._audioCtx;
       const now = ctx.currentTime;
 
-      const beep = (freq, start, dur, vol = 0.08, wave = 'sine') => {
+      const beep = (freq, start, dur, vol = 0.35, wave = 'sine') => {
         const osc = ctx.createOscillator();
         const gain = ctx.createGain();
         osc.type = wave;
@@ -1055,18 +1055,21 @@ const app = {
       };
 
       if (type === 'mic') {
-        beep(660, now, 0.09, 0.07);
+        beep(784, now, 0.1, 0.35, 'sine');
       } else if (type === 'ok') {
-        beep(523.25, now, 0.09, 0.06);
-        beep(659.25, now + 0.08, 0.12, 0.06);
+        beep(587.33, now, 0.1, 0.35, 'sine');
+        beep(880, now + 0.08, 0.14, 0.4, 'sine');
       } else if (type === 'done') {
-        beep(523.25, now, 0.12, 0.08);
-        beep(659.25, now + 0.1, 0.12, 0.08);
-        beep(783.99, now + 0.2, 0.22, 0.09);
+        beep(523.25, now, 0.12, 0.4, 'sine');
+        beep(659.25, now + 0.1, 0.12, 0.4, 'sine');
+        beep(783.99, now + 0.2, 0.14, 0.45, 'sine');
+        beep(1046.5, now + 0.32, 0.25, 0.5, 'sine');
       } else if (type === 'wrong') {
-        beep(220, now, 0.14, 0.08, 'triangle');
+        // 2 nada buzzer tegas di frekuensi menengah agar tembus di speaker HP
+        beep(440, now, 0.13, 0.5, 'square');
+        beep(311, now + 0.12, 0.2, 0.5, 'square');
       } else {
-        beep(580, now, 0.06, 0.05);
+        beep(660, now, 0.07, 0.3, 'sine');
       }
     } catch (e) {
       // Abaikan jika browser membatasi autoplay audio
