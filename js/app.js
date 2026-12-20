@@ -88,6 +88,8 @@ const app = {
     if (this.offline) {
       this.offline.syncConnectivityUI();
     }
+
+    this.syncMobileChrome(viewName);
   },
 
   getJuzPageSpec(juzObj) {
@@ -1375,6 +1377,206 @@ const app = {
       ? `Baca & Tikrar: ★ ${totalStarsEarned}/${spec.pages.length * 3} • 🔁 ${totalJuzTikrar}x`
       : `${MODE_LABELS[activeMode]} (L${activeLevel}): ★ ${totalStarsEarned}/${spec.pages.length * 3}`;
     document.getElementById('juzStarsCounter').textContent = counterText;
+  },
+
+  // 1. Deteksi apakah perangkat adalah HP (Android/iOS) atau layar kecil
+  isMobileDevice() {
+    return window.matchMedia('(max-width: 768px)').matches ||
+           window.matchMedia('(hover: none) and (pointer: coarse)').matches;
+  },
+
+  // 2. Mengatur visibilitas & status aktif Bottom Deck Menu + Tombol Melayang Juz
+  syncMobileChrome(viewName) {
+    const isMobile = this.isMobileDevice();
+    document.body.classList.toggle('has-mobile-deck', isMobile);
+
+    const deck = document.getElementById('mobileDeckNav');
+    if (deck) {
+      // Deck hanya muncul di HP dan jika profil sudah dibuat/dipilih
+      const hideDeck = !isMobile || !this.getActiveProfile();
+      deck.classList.toggle('hidden', hideDeck);
+
+      // Tentukan tombol deck mana yang sedang aktif
+      const activeKey = viewName === 'profile'
+        ? 'profile'
+        : (this.state.activeBonusCollection || this.state.activeBonusMeta)
+          ? 'bonus'
+          : (viewName === 'home' || viewName === 'arena' || viewName === 'sambung')
+            ? (this.state.gameMode === 'baca' ? 'baca' : 'games')
+            : 'baca';
+
+      ['baca', 'games', 'bonus', 'profile'].forEach(k => {
+        const btn = document.getElementById(`deck-${k}`);
+        if (btn) btn.classList.toggle('active', k === activeKey);
+      });
+    }
+
+    // Perbarui angka Juz pada tombol melayang
+    const fjBtn = document.getElementById('floatingJuzBtn');
+    const fjNum = document.getElementById('floatingJuzNum');
+    const activeJuzObj = this.state.juzList[this.state.juzIndex];
+    if (fjNum && activeJuzObj) fjNum.textContent = activeJuzObj.juz;
+
+    // Tombol melayang Juz hanya muncul di mode Baca & Games (bukan di Hub, Profil, atau Bonus)
+    if (fjBtn) {
+      const showDialBtn = isMobile &&
+        !this.state.activeBonusCollection &&
+        !this.state.activeBonusMeta &&
+        (viewName === 'home' || viewName === 'arena' || viewName === 'sambung');
+      fjBtn.classList.toggle('hidden', !showDialBtn);
+    }
+  },
+
+  // 3. Aksi ketika 4 tombol di Bottom Deck Menu ditekan
+  openDeckMenu(key) {
+    this.toggleGamesSheet(false);
+    if (key === 'baca') {
+      this.selectHubMode('baca');
+      return;
+    }
+    if (key === 'games') {
+      this.toggleGamesSheet(true);
+      return;
+    }
+    if (key === 'bonus') {
+      this.openHub();
+      setTimeout(() => {
+        const el = document.getElementById('bonusSectionLabel');
+        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        const input = document.getElementById('bonusSearchInput');
+        if (input) input.focus({ preventScroll: true });
+      }, 120);
+      return;
+    }
+    if (key === 'profile') {
+      this.openProfilePage();
+    }
+  },
+
+  // 4. Buka / tutup popup pilihan Games (Susun Ayat, Tasmi', Sambung Halaman)
+  toggleGamesSheet(show) {
+    const sheet = document.getElementById('mobileGamesSheet');
+    if (sheet) sheet.classList.toggle('hidden', !show);
+  },
+
+  // 5. Membuka dial melingkar (jam analog) berisi angka Juz 1-30
+  openJuzDial() {
+    const backdrop = document.getElementById('juzDialBackdrop');
+    const face = document.getElementById('juzClockFace');
+    if (!backdrop || !face) return;
+
+    const currentJuz = (this.state.juzList[this.state.juzIndex] && this.state.juzList[this.state.juzIndex].juz) || 30;
+    const centerNum = document.getElementById('juzDialCenterNum');
+    if (centerNum) centerNum.textContent = currentJuz;
+
+    // Hapus tombol angka lama agar tidak menumpuk saat dibuka ulang
+    face.querySelectorAll('.juz-dial-node').forEach(el => el.remove());
+
+    const cx = 140; // titik tengah X (karena ukuran dial 280x280)
+    const cy = 140; // titik tengah Y
+
+    // Bagi 30 Juz menjadi 2 cincin agar tidak berdesakan:
+    // - Cincin luar (radius 116px): Juz 1 sampai 18
+    // - Cincin dalam (radius 76px): Juz 19 sampai 30
+    for (let j = 1; j <= 30; j++) {
+      const isOuter = j <= 18;
+      const idxInRing = isOuter ? (j - 1) : (j - 19);
+      const totalInRing = isOuter ? 18 : 12;
+      const radius = isOuter ? 116 : 76;
+
+      // -Math.PI / 2 agar angka pertama mulai dari posisi jam 12 (atas)
+      const angle = (idxInRing / totalInRing) * (Math.PI * 2) - Math.PI / 2;
+      const x = cx + radius * Math.cos(angle);
+      const y = cy + radius * Math.sin(angle);
+
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = `juz-dial-node${isOuter ? '' : ' ring-inner'}${j === currentJuz ? ' active' : ''}`;
+      btn.style.left = `${x}px`;
+      btn.style.top = `${y}px`;
+      btn.textContent = j;
+      btn.onclick = () => this.selectJuzFromDial(j);
+      face.appendChild(btn);
+    }
+
+    backdrop.classList.remove('hidden');
+  },
+
+  // 6. Menutup dial melingkar Juz
+  closeJuzDial() {
+    const backdrop = document.getElementById('juzDialBackdrop');
+    if (backdrop) backdrop.classList.add('hidden');
+  },
+
+  // 7. Aksi ketika salah satu angka Juz (1-30) di dial ditekan
+  selectJuzFromDial(juzNum) {
+    const targetIdx = this.state.juzList.findIndex(j => Number(j.juz) === Number(juzNum));
+    if (targetIdx < 0) {
+      this.closeJuzDial();
+      return;
+    }
+    this.state.juzIndex = targetIdx;
+    this.state.wheelDraftIndex = targetIdx;
+    this.closeJuzDial();
+
+    const fjNum = document.getElementById('floatingJuzNum');
+    if (fjNum) fjNum.textContent = juzNum;
+
+    // Jika sedang di mode Sambung Halaman, langsung muat ulang Sambung Halaman di Juz baru
+    const sambungVisible = !document.getElementById('view-sambung').classList.contains('hidden');
+    if (sambungVisible) {
+      this.games.openSambungHalaman(0);
+    } else {
+      this.showView('home');
+      this.renderHome(false);
+    }
+  },
+
+  // 8. Filter pencarian daftar menu Bonus & Pendamping
+  filterBonusMenu(rawQuery = '') {
+    const q = String(rawQuery || '').trim().toLowerCase();
+    const clearBtn = document.getElementById('bonusSearchClear');
+    if (clearBtn) clearBtn.classList.toggle('hidden', !q);
+
+    const listEl = document.getElementById('bonusMenuList');
+    if (!listEl) return;
+
+    const items = Array.isArray(this.state.bonusMenuItems) ? this.state.bonusMenuItems : [];
+    const filtered = !q
+      ? items
+      : items.filter(item =>
+          String(item.title || '').toLowerCase().includes(q) ||
+          String(item.desc || '').toLowerCase().includes(q) ||
+          String(item.badge || '').toLowerCase().includes(q)
+        );
+
+    if (filtered.length === 0) {
+      listEl.innerHTML = `<div class="bonus-empty-state">Tidak ditemukan bacaan untuk "<strong>${rawQuery}</strong>".</div>`;
+      return;
+    }
+
+    listEl.innerHTML = filtered.map(item => `
+      <button type="button" class="hub-btn" onclick="app.openBonusSection('${item.id}')">
+        <div class="hub-btn-left">
+          <div class="hub-icon">${item.icon || '📄'}</div>
+          <div>
+            <div class="hub-title">${item.title}</div>
+            <div class="hub-desc">${item.desc || ''}</div>
+          </div>
+        </div>
+        <div class="hub-right-meta">
+          ${item.badge ? `<span class="hub-badge">${item.badge}</span>` : ''}
+          <span>›</span>
+        </div>
+      </button>
+    `).join('');
+  },
+
+  // 9. Tombol silang (✕) untuk menghapus teks pencarian bonus
+  clearBonusSearch() {
+    const input = document.getElementById('bonusSearchInput');
+    if (input) input.value = '';
+    this.filterBonusMenu('');
   },
 
   stepArenaPage(delta) {
