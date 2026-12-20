@@ -1155,6 +1155,42 @@ main {
   }
 }
 
+/* =========================================================
+   LAYOUT 1/3 ATAS LEGA + 2/3 BAWAH UNTUK KONTEN UTAMA
+   (Berlaku di Tab Beranda, Games, Bonus, dan Profil)
+   ========================================================= */
+#view-hub,
+#view-games,
+#view-bonus,
+#view-profile {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Status bar tetap terkunci rapi di paling atas */
+#view-hub > .top-bar,
+#view-games > .top-bar,
+#view-bonus > .top-bar,
+#view-profile > .top-bar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  flex-shrink: 0;
+}
+
+/* Elemen pertama tepat setelah .top-bar didorong ke 1/3 layar bawah */
+#view-hub > .top-bar + *,
+#view-games > .top-bar + *,
+#view-bonus > .top-bar + *,
+#view-profile > .top-bar + * {
+  margin-top: calc(33dvh - 54px); /* 33dvh dikurangi perkiraan tinggi .top-bar */
+}
+
+/* Khusus jika di Beranda ada offlineBanner yang sedang disembunyikan (.hidden) */
+#view-hub > .offline-banner.hidden + * {
+  margin-top: calc(33dvh - 54px);
+}
+
 /* KARTU PROGRES BELAJAR HARI INI (RING 6 JAM) */
 .daily-progress-card {
   background: #FFFFFF;
