@@ -112,7 +112,7 @@ function createAudioVoiceController(deps) {
       micBtn.classList.add('listening');
       micBtn.innerHTML = (state.arena && state.arena.isBonusDoa)
         ? '⏹️ Stop'
-        : '⏹️ Sedang Mendengarkan... (Ketuk untuk Stop)';
+        : '⏹️ Berhenti';
     }
 
     rec.onresult = (event) => {
