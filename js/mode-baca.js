@@ -871,26 +871,39 @@ function createBacaTikrarController(deps) {
     frame.classList.toggle('doa-scroll-mode', Boolean(sess.isDoa));
 
     if (sess.isBonusDoa) {
-      const headerHtml = sess.renderedLines
-        .filter(ln => ln.type === 'header' || ln.type === 'bismillah')
-        .map(ln => `<div class="mushaf-line-row mushaf-line-${ln.type} arabic">${ln.text}</div>`)
-        .join('');
-
-      const wordsHtml = sess.tokens.map((tok, idx) => {
-        const classes = ['m-word', 'read-plain'];
-        const isSolved = idx < sess.cursor || sess.bonusPhase === 'arti' || sess.bonusPhase === 'done';
-        if (sess.bonusLevel === 1) {
-          if (idx === sess.cursor && sess.cursor < sess.tokens.length) classes.push('read-highlight');
-        } else if (sess.bonusLevel === 2 || sess.bonusLevel === 3) {
-          if (!isSolved) {
-            classes.push('bonus-ghost');
-            if (sess.bonusLevel === 3 && idx === sess.cursor) classes.push('read-highlight');
-          }
-        } else if (sess.bonusLevel === 4) {
-          if (!isSolved) classes.push('bonus-blind');
+      const contentHtml = sess.renderedLines.map(ln => {
+        if (ln.type === 'header' || ln.type === 'bismillah') {
+          return `<div class="mushaf-line-row mushaf-line-${ln.type} arabic">${ln.text}</div>`;
         }
-        return `<span id="aw-${idx}" class="${classes.join(' ')}" onclick="app.baca.jumpToToken(${idx})">${tok.text}</span>`;
-      }).join(' ');
+
+        const blockWordsHtml = (ln.wordIndices || []).map(item => {
+          if (item.isOrnament) {
+            if (item.isWaqaf) {
+              return `<span style="color:var(--terracotta);margin:0 1px;">${item.text}</span>`;
+            }
+            return `<span class="ayah-end-mark">${item.text.replace('۝', '')}</span>`;
+          }
+
+          const idx = item.tokenIdx;
+          const tok = sess.tokens[idx];
+          const classes = ['m-word', 'read-plain'];
+          const isSolved = idx < sess.cursor || sess.bonusPhase === 'arti' || sess.bonusPhase === 'done';
+
+          if (sess.bonusLevel === 1) {
+            if (idx === sess.cursor && sess.cursor < sess.tokens.length) classes.push('read-highlight');
+          } else if (sess.bonusLevel === 2 || sess.bonusLevel === 3) {
+            if (!isSolved) {
+              classes.push('bonus-ghost');
+              if (sess.bonusLevel === 3 && idx === sess.cursor) classes.push('read-highlight');
+            }
+          } else if (sess.bonusLevel === 4) {
+            if (!isSolved) classes.push('bonus-blind');
+          }
+          return `<span id="aw-${idx}" class="${classes.join(' ')}" onclick="app.baca.jumpToToken(${idx})">${tok.text}</span>`;
+        }).join(' ');
+
+        return `<div class="doa-justify-block arabic" style="margin-bottom:10px;">${blockWordsHtml}</div>`;
+      }).join('');
 
       let artiHtml = '';
       if (sess.artiWords.length > 0) {
@@ -906,7 +919,7 @@ function createBacaTikrarController(deps) {
         artiHtml = `<div class="doa-arti-block"><span class="arti-prefix">Artinya:</span> ${artiWordsHtml}</div>`;
       }
 
-      frame.innerHTML = `${headerHtml}<div class="doa-justify-block arabic">${wordsHtml}</div>${artiHtml}`;
+      frame.innerHTML = `${contentHtml}${artiHtml}`;
       renderBonusBottomDock(sess, entry);
       syncConnectivityUI();
       return;
