@@ -1,0 +1,30 @@
+{
+  "title": "Bacaan Tahlil",
+  "titleAr": "التَّهْلِيْلُ",
+  "items": [
+    {
+      "id": "tahlil-singkat",
+      "title": "Tahlil Singkat",
+      "titleAr": "التَّهْلِيْلُ الْمُخْتَصَرُ",
+      "lines": []
+    },
+    {
+      "id": "doa-tahlil-singkat",
+      "title": "Doa Tahlil Singkat",
+      "titleAr": "دُعَاءُ التَّهْلِيْلِ الْمُخْتَصَرِ",
+      "lines": []
+    },
+    {
+      "id": "tahlil-lengkap",
+      "title": "Tahlil Lengkap",
+      "titleAr": "التَّهْلِيْلُ الْكَامِلُ",
+      "lines": []
+    },
+    {
+      "id": "doa-tahlil-lengkap",
+      "title": "Doa Tahlil Lengkap",
+      "titleAr": "دُعَاءُ التَّهْلِيْلِ الْكَامِلِ",
+      "lines": []
+    }
+  ]
+}
