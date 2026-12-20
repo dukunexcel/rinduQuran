@@ -894,3 +894,16 @@
   letter-spacing: 1px;
   font-size: 0.82rem;
 }
+
+.dock-top.dock-top-right {
+  justify-content: flex-end;
+}
+
+.qari-select-pill {
+  max-width: 130px;
+  padding: 3px 8px;
+  font-weight: 700;
+  background-color: rgba(164, 181, 196, 0.22);
+  color: var(--navy-deep);
+  outline: none;
+}
