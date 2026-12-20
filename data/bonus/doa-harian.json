@@ -5,194 +5,472 @@
     {
       "id": "taawwudz",
       "title": "Ta'awwudz",
-      "titleAr": "",
-      "lines": []
+      "titleAr": "التَّعَوُّذُ",
+      "lines": [
+        {
+          "line": 1,
+          "type": "text",
+          "text": "أَعُوْذُ بِاللّٰهِ مِنَ الشَّيْطَانِ الرَّجِيْمِ",
+          "arti": "Aku berlindung kepada Allah dari godaan setan yang terkutuk."
+        }
+      ]
     },
     {
       "id": "basmalah",
       "title": "Basmalah",
-      "titleAr": "",
-      "lines": []
+      "titleAr": "البَسْمَلَةُ",
+      "lines": [
+        {
+          "line": 1,
+          "type": "text",
+          "text": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+          "arti": "Dengan menyebut nama Allah, Yang Maha Pengasih lagi Maha Penyayang."
+        }
+      ]
     },
     {
       "id": "syahadatain",
       "title": "Syahadatain",
-      "titleAr": "",
-      "lines": []
+      "titleAr": "الشَّهَادَتَيْنِ",
+      "lines": [
+        {
+          "line": 1,
+          "type": "text",
+          "text": "أَشْهَدُ أَنْ لَّا إِلٰهَ إِلَّا اللّٰهُ",
+          "arti": "Aku bersaksi bahwa sesungguhnya tiada tuhan selain Allah,"
+        },
+        {
+          "line": 2,
+          "type": "text",
+          "text": "وَأَشْهَدُ أَنَّ مُحَمَّدًا رَّسُوْلُ اللّٰهِ",
+          "arti": "dan Aku bersaksi bahwa sesungguhnya Nabi Muhammad adalah utusan Allah."
+        }
+      ]
     },
     {
       "id": "tasbih",
       "title": "Tasbih",
-      "titleAr": "",
-      "lines": []
+      "titleAr": "التَّسْبِيْحُ",
+      "lines": [
+        {
+          "line": 1,
+          "type": "text",
+          "text": "سُبْحَانَ اللّٰهِ",
+          "arti": "Maha Suci Allah."
+        }
+      ]
     },
     {
       "id": "hamdalah",
       "title": "Hamdalah",
-      "titleAr": "",
-      "lines": []
+      "titleAr": "الحَمْدَلَةُ",
+      "lines": [
+        {
+          "line": 1,
+          "type": "text",
+          "text": "اَلْحَمْدُ لِلّٰهِ رَبِّ الْعَالَمِيْنَ",
+          "arti": "Segala puji bagi Allah, Tuhan semesta alam."
+        }
+      ]
     },
     {
       "id": "tahlil",
       "title": "Tahlil",
-      "titleAr": "",
-      "lines": []
+      "titleAr": "التَّهْلِيْلُ",
+      "lines": [
+        {
+          "line": 1,
+          "type": "text",
+          "text": "لَا إِلٰهَ إِلَّا اللّٰهُ",
+          "arti": "Tiada tuhan selain Allah."
+        }
+      ]
     },
     {
       "id": "takbir",
       "title": "Takbir",
-      "titleAr": "",
-      "lines": []
+      "titleAr": "التَّكْبِيْرُ",
+      "lines": [
+        {
+          "line": 1,
+          "type": "text",
+          "text": "اَللّٰهُ أَكْبَرُ",
+          "arti": "Allah Maha Besar."
+        }
+      ]
     },
     {
       "id": "hauqolah",
       "title": "Hauqolah",
-      "titleAr": "",
-      "lines": []
+      "titleAr": "الحَوْقَلَةُ",
+      "lines": [
+        {
+          "line": 1,
+          "type": "text",
+          "text": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللّٰهِ الْعَلِيِّ الْعَظِيْمِ",
+          "arti": "Tiada daya dan upaya kecuali dengan pertolongan Allah, Yang Maha Luhur dan Maha Agung."
+        }
+      ]
     },
     {
       "id": "istirja",
       "title": "Istirja'",
-      "titleAr": "",
-      "lines": []
+      "titleAr": "الإِسْتِرْجَاعُ",
+      "lines": [
+        {
+          "line": 1,
+          "type": "text",
+          "text": "إِنَّا لِلّٰهِ وَإِنَّا إِلَيْهِ رَاجِعُوْنَ",
+          "arti": "Sesungguhnya kami milik Allah dan hanya kepada-Nya kami kembali."
+        }
+      ]
     },
     {
       "id": "doa-sebelum-belajar",
       "title": "Doa Sebelum Belajar",
-      "titleAr": "",
-      "lines": []
+      "titleAr": "دُعَاءُ قَبْلَ التَّعَلُّمِ",
+      "lines": [
+        {
+          "line": 1,
+          "type": "text",
+          "text": "أَعُوْذُ بِاللّٰهِ مِنَ الشَّيْطَانِ الرَّجِيْمِ،",
+          "arti": ""
+        },
+        {
+          "line": 2,
+          "type": "text",
+          "text": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ ۝١ اَلْحَمْدُ لِلّٰهِ رَبِّ الْعَالَمِيْنَ ۝٢ الرَّحْمٰنِ الرَّحِيْمِ ۝٣ مٰلِكِ يَوْمِ الدِّيْنِ ۝٤ إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِيْنُ ۝٥ اِهْدِنَا الصِّرَاطَ الْمُسْتَقِيْمَ ۝٦ صِرَاطَ الَّذِيْنَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوْبِ عَلَيْهِمْ وَلَا الضَّالِّيْنَ ۝٧",
+          "arti": ""
+        },
+        {
+          "line": 3,
+          "type": "text",
+          "text": "رَبِّ اغْفِرْ لِيْ وَلِوَالِدَيَّ وَلِلْمُؤْمِنِيْنَ (اٰمِيْنَ)،",
+          "arti": ""
+        },
+        {
+          "line": 4,
+          "type": "text",
+          "text": "رَضِيْتُ بِاللّٰهِ رَبًّا، وَبِالْإِسْلَامِ دِيْنًا، وَبِمُحَمَّدٍ نَبِيًّا وَّرَسُوْلًا، رَبِّ زِدْنِيْ عِلْمًا، وَارْزُقْنِيْ فَهْمًا، اٰمِيْنَ يَا رَبَّ الْعَالَمِيْنَ",
+          "arti": ""
+        }
+      ]
     },
     {
       "id": "doa-sesudah-belajar",
       "title": "Doa Sesudah Belajar",
-      "titleAr": "",
-      "lines": []
+      "titleAr": "دُعَاءُ بَعْدَ التَّعَلُّمِ",
+      "lines": [
+        {
+          "line": 1,
+          "type": "text",
+          "text": "اَللّٰهُمَّ إِنِّيْ أَسْتَوْدِعُكَ مَا عَلَّمْتَنِيْهِ، فَارْدُدْهُ إِلَيَّ عِنْدَ احْتِيَاجِيْ إِلَيْهِ، وَلَا تَنْسَنِيْهِ يَا رَبَّ الْعَالَمِيْنَ",
+          "arti": "Ya Allah, sesungguhnya aku menitipkan kepada-Mu atas apa yang telah Engkau ajarkan kepadaku. Maka kembalikanlah ia kepadaku dikala aku membutuhkannya, jangan pula Engkau lupakan aku padanya, Wahai Tuhan semesta alam."
+        }
+      ]
     },
     {
       "id": "doa-sesudah-membaca-al-quran",
       "title": "Doa Sesudah Membaca Al-Qur'an",
-      "titleAr": "",
-      "lines": []
+      "titleAr": "دُعَاءُ بَعْدَ قِرَاءَةِ الْقُرْآنِ",
+      "lines": [
+        {
+          "line": 1,
+          "type": "text",
+          "text": "اَللّٰهُمَّ ارْحَمْنِيْ بِالْقُرْآنِ، وَاجْعَلْهُ لِيْ إِمَامًا وَنُوْرًا وَهُدًى وَرَحْمَةً، اَللّٰهُمَّ ذَكِّرْنِيْ مِنْهُ مَا نَسِيْتُ وَعَلِّمْنِيْ مِنْهُ مَا جَهِلْتُ، وَارْزُقْنِيْ تِلَاوَتَهُ آنَاءَ اللَّيْلِ وَأَطْرَافَ النَّهَارِ، وَاجْعَلْهُ لِيْ حُجَّةً يَا رَبَّ الْعَالَمِيْنَ",
+          "arti": "Ya Allah, curahkanlah rahmat-Mu kepadaku dengan berkah Al-Qur'an ini, dan jadikanlah ia sebagai panutan, cahaya, petunjuk, dan rahmat bagiku. Ya Allah, ingatkanlah aku terhadap ayat-ayat Al-Qur'an yang aku terlupa darinya, dan ajarkanlah aku apa saja yang belum aku ketahui darinya, dan berilah aku karunia untuk membacanya di tengah malam dan penghujung siang, dan jadikanlah ia sebagai pembela bagiku, Wahai Tuhan semesta alam."
+        }
+      ]
     },
     {
       "id": "doa-sebelum-makan-dan-minum",
       "title": "Doa Sebelum Makan dan Minum",
-      "titleAr": "",
-      "lines": []
+      "titleAr": "دُعَاءُ قَبْلَ الطَّعَامِ وَالشَّرَابِ",
+      "lines": [
+        {
+          "line": 1,
+          "type": "text",
+          "text": "اَللّٰهُمَّ بَارِكْ لَنَا فِيْمَا رَزَقْتَنَا وَقِنَا عَذَابَ النَّارِ",
+          "arti": "Ya Allah, berilah keberkahan pada kami atas rizki yang telah Engkau berikan dan jagalah kami dari siksa neraka."
+        }
+      ]
     },
     {
       "id": "doa-sesudah-makan-dan-minum",
       "title": "Doa Sesudah Makan dan Minum",
-      "titleAr": "",
-      "lines": []
+      "titleAr": "دُعَاءُ بَعْدَ الطَّعَامِ وَالشَّرَابِ",
+      "lines": [
+        {
+          "line": 1,
+          "type": "text",
+          "text": "اَلْحَمْدُ لِلّٰهِ الَّذِيْ أَطْعَمَنَا وَسَقَانَا وَجَعَلَنَا مِنَ الْمُسْلِمِيْنَ",
+          "arti": "Segala puji bagi Allah yang telah memberi kami makan dan minum, serta menjadikan kami termasuk dari golongan orang-orang Islam."
+        }
+      ]
     },
     {
       "id": "doa-sebelum-tidur",
       "title": "Doa Sebelum Tidur",
-      "titleAr": "",
-      "lines": []
+      "titleAr": "دُعَاءُ قَبْلَ النَّوْمِ",
+      "lines": [
+        {
+          "line": 1,
+          "type": "text",
+          "text": "بِاسْمِكَ اللّٰهُمَّ أَحْيَا وَأَمُوْتُ",
+          "arti": "Dengan menyebut nama-Mu Ya Allah, aku hidup dan aku mati."
+        }
+      ]
     },
     {
       "id": "doa-bangun-tidur",
       "title": "Doa Bangun Tidur",
-      "titleAr": "",
-      "lines": []
+      "titleAr": "دُعَاءُ الاِسْتِيْقَاظِ مِنَ النَّوْمِ",
+      "lines": [
+        {
+          "line": 1,
+          "type": "text",
+          "text": "اَلْحَمْدُ لِلّٰهِ الَّذِيْ أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُوْرُ",
+          "arti": "Segala puji bagi Allah yang telah menghidupkan kami sesudah tidur kami, serta kepada-Nya kami kembali."
+        }
+      ]
     },
     {
       "id": "doa-ketika-bersin",
       "title": "Doa Ketika Bersin",
-      "titleAr": "",
-      "lines": []
+      "titleAr": "دُعَاءُ الْعُطَاسِ",
+      "lines": [
+        {
+          "line": 1,
+          "type": "header",
+          "text": "Bagi yang bersin berdoa:",
+          "arti": ""
+        },
+        {
+          "line": 2,
+          "type": "text",
+          "text": "اَلْحَمْدُ لِلّٰهِ",
+          "arti": "Segala puji adalah milik Allah."
+        },
+        {
+          "line": 3,
+          "type": "header",
+          "text": "Bagi yang mendengar mendoakan:",
+          "arti": ""
+        },
+        {
+          "line": 4,
+          "type": "text",
+          "text": "يَرْحَمُكَ اللّٰهُ",
+          "arti": "Semoga engkau dirahmati Allah."
+        },
+        {
+          "line": 5,
+          "type": "header",
+          "text": "Kemudian yang bersin mendoakannya:",
+          "arti": ""
+        },
+        {
+          "line": 6,
+          "type": "text",
+          "text": "يَهْدِيْكُمُ اللّٰهُ",
+          "arti": "Semoga Allah memberi petunjuk kepadamu."
+        }
+      ]
     },
     {
       "id": "doa-masuk-masjid-atau-musholla",
       "title": "Doa Masuk Masjid atau Musholla",
-      "titleAr": "",
-      "lines": []
+      "titleAr": "دُعَاءُ دُخُوْلِ الْمَسْجِدِ",
+      "lines": [
+        {
+          "line": 1,
+          "type": "text",
+          "text": "اَللّٰهُمَّ اغْفِرْ لِيْ ذُنُوْبِيْ وَافْتَحْ لِيْ أَبْوَابَ رَحْمَتِكَ",
+          "arti": "Ya Allah, ampunilah dosa-dosaku, dan bukakanlah untukku pintu-pintu rahmat-Mu."
+        }
+      ]
     },
     {
       "id": "doa-keluar-masjid-atau-musholla",
       "title": "Doa Keluar Masjid atau Musholla",
-      "titleAr": "",
-      "lines": []
+      "titleAr": "دُعَاءُ خُرُوْجِ الْمَسْجِدِ",
+      "lines": [
+        {
+          "line": 1,
+          "type": "text",
+          "text": "اَللّٰهُمَّ اغْفِرْ لِيْ ذُنُوْبِيْ وَافْتَحْ لِيْ أَبْوَابَ فَضْلِكَ",
+          "arti": "Ya Allah, ampunilah dosa-dosaku dan bukakanlah untukku pintu-pintu kemurahan-Mu"
+        }
+      ]
     },
     {
       "id": "doa-untuk-kedua-orang-tua",
       "title": "Doa untuk Kedua Orang Tua",
-      "titleAr": "",
-      "lines": []
+      "titleAr": "دُعَاءُ لِلْوَالِدَيْنِ",
+      "lines": [
+        {
+          "line": 1,
+          "type": "text",
+          "text": "اَللّٰهُمَّ اغْفِرْ لِيْ وَلِوَالِدَيَّ وَارْحَمْهُمَا كَمَا رَبَّيَانِيْ صَغِيْرًا",
+          "arti": "Ya Allah, ampunilah aku juga kedua orang tuaku serta kasihilah keduanya sebagaimana mereka mendidikku semenjak kecil."
+        }
+      ]
     },
     {
       "id": "doa-masuk-wc-atau-kamar-mandi",
       "title": "Doa Masuk WC atau Kamar Mandi",
-      "titleAr": "",
-      "lines": []
+      "titleAr": "دُعَاءُ دُخُوْلِ الْخَلَاءِ",
+      "lines": [
+        {
+          "line": 1,
+          "type": "text",
+          "text": "اَللّٰهُمَّ إِنِّيْ أَعُوْذُ بِكَ مِنَ الْخُبُثِ وَالْخَبَائِثِ",
+          "arti": "Ya Allah, sesungguhnya aku berlindung kepada-Mu dari kejahatan setan laki-laki dan setan perempuan."
+        }
+      ]
     },
     {
       "id": "doa-keluar-wc-atau-kamar-mandi",
       "title": "Doa Keluar WC atau Kamar Mandi",
-      "titleAr": "",
-      "lines": []
+      "titleAr": "دُعَاءُ خُرُوْجِ الْخَلَاءِ",
+      "lines": [
+        {
+          "line": 1,
+          "type": "text",
+          "text": "اَلْحَمْدُ لِلّٰهِ الَّذِيْ أَذْهَبَ عَنِّي الْأَذَى وَعَافَانِيْ",
+          "arti": "Segala puji bagi Allah yang telah menghilangkan penyakit dariku dan memberiku kesehatan."
+        }
+      ]
     },
     {
       "id": "doa-berpakaian",
       "title": "Doa Berpakaian",
-      "titleAr": "",
-      "lines": []
+      "titleAr": "دُعَاءُ لُبْسِ الثَّوْبِ",
+      "lines": [
+        {
+          "line": 1,
+          "type": "text",
+          "text": "اَللّٰهُمَّ إِنِّيْ أَسْأَلُكَ مِنْ خَيْرِهِ وَخَيْرِ مَا هُوَ أَهْلُهُ، وَأَعُوْذُ بِكَ مِنْ شَرِّهِ وَشَرِّ مَا هُوَ أَهْلُهُ",
+          "arti": "Ya Allah, sesungguhnya aku memohon kepada-Mu kebaikan pakaian ini dan kebaikan yang ada padanya, dan aku berlindung kepada-Mu dari kejahatan pakaian ini dan kejahatan yang ada padanya."
+        }
+      ]
     },
     {
       "id": "doa-melepas-baju",
       "title": "Doa Melepas Baju",
-      "titleAr": "",
-      "lines": []
+      "titleAr": "دُعَاءُ خَلْعِ الثَّوْبِ",
+      "lines": [
+        {
+          "line": 1,
+          "type": "text",
+          "text": "بِسْمِ اللّٰهِ الَّذِيْ لَا إِلٰهَ إِلَّا هُوَ",
+          "arti": "Dengan menyebut nama Allah yang tiada tuhan selain Dia."
+        }
+      ]
     },
     {
       "id": "doa-bercermin",
       "title": "Doa Bercermin",
-      "titleAr": "",
-      "lines": []
+      "titleAr": "دُعَاءُ النَّظَرِ فِي الْمِرْآةِ",
+      "lines": [
+        {
+          "line": 1,
+          "type": "text",
+          "text": "اَلْحَمْدُ لِلّٰهِ، اَللّٰهُمَّ كَمَا حَسَّنْتَ خَلْقِيْ فَحَسِّنْ خُلُقِيْ",
+          "arti": "Segala puji bagi Allah, Ya Allah, sebagaimana Engkau telah mengelokkan penciptaanku, maka elokkanlah kelakuanku."
+        }
+      ]
     },
     {
       "id": "doa-naik-kendaraan",
       "title": "Doa Naik Kendaraan",
-      "titleAr": "",
-      "lines": []
+      "titleAr": "دُعَاءُ رُكُوْبِ الدَّابَّةِ",
+      "lines": [
+        {
+          "line": 1,
+          "type": "text",
+          "text": "سُبْحَانَ الَّذِيْ سَخَّرَ لَنَا هٰذَا وَمَا كُنَّا لَهُ مُقْرِنِيْنَ، وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُوْنَ",
+          "arti": "Maha suci Allah yang telah menundukkan kendaraan ini bagi kami, sedangkan kami tidak kuasa menundukkannya, dan sesungguhnya hanya kepada Tuhan kami, kami kembali."
+        }
+      ]
     },
     {
       "id": "doa-masuk-rumah",
       "title": "Doa Masuk Rumah",
-      "titleAr": "",
-      "lines": []
+      "titleAr": "دُعَاءُ دُخُوْلِ الْمَنْزِلِ",
+      "lines": [
+        {
+          "line": 1,
+          "type": "text",
+          "text": "اَللّٰهُمَّ إِنِّيْ أَسْأَلُكَ خَيْرَ الْمَوْلِجِ، وَخَيْرَ الْمَخْرَجِ، بِسْمِ اللّٰهِ وَلَجْنَا، وَبِسْمِ اللّٰهِ خَرَجْنَا، وَعَلَى اللّٰهِ تَوَكَّلْنَا",
+          "arti": "Ya Allah, sesungguhnya aku memohon kepada-Mu kebaikan rumah yang kumasuki dan kebaikan rumah yang kutinggalkan. Dengan nama Allah kami masuk rumah dan dengan nama Allah kami keluar rumah dan hanya kepada Allah kami berserah diri."
+        }
+      ]
     },
     {
       "id": "doa-keluar-rumah",
       "title": "Doa Keluar Rumah",
-      "titleAr": "",
-      "lines": []
+      "titleAr": "دُعَاءُ خُرُوْجِ الْمَنْزِلِ",
+      "lines": [
+        {
+          "line": 1,
+          "type": "text",
+          "text": "بِسْمِ اللّٰهِ تَوَكَّلْتُ عَلَى اللّٰهِ، لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللّٰهِ",
+          "arti": "Dengan menyebut nama Allah aku berserah diri kepada Allah. Tiada daya dan upaya kecuali dengan pertolongan Allah."
+        }
+      ]
     },
     {
       "id": "doa-kebaikan-dunia-akhirat",
       "title": "Doa Kebaikan Dunia Akhirat",
-      "titleAr": "",
-      "lines": []
+      "titleAr": "دُعَاءُ خَيْرِ الدُّنْيَا وَالْآخِرَةِ",
+      "lines": [
+        {
+          "line": 1,
+          "type": "text",
+          "text": "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً، وَفِي الْآخِرَةِ حَسَنَةً، وَقِنَا عَذَابَ النَّارِ",
+          "arti": "Wahai Tuhan kami, berilah kami kebaikan di dunia juga kebaikan di akhirat, serta jagalah kami dari siksa neraka."
+        }
+      ]
     },
     {
       "id": "doa-ketika-mendapat-nikmat",
       "title": "Doa Ketika Mendapat Nikmat",
-      "titleAr": "",
-      "lines": []
+      "titleAr": "دُعَاءُ عِنْدَ النِّعْمَةِ",
+      "lines": [
+        {
+          "line": 1,
+          "type": "text",
+          "text": "اَلْحَمْدُ لِلّٰهِ مَا كَانَ شَيْءٌ أَهَمَّ إِلَيَّ مِنْ ذٰلِكَ",
+          "arti": "Segala puji bagi Allah, tiada yang terpenting bagiku selain kenikmatan itu."
+        }
+      ]
     },
     {
       "id": "doa-ketika-ditimpa-musibah",
       "title": "Doa Ketika Ditimpa Musibah",
-      "titleAr": "",
-      "lines": []
+      "titleAr": "دُعَاءُ عِنْدَ الْمُصِيْبَةِ",
+      "lines": [
+        {
+          "line": 1,
+          "type": "text",
+          "text": "إِنَّا لِلّٰهِ وَإِنَّا إِلَيْهِ رَاجِعُوْنَ، اَللّٰهُمَّ أُؤْجُرْنِيْ مِنْ مُصِيْبَتِيْ، وَاخْلُفْنِيْ خَيْرًا مِنْهَا",
+          "arti": "Sesungguhnya kami milik Allah, dan hanya kepada-Nya kami kembali. Ya Allah, berilah aku pahala dari musibah yang aku alami, dan berilah aku ganti yang lebih baik darinya."
+        }
+      ]
     },
     {
       "id": "doa-sesudah-adzan",
       "title": "Doa Sesudah Adzan",
-      "titleAr": "",
-      "lines": []
+      "titleAr": "دُعَاءُ بَعْدَ الْأَذَانِ",
+      "lines": [
+        {
+          "line": 1,
+          "type": "text",
+          "text": "اَللّٰهُمَّ رَبَّ هٰذِهِ الدَّعْوَةِ التَّامَّةِ، وَالصَّلَاةِ الْقَائِمَةِ، آتِ سَيِّدَنَا مُحَمَّدَانِ الْوَسِيْلَةَ وَالْفَضِيْلَةَ، وَالشَّرَفَ وَالدَّرَجَةَ الْعَالِيَةَ الرَّفِيْعَةَ، وَابْعَثْهُ مَقَامًا مَحْمُوْدَانِ الَّذِيْ وَعَدْتَهُ، إِنَّكَ لَا تُخْلِفُ الْمِيْعَادَ",
+          "arti": "Ya Allah, Tuhan yang memiliki seruan yang sempurna ini, dan sholat yang akan ditunaikan. Berikan kepada Nabi Muhammad wasilah, keutamaan, kemuliaan serta derajat yang luhur lagi tinggi, dan tempatkanlah Beliau di tempat yang terpuji yang telah Engkau janjikan. Sesungguhnya Engkau tidak mengingkari janji."
+        }
+      ]
     }
   ]
 }
