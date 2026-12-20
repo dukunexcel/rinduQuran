@@ -25,12 +25,16 @@
 <div class="mihrab-bg"><div class="mihrab-arch"></div></div>
 
 <main>
-  <!-- VIEW 0: PEMILIHAN & PEMBUATAN PROFIL (TAB 4) -->
+  <!-- TAB 4: PROFIL SANTRI -->
   <section id="view-profile" class="hidden">
     <div class="top-bar">
-      <button type="button" class="icon-btn" id="closeProfileBtn" onclick="app.openHub()">‹</button>
-      <div style="font-size:1.1rem;font-weight:800;color:var(--navy-deep);">Profil Santri</div>
-      <button type="button" class="icon-btn" onclick="app.openInfoPage()" title="Info & Pembaruan">ℹ</button>
+      <button type="button" class="icon-btn" id="closeProfileBtn" onclick="app.openHub()" title="Kembali">‹</button>
+      <div style="display:flex;gap:6px;align-items:center;">
+        <div class="pill pill-tikrar" title="Total tikrar"><span>🔁</span><span id="profileTikrarCount">0x</span></div>
+        <div class="pill pill-star" title="Total bintang"><span class="star-glyph">★</span><span id="profileStarsCount">0</span></div>
+        <button type="button" class="icon-btn sound-toggle-btn" onclick="app.toggleSound()" title="Suara">🔊</button>
+        <button type="button" class="icon-btn" onclick="app.openInfoPage()" title="Info & Pembaruan">ℹ</button>
+      </div>
     </div>
 
     <div class="profile-logo-wrap">
@@ -52,28 +56,14 @@
       <h2 class="card-heading">+ Buat Profil Baru</h2>
       <p class="card-sub">Ketuk kolom emoji untuk memilih dari keyboard HP/perangkatmu.</p>
       <div class="profile-form-row">
-        <input
-          type="text"
-          id="profileEmojiInput"
-          class="input-emoji"
-          value="🙂"
-          maxlength="4"
-          aria-label="Emoji avatar dari keyboard perangkat"
-          title="Ketuk untuk memilih emoji dari keyboard perangkat"
-        />
-        <input
-          type="text"
-          id="profileNameInput"
-          class="input-name"
-          placeholder="Ketik nama santri..."
-          maxlength="18"
-        />
+        <input type="text" id="profileEmojiInput" class="input-emoji" value="🙂" maxlength="4" aria-label="Emoji avatar" />
+        <input type="text" id="profileNameInput" class="input-name" placeholder="Ketik nama santri..." maxlength="18" />
       </div>
       <button type="button" class="btn-primary-navy" onclick="app.createProfile()">Simpan &amp; Masuk Menu</button>
     </div>
   </section>
 
-  <!-- VIEW 1: BERANDA UTAMA — BACA & TIKRAR (TAB 1) -->
+  <!-- TAB 1: BERANDA UTAMA (BACA & TIKRAR + PROGRES 6 JAM) -->
   <section id="view-hub" class="hidden">
     <div class="top-bar">
       <button type="button" class="pill" onclick="app.openProfilePage()">
@@ -81,15 +71,9 @@
         <span id="hubProfileName">-</span>
       </button>
       <div style="display:flex;gap:6px;align-items:center;">
-        <div class="pill pill-tikrar" title="Total tikrar terselesaikan">
-          <span>🔁</span>
-          <span id="hubTikrarCount">0x</span>
-        </div>
-        <div class="pill pill-star" title="Total bintang terkumpul">
-          <span class="star-glyph">★</span>
-          <span id="hubStarsCount">0</span>
-        </div>
-        <button type="button" class="icon-btn" id="soundToggleBtn" onclick="app.toggleSound()" title="unmute/mute">🔊</button>
+        <div class="pill pill-tikrar" title="Total tikrar"><span>🔁</span><span id="hubTikrarCount">0x</span></div>
+        <div class="pill pill-star" title="Total bintang"><span class="star-glyph">★</span><span id="hubStarsCount">0</span></div>
+        <button type="button" class="icon-btn sound-toggle-btn" id="soundToggleBtn" onclick="app.toggleSound()" title="Suara">🔊</button>
         <button type="button" class="icon-btn" onclick="app.openInfoPage()" title="Info & Pembaruan">ℹ</button>
       </div>
     </div>
@@ -99,12 +83,56 @@
       <span>Mode Offline aktif: fitur suara/audio daring dinonaktifkan; data yang sudah tersimpan tetap dapat digunakan.</span>
     </div>
 
-    <div class="monument-header">
-      <div style="font-size:1.38rem;font-weight:800;color:var(--navy-deep);">Fun Tahfidh</div>
-      <div class="surah-sub">Selamat datang! Yuk lanjutkan bacaan &amp; tikrar hari ini</div>
+    <!-- HERO ILUSTRASI BG00.webp -->
+    <div class="hub-hero-banner">
+      <img src="https://raw.githubusercontent.com/dukunexcel/rinduQuran/main/assets/css/BG00.webp" alt="Fun Tahfidh" class="hub-hero-img" />
+      <div class="hub-hero-overlay">
+        <div class="hub-hero-title">Fun Tahfidh</div>
+        <div class="hub-hero-sub">Semangat muraja'ah hari ini!</div>
+      </div>
     </div>
 
-    <div class="hub-stack">
+    <!-- KARTU PROGRES BELAJAR HARI INI (TARGET 6 JAM) -->
+    <div class="daily-progress-card">
+      <div class="daily-progress-title">Progres Hari Ini</div>
+      <div class="daily-progress-grid">
+        <div class="daily-ring-wrap">
+          <div class="daily-ring" id="dailyTargetRing" style="--pct: 0%;">
+            <div class="daily-ring-inner">
+              <strong id="dailyTargetPct">0%</strong>
+              <span>Target 6j</span>
+            </div>
+          </div>
+        </div>
+        <div class="daily-stat-item">
+          <span class="ds-ico">⏱️</span>
+          <strong id="dailyOpenTime">0j 0m</strong>
+          <small>Aktif</small>
+        </div>
+        <div class="daily-stat-item">
+          <span class="ds-ico">🔁</span>
+          <strong id="dailyTikrarStat">0x</strong>
+          <small>Tikrar</small>
+        </div>
+        <div class="daily-stat-item">
+          <span class="ds-ico">★</span>
+          <strong id="dailyStarsStat">0</strong>
+          <small>Bintang</small>
+        </div>
+      </div>
+    </div>
+
+    <!-- KARTU MOTIVASI EMAS -->
+    <div class="motivation-gold-card">
+      <div class="mot-ico">🏆</div>
+      <div class="mot-text">
+        <strong>Terus Semangat!</strong>
+        <span>Muraja'ah hari ini, raih prestasi terbaik</span>
+      </div>
+    </div>
+
+    <!-- PINTU MASUK UTAMA: BACA & TIKRAR -->
+    <div class="hub-stack" style="margin-top:10px;">
       <button type="button" class="hub-btn primary-mode" onclick="app.selectHubMode('baca')">
         <div class="hub-btn-left">
           <div class="hub-icon">📖</div>
@@ -120,7 +148,7 @@
       </button>
     </div>
 
-    <!-- Navigasi cepat khusus Desktop (otomatis tersembunyi di HP) -->
+    <!-- Shortcut Desktop (Otomatis hilang di HP) -->
     <div class="desktop-only-shortcuts">
       <button type="button" class="hub-btn" onclick="app.showView('games')">
         <div class="hub-btn-left">
@@ -145,12 +173,15 @@
     </div>
   </section>
 
-  <!-- VIEW 1B: HALAMAN GAMES TAHFIDH (TAB 2) -->
+  <!-- TAB 2: HALAMAN GAMES TAHFIDH -->
   <section id="view-games" class="hidden">
     <div class="top-bar">
-      <button type="button" class="icon-btn" onclick="app.openHub()" title="Kembali ke Beranda">‹</button>
-      <div style="font-size:1.1rem;font-weight:800;color:var(--navy-deep);">Games Tahfidh</div>
-      <div style="width:38px;"></div>
+      <div style="font-size:1.1rem;font-weight:800;color:var(--navy-deep);">Games</div>
+      <div style="display:flex;gap:6px;align-items:center;">
+        <div class="pill pill-tikrar" title="Total tikrar"><span>🔁</span><span id="gamesTikrarCount">0x</span></div>
+        <div class="pill pill-star" title="Total bintang"><span class="star-glyph">★</span><span id="gamesStarsCount">0</span></div>
+        <button type="button" class="icon-btn sound-toggle-btn" onclick="app.toggleSound()" title="Suara">🔊</button>
+      </div>
     </div>
 
     <div class="monument-header">
@@ -166,10 +197,7 @@
             <div class="hub-desc">Rangkai potongan kata • Level 1 (Bayangan) &amp; Level 2 (Polos)</div>
           </div>
         </div>
-        <div class="hub-right-meta">
-          <span class="hub-badge">L1 / L2</span>
-          <span>›</span>
-        </div>
+        <div class="hub-right-meta"><span class="hub-badge">L1 / L2</span><span>›</span></div>
       </button>
 
       <button type="button" class="hub-btn" id="hubSuaraBtn" onclick="app.selectHubMode('suara')">
@@ -182,8 +210,7 @@
         </div>
         <div class="hub-right-meta">
           <span class="mode-offline-tag hidden" id="suaraOfflineTag">ONLINE</span>
-          <span class="hub-badge">L1 / L2</span>
-          <span>›</span>
+          <span class="hub-badge">L1 / L2</span><span>›</span>
         </div>
       </button>
 
@@ -195,20 +222,20 @@
             <div class="hub-desc">Hubungkan akhir halaman ke awal halaman • Level 1 &amp; Level 2</div>
           </div>
         </div>
-        <div class="hub-right-meta">
-          <span class="hub-badge">L1 / L2</span>
-          <span>›</span>
-        </div>
+        <div class="hub-right-meta"><span class="hub-badge">L1 / L2</span><span>›</span></div>
       </button>
     </div>
   </section>
 
-  <!-- VIEW 1C: HALAMAN BONUS & PENDAMPING (TAB 3) -->
+  <!-- TAB 3: HALAMAN BONUS & PENDAMPING -->
   <section id="view-bonus" class="hidden">
     <div class="top-bar">
-      <button type="button" class="icon-btn" onclick="app.openHub()" title="Kembali ke Beranda">‹</button>
-      <div style="font-size:1.1rem;font-weight:800;color:var(--navy-deep);" id="bonusSectionLabel">Bonus &amp; Pendamping</div>
-      <div style="width:38px;"></div>
+      <div style="font-size:1.1rem;font-weight:800;color:var(--navy-deep);" id="bonusSectionLabel">Bonus</div>
+      <div style="display:flex;gap:6px;align-items:center;">
+        <div class="pill pill-tikrar" title="Total tikrar"><span>🔁</span><span id="bonusTikrarCount">0x</span></div>
+        <div class="pill pill-star" title="Total bintang"><span class="star-glyph">★</span><span id="bonusStarsCount">0</span></div>
+        <button type="button" class="icon-btn sound-toggle-btn" onclick="app.toggleSound()" title="Suara">🔊</button>
+      </div>
     </div>
 
     <div class="bonus-search-wrap" id="bonusSearchWrap">
