@@ -45,7 +45,7 @@ body {
   direction: rtl;
 }
 
-/* LATAR BELAKANG LENGKUNGAN MIHRAB HALUS */
+/* LATAR BELAKANG KUBAH MIHRAB + SILUET MASJID (SVG MURNI, RINGAN & OFFLINE) */
 .mihrab-bg {
   position: fixed;
   inset: 0;
@@ -53,20 +53,24 @@ body {
   z-index: 0;
   display: flex;
   justify-content: center;
-  background: radial-gradient(circle at 50% 0%, #E8F3FC 0%, #FBF7EE 48%, #F3ECE1 100%);
+  background:
+    radial-gradient(circle at 50% 18%, rgba(255, 255, 255, 0.9) 0%, rgba(232, 243, 252, 0.55) 35%, var(--cream) 78%),
+    linear-gradient(180deg, #E8F3FC 0%, #FBF7EE 45%, #F3ECE1 100%);
 }
 
 .mihrab-arch {
-  width: min(520px, 94vw);
-  height: 67dvh;       /* pas di 2/3 layar bawah */
-  margin-top: 33dvh;   /* ruang 1/3 atas lega */
-  border: 1.5px solid rgba(135, 178, 214, 0.5);
-  border-bottom: none;
-  border-radius: 260px 260px 0 0;
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.35) 0%, rgba(255, 255, 255, 0) 60%);
-  box-shadow:
-    inset 0 0 0 6px rgba(251, 247, 238, 0.72),
-    inset 0 0 0 8px rgba(242, 201, 76, 0.42);
+  position: relative;
+  width: min(520px, 100vw);
+  height: 100dvh;
+  margin-top: 0;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  background-repeat: no-repeat;
+  background-position: top center;
+  background-size: 100% auto;
+  /* Inline SVG: Bingkai Mihrab Runcing Biru-Emas + Siluet Kubah & Menara Masjid */
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 760' fill='none'%3E%3C!-- Siluet Masjid Lembut --%3E%3Cg opacity='0.22' fill='%23C89F84'%3E%3Cpath d='M210 155c-28 24-44 50-44 76h88c0-26-16-52-44-76z'/%3E%3Crect x='208' y='138' width='4' height='20'/%3E%3Ccircle cx='210' cy='135' r='5'/%3E%3Crect x='98' y='198' width='22' height='120' rx='2'/%3E%3Cpath d='M109 175c-11 10-15 18-15 26h30c0-8-4-16-15-26z'/%3E%3Crect x='300' y='198' width='22' height='120' rx='2'/%3E%3Cpath d='M311 175c-11 10-15 18-15 26h30c0-8-4-16-15-26z'/%3E%3Cpath d='M140 232c-20 14-30 28-30 44h60c0-16-10-30-30-44z'/%3E%3Cpath d='M280 232c-20 14-30 28-30 44h60c0-16-10-30-30-44z'/%3E%3C/g%3E%3C!-- Bingkai Luar Biru Pastel --%3E%3Cpath d='M210 38C178 96 105 104 72 150C40 194 40 215 14 236V760H406V236C380 215 380 194 348 150C315 104 242 96 210 38Z' stroke='%238BB0CC' stroke-width='5' fill='rgba(255,255,255,0.22)'/%3E%3C!-- Garis Dalam Emas Lembut --%3E%3Cpath d='M210 54C181 107 112 115 82 158C52 199 52 218 28 238V760H392V238C368 218 368 199 338 158C308 115 239 107 210 54Z' stroke='%23E8C872' stroke-width='3' fill='none'/%3E%3C/svg%3E");
 }
 
 /* BANNER PERINGATAN OFFLINE & STATUS */

@@ -1191,6 +1191,83 @@ main {
   margin-top: calc(33dvh - 54px);
 }
 
+/* =========================================================
+   PENYESUAIAN MOCKUP MIHRAB EMAS & BIRU PASTEL
+   ========================================================= */
+
+/* Judul Beranda tepat di depan siluet kubah masjid */
+.hub-title-hero {
+  margin: 18dvh 0 18px;
+  text-align: center;
+}
+
+.hub-hero-title-clean {
+  font-family: 'Amiri Quran', 'Plus Jakarta Sans', serif;
+  font-size: 2.3rem;
+  font-weight: 800;
+  color: var(--navy-deep);
+  line-height: 1.1;
+  text-shadow: 0 2px 12px rgba(255, 255, 255, 0.95);
+}
+
+.hub-hero-sub-clean {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--slate-blue);
+  margin-top: 4px;
+}
+
+/* Efek kartu krem-putih mengkilap lembut & sudut membulat */
+.daily-progress-card {
+  background: rgba(255, 255, 255, 0.94);
+  border: 1.5px solid #EAE2D3;
+  border-radius: 22px;
+  padding: 14px 12px;
+  margin-bottom: 12px;
+  box-shadow: 0 8px 24px rgba(7, 23, 57, 0.06);
+}
+
+.motivation-gold-card {
+  background: linear-gradient(135deg, #FFF6D1 0%, #FFE7A8 100%);
+  border: 1.5px solid #F0C95A;
+  border-radius: 18px;
+  padding: 12px 14px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-shadow: 0 5px 14px rgba(240, 201, 90, 0.24);
+}
+
+.hub-stack,
+.desktop-only-shortcuts {
+  max-width: 100%;
+}
+
+.hub-btn {
+  background: rgba(255, 255, 255, 0.94);
+  border: 1.5px solid #E8E1D4;
+  border-radius: 18px;
+  padding: 11px 14px;
+  box-shadow: 0 4px 14px rgba(7, 23, 57, 0.045);
+}
+
+.hub-btn.primary-mode {
+  background: linear-gradient(145deg, #FFFFFF 0%, #FBF6EC 100%);
+  border-color: #E3C39D;
+}
+
+.hub-badge {
+  background: #FFF7DE;
+  border: 1px solid #F0C95A;
+  color: #6E4F00;
+}
+
+/* Hilangkan dorongan 33dvh lama khusus untuk #view-hub karena sudah diatur .hub-title-hero */
+#view-hub > .top-bar + *,
+#view-hub > .offline-banner.hidden + * {
+  margin-top: 0;
+}
+
 /* KARTU PROGRES BELAJAR HARI INI (RING 6 JAM) */
 .daily-progress-card {
   background: #FFFFFF;
