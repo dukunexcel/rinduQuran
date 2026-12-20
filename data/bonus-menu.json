@@ -35,7 +35,7 @@
       "desc": "Susunan bacaan tahlil & dzikir bersama",
       "badge": "BONUS",
       "type": "reader",
-      "dataUrl": ""
+      "dataUrl": "data/bonus/tahlil.json"
     }
   ]
 }
