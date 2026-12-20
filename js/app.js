@@ -62,13 +62,28 @@ const app = {
     return this.storage ? this.storage.getActiveProfile() : null;
   },
 
-  showView(viewName) {
+  showView(viewName, fromPopState = false) {
     ['profile', 'hub', 'home', 'arena', 'sambung', 'info'].forEach(id => {
       const el = document.getElementById(`view-${id}`);
       if (el) el.classList.add('hidden');
     });
     const active = document.getElementById(`view-${viewName}`);
     if (active) active.classList.remove('hidden');
+
+    // Catat ke history browser jika bukan dipicu oleh tombol Back
+    if (!fromPopState && window.history && window.history.pushState) {
+      const currentState = window.history.state;
+      if (viewName === 'hub') {
+        if (!currentState) {
+          window.history.replaceState({ view: 'exit_guard' }, '', '#exit');
+          window.history.pushState({ view: 'hub' }, '', '#hub');
+        } else if (currentState.view !== 'hub') {
+          window.history.pushState({ view: 'hub' }, '', '#hub');
+        }
+      } else if (!currentState || currentState.view !== viewName) {
+        window.history.pushState({ view: viewName }, '', `#${viewName}`);
+      }
+    }
 
     if (this.offline) {
       this.offline.syncConnectivityUI();
@@ -1004,6 +1019,79 @@ const app = {
       this.state.juzIndex = idx30 >= 0 ? idx30 : 0;
       this.state.wheelDraftIndex = this.state.juzIndex;
     }
+
+    window.addEventListener('popstate', (event) => {
+      const targetView = event.state && event.state.view;
+
+      // 0. Jika user menekan Back dari Hub (menyentuh exit_guard)
+      if (targetView === 'exit_guard') {
+        const yakinKeluar = confirm('Apakah Anda yakin akan keluar?');
+        if (yakinKeluar) {
+          window.history.back(); // Benar-benar keluar
+        } else {
+          // Batal keluar: kembalikan ke Hub agar penjaga aktif lagi
+          window.history.pushState({ view: 'hub' }, '', '#hub');
+          this.showView('hub', true);
+        }
+        return;
+      }
+
+      // 1. Jika sedang berada di Arena (Baca / Game), gunakan logika keluar/jeda yang sudah ada
+      const arenaEl = document.getElementById('view-arena');
+      if (arenaEl && !arenaEl.classList.contains('hidden')) {
+        this.audioVoice.stopQariAudio();
+        this.audioVoice.stopVoiceRecognition();
+        if (this.state.timerStarted && this.state.timerTarget === 'arena') {
+          this.stopPageTimer();
+          this.games.saveCurrentArenaState();
+        }
+        // Arahkan kembali sesuai asal (Koleksi Bonus / Hub / Home)
+        if (this.state.activeBonusCollection) {
+          this.showView('home', true);
+          this.renderBonusCollectionHome();
+        } else if (this.state.activeBonusMeta) {
+          this.showView('hub', true);
+        } else {
+          this.showView('home', true);
+          this.renderHome(false);
+        }
+        return;
+      }
+
+      // 2. Jika sedang berada di Sambung Halaman
+      const sambungEl = document.getElementById('view-sambung');
+      if (sambungEl && !sambungEl.classList.contains('hidden')) {
+        if (this.state.timerStarted && this.state.timerTarget === 'sambung') {
+          this.stopPageTimer();
+          this.games.saveCurrentSambungState();
+        }
+        this.showView('home', true);
+        this.renderHome(false);
+        return;
+      }
+
+      // 3. Jika sedang di Home (Daftar Halaman / Koleksi Bonus) -> kembali ke Hub
+      const homeEl = document.getElementById('view-home');
+      if (homeEl && !homeEl.classList.contains('hidden')) {
+        this.showView('hub', true);
+        return;
+      }
+
+      // 4. Jika sedang di Info atau Profil -> kembali ke Hub
+      const infoEl = document.getElementById('view-info');
+      const profileEl = document.getElementById('view-profile');
+      if ((infoEl && !infoEl.classList.contains('hidden')) || (profileEl && !profileEl.classList.contains('hidden'))) {
+        if (this.getActiveProfile()) {
+          this.showView('hub', true);
+        }
+        return;
+      }
+
+      // 5. Fallback ke view yang tersimpan di state atau hub
+      if (targetView) {
+        this.showView(targetView, true);
+      }
+    });
 
     if (!this.state.activeProfileId || !this.getActiveProfile()) {
       this.openProfilePage(true);
