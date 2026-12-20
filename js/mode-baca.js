@@ -946,11 +946,7 @@ function createBacaTikrarController(deps) {
 
         const tok = sess.tokens[item.tokenIdx];
         const classes = ['m-word', 'read-plain'];
-        const isActive = sess.isDoa
-          ? item.tokenIdx === sess.cursor
-          : tok.verseKey === selectedKey;
-
-        if (isActive && sess.cursor < sess.tokens.length) {
+        if (item.tokenIdx === sess.cursor && sess.cursor < sess.tokens.length) {
           classes.push('read-highlight');
         }
 
