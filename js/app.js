@@ -42,6 +42,7 @@ const app = {
     recognition: null,
     isListening: false,
 
+    soundEnabled: true,
     timerInterval: null,
     elapsedSeconds: 0,
     timerStarted: false,
@@ -978,6 +979,11 @@ const app = {
 
     this.offline.setupListeners();
     this.storage.loadProfiles();
+
+    const savedSound = localStorage.getItem('fun_tahfidh_sound');
+    this.state.soundEnabled = savedSound !== '0';
+    this.syncSoundToggleUI();
+
     await Promise.all([this.loader.fetchMasterIndex(), this.loader.fetchPageLabels()]);
     this.renderBonusMenu();
 
@@ -1004,6 +1010,66 @@ const app = {
     } else {
       this.syncProfileUI();
       this.openHub();
+    }
+  },
+
+  toggleSound() {
+    this.state.soundEnabled = !this.state.soundEnabled;
+    localStorage.setItem('fun_tahfidh_sound', this.state.soundEnabled ? '1' : '0');
+    this.syncSoundToggleUI();
+    if (this.state.soundEnabled) {
+      this.playSfx('tap');
+    }
+  },
+
+  syncSoundToggleUI() {
+    const btn = document.getElementById('soundToggleBtn');
+    if (btn) {
+      btn.textContent = this.state.soundEnabled ? '🔊' : '🔇';
+      btn.title = this.state.soundEnabled ? 'Suara Notifikasi Aktif' : 'Suara Notifikasi Senyap';
+    }
+  },
+
+  playSfx(type = 'tap') {
+    if (!this.state.soundEnabled) return;
+    const AudioCtx = window.AudioContext || window.webkitAudioContext;
+    if (!AudioCtx) return;
+
+    try {
+      if (!this._audioCtx) this._audioCtx = new AudioCtx();
+      if (this._audioCtx.state === 'suspended') this._audioCtx.resume();
+      const ctx = this._audioCtx;
+      const now = ctx.currentTime;
+
+      const beep = (freq, start, dur, vol = 0.08, wave = 'sine') => {
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = wave;
+        osc.frequency.setValueAtTime(freq, start);
+        gain.gain.setValueAtTime(vol, start);
+        gain.gain.exponentialRampToValueAtTime(0.001, start + dur);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start(start);
+        osc.stop(start + dur);
+      };
+
+      if (type === 'mic') {
+        beep(660, now, 0.09, 0.07);
+      } else if (type === 'ok') {
+        beep(523.25, now, 0.09, 0.06);
+        beep(659.25, now + 0.08, 0.12, 0.06);
+      } else if (type === 'done') {
+        beep(523.25, now, 0.12, 0.08);
+        beep(659.25, now + 0.1, 0.12, 0.08);
+        beep(783.99, now + 0.2, 0.22, 0.09);
+      } else if (type === 'wrong') {
+        beep(220, now, 0.14, 0.08, 'triangle');
+      } else {
+        beep(580, now, 0.06, 0.05);
+      }
+    } catch (e) {
+      // Abaikan jika browser membatasi autoplay audio
     }
   },
 

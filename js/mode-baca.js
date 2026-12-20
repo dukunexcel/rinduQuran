@@ -292,6 +292,7 @@ function createBacaTikrarController(deps) {
     if (milestone > sess.lastAwardedStarMilestone && !forceComplete) {
       sess.lastAwardedStarMilestone = milestone;
       showComboToast(milestone * 2, `${milestone * 5} Baris Tuntas • +1 ★!`);
+      if (typeof app !== 'undefined' && app.playSfx) app.playSfx('ok');
     }
 
     if (sess.isBonusDoa) {
@@ -333,11 +334,13 @@ function createBacaTikrarController(deps) {
     const nowLines = sess.cursor >= sess.tokens.length ? 15 : getCompletedLinesFromCursor(sess);
     if (nowLines > prevLines) {
       showComboToast(2, `Baris ${Math.min(15, nowLines)} Tuntas • +1 Poin`);
+      if (typeof app !== 'undefined' && app.playSfx) app.playSfx('ok');
     }
 
     if (sess.cursor >= sess.tokens.length) {
       syncLinePointsAndStars(sess, true);
       showComboToast(4, '1 Tikrar Selesai • +3 ★!');
+      if (typeof app !== 'undefined' && app.playSfx) app.playSfx('done');
       stopVoiceRecognition();
     } else {
       syncLinePointsAndStars(sess, false);
@@ -405,18 +408,24 @@ function createBacaTikrarController(deps) {
             sess.bonusPhase = 'arti';
             sess.artiCursor = 0;
             showComboToast(2, 'Arab Tuntas! Lanjut Susun Arti');
+            if (typeof app !== 'undefined' && app.playSfx) app.playSfx('ok');
           } else {
             sess.bonusPhase = 'done';
             syncLinePointsAndStars(sess, true);
             showComboToast(4, 'Selesai! +3 ★');
+            if (typeof app !== 'undefined' && app.playSfx) app.playSfx('done');
           }
         } else if (sess.streak === 1 || sess.streak % 2 === 0 || sess.streak >= 3) {
           showComboToast(Math.min(4, Math.ceil(sess.streak / 2)), pickPraise(sess.streak));
+          if (typeof app !== 'undefined' && app.playSfx) app.playSfx('ok');
+        } else {
+          if (typeof app !== 'undefined' && app.playSfx) app.playSfx('tap');
         }
         sess.bonusTiles = buildBonusTiles(sess);
         render();
       } else {
         sess.streak = 0;
+        if (typeof app !== 'undefined' && app.playSfx) app.playSfx('wrong');
         const btn = document.getElementById(`bt-${tileIdx}`);
         if (btn) {
           btn.classList.add('wrong-shake');
@@ -436,13 +445,18 @@ function createBacaTikrarController(deps) {
           sess.bonusPhase = 'done';
           syncLinePointsAndStars(sess, true);
           showComboToast(4, 'Arab & Arti Tuntas! +3 ★');
+          if (typeof app !== 'undefined' && app.playSfx) app.playSfx('done');
         } else if (sess.streak === 1 || sess.streak % 2 === 0 || sess.streak >= 3) {
           showComboToast(Math.min(4, Math.ceil(sess.streak / 2)), pickPraise(sess.streak));
+          if (typeof app !== 'undefined' && app.playSfx) app.playSfx('ok');
+        } else {
+          if (typeof app !== 'undefined' && app.playSfx) app.playSfx('tap');
         }
         sess.bonusTiles = buildBonusTiles(sess);
         render();
       } else {
         sess.streak = 0;
+        if (typeof app !== 'undefined' && app.playSfx) app.playSfx('wrong');
         const btn = document.getElementById(`bt-${tileIdx}`);
         if (btn) {
           btn.classList.add('wrong-shake');
@@ -780,6 +794,9 @@ function createBacaTikrarController(deps) {
           syncLinePointsAndStars(sess, true);
           stopVoiceRecognition();
           showComboToast(4, '🎉 Arab & Arti Tuntas! +3 ★');
+          if (typeof app !== 'undefined' && app.playSfx) app.playSfx('done');
+        } else {
+          if (typeof app !== 'undefined' && app.playSfx) app.playSfx('ok');
         }
         render();
       }

@@ -26,12 +26,16 @@ function createGamesController(deps) {
     sess.comboStreak = (sess.comboStreak || 0) + 1;
     if (sess.comboStreak >= 2) {
       showComboToast(sess.comboStreak);
+      if (typeof app !== 'undefined' && app.playSfx) app.playSfx('ok');
+    } else {
+      if (typeof app !== 'undefined' && app.playSfx) app.playSfx('tap');
     }
   }
 
   function resetCombo(sess) {
     if (!sess) return;
     sess.comboStreak = 0;
+    if (typeof app !== 'undefined' && app.playSfx) app.playSfx('wrong');
   }
 
   function restoreDock() {
@@ -355,6 +359,7 @@ function renderArena() {
       stopVoiceRecognition();
       stopPageTimer();
       storage.clearSavedPageState(profile, mode, lvl, ar.pageNum);
+      if (typeof app !== 'undefined' && app.playSfx) app.playSfx('done');
       const finalTime = formatMMSS(state.elapsedSeconds);
       const earnedStars = ar.hearts >= 5 ? 3 : (ar.hearts >= 3 ? 2 : 1);
       if (profile) {
@@ -468,6 +473,9 @@ function renderArena() {
       ar.comboStreak = (ar.comboStreak || 0) + 1;
       if (ar.comboStreak >= 2) {
         showComboToast(ar.comboStreak);
+        if (typeof app !== 'undefined' && app.playSfx) app.playSfx('ok');
+      } else {
+        if (typeof app !== 'undefined' && app.playSfx) app.playSfx('tap');
       }
       renderArena();
       if (ar.cursor >= ar.tokens.length) {
@@ -633,6 +641,7 @@ function renderArena() {
     if (sb.activeRowIdx >= total) {
       stopPageTimer();
       storage.clearSavedSambungState(profile, sb.juzObj.juz);
+      if (typeof app !== 'undefined' && app.playSfx) app.playSfx('done');
       const earnedStars = sb.hearts >= 5 ? 3 : (sb.hearts >= 3 ? 2 : 1);
       if (profile) {
         const spec = getJuzPageSpec(sb.juzObj);

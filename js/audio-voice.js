@@ -168,6 +168,7 @@ function createAudioVoiceController(deps) {
     };
 
     rec.start();
+    if (typeof app !== 'undefined' && app.playSfx) app.playSfx('mic');
   }
 
   return {
