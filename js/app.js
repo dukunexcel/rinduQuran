@@ -1228,6 +1228,7 @@ const app = {
         </div>
       </button>
     `).join('');
+    this.preloadBonusCollections();
   },
 
   setActiveQari(qariId) {
@@ -1536,18 +1537,67 @@ const app = {
     if (!listEl) return;
 
     const items = Array.isArray(this.state.bonusMenuItems) ? this.state.bonusMenuItems : [];
-    const filtered = !q ? items : items.filter(item =>
+
+    // Jika kotak pencarian kosong, tampilkan menu utama seperti biasa
+    if (!q) {
+      listEl.innerHTML = items.map(item => `
+        <button type="button" class="hub-btn" onclick="app.openBonusSection('${item.id}')">
+          <div class="hub-btn-left">
+            <div class="hub-icon">${item.icon || '📄'}</div>
+            <div>
+              <div class="hub-title">${item.title}</div>
+              <div class="hub-desc">${item.desc || ''}</div>
+            </div>
+          </div>
+          <div class="hub-right-meta">
+            ${item.badge ? `<span class="hub-badge">${item.badge}</span>` : ''}
+            <span>›</span>
+          </div>
+        </button>
+      `).join('');
+      return;
+    }
+
+    // 1. Cari di menu utama
+    const matchedMenus = items.filter(item =>
       String(item.title || '').toLowerCase().includes(q) ||
       String(item.desc || '').toLowerCase().includes(q) ||
       String(item.badge || '').toLowerCase().includes(q)
     );
 
-    if (filtered.length === 0) {
+    // 2. Cari di dalam setiap item koleksi JSON yang sudah ter-cache
+    const matchedItems = [];
+    const cache = this.state.bonusContentCache || {};
+
+    items.forEach(item => {
+      if (item.type !== 'collection') return;
+      const colData = cache[item.id];
+      if (!colData || !Array.isArray(colData.items)) return;
+
+      colData.items.forEach((doa, idx) => {
+        const titleStr = String(doa.title || '').toLowerCase();
+        const titleArStr = String(doa.titleAr || '').toLowerCase();
+        if (titleStr.includes(q) || titleArStr.includes(q)) {
+          matchedItems.push({
+            colId: item.id,
+            colTitle: colData.title || item.title,
+            colIcon: item.icon || '🤲',
+            idx,
+            title: doa.title
+          });
+        }
+      });
+    });
+
+    if (matchedMenus.length === 0 && matchedItems.length === 0) {
       listEl.innerHTML = `<div class="bonus-empty-state">Tidak ditemukan bacaan untuk "<strong>${rawQuery}</strong>".</div>`;
       return;
     }
 
-    listEl.innerHTML = filtered.map(item => `
+    let html = '';
+
+    // Render hasil menu utama
+    html += matchedMenus.map(item => `
       <button type="button" class="hub-btn" onclick="app.openBonusSection('${item.id}')">
         <div class="hub-btn-left">
           <div class="hub-icon">${item.icon || '📄'}</div>
@@ -1562,6 +1612,25 @@ const app = {
         </div>
       </button>
     `).join('');
+
+    // Render hasil bacaan spesifik di dalam koleksi JSON
+    html += matchedItems.map(m => `
+      <button type="button" class="hub-btn" onclick="app.openBonusSearchItem('${m.colId}', ${m.idx})">
+        <div class="hub-btn-left">
+          <div class="hub-icon">${m.colIcon}</div>
+          <div>
+            <div class="hub-title">${m.title}</div>
+            <div class="hub-desc">Dari koleksi: ${m.colTitle}</div>
+          </div>
+        </div>
+        <div class="hub-right-meta">
+          <span class="hub-badge">#${m.idx + 1}</span>
+          <span>›</span>
+        </div>
+      </button>
+    `).join('');
+
+    listEl.innerHTML = html;
   },
 
   clearBonusSearch() {
@@ -1608,6 +1677,49 @@ const app = {
       localStorage.setItem(KEY, JSON.stringify({ date: getToday(), seconds: secs }));
       render(secs);
     }, 1000);
+  },
+
+  async preloadBonusCollections() {
+    const items = Array.isArray(this.state.bonusMenuItems) ? this.state.bonusMenuItems : [];
+    const collections = items.filter(it => it.type === 'collection' && it.dataUrl);
+
+    for (const col of collections) {
+      if (this.state.bonusContentCache && this.state.bonusContentCache[col.id]) continue;
+      try {
+        const data = await this.loader.fetchBonusContent(col.id, col.dataUrl);
+        if (!this.state.bonusContentCache) this.state.bonusContentCache = {};
+        this.state.bonusContentCache[col.id] = data;
+      } catch (e) {
+        // Lewati jika sedang offline dan file belum ada di cache
+      }
+    }
+  },
+
+  async openBonusSearchItem(colId, idx) {
+    const item = (this.state.bonusMenuItems || []).find(it => it.id === colId);
+    if (!item || !item.dataUrl) return;
+
+    try {
+      const colData = (this.state.bonusContentCache && this.state.bonusContentCache[colId])
+        || await this.loader.fetchBonusContent(colId, item.dataUrl);
+
+      this.audioVoice.stopQariAudio();
+      this.audioVoice.stopVoiceRecognition();
+      this.stopPageTimer();
+
+      this.state.gameMode = 'baca';
+      this.state.activeBonusCollection = {
+        meta: item,
+        title: colData.title || item.title,
+        titleAr: colData.titleAr || '',
+        items: Array.isArray(colData.items) ? colData.items : [],
+        baseSysPage: 9100 + Math.max(0, this.state.bonusMenuItems.indexOf(item)) * 200
+      };
+
+      this.openBonusCollectionItem(idx);
+    } catch (e) {
+      alert('Gagal membuka bacaan. Pastikan koneksi atau cache offline tersedia.');
+    }
   }
 };
 
