@@ -25,13 +25,14 @@
 <div class="mihrab-bg"><div class="mihrab-arch"></div></div>
 
 <main>
-  <!-- VIEW 0: PEMILIHAN & PEMBUATAN PROFIL (AVATAR DARI KEYBOARD PERANGKAT) -->
+  <!-- VIEW 0: PEMILIHAN & PEMBUATAN PROFIL (TAB 4) -->
   <section id="view-profile" class="hidden">
     <div class="top-bar">
       <button type="button" class="icon-btn" id="closeProfileBtn" onclick="app.openHub()">‹</button>
       <div style="font-size:1.1rem;font-weight:800;color:var(--navy-deep);">Profil Santri</div>
       <button type="button" class="icon-btn" onclick="app.openInfoPage()" title="Info & Pembaruan">ℹ</button>
     </div>
+
     <div class="profile-logo-wrap">
       <img
         src="https://github.com/dukunexcel/rinduQuran/blob/main/icon-512.png?raw=true"
@@ -72,7 +73,7 @@
     </div>
   </section>
 
-  <!-- VIEW 1: HUB MENU UTAMA (BARIS TOMBOL KE BAWAH) -->
+  <!-- VIEW 1: BERANDA UTAMA — BACA & TIKRAR (TAB 1) -->
   <section id="view-hub" class="hidden">
     <div class="top-bar">
       <button type="button" class="pill" onclick="app.openProfilePage()">
@@ -100,7 +101,7 @@
 
     <div class="monument-header">
       <div style="font-size:1.38rem;font-weight:800;color:var(--navy-deep);">Fun Tahfidh</div>
-      <div class="surah-sub">Pilih menu latihan atau muraja'ah harian</div>
+      <div class="surah-sub">Selamat datang! Yuk lanjutkan bacaan &amp; tikrar hari ini</div>
     </div>
 
     <div class="hub-stack">
@@ -117,7 +118,46 @@
           <span>›</span>
         </div>
       </button>
+    </div>
 
+    <!-- Navigasi cepat khusus Desktop (otomatis tersembunyi di HP) -->
+    <div class="desktop-only-shortcuts">
+      <button type="button" class="hub-btn" onclick="app.showView('games')">
+        <div class="hub-btn-left">
+          <div class="hub-icon">🎮</div>
+          <div>
+            <div class="hub-title">Games Tahfidh</div>
+            <div class="hub-desc">Susun Ayat • Tasmi' Suara • Sambung Hal.</div>
+          </div>
+        </div>
+        <div class="hub-right-meta"><span>›</span></div>
+      </button>
+      <button type="button" class="hub-btn" onclick="app.showView('bonus')">
+        <div class="hub-btn-left">
+          <div class="hub-icon">🤲</div>
+          <div>
+            <div class="hub-title">Bonus &amp; Pendamping</div>
+            <div class="hub-desc">Doa Khotmil Qur'an &amp; bacaan tambahan</div>
+          </div>
+        </div>
+        <div class="hub-right-meta"><span>›</span></div>
+      </button>
+    </div>
+  </section>
+
+  <!-- VIEW 1B: HALAMAN GAMES TAHFIDH (TAB 2) -->
+  <section id="view-games" class="hidden">
+    <div class="top-bar">
+      <button type="button" class="icon-btn" onclick="app.openHub()" title="Kembali ke Beranda">‹</button>
+      <div style="font-size:1.1rem;font-weight:800;color:var(--navy-deep);">Games Tahfidh</div>
+      <div style="width:38px;"></div>
+    </div>
+
+    <div class="monument-header">
+      <div class="surah-sub">Pilih latihan hafalan favoritmu</div>
+    </div>
+
+    <div class="hub-stack">
       <button type="button" class="hub-btn" onclick="app.selectHubMode('ayat')">
         <div class="hub-btn-left">
           <div class="hub-icon">🧩</div>
@@ -161,8 +201,16 @@
         </div>
       </button>
     </div>
+  </section>
 
-    <div class="hub-section-label" id="bonusSectionLabel">Menu Bonus &amp; Pendamping</div>
+  <!-- VIEW 1C: HALAMAN BONUS & PENDAMPING (TAB 3) -->
+  <section id="view-bonus" class="hidden">
+    <div class="top-bar">
+      <button type="button" class="icon-btn" onclick="app.openHub()" title="Kembali ke Beranda">‹</button>
+      <div style="font-size:1.1rem;font-weight:800;color:var(--navy-deep);" id="bonusSectionLabel">Bonus &amp; Pendamping</div>
+      <div style="width:38px;"></div>
+    </div>
+
     <div class="bonus-search-wrap" id="bonusSearchWrap">
       <span class="bonus-search-icon">🔍</span>
       <input
@@ -174,6 +222,7 @@
       />
       <button type="button" id="bonusSearchClear" class="bonus-search-clear hidden" onclick="app.clearBonusSearch()" title="Hapus pencarian">✕</button>
     </div>
+
     <div class="bonus-list" id="bonusMenuList"></div>
   </section>
 
@@ -223,7 +272,7 @@
         </div>
       </div>
 
-      <!-- LEVEL 1 & LEVEL 2 (HANYA MUNCUL UNTUK MODE GAME; BACA & TIKRAR TANPA LEVEL GHOST/BLIND) -->
+      <!-- LEVEL 1 & LEVEL 2 (HANYA MUNCUL UNTUK MODE GAME) -->
       <div class="segmented" id="levelSegmentedControl">
         <div class="seg-item active" id="lvl1Card" onclick="app.setLevel(1)">
           <strong>⛅ Level 1</strong>
@@ -346,9 +395,9 @@
 
 <!-- MOBILE BOTTOM DECK MENU (HANYA ANDROID / IOS) -->
 <nav class="mobile-deck-nav hidden" id="mobileDeckNav" aria-label="Menu Navigasi Bawah">
-  <button type="button" class="deck-item active" id="deck-baca" onclick="app.openDeckMenu('baca')">
+  <button type="button" class="deck-item active" id="deck-hub" onclick="app.openDeckMenu('hub')">
     <span class="deck-ico">📖</span>
-    <span>Baca</span>
+    <span>Beranda</span>
   </button>
   <button type="button" class="deck-item" id="deck-games" onclick="app.openDeckMenu('games')">
     <span class="deck-ico">🎮</span>
@@ -363,30 +412,6 @@
     <span>Profil</span>
   </button>
 </nav>
-
-<!-- POPUP PILIHAN GAMES DARI DECK MENU -->
-<div class="mobile-games-sheet-backdrop hidden" id="mobileGamesSheet" onclick="app.toggleGamesSheet(false)">
-  <div class="mobile-games-sheet" onclick="event.stopPropagation()">
-    <div class="games-sheet-title">
-      <span>🎮 Pilih Mode Games</span>
-      <button type="button" class="icon-btn" style="width:28px;height:28px;font-size:0.85rem;" onclick="app.toggleGamesSheet(false)">✕</button>
-    </div>
-    <div class="games-sheet-grid">
-      <button type="button" class="games-sheet-btn" onclick="app.toggleGamesSheet(false);app.selectHubMode('ayat')">
-        <div><strong>🧩 Susun Ayat</strong><span>Rangkai potongan kata • L1 / L2</span></div>
-        <span>›</span>
-      </button>
-      <button type="button" class="games-sheet-btn" onclick="app.toggleGamesSheet(false);app.selectHubMode('suara')">
-        <div><strong>🎙️ Tasmi' Suara</strong><span>Setor hafalan lewat suara • L1 / L2</span></div>
-        <span>›</span>
-      </button>
-      <button type="button" class="games-sheet-btn" onclick="app.toggleGamesSheet(false);app.selectHubMode('sambung')">
-        <div><strong>🔗 Sambung Halaman</strong><span>Akhir hal ke awal hal • L1 / L2</span></div>
-        <span>›</span>
-      </button>
-    </div>
-  </div>
-</div>
 
 <!-- TOMBOL MELAYANG PILIH JUZ (MODE BACA & GAMES) -->
 <button type="button" class="floating-juz-btn hidden" id="floatingJuzBtn" onclick="app.openJuzDial()" title="Pilih Juz 1-30">
