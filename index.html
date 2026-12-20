@@ -109,7 +109,7 @@
           <small>Tikrar</small>
         </div>
         <div class="daily-stat-item">
-          <span class="ds-ico">★</span>
+          <span class="ds-ico star-glyph">★</span>
           <strong id="dailyStarsStat">0</strong>
           <small>Bintang</small>
         </div>
@@ -170,12 +170,17 @@
   <!-- TAB 2: HALAMAN GAMES TAHFIDH -->
   <section id="view-games" class="hidden">
     <div class="top-bar">
-      <div style="font-size:1.1rem;font-weight:800;color:var(--navy-deep);">Games</div>
+      <div style="width:38px;"></div>
       <div style="display:flex;gap:6px;align-items:center;">
-        <div class="pill pill-tikrar" title="Total tikrar"><span>🔁</span><span id="gamesTikrarCount">0x</span></div>
+        <div class="pill pill-tikrar" title="Total tikrar"><span class="tikrar-glyph">🔁</span><span id="gamesTikrarCount">0x</span></div>
         <div class="pill pill-star" title="Total bintang"><span class="star-glyph">★</span><span id="gamesStarsCount">0</span></div>
         <button type="button" class="icon-btn sound-toggle-btn" onclick="app.toggleSound()" title="Suara">🔊</button>
       </div>
+    </div>
+
+    <div class="hub-title-hero">
+      <div class="hub-hero-title-clean">Games</div>
+      <div class="hub-hero-sub-clean">Pilih latihan hafalan favoritmu</div>
     </div>
 
     <div class="monument-header">
@@ -224,12 +229,17 @@
   <!-- TAB 3: HALAMAN BONUS & PENDAMPING -->
   <section id="view-bonus" class="hidden">
     <div class="top-bar">
-      <div style="font-size:1.1rem;font-weight:800;color:var(--navy-deep);" id="bonusSectionLabel">Bonus</div>
+      <div style="width:38px;"></div>
       <div style="display:flex;gap:6px;align-items:center;">
-        <div class="pill pill-tikrar" title="Total tikrar"><span>🔁</span><span id="bonusTikrarCount">0x</span></div>
+        <div class="pill pill-tikrar" title="Total tikrar"><span class="tikrar-glyph">🔁</span><span id="bonusTikrarCount">0x</span></div>
         <div class="pill pill-star" title="Total bintang"><span class="star-glyph">★</span><span id="bonusStarsCount">0</span></div>
         <button type="button" class="icon-btn sound-toggle-btn" onclick="app.toggleSound()" title="Suara">🔊</button>
       </div>
+    </div>
+
+    <div class="hub-title-hero">
+      <div class="hub-hero-title-clean" id="bonusSectionLabel">Bonus &amp; Pendamping</div>
+      <div class="hub-hero-sub-clean">Kumpulan doa &amp; bacaan tambahan</div>
     </div>
 
     <div class="bonus-search-wrap" id="bonusSearchWrap">
