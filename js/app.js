@@ -1018,7 +1018,7 @@ const app = {
     localStorage.setItem('fun_tahfidh_sound', this.state.soundEnabled ? '1' : '0');
     this.syncSoundToggleUI();
     if (this.state.soundEnabled) {
-      this.('tap');
+      this.playSfx('tap');
     }
   },
 
