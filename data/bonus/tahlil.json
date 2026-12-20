@@ -15,8 +15,8 @@
         },
         {
           "line": 2,
-          "type": "text",
-          "text": "━━━ ۞ Hadrah 1 — Nabi Muhammad ﷺ ۞ ━━━",
+          "type": "header",
+          "text": "Hadrah 1 — Nabi Muhammad ﷺ",
           "arti": ""
         },
         {
@@ -27,8 +27,8 @@
         },
         {
           "line": 4,
-          "type": "text",
-          "text": "━━━ ۞ Hadrah 2 — Para Nabi, Malaikat, Ulama & Auliya' ۞ ━━━",
+          "type": "header",
+          "text": "Hadrah 2 — Para Nabi, Malaikat, Ulama & Auliya'",
           "arti": ""
         },
         {
@@ -39,8 +39,8 @@
         },
         {
           "line": 6,
-          "type": "text",
-          "text": "━━━ ۞ Hadrah 3 — Orang Tua, Guru & Masyayikh ۞ ━━━",
+          "type": "header",
+          "text": "Hadrah 3 — Orang Tua, Guru & Masyayikh",
           "arti": ""
         },
         {
@@ -51,8 +51,8 @@
         },
         {
           "line": 8,
-          "type": "text",
-          "text": "━━━ ۞ Surat Al-Ikhlash [٣×] ۞ ━━━",
+          "type": "header",
+          "text": "Surat Al-Ikhlash [٣×]",
           "arti": ""
         },
         {
@@ -63,8 +63,8 @@
         },
         {
           "line": 10,
-          "type": "text",
-          "text": "━━━ ۞ Tahlil & Takbir + Surat Al-Falaq ۞ ━━━",
+          "type": "header",
+          "text": "Tahlil & Takbir + Surat Al-Falaq",
           "arti": ""
         },
         {
@@ -75,8 +75,8 @@
         },
         {
           "line": 12,
-          "type": "text",
-          "text": "━━━ ۞ Tahlil & Takbir + Surat An-Nas ۞ ━━━",
+          "type": "header",
+          "text": "Tahlil & Takbir + Surat An-Nas",
           "arti": ""
         },
         {
@@ -87,8 +87,8 @@
         },
         {
           "line": 14,
-          "type": "text",
-          "text": "━━━ ۞ Tahlil & Takbir + Surat Al-Fatihah ۞ ━━━",
+          "type": "header",
+          "text": "Tahlil & Takbir + Surat Al-Fatihah",
           "arti": ""
         },
         {
@@ -99,8 +99,8 @@
         },
         {
           "line": 16,
-          "type": "text",
-          "text": "━━━ ۞ Awal Surat Al-Baqarah (Ayat 1–5) ۞ ━━━",
+          "type": "header",
+          "text": "Awal Surat Al-Baqarah (Ayat 1–5)",
           "arti": ""
         },
         {
@@ -111,8 +111,8 @@
         },
         {
           "line": 18,
-          "type": "text",
-          "text": "━━━ ۞ Al-Baqarah Ayat 163 & Ayat Kursi (255) ۞ ━━━",
+          "type": "header",
+          "text": "Al-Baqarah Ayat 163 & Ayat Kursi (255)",
           "arti": ""
         },
         {
@@ -123,8 +123,8 @@
         },
         {
           "line": 20,
-          "type": "text",
-          "text": "━━━ ۞ Akhir Surat Al-Baqarah (Ayat 284–286) ۞ ━━━",
+          "type": "header",
+          "text": "Akhir Surat Al-Baqarah (Ayat 284–286)",
           "arti": ""
         },
         {
@@ -141,8 +141,8 @@
         },
         {
           "line": 23,
-          "type": "text",
-          "text": "━━━ ۞ Istighfar & Dzikir Tahlil ۞ ━━━",
+          "type": "header",
+          "text": "Istighfar & Dzikir Tahlil",
           "arti": ""
         },
         {
@@ -171,8 +171,8 @@
         },
         {
           "line": 28,
-          "type": "text",
-          "text": "━━━ ۞ Sholawat & Tasbih ۞ ━━━",
+          "type": "header",
+          "text": "Sholawat & Tasbih",
           "arti": ""
         },
         {
@@ -183,8 +183,8 @@
         },
         {
           "line": 30,
-          "type": "text",
-          "text": "﴿ مأموم مڠيكوتي \\ مڠولاڠ ﴾",
+          "type": "header",
+          "text": "مأموم مڠيكوتي \\ مڠولاڠ",
           "arti": "Ma'mum mengikuti / mengulang"
         },
         {
@@ -207,8 +207,8 @@
         },
         {
           "line": 34,
-          "type": "text",
-          "text": "﴿ مأموم مڠيكوتي \\ مڠولاڠ ﴾",
+          "type": "header",
+          "text": "مأموم مڠيكوتي \\ مڠولاڠ",
           "arti": "Ma'mum mengikuti / mengulang"
         },
         {
@@ -219,8 +219,8 @@
         },
         {
           "line": 36,
-          "type": "text",
-          "text": "﴿ مأموم مڠيكوتي \\ مڠولاڠ ﴾",
+          "type": "header",
+          "text": "مأموم مڠيكوتي \\ مڠولاڠ",
           "arti": "Ma'mum mengikuti / mengulang"
         },
         {
