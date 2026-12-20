@@ -39,16 +39,34 @@ function createGamesController(deps) {
     if (!dock) return;
     const mode = (state.arena && state.arena.mode) || state.gameMode;
     const isDoa = Boolean(state.arena && state.arena.isDoa);
-    const qariBtnHtml = isDoa
+
+    const activeQariId = state.activeQariId || 'Alafasy';
+    const qariList = (state.qariList && state.qariList.length)
+      ? state.qariList
+      : [
+          { id: 'Alafasy', name: 'Alafasy' },
+          { id: 'Husary', name: 'Al-Husary' },
+          { id: 'AbdulBaset', name: 'Abdul Basit' }
+        ];
+
+    const qariOptionsHtml = qariList.map(q =>
+      `<option value="${q.id}" ${q.id === activeQariId ? 'selected' : ''}>${q.name}</option>`
+    ).join('');
+
+    const qariControlsHtml = isDoa
       ? ''
-      : `<button type="button" class="bulb-pill qari-pill" id="qariPlayBtn" onclick="app.playCurrentAyahAudio()">🔊 Dengarkan</button>`;
+      : `
+        <select id="gameQariSelect" class="bulb-pill qari-select-pill" onchange="app.setActiveQari(this.value)" title="Pilih Qari">
+          ${qariOptionsHtml}
+        </select>
+        <button type="button" class="bulb-pill qari-pill" id="qariPlayBtn" onclick="app.playCurrentAyahAudio()">🔊 Dengarkan</button>
+      `;
 
     if (mode === 'suara') {
       dock.innerHTML = `
-        <div class="dock-top">
-          <div class="dock-hint-text">🎙️ Bacalah bagian yang disorot</div>
+        <div class="dock-top dock-top-right">
           <div class="dock-actions">
-            ${qariBtnHtml}
+            ${qariControlsHtml}
             <button type="button" class="bulb-pill" id="hintBtn" onclick="app.games.useHint()" title="Buka kata aktif">💡 ∞</button>
           </div>
         </div>
@@ -59,10 +77,9 @@ function createGamesController(deps) {
       `;
     } else {
       dock.innerHTML = `
-        <div class="dock-top">
-          <div class="dock-hint-text">Pilih kata yang disorot:</div>
+        <div class="dock-top dock-top-right">
           <div class="dock-actions">
-            ${qariBtnHtml}
+            ${qariControlsHtml}
             <button type="button" class="bulb-pill" id="hintBtn" onclick="app.games.useHint()" title="Buka kata aktif">💡 ∞</button>
           </div>
         </div>

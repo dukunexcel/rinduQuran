@@ -41,9 +41,10 @@ function createAudioVoiceController(deps) {
     const aNum = activeTok.ayah || 1;
     const verseKey = `${sNum}:${aNum}`;
 
-    const audioUrl = (ar.audioMap && ar.audioMap[verseKey])
+    const qariId = state.activeQariId || 'Alafasy';
+    const audioUrl = (ar.audioMap && ar.audioMap[verseKey] && qariId === 'Alafasy')
       ? ar.audioMap[verseKey]
-      : `https://verses.quran.com/Alafasy/mp3/${pad3(sNum)}${pad3(aNum)}.mp3`;
+      : `https://verses.quran.com/${qariId}/mp3/${pad3(sNum)}${pad3(aNum)}.mp3`;
 
     const audio = new Audio(audioUrl);
     state.qariAudio = audio;
