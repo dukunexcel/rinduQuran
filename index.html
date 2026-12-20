@@ -32,6 +32,14 @@
       <div style="font-size:1.1rem;font-weight:800;color:var(--navy-deep);">Profil Santri</div>
       <button type="button" class="icon-btn" onclick="app.openInfoPage()" title="Info & Pembaruan">ℹ</button>
     </div>
+    <div class="profile-logo-wrap">
+      <img
+        src="https://github.com/dukunexcel/rinduQuran/blob/main/icon-512.png?raw=true"
+        alt="Logo Fun Tahfidh"
+        class="profile-app-logo"
+      />
+      <div class="profile-logo-caption">Fun Tahfidh</div>
+    </div>
 
     <div class="clean-card" id="existingProfilesCard">
       <h2 class="card-heading">Pilih Profil Kamu</h2>
@@ -155,6 +163,17 @@
     </div>
 
     <div class="hub-section-label" id="bonusSectionLabel">Menu Bonus &amp; Pendamping</div>
+    <div class="bonus-search-wrap" id="bonusSearchWrap">
+      <span class="bonus-search-icon">🔍</span>
+      <input
+        type="search"
+        id="bonusSearchInput"
+        class="bonus-search-input"
+        placeholder="Cari doa atau bacaan bonus..."
+        oninput="app.filterBonusMenu(this.value)"
+      />
+      <button type="button" id="bonusSearchClear" class="bonus-search-clear hidden" onclick="app.clearBonusSearch()" title="Hapus pencarian">✕</button>
+    </div>
     <div class="bonus-list" id="bonusMenuList"></div>
   </section>
 
@@ -324,6 +343,72 @@
     <div id="infoPromoArea"></div>
   </section>
 </main>
+
+<!-- MOBILE BOTTOM DECK MENU (HANYA ANDROID / IOS) -->
+<nav class="mobile-deck-nav hidden" id="mobileDeckNav" aria-label="Menu Navigasi Bawah">
+  <button type="button" class="deck-item active" id="deck-baca" onclick="app.openDeckMenu('baca')">
+    <span class="deck-ico">📖</span>
+    <span>Baca</span>
+  </button>
+  <button type="button" class="deck-item" id="deck-games" onclick="app.openDeckMenu('games')">
+    <span class="deck-ico">🎮</span>
+    <span>Games</span>
+  </button>
+  <button type="button" class="deck-item" id="deck-bonus" onclick="app.openDeckMenu('bonus')">
+    <span class="deck-ico">🤲</span>
+    <span>Bonus</span>
+  </button>
+  <button type="button" class="deck-item" id="deck-profile" onclick="app.openDeckMenu('profile')">
+    <span class="deck-ico">👤</span>
+    <span>Profil</span>
+  </button>
+</nav>
+
+<!-- POPUP PILIHAN GAMES DARI DECK MENU -->
+<div class="mobile-games-sheet-backdrop hidden" id="mobileGamesSheet" onclick="app.toggleGamesSheet(false)">
+  <div class="mobile-games-sheet" onclick="event.stopPropagation()">
+    <div class="games-sheet-title">
+      <span>🎮 Pilih Mode Games</span>
+      <button type="button" class="icon-btn" style="width:28px;height:28px;font-size:0.85rem;" onclick="app.toggleGamesSheet(false)">✕</button>
+    </div>
+    <div class="games-sheet-grid">
+      <button type="button" class="games-sheet-btn" onclick="app.toggleGamesSheet(false);app.selectHubMode('ayat')">
+        <div><strong>🧩 Susun Ayat</strong><span>Rangkai potongan kata • L1 / L2</span></div>
+        <span>›</span>
+      </button>
+      <button type="button" class="games-sheet-btn" onclick="app.toggleGamesSheet(false);app.selectHubMode('suara')">
+        <div><strong>🎙️ Tasmi' Suara</strong><span>Setor hafalan lewat suara • L1 / L2</span></div>
+        <span>›</span>
+      </button>
+      <button type="button" class="games-sheet-btn" onclick="app.toggleGamesSheet(false);app.selectHubMode('sambung')">
+        <div><strong>🔗 Sambung Halaman</strong><span>Akhir hal ke awal hal • L1 / L2</span></div>
+        <span>›</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- TOMBOL MELAYANG PILIH JUZ (MODE BACA & GAMES) -->
+<button type="button" class="floating-juz-btn hidden" id="floatingJuzBtn" onclick="app.openJuzDial()" title="Pilih Juz 1-30">
+  <span class="fj-lbl">JUZ</span>
+  <span class="fj-num" id="floatingJuzNum">30</span>
+</button>
+
+<!-- DIAL MELINGKAR (ANALOG CLOCK) JUZ 1-30 -->
+<div class="juz-dial-backdrop hidden" id="juzDialBackdrop" onclick="app.closeJuzDial()">
+  <div class="juz-dial-card" onclick="event.stopPropagation()">
+    <div class="juz-dial-header">
+      <span>🕰️ Putar Pilih Juz (1–30)</span>
+      <button type="button" class="icon-btn" style="width:28px;height:28px;font-size:0.85rem;" onclick="app.closeJuzDial()">✕</button>
+    </div>
+    <div class="juz-clock-face" id="juzClockFace">
+      <div class="juz-clock-center">
+        <small>JUZ</small>
+        <strong id="juzDialCenterNum">30</strong>
+      </div>
+    </div>
+  </div>
+</div>
 
 <script src="js/utils.js"></script>
 <script src="js/storage.js"></script>
