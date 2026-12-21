@@ -1478,6 +1478,7 @@ const app = {
     btn.dataset.dragBound = '1';
 
     let startX = 0, startY = 0, origX = 0, origY = 0;
+    let isDragging = false;
     let moved = false;
     let fadeTimer = null;
 
@@ -1492,8 +1493,8 @@ const app = {
     };
 
     btn.addEventListener('pointerdown', (e) => {
-      e.preventDefault();
       wake();
+      isDragging = true;
       moved = false;
       startX = e.clientX;
       startY = e.clientY;
@@ -1505,15 +1506,18 @@ const app = {
       btn.style.left = `${origX}px`;
       btn.style.top = `${origY}px`;
       btn.classList.add('dragging');
-      btn.setPointerCapture(e.pointerId);
+      try { btn.setPointerCapture(e.pointerId); } catch (_) {}
     });
 
     btn.addEventListener('pointermove', (e) => {
-      if (!btn.classList.contains('dragging')) return;
-      e.preventDefault();
+      if (!isDragging) return;
       const dx = e.clientX - startX;
       const dy = e.clientY - startY;
-      if (Math.hypot(dx, dy) > 8) moved = true;
+      if (Math.hypot(dx, dy) > 12) {
+        moved = true;
+        e.preventDefault();
+      }
+      if (!moved) return;
 
       const maxX = window.innerWidth - btn.offsetWidth - 6;
       const maxY = window.innerHeight - btn.offsetHeight - 84;
@@ -1525,7 +1529,8 @@ const app = {
     });
 
     const endDrag = (e) => {
-      if (!btn.classList.contains('dragging')) return;
+      if (!isDragging) return;
+      isDragging = false;
       btn.classList.remove('dragging');
       try { btn.releasePointerCapture(e.pointerId); } catch (_) {}
 
