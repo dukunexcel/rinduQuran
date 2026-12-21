@@ -232,7 +232,7 @@ function createStorageManager(state) {
     }
 
     let tikrarCompletedNow = false;
-    if (completedFullTikrar || safeLines >= 15) {
+    if (completedFullTikrar) {
       entry.tikrarCount = (Number(entry.tikrarCount) || 0) + 1;
       entry.stars = 3;
       entry.completed = true;

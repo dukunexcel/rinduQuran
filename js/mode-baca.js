@@ -300,27 +300,33 @@ function createBacaTikrarController(deps) {
       entry.linesDone = Math.max(entry.linesDone || 0, linesDone);
       entry.stars = forceComplete ? 3 : Math.max(entry.stars || 0, Math.floor(linesDone / 5));
       if (forceComplete) {
-        entry.tikrarCount = (entry.tikrarCount || 0) + 1;
+        entry.tikrarCount = (Number(entry.tikrarCount) || 0) + 1;
       }
       storage.saveProfiles();
     } else {
       storage.updateBacaLineProgress(profile, sess.pageNum, linesDone, forceComplete);
     }
 
-    storage.savePageState(profile, 'baca', lvl, sess.pageNum, {
-      cursor: sess.cursor,
-      completedLines: sess.completedLines,
-      lastAwardedStarMilestone: sess.lastAwardedStarMilestone,
-      selectedVerseKey: sess.selectedVerseKey,
-      infoTab: sess.infoTab,
-      repeatTarget: sess.repeatTarget,
-      elapsedSeconds: state.elapsedSeconds
-    });
+    if (forceComplete) {
+      storage.clearSavedPageState(profile, 'baca', lvl, sess.pageNum);
+      stopPageTimer();
+    } else {
+      storage.savePageState(profile, 'baca', lvl, sess.pageNum, {
+        cursor: sess.cursor,
+        completedLines: sess.completedLines,
+        lastAwardedStarMilestone: sess.lastAwardedStarMilestone,
+        selectedVerseKey: sess.selectedVerseKey,
+        infoTab: sess.infoTab,
+        repeatTarget: sess.repeatTarget,
+        elapsedSeconds: state.elapsedSeconds
+      });
+    }
     syncProfileUI();
   }
 
   function advanceCursor(sess, steps = 1) {
     if (!sess || sess.tokens.length === 0) return;
+    if (sess.cursor >= sess.tokens.length) return;
     startPageTimerIfNeeded('arena');
 
     const prevLines = getCompletedLinesFromCursor(sess);
