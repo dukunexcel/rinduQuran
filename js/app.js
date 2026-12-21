@@ -1577,11 +1577,6 @@ const app = {
       btn.style.left = `${cx + radius * Math.cos(angleRad)}px`;
       btn.style.top = `${cy + radius * Math.sin(angleRad)}px`;
       btn.textContent = j;
-      btn.onclick = (ev) => {
-        ev.stopPropagation();
-        this._dialDraftJuz = j;
-        this.selectJuzFromDial(j);
-      };
       face.appendChild(btn);
     }
 
@@ -1600,17 +1595,24 @@ const app = {
 
     if (!face.dataset.rotaryBound) {
       face.dataset.rotaryBound = '1';
-      let dragging = false, startAngle = 0, baseDeg = 0;
+      let dragging = false, moved = false;
+      let startAngle = 0, baseDeg = 0, tappedJuz = null;
 
       const getAngle = (clientX, clientY) => {
         const rect = face.getBoundingClientRect();
-        return Math.atan2(clientY - (rect.top + rect.height / 2), clientX - (rect.left + rect.width / 2)) * (180 / Math.PI);
+        return Math.atan2(
+          clientY - (rect.top + rect.height / 2),
+          clientX - (rect.left + rect.width / 2)
+        ) * (180 / Math.PI);
       };
 
       face.addEventListener('pointerdown', (e) => {
-        if (e.target.closest('.juz-dial-node')) return;
         e.preventDefault();
         dragging = true;
+        moved = false;
+        const node = e.target.closest('.juz-dial-node');
+        tappedJuz = node ? Number(node.dataset.juz) : null;
+
         face.classList.add('rotating');
         startAngle = getAngle(e.clientX, e.clientY);
         baseDeg = this._dialAngle || 0;
@@ -1621,6 +1623,8 @@ const app = {
         if (!dragging) return;
         e.preventDefault();
         const delta = getAngle(e.clientX, e.clientY) - startAngle;
+        if (Math.abs(delta) > 4) moved = true;
+
         const nextDeg = baseDeg + delta;
         const pAngle = (this._floatingSide === 'left') ? 0 : 180;
         const rawIdx = Math.round((pAngle - nextDeg) / stepDeg);
@@ -1634,6 +1638,13 @@ const app = {
         dragging = false;
         face.classList.remove('rotating');
         try { face.releasePointerCapture(e.pointerId); } catch (_) {}
+
+        if (!moved && tappedJuz) {
+          this._dialDraftJuz = tappedJuz;
+          this.selectJuzFromDial(tappedJuz);
+          return;
+        }
+
         const pAngle = (this._floatingSide === 'left') ? 0 : 180;
         applyRotation(pAngle - (this._dialDraftJuz - 1) * stepDeg);
       };
