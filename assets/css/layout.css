@@ -980,52 +980,65 @@ main {
   }
 
   /* Tombol Melayang (iPhone AssistiveTouch style) untuk Pilih Juz */
+  /* FLOATING BALL (Assistive Touch style: draggable, edge-snap, auto-opacity) */
   .floating-juz-btn {
     position: fixed;
-    right: 14px;
-    bottom: calc(92px + env(safe-area-inset-bottom, 0px));
+    right: 12px;
+    top: 52%;
     z-index: 880;
-    width: 54px;
-    height: 54px;
+    width: 52px;
+    height: 52px;
     border-radius: 50%;
-    border: 2px solid rgba(255, 255, 255, 0.82);
+    border: 2px solid rgba(255, 255, 255, 0.85);
     background: rgba(7, 23, 57, 0.88);
     backdrop-filter: blur(10px);
     -webkit-backdrop-filter: blur(10px);
     color: #fff;
-    box-shadow: 0 8px 24px rgba(7, 23, 57, 0.34);
+    box-shadow: 0 6px 20px rgba(7, 23, 57, 0.32);
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
     font-family: inherit;
-    cursor: pointer;
-    transition: transform 0.15s;
+    cursor: grab;
+    touch-action: none;
+    user-select: none;
+    opacity: 0.42;
+    transition: opacity 0.25s ease, left 0.22s cubic-bezier(0.22, 1, 0.36, 1), transform 0.15s ease;
+  }
+
+  .floating-juz-btn.active-touch,
+  .floating-juz-btn.dragging {
+    opacity: 1;
+    cursor: grabbing;
+  }
+
+  .floating-juz-btn.dragging {
+    transition: none;
+    transform: scale(1.06);
   }
 
   .floating-juz-btn.hidden {
     display: none !important;
   }
 
-  .floating-juz-btn:active {
-    transform: scale(0.92);
-  }
-
   .floating-juz-btn .fj-lbl {
-    font-size: 0.56rem;
+    font-size: 0.52rem;
     font-weight: 700;
     letter-spacing: 0.6px;
-    opacity: 0.8;
+    opacity: 0.85;
     line-height: 1;
+    pointer-events: none;
   }
 
   .floating-juz-btn .fj-num {
-    font-size: 1.05rem;
+    font-size: 1.02rem;
     font-weight: 800;
     line-height: 1.1;
+    pointer-events: none;
   }
 
-  /* Dial Melingkar (Analog Clock Wheel) Juz 1-30 */
+  /* ROTARY DIAL JUZ 1-30 */
   .juz-dial-backdrop {
     position: fixed;
     inset: 0;
@@ -1063,15 +1076,45 @@ main {
     color: var(--navy-deep);
   }
 
-  .juz-clock-face {
+  .juz-dial-pointer {
+    position: absolute;
+    top: -8px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 0;
+    border-left: 8px solid transparent;
+    border-right: 8px solid transparent;
+    border-top: 12px solid var(--star-bright, #FFB300);
+    z-index: 10;
+    pointer-events: none;
+    filter: drop-shadow(0 2px 3px rgba(7, 23, 57, 0.25));
+  }
+
+  .juz-clock-wrap {
     position: relative;
     width: 280px;
     height: 280px;
     margin: 0 auto;
+  }
+
+  .juz-clock-face {
+    position: relative;
+    width: 280px;
+    height: 280px;
     border-radius: 50%;
     background: radial-gradient(circle, #f7f4ee 0%, #eae3d6 100%);
-    border: 2px solid rgba(7, 23, 57, 0.12);
+    border: 2px solid rgba(7, 23, 57, 0.14);
     box-shadow: inset 0 4px 14px rgba(7, 23, 57, 0.08);
+    touch-action: none;
+    user-select: none;
+    cursor: grab;
+    transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .juz-clock-face.rotating {
+    transition: none;
+    cursor: grabbing;
   }
 
   .juz-clock-center {
@@ -1079,27 +1122,29 @@ main {
     left: 50%;
     top: 50%;
     transform: translate(-50%, -50%);
-    width: 78px;
-    height: 78px;
+    width: 82px;
+    height: 82px;
     border-radius: 50%;
     background: var(--navy-deep);
     color: #fff;
+    border: 3px solid #fff;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
     box-shadow: 0 6px 16px rgba(7, 23, 57, 0.28);
-    pointer-events: none;
+    cursor: pointer;
+    z-index: 5;
   }
 
   .juz-clock-center small {
-    font-size: 0.62rem;
-    opacity: 0.78;
+    font-size: 0.6rem;
+    opacity: 0.8;
     font-weight: 700;
   }
 
   .juz-clock-center strong {
-    font-size: 1.45rem;
+    font-size: 1.5rem;
     font-weight: 800;
     line-height: 1.1;
   }
@@ -1122,12 +1167,12 @@ main {
     box-shadow: 0 2px 6px rgba(7, 23, 57, 0.12);
     cursor: pointer;
     padding: 0;
+    transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), background 0.15s, color 0.15s;
   }
 
   .juz-dial-node.active {
     background: var(--navy-deep);
     color: #fff;
-    transform: translate(-50%, -50%) scale(1.18);
     box-shadow: 0 4px 12px rgba(7, 23, 57, 0.34);
     z-index: 2;
   }
