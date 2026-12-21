@@ -1229,11 +1229,6 @@ main {
   margin-top: calc(33dvh - 54px); /* 33dvh dikurangi perkiraan tinggi .top-bar */
 }
 
-/* Khusus jika di Beranda ada offlineBanner yang sedang disembunyikan (.hidden) */
-#view-hub > .offline-banner.hidden + * {
-  margin-top: calc(33dvh - 54px);
-}
-
 /* =========================================================
    PENYESUAIAN MOCKUP MIHRAB EMAS & BIRU PASTEL
    ========================================================= */
