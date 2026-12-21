@@ -910,12 +910,15 @@ main {
 /* =========================================================
    MOBILE BOTTOM DECK MENU (HANYA ANDROID / IOS)
    ========================================================= */
+
+/* 1. DI ATAS (DI LUAR @media) — Default disembunyikan */
 .mobile-deck-nav,
 .floating-juz-btn,
 .juz-dial-backdrop {
   display: none;
 }
 
+/* 2. DI TENGAH — KHUSUS HP / TABLET / LAYAR SENTUH */
 @media (max-width: 768px), (hover: none) and (pointer: coarse) {
   .desktop-only-shortcuts {
     display: none;
@@ -1039,6 +1042,7 @@ main {
 
   /* BACKDROP TRANSPARAN (TANPA KARTU PUTIH POP-UP) */
   .juz-dial-backdrop {
+    display: block;
     position: fixed;
     inset: 0;
     z-index: 980;
@@ -1062,11 +1066,11 @@ main {
   }
 
   .juz-edge-wheel.side-right {
-    right: -135px; /* Setengah lingkaran menjorok rapi dari tepi kanan */
+    right: -135px;
   }
 
   .juz-edge-wheel.side-left {
-    left: -135px;  /* Setengah lingkaran menjorok rapi dari tepi kiri */
+    left: -135px;
   }
 
   /* Jarum penunjuk kuning menghadap ke angka juz yang dipilih */
@@ -1181,15 +1185,17 @@ main {
     box-shadow: 0 2px 10px rgba(255, 179, 0, 0.55);
     z-index: 2;
   }
+} /* <-- TUTUP @media HP DI SINI */
 
-  /* PASTIKAN BOTTOM DECK BENAR-BENAR HILANG DI DESKTOP */
-  @media (min-width: 769px) and (hover: hover) and (pointer: fine) {
-    .mobile-deck-nav,
-    #mobileDeckNav,
-    .floating-juz-btn,
-    #floatingJuzBtn {
-      display: none !important;
-    }
+/* 3. DI BAWAH (DI LUAR @media HP) — KHUSUS DESKTOP */
+@media (min-width: 769px) and (hover: hover) and (pointer: fine) {
+  .mobile-deck-nav,
+  #mobileDeckNav,
+  .floating-juz-btn,
+  #floatingJuzBtn,
+  .juz-dial-backdrop,
+  #juzDialBackdrop {
+    display: none !important;
   }
 }
 
@@ -1253,27 +1259,6 @@ main {
   font-weight: 700;
   color: var(--slate-blue);
   margin-top: 4px;
-}
-
-/* Efek kartu krem-putih mengkilap lembut & sudut membulat */
-.daily-progress-card {
-  background: rgba(255, 255, 255, 0.94);
-  border: 1.5px solid #EAE2D3;
-  border-radius: 22px;
-  padding: 14px 12px;
-  margin-bottom: 12px;
-  box-shadow: 0 8px 24px rgba(7, 23, 57, 0.06);
-}
-
-.motivation-gold-card {
-  background: linear-gradient(135deg, #FFF6D1 0%, #FFE7A8 100%);
-  border: 1.5px solid #F0C95A;
-  border-radius: 18px;
-  padding: 12px 14px;
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  box-shadow: 0 5px 14px rgba(240, 201, 90, 0.24);
 }
 
 .hub-stack,
