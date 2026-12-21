@@ -1471,10 +1471,90 @@ const app = {
     if (key === 'profile') return this.openProfilePage();
   },
 
+  initFloatingJuzDrag() {
+    const btn = document.getElementById('floatingJuzBtn');
+    if (!btn || btn.dataset.dragBound === '1') return;
+    btn.dataset.dragBound = '1';
+
+    let startX = 0, startY = 0, origX = 0, origY = 0;
+    let moved = false;
+    let fadeTimer = null;
+
+    const wake = () => {
+      btn.classList.add('active-touch');
+      if (fadeTimer) clearTimeout(fadeTimer);
+    };
+
+    const scheduleFade = () => {
+      if (fadeTimer) clearTimeout(fadeTimer);
+      fadeTimer = setTimeout(() => btn.classList.remove('active-touch'), 2200);
+    };
+
+    btn.addEventListener('pointerdown', (e) => {
+      e.preventDefault();
+      wake();
+      moved = false;
+      startX = e.clientX;
+      startY = e.clientY;
+      const rect = btn.getBoundingClientRect();
+      origX = rect.left;
+      origY = rect.top;
+      btn.style.right = 'auto';
+      btn.style.bottom = 'auto';
+      btn.style.left = `${origX}px`;
+      btn.style.top = `${origY}px`;
+      btn.classList.add('dragging');
+      btn.setPointerCapture(e.pointerId);
+    });
+
+    btn.addEventListener('pointermove', (e) => {
+      if (!btn.classList.contains('dragging')) return;
+      e.preventDefault();
+      const dx = e.clientX - startX;
+      const dy = e.clientY - startY;
+      if (Math.hypot(dx, dy) > 8) moved = true;
+
+      const maxX = window.innerWidth - btn.offsetWidth - 6;
+      const maxY = window.innerHeight - btn.offsetHeight - 84;
+      const nextX = Math.max(6, Math.min(maxX, origX + dx));
+      const nextY = Math.max(54, Math.min(maxY, origY + dy));
+
+      btn.style.left = `${nextX}px`;
+      btn.style.top = `${nextY}px`;
+    });
+
+    const endDrag = (e) => {
+      if (!btn.classList.contains('dragging')) return;
+      btn.classList.remove('dragging');
+      try { btn.releasePointerCapture(e.pointerId); } catch (_) {}
+
+      const rect = btn.getBoundingClientRect();
+      const midX = rect.left + rect.width / 2;
+      const isLeft = midX < window.innerWidth / 2;
+      this._floatingSide = isLeft ? 'left' : 'right';
+
+      const snapLeft = isLeft ? 8 : (window.innerWidth - btn.offsetWidth - 8);
+      btn.style.left = `${snapLeft}px`;
+      scheduleFade();
+
+      if (!moved) {
+        this.openJuzDial();
+      }
+    };
+
+    btn.addEventListener('pointerup', endDrag);
+    btn.addEventListener('pointercancel', endDrag);
+  },
+
   openJuzDial() {
     const backdrop = document.getElementById('juzDialBackdrop');
+    const wheel = document.getElementById('juzEdgeWheel');
     const face = document.getElementById('juzClockFace');
-    if (!backdrop || !face) return;
+    if (!backdrop || !wheel || !face) return;
+
+    const side = this._floatingSide || 'right';
+    wheel.classList.remove('side-left', 'side-right');
+    wheel.classList.add(side === 'left' ? 'side-left' : 'side-right');
 
     const currentJuz = (this.state.juzList[this.state.juzIndex] && this.state.juzList[this.state.juzIndex].juz) || 30;
     this._dialDraftJuz = currentJuz;
@@ -1485,9 +1565,10 @@ const app = {
     face.innerHTML = '';
     const cx = 140, cy = 140, radius = 114;
     const stepDeg = 360 / 30;
+    const pointerAngle = side === 'left' ? 0 : 180; // kanan di kiri-tengah (180°), kiri di kanan-tengah (0°)
 
     for (let j = 1; j <= 30; j++) {
-      const angleRad = ((j - 1) * stepDeg - 90) * (Math.PI / 180);
+      const angleRad = ((j - 1) * stepDeg) * (Math.PI / 180);
       const btn = document.createElement('button');
       btn.type = 'button';
       btn.dataset.juz = j;
@@ -1508,15 +1589,13 @@ const app = {
       face.style.transform = `rotate(${deg}deg)`;
       face.querySelectorAll('.juz-dial-node').forEach(node => {
         node.style.transform = `translate(-50%, -50%) rotate(${-deg}deg)`;
-        const isActive = Number(node.dataset.juz) === Number(this._dialDraftJuz);
-        node.classList.toggle('active', isActive);
+        node.classList.toggle('active', Number(node.dataset.juz) === Number(this._dialDraftJuz));
       });
       const cNum = document.getElementById('juzDialCenterNum');
       if (cNum) cNum.textContent = this._dialDraftJuz;
     };
 
-    // Putar awal agar juz aktif berada tepat di bawah jarum atas (jam 12)
-    applyRotation(-((currentJuz - 1) * stepDeg));
+    applyRotation(pointerAngle - (currentJuz - 1) * stepDeg);
 
     if (!face.dataset.rotaryBound) {
       face.dataset.rotaryBound = '1';
@@ -1524,13 +1603,12 @@ const app = {
 
       const getAngle = (clientX, clientY) => {
         const rect = face.getBoundingClientRect();
-        const cxRect = rect.left + rect.width / 2;
-        const cyRect = rect.top + rect.height / 2;
-        return Math.atan2(clientY - cyRect, clientX - cxRect) * (180 / Math.PI);
+        return Math.atan2(clientY - (rect.top + rect.height / 2), clientX - (rect.left + rect.width / 2)) * (180 / Math.PI);
       };
 
       face.addEventListener('pointerdown', (e) => {
         if (e.target.closest('.juz-dial-node')) return;
+        e.preventDefault();
         dragging = true;
         face.classList.add('rotating');
         startAngle = getAngle(e.clientX, e.clientY);
@@ -1540,9 +1618,11 @@ const app = {
 
       face.addEventListener('pointermove', (e) => {
         if (!dragging) return;
+        e.preventDefault();
         const delta = getAngle(e.clientX, e.clientY) - startAngle;
         const nextDeg = baseDeg + delta;
-        const rawIdx = Math.round((-nextDeg) / stepDeg);
+        const pAngle = (this._floatingSide === 'left') ? 0 : 180;
+        const rawIdx = Math.round((pAngle - nextDeg) / stepDeg);
         const normIdx = ((rawIdx % 30) + 30) % 30;
         this._dialDraftJuz = normIdx + 1;
         applyRotation(nextDeg);
@@ -1553,8 +1633,8 @@ const app = {
         dragging = false;
         face.classList.remove('rotating');
         try { face.releasePointerCapture(e.pointerId); } catch (_) {}
-        const snapDeg = -((this._dialDraftJuz - 1) * stepDeg);
-        applyRotation(snapDeg);
+        const pAngle = (this._floatingSide === 'left') ? 0 : 180;
+        applyRotation(pAngle - (this._dialDraftJuz - 1) * stepDeg);
       };
 
       face.addEventListener('pointerup', endRotate);
@@ -1591,79 +1671,6 @@ const app = {
       this.showView('home');
       this.renderHome(false);
     }
-  },
-
-  initFloatingJuzDrag() {
-    const btn = document.getElementById('floatingJuzBtn');
-    if (!btn || btn.dataset.dragBound === '1') return;
-    btn.dataset.dragBound = '1';
-
-    let startX = 0, startY = 0, origX = 0, origY = 0;
-    let moved = false;
-    let fadeTimer = null;
-
-    const wake = () => {
-      btn.classList.add('active-touch');
-      if (fadeTimer) clearTimeout(fadeTimer);
-    };
-
-    const scheduleFade = () => {
-      if (fadeTimer) clearTimeout(fadeTimer);
-      fadeTimer = setTimeout(() => btn.classList.remove('active-touch'), 2200);
-    };
-
-    btn.addEventListener('pointerdown', (e) => {
-      wake();
-      moved = false;
-      startX = e.clientX;
-      startY = e.clientY;
-      const rect = btn.getBoundingClientRect();
-      origX = rect.left;
-      origY = rect.top;
-      btn.style.right = 'auto';
-      btn.style.bottom = 'auto';
-      btn.style.left = `${origX}px`;
-      btn.style.top = `${origY}px`;
-      btn.classList.add('dragging');
-      btn.setPointerCapture(e.pointerId);
-    });
-
-    btn.addEventListener('pointermove', (e) => {
-      if (!btn.classList.contains('dragging')) return;
-      const dx = e.clientX - startX;
-      const dy = e.clientY - startY;
-      if (Math.hypot(dx, dy) > 6) moved = true;
-
-      const maxX = window.innerWidth - btn.offsetWidth - 8;
-      const maxY = window.innerHeight - btn.offsetHeight - 86;
-      const nextX = Math.max(8, Math.min(maxX, origX + dx));
-      const nextY = Math.max(54, Math.min(maxY, origY + dy));
-
-      btn.style.left = `${nextX}px`;
-      btn.style.top = `${nextY}px`;
-    });
-
-    const endDrag = (e) => {
-      if (!btn.classList.contains('dragging')) return;
-      btn.classList.remove('dragging');
-      try { btn.releasePointerCapture(e.pointerId); } catch (_) {}
-
-      // Edge-snap ke tepi kiri atau kanan terdekat
-      const rect = btn.getBoundingClientRect();
-      const midX = rect.left + rect.width / 2;
-      const snapLeft = midX < window.innerWidth / 2
-        ? 10
-        : (window.innerWidth - btn.offsetWidth - 10);
-      btn.style.left = `${snapLeft}px`;
-      scheduleFade();
-
-      if (!moved) {
-        this.openJuzDial();
-      }
-    };
-
-    btn.addEventListener('pointerup', endDrag);
-    btn.addEventListener('pointercancel', endDrag);
   },
 
   filterBonusMenu(rawQuery = '') {
