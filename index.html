@@ -453,11 +453,13 @@
       <span>🕰️ Putar Pilih Juz (1–30)</span>
       <button type="button" class="icon-btn" style="width:28px;height:28px;font-size:0.85rem;" onclick="app.closeJuzDial()">✕</button>
     </div>
-    <div class="juz-clock-face" id="juzClockFace">
-      <div class="juz-clock-center">
-        <small>JUZ</small>
+    <div class="juz-clock-wrap">
+      <div class="juz-dial-pointer"></div>
+      <div class="juz-clock-face" id="juzClockFace"></div>
+      <button type="button" class="juz-clock-center" onclick="app.confirmJuzFromDial()">
+        <small>PILIH JUZ</small>
         <strong id="juzDialCenterNum">30</strong>
-      </div>
+      </button>
     </div>
   </div>
 </div>
