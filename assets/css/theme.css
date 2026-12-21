@@ -64,7 +64,9 @@ body {
   border: none;
   border-radius: 0;
   box-shadow: none;
-  background: url('./ornamental_mosque_frame.svg') top center / cover no-repeat;
+  background: url('./ornamental_mosque_frame.svg') top center / 100% auto no-repeat;
+  -webkit-mask-image: linear-gradient(to bottom, #000 55%, transparent 92%);
+  mask-image: linear-gradient(to bottom, #000 55%, transparent 92%);
 }
 
 /* BANNER PERINGATAN OFFLINE & STATUS */
