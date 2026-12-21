@@ -979,31 +979,31 @@ main {
     transform: scale(0.95);
   }
 
-  /* Tombol Melayang (iPhone AssistiveTouch style) untuk Pilih Juz */
-  /* FLOATING BALL (Assistive Touch style: draggable, edge-snap, auto-opacity) */
+  /* FLOATING BALL: DRAGGABLE, EDGE-SNAP & SEMI-TRANSPARAN */
   .floating-juz-btn {
     position: fixed;
-    right: 12px;
+    right: 10px;
     top: 52%;
     z-index: 880;
     width: 52px;
     height: 52px;
     border-radius: 50%;
     border: 2px solid rgba(255, 255, 255, 0.85);
-    background: rgba(7, 23, 57, 0.88);
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
+    background: rgba(7, 23, 57, 0.82);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
     color: #fff;
-    box-shadow: 0 6px 20px rgba(7, 23, 57, 0.32);
+    box-shadow: 0 6px 20px rgba(7, 23, 57, 0.28);
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
     font-family: inherit;
     cursor: grab;
-    touch-action: none;
+    touch-action: none !important;
     user-select: none;
-    opacity: 0.42;
+    -webkit-user-select: none;
+    opacity: 0.45;
     transition: opacity 0.25s ease, left 0.22s cubic-bezier(0.22, 1, 0.36, 1), transform 0.15s ease;
   }
 
@@ -1015,7 +1015,7 @@ main {
 
   .floating-juz-btn.dragging {
     transition: none;
-    transform: scale(1.06);
+    transform: scale(1.08);
   }
 
   .floating-juz-btn.hidden {
@@ -1023,9 +1023,8 @@ main {
   }
 
   .floating-juz-btn .fj-lbl {
-    font-size: 0.52rem;
+    font-size: 0.5rem;
     font-weight: 700;
-    letter-spacing: 0.6px;
     opacity: 0.85;
     line-height: 1;
     pointer-events: none;
@@ -1038,64 +1037,62 @@ main {
     pointer-events: none;
   }
 
-  /* ROTARY DIAL JUZ 1-30 */
+  /* BACKDROP TRANSPARAN (TANPA KARTU PUTIH POP-UP) */
   .juz-dial-backdrop {
     position: fixed;
     inset: 0;
     z-index: 980;
-    background: rgba(7, 23, 57, 0.52);
-    backdrop-filter: blur(5px);
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    padding: 16px;
+    background: rgba(7, 23, 57, 0.18);
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(2px);
   }
 
   .juz-dial-backdrop.hidden {
     display: none !important;
   }
 
-  .juz-dial-card {
-    width: 316px;
-    max-width: 92vw;
-    background: #fff;
-    border-radius: 26px;
-    padding: 16px 14px 18px;
-    box-shadow: 0 20px 50px rgba(7, 23, 57, 0.34);
-    text-align: center;
-  }
-
-  .juz-dial-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 10px;
-    font-size: 0.9rem;
-    font-weight: 800;
-    color: var(--navy-deep);
-  }
-
-  .juz-dial-pointer {
-    position: absolute;
-    top: -8px;
-    left: 50%;
-    transform: translateX(-50%);
-    width: 0;
-    height: 0;
-    border-left: 8px solid transparent;
-    border-right: 8px solid transparent;
-    border-top: 12px solid var(--star-bright, #FFB300);
-    z-index: 10;
-    pointer-events: none;
-    filter: drop-shadow(0 2px 3px rgba(7, 23, 57, 0.25));
-  }
-
-  .juz-clock-wrap {
-    position: relative;
+  /* RODA PUTAR SETENGAH LINGKARAN DI TEPI LAYAR */
+  .juz-edge-wheel {
+    position: fixed;
+    top: 50%;
     width: 280px;
     height: 280px;
-    margin: 0 auto;
+    transform: translateY(-50%);
+    pointer-events: auto;
+  }
+
+  .juz-edge-wheel.side-right {
+    right: -135px; /* Setengah lingkaran menjorok rapi dari tepi kanan */
+  }
+
+  .juz-edge-wheel.side-left {
+    left: -135px;  /* Setengah lingkaran menjorok rapi dari tepi kiri */
+  }
+
+  /* Jarum penunjuk kuning menghadap ke angka juz yang dipilih */
+  .juz-edge-pointer {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 0;
+    height: 0;
+    z-index: 10;
+    pointer-events: none;
+    filter: drop-shadow(0 2px 3px rgba(7, 23, 57, 0.3));
+  }
+
+  .juz-edge-wheel.side-right .juz-edge-pointer {
+    left: -10px;
+    border-top: 8px solid transparent;
+    border-bottom: 8px solid transparent;
+    border-left: 12px solid var(--star-bright, #FFB300);
+  }
+
+  .juz-edge-wheel.side-left .juz-edge-pointer {
+    right: -10px;
+    border-top: 8px solid transparent;
+    border-bottom: 8px solid transparent;
+    border-right: 12px solid var(--star-bright, #FFB300);
   }
 
   .juz-clock-face {
@@ -1103,13 +1100,15 @@ main {
     width: 280px;
     height: 280px;
     border-radius: 50%;
-    background: radial-gradient(circle, #f7f4ee 0%, #eae3d6 100%);
-    border: 2px solid rgba(7, 23, 57, 0.14);
-    box-shadow: inset 0 4px 14px rgba(7, 23, 57, 0.08);
-    touch-action: none;
+    background: rgba(7, 23, 57, 0.38);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1.5px solid rgba(255, 255, 255, 0.45);
+    box-shadow: 0 10px 30px rgba(7, 23, 57, 0.22);
+    touch-action: none !important;
     user-select: none;
     cursor: grab;
-    transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+    transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1);
   }
 
   .juz-clock-face.rotating {
@@ -1119,32 +1118,39 @@ main {
 
   .juz-clock-center {
     position: absolute;
-    left: 50%;
     top: 50%;
-    transform: translate(-50%, -50%);
-    width: 82px;
-    height: 82px;
+    transform: translateY(-50%);
+    width: 66px;
+    height: 66px;
     border-radius: 50%;
-    background: var(--navy-deep);
+    background: rgba(7, 23, 57, 0.92);
     color: #fff;
-    border: 3px solid #fff;
+    border: 2px solid rgba(255, 255, 255, 0.85);
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    box-shadow: 0 6px 16px rgba(7, 23, 57, 0.28);
+    box-shadow: 0 6px 16px rgba(7, 23, 57, 0.3);
     cursor: pointer;
-    z-index: 5;
+    z-index: 6;
+  }
+
+  .juz-edge-wheel.side-right .juz-clock-center {
+    left: 62px;
+  }
+
+  .juz-edge-wheel.side-left .juz-clock-center {
+    right: 62px;
   }
 
   .juz-clock-center small {
-    font-size: 0.6rem;
+    font-size: 0.52rem;
     opacity: 0.8;
     font-weight: 700;
   }
 
   .juz-clock-center strong {
-    font-size: 1.5rem;
+    font-size: 1.25rem;
     font-weight: 800;
     line-height: 1.1;
   }
@@ -1154,8 +1160,8 @@ main {
     width: 28px;
     height: 28px;
     border-radius: 50%;
-    border: none;
-    background: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    background: rgba(255, 255, 255, 0.85);
     color: var(--navy-deep);
     font-family: inherit;
     font-size: 0.7rem;
@@ -1164,29 +1170,16 @@ main {
     align-items: center;
     justify-content: center;
     transform: translate(-50%, -50%);
-    box-shadow: 0 2px 6px rgba(7, 23, 57, 0.12);
     cursor: pointer;
     padding: 0;
-    transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), background 0.15s, color 0.15s;
   }
 
   .juz-dial-node.active {
-    background: var(--navy-deep);
-    color: #fff;
-    box-shadow: 0 4px 12px rgba(7, 23, 57, 0.34);
+    background: var(--star-bright, #FFB300);
+    color: var(--navy-deep);
+    border-color: #fff;
+    box-shadow: 0 2px 10px rgba(255, 179, 0, 0.55);
     z-index: 2;
-  }
-
-  .juz-dial-node.ring-inner {
-    background: #f0ece4;
-    width: 26px;
-    height: 26px;
-    font-size: 0.66rem;
-  }
-
-  .juz-dial-node.ring-inner.active {
-    background: var(--navy-deep);
-    color: #fff;
   }
 
   /* PASTIKAN BOTTOM DECK BENAR-BENAR HILANG DI DESKTOP */
