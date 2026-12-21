@@ -1459,7 +1459,7 @@ const app = {
       const showDialBtn = isMobile &&
         !this.state.activeBonusCollection &&
         !this.state.activeBonusMeta &&
-        (viewName === 'home' || viewName === 'arena' || viewName === 'sambung');
+        viewName === 'home';
       fjBtn.classList.toggle('hidden', !showDialBtn);
     }
   },
@@ -1477,30 +1477,95 @@ const app = {
     if (!backdrop || !face) return;
 
     const currentJuz = (this.state.juzList[this.state.juzIndex] && this.state.juzList[this.state.juzIndex].juz) || 30;
+    this._dialDraftJuz = currentJuz;
+
     const centerNum = document.getElementById('juzDialCenterNum');
     if (centerNum) centerNum.textContent = currentJuz;
 
-    face.querySelectorAll('.juz-dial-node').forEach(el => el.remove());
+    face.innerHTML = '';
+    const cx = 140, cy = 140, radius = 114;
+    const stepDeg = 360 / 30;
 
-    const cx = 140, cy = 140;
     for (let j = 1; j <= 30; j++) {
-      const isOuter = j <= 18;
-      const idxInRing = isOuter ? (j - 1) : (j - 19);
-      const totalInRing = isOuter ? 18 : 12;
-      const radius = isOuter ? 116 : 76;
-      const angle = (idxInRing / totalInRing) * (Math.PI * 2) - Math.PI / 2;
-
+      const angleRad = ((j - 1) * stepDeg - 90) * (Math.PI / 180);
       const btn = document.createElement('button');
       btn.type = 'button';
-      btn.className = `juz-dial-node${isOuter ? '' : ' ring-inner'}${j === currentJuz ? ' active' : ''}`;
-      btn.style.left = `${cx + radius * Math.cos(angle)}px`;
-      btn.style.top = `${cy + radius * Math.sin(angle)}px`;
+      btn.dataset.juz = j;
+      btn.className = `juz-dial-node${j === currentJuz ? ' active' : ''}`;
+      btn.style.left = `${cx + radius * Math.cos(angleRad)}px`;
+      btn.style.top = `${cy + radius * Math.sin(angleRad)}px`;
       btn.textContent = j;
-      btn.onclick = () => this.selectJuzFromDial(j);
+      btn.onclick = (ev) => {
+        ev.stopPropagation();
+        this._dialDraftJuz = j;
+        this.selectJuzFromDial(j);
+      };
       face.appendChild(btn);
     }
 
+    const applyRotation = (deg) => {
+      this._dialAngle = deg;
+      face.style.transform = `rotate(${deg}deg)`;
+      face.querySelectorAll('.juz-dial-node').forEach(node => {
+        node.style.transform = `translate(-50%, -50%) rotate(${-deg}deg)`;
+        const isActive = Number(node.dataset.juz) === Number(this._dialDraftJuz);
+        node.classList.toggle('active', isActive);
+      });
+      const cNum = document.getElementById('juzDialCenterNum');
+      if (cNum) cNum.textContent = this._dialDraftJuz;
+    };
+
+    // Putar awal agar juz aktif berada tepat di bawah jarum atas (jam 12)
+    applyRotation(-((currentJuz - 1) * stepDeg));
+
+    if (!face.dataset.rotaryBound) {
+      face.dataset.rotaryBound = '1';
+      let dragging = false, startAngle = 0, baseDeg = 0;
+
+      const getAngle = (clientX, clientY) => {
+        const rect = face.getBoundingClientRect();
+        const cxRect = rect.left + rect.width / 2;
+        const cyRect = rect.top + rect.height / 2;
+        return Math.atan2(clientY - cyRect, clientX - cxRect) * (180 / Math.PI);
+      };
+
+      face.addEventListener('pointerdown', (e) => {
+        if (e.target.closest('.juz-dial-node')) return;
+        dragging = true;
+        face.classList.add('rotating');
+        startAngle = getAngle(e.clientX, e.clientY);
+        baseDeg = this._dialAngle || 0;
+        face.setPointerCapture(e.pointerId);
+      });
+
+      face.addEventListener('pointermove', (e) => {
+        if (!dragging) return;
+        const delta = getAngle(e.clientX, e.clientY) - startAngle;
+        const nextDeg = baseDeg + delta;
+        const rawIdx = Math.round((-nextDeg) / stepDeg);
+        const normIdx = ((rawIdx % 30) + 30) % 30;
+        this._dialDraftJuz = normIdx + 1;
+        applyRotation(nextDeg);
+      });
+
+      const endRotate = (e) => {
+        if (!dragging) return;
+        dragging = false;
+        face.classList.remove('rotating');
+        try { face.releasePointerCapture(e.pointerId); } catch (_) {}
+        const snapDeg = -((this._dialDraftJuz - 1) * stepDeg);
+        applyRotation(snapDeg);
+      };
+
+      face.addEventListener('pointerup', endRotate);
+      face.addEventListener('pointercancel', endRotate);
+    }
+
     backdrop.classList.remove('hidden');
+  },
+
+  confirmJuzFromDial() {
+    this.selectJuzFromDial(this._dialDraftJuz || 30);
   },
 
   closeJuzDial() {
@@ -1526,6 +1591,79 @@ const app = {
       this.showView('home');
       this.renderHome(false);
     }
+  },
+
+  initFloatingJuzDrag() {
+    const btn = document.getElementById('floatingJuzBtn');
+    if (!btn || btn.dataset.dragBound === '1') return;
+    btn.dataset.dragBound = '1';
+
+    let startX = 0, startY = 0, origX = 0, origY = 0;
+    let moved = false;
+    let fadeTimer = null;
+
+    const wake = () => {
+      btn.classList.add('active-touch');
+      if (fadeTimer) clearTimeout(fadeTimer);
+    };
+
+    const scheduleFade = () => {
+      if (fadeTimer) clearTimeout(fadeTimer);
+      fadeTimer = setTimeout(() => btn.classList.remove('active-touch'), 2200);
+    };
+
+    btn.addEventListener('pointerdown', (e) => {
+      wake();
+      moved = false;
+      startX = e.clientX;
+      startY = e.clientY;
+      const rect = btn.getBoundingClientRect();
+      origX = rect.left;
+      origY = rect.top;
+      btn.style.right = 'auto';
+      btn.style.bottom = 'auto';
+      btn.style.left = `${origX}px`;
+      btn.style.top = `${origY}px`;
+      btn.classList.add('dragging');
+      btn.setPointerCapture(e.pointerId);
+    });
+
+    btn.addEventListener('pointermove', (e) => {
+      if (!btn.classList.contains('dragging')) return;
+      const dx = e.clientX - startX;
+      const dy = e.clientY - startY;
+      if (Math.hypot(dx, dy) > 6) moved = true;
+
+      const maxX = window.innerWidth - btn.offsetWidth - 8;
+      const maxY = window.innerHeight - btn.offsetHeight - 86;
+      const nextX = Math.max(8, Math.min(maxX, origX + dx));
+      const nextY = Math.max(54, Math.min(maxY, origY + dy));
+
+      btn.style.left = `${nextX}px`;
+      btn.style.top = `${nextY}px`;
+    });
+
+    const endDrag = (e) => {
+      if (!btn.classList.contains('dragging')) return;
+      btn.classList.remove('dragging');
+      try { btn.releasePointerCapture(e.pointerId); } catch (_) {}
+
+      // Edge-snap ke tepi kiri atau kanan terdekat
+      const rect = btn.getBoundingClientRect();
+      const midX = rect.left + rect.width / 2;
+      const snapLeft = midX < window.innerWidth / 2
+        ? 10
+        : (window.innerWidth - btn.offsetWidth - 10);
+      btn.style.left = `${snapLeft}px`;
+      scheduleFade();
+
+      if (!moved) {
+        this.openJuzDial();
+      }
+    };
+
+    btn.addEventListener('pointerup', endDrag);
+    btn.addEventListener('pointercancel', endDrag);
   },
 
   filterBonusMenu(rawQuery = '') {
