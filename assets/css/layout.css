@@ -1225,8 +1225,7 @@ main {
 /* Elemen pertama tepat setelah .top-bar didorong ke 1/3 layar bawah */
 #view-hub > .top-bar + *,
 #view-games > .top-bar + *,
-#view-bonus > .top-bar + *,
-#view-profile > .top-bar + * {
+#view-bonus > .top-bar + * {
   margin-top: calc(33dvh - 54px); /* 33dvh dikurangi perkiraan tinggi .top-bar */
 }
 
@@ -1283,12 +1282,6 @@ main {
   background: #FFF7DE;
   border: 1px solid #F0C95A;
   color: #6E4F00;
-}
-
-/* Hilangkan dorongan 33dvh lama khusus untuk #view-hub karena sudah diatur .hub-title-hero */
-#view-hub > .top-bar + *,
-#view-hub > .offline-banner.hidden + * {
-  margin-top: 0;
 }
 
 /* KARTU PROGRES BELAJAR HARI INI (RING 6 JAM) */
@@ -1430,10 +1423,11 @@ main {
   filter: hue-rotate(310deg) saturate(1.9) brightness(0.95);
 }
 
-/* Pastikan judul di tengah seragam di Beranda, Games, & Bonus */
+/* Pastikan judul di tengah seragam di Beranda, Games, Bonus, & Profil */
 #view-hub .hub-title-hero,
 #view-games .hub-title-hero,
-#view-bonus .hub-title-hero {
-  margin: 12dvh 0 14px;
+#view-bonus .hub-title-hero,
+#view-profile .profile-logo-wrap {
+  margin: 12dvh auto 14px;
   text-align: center;
 }
