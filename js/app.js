@@ -1461,6 +1461,7 @@ const app = {
         !this.state.activeBonusMeta &&
         viewName === 'home';
       fjBtn.classList.toggle('hidden', !showDialBtn);
+      if (showDialBtn) this.initFloatingJuzDrag();
     }
   },
 
