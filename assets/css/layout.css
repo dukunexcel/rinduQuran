@@ -1426,3 +1426,167 @@ main {
   margin: 12dvh auto 14px;
   text-align: center;
 }
+/* =========================================================
+   PROFIL: AVATAR BULAT TENGAH, TOOLTIP IG NOTES & EDIT/HAPUS
+   ========================================================= */
+.profile-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.profile-card-head .card-heading {
+  margin-bottom: 0;
+  text-align: left;
+}
+
+.btn-link-muted {
+  background: transparent;
+  border: none;
+  color: var(--slate-blue);
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 0.8rem;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 8px;
+}
+
+.btn-link-muted:active {
+  background: rgba(7, 23, 57, 0.06);
+}
+
+.profile-center-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  margin-top: 4px;
+}
+
+/* Balon tooltip melayang ala Catatan / Notes IG */
+.emoji-notes-wrap {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 28px;
+}
+
+.emoji-notes-tooltip {
+  position: absolute;
+  top: 0;
+  background: var(--navy-deep);
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 5px 11px;
+  border-radius: 999px;
+  white-space: nowrap;
+  box-shadow: 0 6px 16px rgba(7, 23, 57, 0.18);
+  pointer-events: none;
+  animation: emojiFloat 2.4s ease-in-out infinite;
+}
+
+.emoji-notes-tooltip::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -5px;
+  transform: translateX(-50%);
+  border-width: 6px 6px 0 6px;
+  border-style: solid;
+  border-color: var(--navy-deep) transparent transparent transparent;
+}
+
+@keyframes emojiFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-3px); }
+}
+
+.emoji-circle-picker {
+  position: relative;
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+.input-emoji-circle {
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  border: 2px dashed var(--terracotta);
+  background: var(--cream);
+  text-align: center;
+  font-size: 2.35rem;
+  line-height: 1;
+  padding: 0;
+  color: transparent;
+  caret-color: var(--navy-deep);
+  text-shadow: 0 0 0 var(--navy-deep);
+  transition: transform 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+}
+
+.input-emoji-circle:focus {
+  outline: none;
+  border-style: solid;
+  border-color: var(--navy-deep);
+  background: var(--surface);
+  transform: scale(1.04);
+}
+
+.emoji-edit-badge {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--surface);
+  border: 1.5px solid var(--terracotta);
+  color: var(--navy-deep);
+  font-size: 0.78rem;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 3px 8px rgba(7, 23, 57, 0.14);
+  pointer-events: none;
+}
+
+.input-name-centered {
+  text-align: center;
+}
+
+/* Tombol Edit & Hapus di dalam kartu profil */
+.prof-actions {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.prof-action-btn {
+  border: 1px solid var(--mist-gray);
+  background: var(--surface);
+  color: var(--navy-deep);
+  font-family: inherit;
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 4px 9px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.prof-action-btn:active {
+  transform: scale(0.96);
+}
+
+.prof-action-btn.danger {
+  color: #9e2a2b;
+  border-color: rgba(158, 42, 43, 0.35);
+  background: #fdf3f2;
+}
