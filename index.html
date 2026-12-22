@@ -52,14 +52,39 @@
       <div class="profiles-list" id="profilesList"></div>
     </div>
 
-    <div class="clean-card">
-      <h2 class="card-heading">+ Buat Profil Baru</h2>
-      <p class="card-sub">Ketuk kolom emoji untuk memilih dari keyboard HP/perangkatmu.</p>
-      <div class="profile-form-row">
-        <input type="text" id="profileEmojiInput" class="input-emoji" value="🙂" maxlength="4" aria-label="Emoji avatar" />
-        <input type="text" id="profileNameInput" class="input-name" placeholder="Ketik nama santri..." maxlength="18" />
+    <!-- PANEL EDIT PROFIL (muncul saat tombol Edit diketuk) -->
+    <div class="clean-card hidden" id="editProfileCard">
+      <div class="profile-card-head">
+        <h2 class="card-heading">Edit Profil Santri</h2>
+        <button type="button" class="btn-link-muted" onclick="app.cancelEditProfile()">Batal</button>
       </div>
-      <button type="button" class="btn-primary-navy" onclick="app.createProfile()">Simpan &amp; Masuk Menu</button>
+      <div class="profile-center-form">
+        <div class="emoji-notes-wrap">
+          <div class="emoji-notes-tooltip">Ketuk emoji untuk ganti</div>
+          <label class="emoji-circle-picker" for="editProfileEmojiInput">
+            <input type="text" id="editProfileEmojiInput" class="input-emoji-circle" value="🙂" maxlength="4" aria-label="Edit emoji avatar" />
+            <span class="emoji-edit-badge" aria-hidden="true">✎</span>
+          </label>
+        </div>
+        <input type="text" id="editProfileNameInput" class="input-name input-name-centered" placeholder="Nama santri..." maxlength="18" />
+        <button type="button" class="btn-primary-navy" onclick="app.saveEditedProfile()">Simpan Perubahan</button>
+      </div>
+    </div>
+
+    <!-- FORM BUAT PROFIL BARU -->
+    <div class="clean-card" id="createProfileCard">
+      <h2 class="card-heading">+ Buat Profil Baru</h2>
+      <div class="profile-center-form">
+        <div class="emoji-notes-wrap">
+          <div class="emoji-notes-tooltip">Ketuk emoji untuk ganti</div>
+          <label class="emoji-circle-picker" for="profileEmojiInput">
+            <input type="text" id="profileEmojiInput" class="input-emoji-circle" value="🙂" maxlength="4" aria-label="Emoji avatar" />
+            <span class="emoji-edit-badge" aria-hidden="true">✎</span>
+          </label>
+        </div>
+        <input type="text" id="profileNameInput" class="input-name input-name-centered" placeholder="Ketik nama santri..." maxlength="18" />
+        <button type="button" class="btn-primary-navy" onclick="app.createProfile()">Simpan &amp; Masuk Menu</button>
+      </div>
     </div>
   </section>
 
@@ -441,20 +466,24 @@
 </nav>
 
 <!-- TOMBOL MELAYANG PILIH JUZ (MODE BACA & GAMES) -->
-<button type="button" class="floating-juz-btn hidden" id="floatingJuzBtn" title="Geser atau ketuk untuk pilih Juz">
+<button type="button" class="floating-juz-btn hidden" id="floatingJuzBtn" onclick="app.openJuzDial()" title="Pilih Juz 1-30">
   <span class="fj-lbl">JUZ</span>
   <span class="fj-num" id="floatingJuzNum">30</span>
 </button>
 
 <!-- DIAL MELINGKAR (ANALOG CLOCK) JUZ 1-30 -->
 <div class="juz-dial-backdrop hidden" id="juzDialBackdrop" onclick="app.closeJuzDial()">
-  <div class="juz-edge-wheel side-right" id="juzEdgeWheel" onclick="event.stopPropagation()">
-    <div class="juz-edge-pointer"></div>
-    <div class="juz-clock-face" id="juzClockFace"></div>
-    <button type="button" class="juz-clock-center" onclick="app.confirmJuzFromDial()">
-      <small>PILIH</small>
-      <strong id="juzDialCenterNum">30</strong>
-    </button>
+  <div class="juz-dial-card" onclick="event.stopPropagation()">
+    <div class="juz-dial-header">
+      <span>🕰️ Putar Pilih Juz (1–30)</span>
+      <button type="button" class="icon-btn" style="width:28px;height:28px;font-size:0.85rem;" onclick="app.closeJuzDial()">✕</button>
+    </div>
+    <div class="juz-clock-face" id="juzClockFace">
+      <div class="juz-clock-center">
+        <small>JUZ</small>
+        <strong id="juzDialCenterNum">30</strong>
+      </div>
+    </div>
   </div>
 </div>
 
