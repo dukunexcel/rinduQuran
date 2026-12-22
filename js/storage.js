@@ -313,10 +313,33 @@ function createStorageManager(state) {
     saveProfiles();
   }
 
+  function updateProfile(profileId, { name, avatar }) {
+    const prof = state.profiles.find(p => p.id === profileId);
+    if (!prof) return null;
+    if (typeof name === 'string' && name.trim()) prof.name = name.trim();
+    if (typeof avatar === 'string' && avatar.trim()) prof.avatar = avatar.trim();
+    saveProfiles();
+    return prof;
+  }
+
+  function deleteProfile(profileId) {
+    const idx = state.profiles.findIndex(p => p.id === profileId);
+    if (idx < 0) return false;
+
+    state.profiles.splice(idx, 1);
+    if (state.activeProfileId === profileId) {
+      state.activeProfileId = state.profiles[0] ? state.profiles[0].id : null;
+    }
+    saveProfiles();
+    return true;
+  }
+
   return {
     loadProfiles,
     saveProfiles,
     getActiveProfile,
+    updateProfile,
+    deleteProfile,
     getProgressBucket,
     getPageEntry,
     getStarsForPage,

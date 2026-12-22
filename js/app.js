@@ -145,6 +145,16 @@ const app = {
     this.showView('profile');
   },
 
+  _editingProfileId: null,
+
+  _escapeHtml(str = '') {
+    return String(str)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  },
+
   renderProfilePage() {
     const existingCard = document.getElementById('existingProfilesCard');
     const listEl = document.getElementById('profilesList');
@@ -154,27 +164,106 @@ const app = {
       emojiInput.value = '🙂';
     }
 
+    this.cancelEditProfile();
+
     if (!existingCard || !listEl) return;
 
     if (this.state.profiles.length === 0) {
       existingCard.classList.add('hidden');
     } else {
       existingCard.classList.remove('hidden');
+      const canDelete = this.state.profiles.length > 1;
       listEl.innerHTML = this.state.profiles.map(p => {
         const totalStars = this.storage.getTotalStars(p);
         const totalTikrar = this.storage.getTotalTikrar(p);
         const totalTimeStr = formatAccumulatedTime(p.totalSeconds || 0);
+        const safeName = this._escapeHtml(p.name);
+        const safeAvatar = this._escapeHtml(p.avatar || '🙂');
+
         return `
           <div class="prof-item ${p.id === this.state.activeProfileId ? 'active' : ''}" onclick="app.selectProfile('${p.id}')">
-            <div class="prof-avatar-big">${p.avatar || '🙂'}</div>
-            <div style="font-size:0.96rem;font-weight:800;color:var(--navy-deep);">${p.name}</div>
+            <div class="prof-avatar-big">${safeAvatar}</div>
+            <div style="font-size:0.96rem;font-weight:800;color:var(--navy-deep);">${safeName}</div>
             <div style="font-size:0.72rem;font-weight:700;color:var(--navy-deep);margin-top:3px;">
               <span class="star-glyph">★</span> ${totalStars} • 🔁 ${totalTikrar}x • ⏱️ ${totalTimeStr}
+            </div>
+            <div class="prof-actions" onclick="event.stopPropagation()">
+              <button type="button" class="prof-action-btn" onclick="app.openEditProfile('${p.id}')">✎ Edit</button>
+              ${canDelete ? `<button type="button" class="prof-action-btn danger" onclick="app.deleteProfile('${p.id}')">🗑 Hapus</button>` : ''}
             </div>
           </div>
         `;
       }).join('');
     }
+  },
+
+  openEditProfile(profileId) {
+    const prof = this.state.profiles.find(p => p.id === profileId);
+    if (!prof) return;
+
+    this._editingProfileId = profileId;
+    const editCard = document.getElementById('editProfileCard');
+    const createCard = document.getElementById('createProfileCard');
+    const emojiEl = document.getElementById('editProfileEmojiInput');
+    const nameEl = document.getElementById('editProfileNameInput');
+
+    if (emojiEl) emojiEl.value = prof.avatar || '🙂';
+    if (nameEl) nameEl.value = prof.name || '';
+    if (createCard) createCard.classList.add('hidden');
+    if (editCard) {
+      editCard.classList.remove('hidden');
+      editCard.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+  },
+
+  cancelEditProfile() {
+    this._editingProfileId = null;
+    const editCard = document.getElementById('editProfileCard');
+    const createCard = document.getElementById('createProfileCard');
+    if (editCard) editCard.classList.add('hidden');
+    if (createCard) createCard.classList.remove('hidden');
+  },
+
+  saveEditedProfile() {
+    if (!this._editingProfileId) return;
+    const emojiEl = document.getElementById('editProfileEmojiInput');
+    const nameEl = document.getElementById('editProfileNameInput');
+    const name = nameEl ? nameEl.value.trim() : '';
+    const avatar = (emojiEl && emojiEl.value.trim()) || '🙂';
+
+    if (!name) {
+      if (nameEl) nameEl.focus();
+      alert('Nama profil tidak boleh kosong.');
+      return;
+    }
+
+    this.storage.updateProfile(this._editingProfileId, { name, avatar });
+    this.syncProfileUI();
+    this.renderProfilePage();
+    showComboToast(2, 'Profil diperbarui');
+  },
+
+  deleteProfile(profileId) {
+    const prof = this.state.profiles.find(p => p.id === profileId);
+    if (!prof) return;
+
+    if (this.state.profiles.length <= 1) {
+      alert('Minimal harus ada 1 profil santri tersimpan.');
+      return;
+    }
+
+    const ok = confirm(`Hapus profil "${prof.name}" beserta seluruh progres tersimpannya?`);
+    if (!ok) return;
+
+    const wasActive = this.state.activeProfileId === profileId;
+    this.storage.deleteProfile(profileId);
+
+    if (wasActive) {
+      this.syncProfileUI();
+      this.renderQariSelect();
+    }
+    this.renderProfilePage();
+    showComboToast(2, 'Profil dihapus');
   },
 
   createProfile() {
