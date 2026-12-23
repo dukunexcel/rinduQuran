@@ -244,3 +244,88 @@ body {
 .hidden {
   display: none !important;
 }
+
+/* =========================================================
+   TEMA GELAP (DARK MODE)
+   ========================================================= */
+[data-theme="dark"] {
+  --cream: #12171D;
+  --surface: #1B232E;
+  --terracotta: #8C6D56;
+  --sand-gold: #C9A97E;
+  --teak: #E3C39D;
+  --taupe: #7F8A96;
+
+  --navy-deep: #EDF2F7;
+  --slate-blue: #A4B5C4;
+  --steel-blue: #4B5B6E;
+  --mist-gray: #2D3847;
+
+  --star-yellow: #F5B041;
+  --star-bright: #FFB300;
+  --red-alert: #e05a4d;
+  --tikrar-soft: rgba(164, 181, 196, 0.16);
+}
+
+[data-theme="dark"] .mihrab-bg {
+  background-color: #0F141A;
+}
+
+[data-theme="dark"] .mihrab-arch {
+  filter: invert(0.88) hue-rotate(180deg) brightness(0.45) contrast(1.05);
+}
+
+[data-theme="dark"] .hub-btn,
+[data-theme="dark"] .daily-progress-card,
+[data-theme="dark"] .bonus-search-input,
+[data-theme="dark"] .bonus-tile,
+[data-theme="dark"] .input-emoji,
+[data-theme="dark"] .input-name,
+[data-theme="dark"] .nadhom-hemistich.blank-slot {
+  background: var(--surface);
+  border-color: var(--mist-gray);
+  color: var(--navy-deep);
+}
+
+[data-theme="dark"] .hub-btn.primary-mode,
+[data-theme="dark"] .info-hero-card,
+[data-theme="dark"] .page-card.doa-card,
+[data-theme="dark"] .page-card.completed,
+[data-theme="dark"] .pill-star {
+  background: linear-gradient(145deg, #1E2733 0%, #171E28 100%);
+}
+
+[data-theme="dark"] .daily-ring-inner {
+  background: var(--surface);
+}
+
+[data-theme="dark"] .btn-primary-navy,
+[data-theme="dark"] .seg-item.active,
+[data-theme="dark"] .loop-chip.active,
+[data-theme="dark"] .bulb-pill.active,
+[data-theme="dark"] .mic-btn-big,
+[data-theme="dark"] .bonus-level-card.active {
+  background: #2C5282;
+  color: #fff;
+  border-color: #2C5282;
+}
+
+[data-theme="dark"] .hub-hero-title-clean {
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.7);
+}
+
+[data-theme="dark"] .live-transcript-box.shake-wrong,
+[data-theme="dark"] .m-word.shake-wrong {
+  background: rgba(224, 90, 77, 0.25);
+  border-color: var(--red-alert);
+  color: #ffd5d1;
+  animation: shake 0.35s;
+}
+
+.live-transcript-box.shake-wrong,
+.m-word.shake-wrong {
+  background: #fadbd8;
+  border-color: var(--red-alert);
+  color: var(--red-alert);
+  animation: shake 0.35s;
+}
