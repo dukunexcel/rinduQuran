@@ -131,16 +131,18 @@ function createAudioVoiceController(deps) {
       if (isArtiPhase && ar.artiCursor >= ar.artiWords.length) return;
 
       let latestTranscript = '';
+      let hasFinal = false;
       for (let i = event.resultIndex; i < event.results.length; i++) {
         latestTranscript += ' ' + event.results[i][0].transcript;
+        if (event.results[i].isFinal) hasFinal = true;
       }
 
       if (ar.isBacaTikrar) {
         if (typeof onBacaTranscript === 'function') {
-          onBacaTranscript(latestTranscript);
+          onBacaTranscript(latestTranscript, hasFinal);
         }
       } else if (typeof onGameTranscript === 'function') {
-        onGameTranscript(latestTranscript);
+        onGameTranscript(latestTranscript, hasFinal);
       }
     };
 

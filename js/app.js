@@ -43,6 +43,8 @@ const app = {
     isListening: false,
 
     soundEnabled: true,
+    vibrateEnabled: true,
+    theme: 'light',
     timerInterval: null,
     elapsedSeconds: 0,
     timerStarted: false,
@@ -1047,8 +1049,8 @@ const app = {
       refreshOnlineFlag: () => this.offline.refreshOnlineFlag(),
       syncConnectivityUI: () => this.offline.syncConnectivityUI(),
       startPageTimerIfNeeded: (t) => this.startPageTimerIfNeeded(t),
-      onBacaTranscript: (txt) => this.baca.handleVoiceTranscript(txt),
-      onGameTranscript: (txt) => this.games.handleVoiceTranscript(txt)
+      onBacaTranscript: (txt, isFinal) => this.baca.handleVoiceTranscript(txt, isFinal),
+      onGameTranscript: (txt, isFinal) => this.games.handleVoiceTranscript(txt, isFinal)
     });
 
     const sharedDeps = {
@@ -1088,6 +1090,15 @@ const app = {
     const savedSound = localStorage.getItem('fun_tahfidh_sound');
     this.state.soundEnabled = savedSound !== '0';
     this.syncSoundToggleUI();
+
+    const savedVibrate = localStorage.getItem('fun_tahfidh_vibrate');
+    this.state.vibrateEnabled = savedVibrate !== '0';
+    this.syncVibrateToggleUI();
+
+    const savedTheme = localStorage.getItem('fun_tahfidh_theme');
+    this.state.theme = savedTheme === 'dark' ? 'dark' : 'light';
+    this.applyTheme();
+
     this.startDailyOpenTracker();
 
     await Promise.all([this.loader.fetchMasterIndex(), this.loader.fetchPageLabels()]);
@@ -1214,7 +1225,52 @@ const app = {
     });
   },
 
+  vibrate(pattern = [90, 40, 120]) {
+    if (!this.state.vibrateEnabled) return;
+    if (typeof navigator !== 'undefined' && typeof navigator.vibrate === 'function') {
+      try {
+        navigator.vibrate(pattern);
+      } catch (e) {
+        // Abaikan jika perangkat tidak mendukung getar
+      }
+    }
+  },
+
+  toggleVibrate() {
+    this.state.vibrateEnabled = !this.state.vibrateEnabled;
+    localStorage.setItem('fun_tahfidh_vibrate', this.state.vibrateEnabled ? '1' : '0');
+    this.syncVibrateToggleUI();
+    if (this.state.vibrateEnabled) {
+      this.vibrate(60);
+    }
+  },
+
+  syncVibrateToggleUI() {
+    document.querySelectorAll('.vibrate-toggle-btn').forEach(btn => {
+      btn.textContent = this.state.vibrateEnabled ? '📳' : '📴';
+      btn.title = this.state.vibrateEnabled ? 'Getar Aktif' : 'Getar Mati';
+    });
+  },
+
+  toggleTheme() {
+    this.state.theme = this.state.theme === 'dark' ? 'light' : 'dark';
+    localStorage.setItem('fun_tahfidh_theme', this.state.theme);
+    this.applyTheme();
+  },
+
+  applyTheme() {
+    const isDark = this.state.theme === 'dark';
+    document.documentElement.setAttribute('data-theme', isDark ? 'dark' : 'light');
+    document.querySelectorAll('.theme-toggle-btn').forEach(btn => {
+      btn.textContent = isDark ? '☀️' : '🌙';
+      btn.title = isDark ? 'Ganti ke Tema Terang' : 'Ganti ke Tema Gelap';
+    });
+  },
+
   playSfx(type = 'tap') {
+    if (type === 'wrong') {
+      this.vibrate([90, 40, 130]);
+    }
     if (!this.state.soundEnabled) return;
     const AudioCtx = window.AudioContext || window.webkitAudioContext;
     if (!AudioCtx) return;

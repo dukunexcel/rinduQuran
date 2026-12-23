@@ -440,9 +440,9 @@ function renderArena() {
     renderArena();
   }
 
-  function handleVoiceTranscript(latestTranscript) {
+  function handleVoiceTranscript(latestTranscript, isFinal = false) {
     const ar = state.arena;
-    if (!ar || ar.isBacaTikrar || ar.cursor >= ar.tokens.length) return;
+    if (!ar || ar.isBacaTikrar || ar.cursor >= ar.tokens.length || ar.hearts <= 0) return;
 
     while (ar.cursor < ar.tokens.length && normalizeArabic(ar.tokens[ar.cursor].text) === '') {
       ar.tokens[ar.cursor].revealed = true;
@@ -470,6 +470,7 @@ function renderArena() {
     if (matched) {
       ar.tokens[ar.cursor].revealed = true;
       ar.cursor++;
+      ar.lastWrongTranscript = '';
       ar.comboStreak = (ar.comboStreak || 0) + 1;
       if (ar.comboStreak >= 2) {
         showComboToast(ar.comboStreak);
@@ -480,6 +481,40 @@ function renderArena() {
       renderArena();
       if (ar.cursor >= ar.tokens.length) {
         stopVoiceRecognition();
+      }
+    } else if (isFinal) {
+      // Cegah penalti ganda untuk hasil final yang sama persis
+      const now = Date.now();
+      if (ar.lastWrongTranscript === fullSpokenNorm && now - (ar.lastWrongAt || 0) < 1200) {
+        return;
+      }
+      ar.lastWrongTranscript = fullSpokenNorm;
+      ar.lastWrongAt = now;
+
+      resetCombo(ar);
+      ar.hearts = Math.max(0, ar.hearts - 1);
+
+      const heartsEl = document.getElementById('heartsDisplay');
+      if (heartsEl) {
+        heartsEl.textContent = '❤️'.repeat(ar.hearts) + '🤍'.repeat(5 - ar.hearts);
+      }
+
+      // Penanda kesalahan visual pada kotak transkrip & kata yang sedang aktif
+      if (liveBox) {
+        liveBox.classList.remove('shake-wrong');
+        void liveBox.offsetWidth;
+        liveBox.classList.add('shake-wrong');
+      }
+      const activeWordEl = document.getElementById(`aw-${ar.cursor}`);
+      if (activeWordEl) {
+        activeWordEl.classList.remove('shake-wrong');
+        void activeWordEl.offsetWidth;
+        activeWordEl.classList.add('shake-wrong');
+      }
+
+      if (ar.hearts === 0) {
+        stopVoiceRecognition();
+        renderArenaBottomControls();
       }
     }
   }
