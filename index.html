@@ -479,18 +479,14 @@
   <span class="fj-num" id="floatingJuzNum">30</span>
 </button>
 
-<!-- DIAL MELINGKAR (ANALOG CLOCK) JUZ 1-30 -->
+<!-- RODA PUTAR SETENGAH LINGKARAN (EDGE WHEEL) JUZ 1-30 -->
 <div class="juz-dial-backdrop hidden" id="juzDialBackdrop" onclick="app.closeJuzDial()">
-  <div class="juz-dial-card" onclick="event.stopPropagation()">
-    <div class="juz-dial-header">
-      <span>🕰️ Putar Pilih Juz (1–30)</span>
-      <button type="button" class="icon-btn" style="width:28px;height:28px;font-size:0.85rem;" onclick="app.closeJuzDial()">✕</button>
-    </div>
-    <div class="juz-clock-face" id="juzClockFace">
-      <div class="juz-clock-center">
-        <small>JUZ</small>
-        <strong id="juzDialCenterNum">30</strong>
-      </div>
+  <div class="juz-edge-wheel side-right" id="juzEdgeWheel" onclick="event.stopPropagation()">
+    <div class="juz-edge-pointer"></div>
+    <div class="juz-clock-face" id="juzClockFace"></div>
+    <div class="juz-clock-center" onclick="app.confirmJuzFromDial()">
+      <small>JUZ</small>
+      <strong id="juzDialCenterNum">30</strong>
     </div>
   </div>
 </div>
