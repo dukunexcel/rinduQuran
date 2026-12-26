@@ -784,7 +784,7 @@ const app = {
   },
 
   setLevel(lvl) {
-    this.state.level = lvl === 2 ? 2 : 1;
+    this.state.level = Number(lvl) === 2 ? 2 : 1;
     const lvl1 = document.getElementById('lvl1Card');
     const lvl2 = document.getElementById('lvl2Card');
     if (lvl1) lvl1.classList.toggle('active', this.state.level === 1);
@@ -796,7 +796,7 @@ const app = {
       return;
     }
 
-    this.renderHome(true);
+    this.renderHome(false);
   },
 
   resetCurrentJuzProgress() {
@@ -1709,8 +1709,25 @@ const app = {
     const backdrop = document.getElementById('juzDialBackdrop');
     const wheel = document.getElementById('juzEdgeWheel');
     const face = document.getElementById('juzClockFace');
+    const fjBtn = document.getElementById('floatingJuzBtn');
     if (!backdrop || !wheel || !face) return;
 
+    // 1. Ambil posisi Y tengah bola floatingJuzBtn sebelum disembunyikan
+    let targetY = window.innerHeight / 2;
+    if (fjBtn) {
+      const rect = fjBtn.getBoundingClientRect();
+      if (rect.height > 0) {
+        targetY = rect.top + rect.height / 2;
+      }
+      fjBtn.classList.add('hidden'); // sembunyikan bola saat roda terbuka
+    }
+
+    // Batas aman agar roda (diameter 280px, jari-jari 140px) tidak terlalu keluar layar
+    const halfWheel = 140;
+    const clampedY = Math.max(halfWheel - 40, Math.min(window.innerHeight - halfWheel + 40, targetY));
+    wheel.style.top = `${clampedY}px`;
+
+    // 2. Sesuaikan sisi kiri / kanan mengikuti bola
     const side = this._floatingSide || 'right';
     wheel.classList.remove('side-left', 'side-right');
     wheel.classList.add(side === 'left' ? 'side-left' : 'side-right');
@@ -1821,6 +1838,11 @@ const app = {
   closeJuzDial() {
     const backdrop = document.getElementById('juzDialBackdrop');
     if (backdrop) backdrop.classList.add('hidden');
+
+    const homeVisible = !document.getElementById('view-home')?.classList.contains('hidden');
+    if (this.isMobileDevice() && homeVisible && !this.state.activeBonusCollection && !this.state.activeBonusMeta) {
+      document.getElementById('floatingJuzBtn')?.classList.remove('hidden');
+    }
   },
 
   selectJuzFromDial(juzNum) {
