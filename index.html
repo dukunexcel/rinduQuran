@@ -28,16 +28,14 @@
   <!-- TAB 4: PROFIL SANTRI -->
   <section id="view-profile" class="hidden">
     <div class="top-bar">
-      <button type="button" class="icon-btn" id="closeProfileBtn" onclick="app.openHub()" title="Kembali">‹</button>
-      <div style="display:flex;gap:6px;align-items:center;">
-        <div class="pill pill-tikrar" title="Total tikrar"><span>🔁</span><span id="profileTikrarCount">0x</span></div>
-        <div class="pill pill-star" title="Total bintang"><span class="star-glyph">★</span><span id="profileStarsCount">0</span></div>
-        <button type="button" class="icon-btn sound-toggle-btn" onclick="app.toggleSound()" title="Suara">🔊</button>
-        <button type="button" class="icon-btn vibrate-toggle-btn" onclick="app.toggleVibrate()" title="Getar Aktif">📳</button>
-        <button type="button" class="icon-btn theme-toggle-btn" onclick="app.toggleTheme()" title="Ganti ke Tema Gelap">🌙</button>
-        <button type="button" class="icon-btn" onclick="app.openInfoPage()" title="Info & Pembaruan">ℹ</button>
-      </div>
-    </div>
+  <button type="button" class="icon-btn" id="closeProfileBtn" onclick="app.openHub()" title="Kembali">‹</button>
+  <div style="display:flex;gap:6px;align-items:center;">
+    <button type="button" class="icon-btn sound-toggle-btn" onclick="app.toggleSound()" title="Suara"></button>
+    <button type="button" class="icon-btn vibrate-toggle-btn" onclick="app.toggleVibrate()" title="Getar Aktif"></button>
+    <button type="button" class="icon-btn theme-toggle-btn" onclick="app.toggleTheme()" title="Ganti ke Tema Gelap"></button>
+    <button type="button" class="icon-btn" onclick="app.openInfoPage()" title="Info & Pembaruan"></button>
+  </div>
+</div>
 
     <div class="profile-logo-wrap">
       <img
@@ -464,19 +462,34 @@
 <!-- MOBILE BOTTOM DECK MENU (HANYA ANDROID / IOS) -->
 <nav class="mobile-deck-nav hidden" id="mobileDeckNav" aria-label="Menu Navigasi Bawah">
   <button type="button" class="deck-item active" id="deck-hub" onclick="app.openDeckMenu('hub')">
-    <span class="deck-ico">📖</span>
+    <span class="deck-ico">
+      <!-- Ikon Beranda / Rumah Minimalis -->
+      <svg viewBox="0 0 24 24"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/><path d="M9 20v-6h6v6"/></svg>
+    </span>
     <span>Beranda</span>
   </button>
+
   <button type="button" class="deck-item" id="deck-games" onclick="app.openDeckMenu('games')">
-    <span class="deck-ico">🎮</span>
+    <span class="deck-ico">
+      <!-- Ikon Games (Gamepad) -->
+      <svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="5"/><path d="M6 12h4M8 10v4"/><circle cx="15.5" cy="11" r=".8" fill="currentColor"/><circle cx="17.5" cy="13" r=".8" fill="currentColor"/></svg>
+    </span>
     <span>Games</span>
   </button>
+
   <button type="button" class="deck-item" id="deck-bonus" onclick="app.openDeckMenu('bonus')">
-    <span class="deck-ico">🤲</span>
+    <span class="deck-ico">
+      <!-- Ikon Bonus (Kilau / Koleksi) -->
+      <svg viewBox="0 0 24 24"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/><path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8L19 16z"/></svg>
+    </span>
     <span>Bonus</span>
   </button>
+
   <button type="button" class="deck-item" id="deck-profile" onclick="app.openDeckMenu('profile')">
-    <span class="deck-ico">👤</span>
+    <span class="deck-ico">
+      <!-- Ikon Profil -->
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M5 20a7 7 0 0 1 14 0"/></svg>
+    </span>
     <span>Profil</span>
   </button>
 </nav>
