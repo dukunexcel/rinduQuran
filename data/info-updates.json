@@ -24,13 +24,21 @@
       "body": "Setiap mode (Baca & Tikrar, Susun Ayat, Tasmi' Suara, Sambung Hal.), Level 1/2, dan halaman menyimpan progresnya masing-masing secara lokal di perangkat."
     }
   ],
-  "promos": [
+    "promos": [
     {
-      "id": "promo-1",
-      "tag": "INFO DEVELOPER",
-      "title": "Fun Tahfidh — BUQ Betengan",
-      "subtitle": "Gunakan kartu ini untuk membagikan informasi kegiatan tahfidh, jadwal setoran, atau tautan penting lainnya bagi santri.",
-      "ctaText": "Kembali ke Hub Menu",
+      "id": "promo-funfan",
+      "tag": "APLIKASI LAIN",
+      "title": "Coba Juga FunFan!",
+      "subtitle": "Jelajahi aplikasi web edukasi lainnya yang kami kembangkan untuk menemani belajarmu.",
+      "ctaText": "Buka FunFan ↗",
+      "url": "https://madinbuq.github.io/funfan/"
+    },
+    {
+      "id": "promo-kopi",
+      "tag": "DUKUNG DEVELOPER",
+      "title": "Traktir Segelas Kopi / Pulsa ☕",
+      "subtitle": "Suka dengan aplikasi Fun Tahfidh? Kamu bisa mendukung pengembangan aplikasi ini dengan mentraktir segelas kopi atau pulsa ke nomor 0857-0856-7379. Terima kasih banyak!",
+      "ctaText": "Kembali ke Beranda",
       "url": ""
     }
   ]
