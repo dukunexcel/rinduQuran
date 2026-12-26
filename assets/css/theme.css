@@ -341,3 +341,23 @@ body {
   color: var(--red-alert);
   animation: shake 0.35s;
 }
+
+/* Fix SVG ikon agar tidak hitam pekat & tidak kebesaran */
+.icon-btn svg,
+.deck-item .deck-ico svg {
+  width: 20px !important;
+  height: 20px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 2 !important;
+  stroke-linecap: round !important;
+  stroke-linejoin: round !important;
+  display: block !important;
+  flex-shrink: 0 !important;
+}
+
+.icon-btn svg circle[fill="currentColor"],
+.deck-item .deck-ico svg circle[fill="currentColor"] {
+  fill: currentColor !important;
+  stroke: none !important;
+}
