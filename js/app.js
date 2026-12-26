@@ -1573,12 +1573,13 @@ const app = {
 
   syncMobileChrome(viewName) {
     const isMobile = this.isMobileDevice();
-    document.body.classList.toggle('has-mobile-deck', isMobile);
+    // Aktifkan padding bawah di semua perangkat agar konten tidak tertutup deck
+    document.body.classList.add('has-mobile-deck');
 
     const deck = document.getElementById('mobileDeckNav');
     if (deck) {
       const inMushafArena = (viewName === 'arena' || viewName === 'sambung');
-      const hideDeck = !isMobile || !this.getActiveProfile() || inMushafArena;
+      const hideDeck = !this.getActiveProfile() || inMushafArena;
       deck.classList.toggle('hidden', hideDeck);
 
       const activeKey = viewName === 'profile'
@@ -1595,6 +1596,7 @@ const app = {
       });
     }
 
+    // Tombol floating Juz tetap hanya muncul di layar sentuh / HP
     const fjBtn = document.getElementById('floatingJuzBtn');
     const fjNum = document.getElementById('floatingJuzNum');
     const activeJuzObj = this.state.juzList[this.state.juzIndex];
