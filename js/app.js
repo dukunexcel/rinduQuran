@@ -1219,8 +1219,10 @@ const app = {
   },
 
   syncSoundToggleUI() {
+    const icoOn = `<svg viewBox="0 0 24 24"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg>`;
+    const icoOff = `<svg viewBox="0 0 24 24"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>`;
     document.querySelectorAll('.sound-toggle-btn').forEach(btn => {
-      btn.textContent = this.state.soundEnabled ? '🔊' : '🔇';
+      btn.innerHTML = this.state.soundEnabled ? icoOn : icoOff;
       btn.title = this.state.soundEnabled ? 'Suara Notifikasi Aktif' : 'Suara Notifikasi Senyap';
     });
   },
@@ -1246,8 +1248,10 @@ const app = {
   },
 
   syncVibrateToggleUI() {
+    const icoOn = `<svg viewBox="0 0 24 24"><rect x="7" y="4" width="10" height="16" rx="2"/><path d="M3 8v8M21 8v8"/></svg>`;
+    const icoOff = `<svg viewBox="0 0 24 24"><rect x="7" y="4" width="10" height="16" rx="2"/><line x1="3" y1="3" x2="21" y2="21"/></svg>`;
     document.querySelectorAll('.vibrate-toggle-btn').forEach(btn => {
-      btn.textContent = this.state.vibrateEnabled ? '📳' : '📴';
+      btn.innerHTML = this.state.vibrateEnabled ? icoOn : icoOff;
       btn.title = this.state.vibrateEnabled ? 'Getar Aktif' : 'Getar Mati';
     });
   },
@@ -1260,9 +1264,11 @@ const app = {
 
   applyTheme() {
     const isDark = this.state.theme === 'dark';
+    const icoSun = `<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>`;
+    const icoMoon = `<svg viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg>`;
     document.documentElement.setAttribute('data-theme', isDark ? 'dark' : 'light');
     document.querySelectorAll('.theme-toggle-btn').forEach(btn => {
-      btn.textContent = isDark ? '☀️' : '🌙';
+      btn.innerHTML = isDark ? icoSun : icoMoon;
       btn.title = isDark ? 'Ganti ke Tema Terang' : 'Ganti ke Tema Gelap';
     });
   },
