@@ -796,6 +796,9 @@ const app = {
       return;
     }
 
+    const pagesGridEl = document.getElementById('pagesGrid');
+    if (pagesGridEl) pagesGridEl.innerHTML = '';
+
     this.renderHome(false);
   },
 
@@ -1408,7 +1411,6 @@ const app = {
     this.syncProfileUI();
     this.offline.syncConnectivityUI();
 
-    // Munculkan kembali panah ganti Juz & kembalikan lebar judul normal
     document.querySelectorAll('#view-home button').forEach(btn => {
       if (btn.getAttribute('onclick') && btn.getAttribute('onclick').includes('changeJuz')) {
         btn.style.display = '';
@@ -1446,7 +1448,7 @@ const app = {
     const juzObj = this.state.juzList[this.state.juzIndex];
     const profile = this.getActiveProfile();
     const activeMode = this.state.gameMode;
-    const activeLevel = activeMode === 'baca' ? 1 : this.state.level;
+    const activeLevel = activeMode === 'baca' ? 1 : (Number(this.state.level) === 2 ? 2 : 1);
 
     document.getElementById('homeJuzTitle').textContent = `Juz ${juzObj.juz}`;
     document.getElementById('homeSurahSubtitle').textContent = `${MODE_LABELS[activeMode]} • ${juzObj.surahName}`;
@@ -1510,25 +1512,14 @@ const app = {
     }
 
     const tracker = { firstUncompletedFound: false };
-    if (updateOnly && pagesGridEl.children.length === spec.pages.length) {
-      spec.pages.forEach((pgItem, idx) => {
-        const cardEl = pagesGridEl.children[idx];
-        if (!cardEl) return;
-        const meta = this.buildPageCardMeta(pgItem, profile, activeMode, activeLevel, tracker);
-        cardEl.className = meta.cardClass;
-        cardEl.setAttribute('onclick', meta.clickAction);
-        cardEl.innerHTML = meta.innerHtml;
-      });
-    } else {
-      pagesGridEl.innerHTML = spec.pages.map(pgItem => {
-        const meta = this.buildPageCardMeta(pgItem, profile, activeMode, activeLevel, tracker);
-        return `
-          <div class="${meta.cardClass}" onclick="${meta.clickAction}">
-            ${meta.innerHtml}
-          </div>
-        `;
-      }).join('');
-    }
+    pagesGridEl.innerHTML = spec.pages.map(pgItem => {
+      const meta = this.buildPageCardMeta(pgItem, profile, activeMode, activeLevel, tracker);
+      return `
+        <div class="${meta.cardClass}" onclick="${meta.clickAction}">
+          ${meta.innerHtml}
+        </div>
+      `;
+    }).join('');
 
     const counterText = activeMode === 'baca'
       ? `Baca & Tikrar: ★ ${totalStarsEarned}/${spec.pages.length * 3} • 🔁 ${totalJuzTikrar}x`
