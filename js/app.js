@@ -73,8 +73,9 @@ const app = {
   const target = document.getElementById(`view-${viewName}`);
   if (target) target.classList.remove('hidden');
 
-  if (!fromPopState && window.history && window.history.pushState) {
-    window.history.pushState({ view: viewName }, '', `#${viewName}`);
+  // Pakai replaceState agar tumpukan histori tidak membengkak
+  if (!fromPopState && window.history && window.history.replaceState) {
+    window.history.replaceState({ view: 'app', screen: viewName }, '', `#${viewName}`);
   }
 
   if (this.offline) {
@@ -82,7 +83,7 @@ const app = {
   }
 
   this.syncMobileChrome(viewName);
-  },
+},
 
   getJuzPageSpec(juzObj) {
     const juzNum = juzObj.juz;
@@ -1125,84 +1126,78 @@ const app = {
       this.state.wheelDraftIndex = this.state.juzIndex;
     }
 
+    const restoreAppSlot = (screen) => {
+  if (window.history && window.history.pushState) {
+    window.history.pushState({ view: 'app', screen }, '', `#${screen}`);
+  }
+};
+
     window.addEventListener('popstate', (event) => {
-      const targetView = event.state && event.state.view;
+      const isVisible = (id) => {
+        const el = document.getElementById(id);
+        return el && !el.classList.contains('hidden');
+      };
 
-      // 0. Jika user menekan Back dari Hub (menyentuh exit_guard)
-      if (targetView === 'exit_guard') {
-        const yakinKeluar = confirm('Apakah Anda yakin akan keluar?');
-        if (yakinKeluar) {
-          window.history.back(); // Benar-benar keluar
-        } else {
-          // Batal keluar: kembalikan ke Hub agar penjaga aktif lagi
-          window.history.pushState({ view: 'hub' }, '', '#hub');
-          this.showView('hub', true);
-        }
-        return;
-      }
-      const gamesEl = document.getElementById('view-games');
-      const bonusEl = document.getElementById('view-bonus');
-      if ((gamesEl && !gamesEl.classList.contains('hidden')) || (bonusEl && !bonusEl.classList.contains('hidden'))) {
-        this.showView('hub', true);
-        return;
-      }
-
-      // 1. Jika sedang berada di Arena (Baca / Game), gunakan logika keluar/jeda yang sudah ada
-      const arenaEl = document.getElementById('view-arena');
-      if (arenaEl && !arenaEl.classList.contains('hidden')) {
+      // 1. Jika sedang di Arena (Baca / Game) -> jeda & kembali ke asal
+      if (isVisible('view-arena')) {
         this.audioVoice.stopQariAudio();
         this.audioVoice.stopVoiceRecognition();
         if (this.state.timerStarted && this.state.timerTarget === 'arena') {
           this.stopPageTimer();
           this.games.saveCurrentArenaState();
         }
-        // Arahkan kembali sesuai asal (Koleksi Bonus / Hub / Home)
         if (this.state.activeBonusCollection) {
           this.showView('home', true);
           this.renderBonusCollectionHome();
+          restoreAppSlot('home');
         } else if (this.state.activeBonusMeta) {
           this.showView('hub', true);
+          restoreAppSlot('hub');
         } else {
           this.showView('home', true);
           this.renderHome(false);
+          restoreAppSlot('home');
         }
         return;
       }
 
-      // 2. Jika sedang berada di Sambung Halaman
-      const sambungEl = document.getElementById('view-sambung');
-      if (sambungEl && !sambungEl.classList.contains('hidden')) {
+      // 2. Jika sedang di Sambung Halaman -> simpan & kembali ke Home
+      if (isVisible('view-sambung')) {
         if (this.state.timerStarted && this.state.timerTarget === 'sambung') {
           this.stopPageTimer();
           this.games.saveCurrentSambungState();
         }
         this.showView('home', true);
         this.renderHome(false);
+        restoreAppSlot('home');
         return;
       }
 
-      // 3. Jika sedang di Home (Daftar Halaman / Koleksi Bonus) -> kembali ke Hub
-      const homeEl = document.getElementById('view-home');
-      if (homeEl && !homeEl.classList.contains('hidden')) {
-        this.showView('hub', true);
-        return;
-      }
-
-      // 4. Jika sedang di Info atau Profil -> kembali ke Hub
-      const infoEl = document.getElementById('view-info');
-      const profileEl = document.getElementById('view-profile');
-      if ((infoEl && !infoEl.classList.contains('hidden')) || (profileEl && !profileEl.classList.contains('hidden'))) {
+      // 3. Jika sedang di Home / Games / Bonus / Info / Profil -> kembali ke Hub
+      if (isVisible('view-home') || isVisible('view-games') || isVisible('view-bonus') || isVisible('view-info') || isVisible('view-profile')) {
         if (this.getActiveProfile()) {
           this.showView('hub', true);
+          restoreAppSlot('hub');
         }
         return;
       }
 
-      // 5. Fallback ke view yang tersimpan di state atau hub
-      if (targetView) {
-        this.showView(targetView, true);
+      // 4. Sudah di Hub & menyentuh exit_guard -> konfirmasi keluar
+      if (event.state && event.state.view === 'exit_guard') {
+        const yakinKeluar = confirm('Apakah Anda yakin akan keluar?');
+        if (yakinKeluar) {
+          window.history.back();
+        } else {
+          restoreAppSlot('hub');
+        }
       }
     });
+
+    // Tanam 2 slot awal: [exit_guard, app]
+    if (window.history && window.history.replaceState) {
+      window.history.replaceState({ view: 'exit_guard' }, '', '#hub');
+      window.history.pushState({ view: 'app', screen: 'hub' }, '', '#hub');
+    }
 
     if (!this.state.activeProfileId || !this.getActiveProfile()) {
       this.openProfilePage(true);
