@@ -1,1126 +1,524 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#1a4c45" />
-  <title>Peta Ayat Mirip — 30 Juz</title>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <meta name="theme-color" content="#071739" />
   <link rel="manifest" href="manifest.json" />
-  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: {
-        extend: {
-          colors: {
-            pine: {
-              50: '#eef5f3',
-              100: '#d5e6e2',
-              600: '#1f5a51',
-              700: '#1a4c45',
-              800: '#153d37',
-              900: '#102e2a'
-            },
-            parchment: '#f7f5f0',
-            cream: '#efebe2'
-          },
-          fontFamily: {
-            sans: ['Inter', 'system-ui', 'sans-serif'],
-            arabic: ['"Amiri Quran"', '"Traditional Arabic"', 'serif']
-          }
-        }
-      }
-    };
-  </script>
-  <style>
-    html { scroll-behavior: smooth; }
-    .arab-text {
-      font-family: 'Amiri Quran', 'Traditional Arabic', serif;
-      direction: rtl;
-      text-align: right;
-      line-height: 2.3;
-      word-spacing: 2px;
-    }
-    .arab-ctx {
-      font-family: 'Amiri Quran', 'Traditional Arabic', serif;
-      direction: rtl;
-      text-align: right;
-      line-height: 2.1;
-      word-spacing: 1px;
-    }
-    .diff-A { background-color: #fde68a; color: #451a03; border-radius: 5px; padding: 1px 4px; }
-    .diff-B { background-color: #bae6fd; color: #082f49; border-radius: 5px; padding: 1px 4px; }
-    .diff-C { background-color: #fecdd3; color: #4c0519; border-radius: 5px; padding: 1px 4px; }
-    .diff-D { background-color: #bbf7d0; color: #052e16; border-radius: 5px; padding: 1px 4px; }
-    .diff-E { background-color: #ddd6fe; color: #2e1065; border-radius: 5px; padding: 1px 4px; }
-    .diff-F { background-color: #99f6e4; color: #042f2e; border-radius: 5px; padding: 1px 4px; }
-    .diff-G { background-color: #fed7aa; color: #431407; border-radius: 5px; padding: 1px 4px; }
+  <title>Fun Tahfidh — dukunexcel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
 
-    .dark .diff-A { background-color: rgba(217, 119, 6, 0.38); color: #fef3c7; }
-    .dark .diff-B { background-color: rgba(2, 132, 199, 0.38); color: #e0f2fe; }
-    .dark .diff-C { background-color: rgba(225, 29, 72, 0.38); color: #ffe4e6; }
-    .dark .diff-D { background-color: rgba(22, 163, 74, 0.38); color: #dcfce7; }
-    .dark .diff-E { background-color: rgba(124, 58, 237, 0.38); color: #ede9fe; }
-    .dark .diff-F { background-color: rgba(13, 148, 136, 0.38); color: #ccfbf1; }
-    .dark .diff-G { background-color: rgba(234, 88, 12, 0.38); color: #ffedd5; }
-
-    .badge-A { background-color: #f59e0b; color: #fff; }
-    .badge-B { background-color: #0ea5e9; color: #fff; }
-    .badge-C { background-color: #f43f5e; color: #fff; }
-    .badge-D { background-color: #22c55e; color: #fff; }
-    .badge-E { background-color: #8b5cf6; color: #fff; }
-    .badge-F { background-color: #14b8a6; color: #fff; }
-    .badge-G { background-color: #f97316; color: #fff; }
-
-    .kunci-blur { filter: blur(5px); user-select: none; transition: filter 0.2s ease; }
-    .kunci-clear { filter: none; transition: filter 0.2s ease; }
-    .no-scrollbar::-webkit-scrollbar { display: none; }
-    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
-
-    .chev { transition: transform 0.2s ease; }
-    .chev-open { transform: rotate(180deg); }
-    .pb-dock { padding-bottom: calc(5.5rem + env(safe-area-inset-bottom, 0px)); }
-    .dock-safe { padding-bottom: calc(0.65rem + env(safe-area-inset-bottom, 0px)); }
-  </style>
+  <link rel="stylesheet" href="assets/css/theme.css" />
+  <link rel="stylesheet" href="assets/css/layout.css" />
+  <link rel="stylesheet" href="assets/css/modes.css" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Fun Tahfidh" />
+  <link rel="apple-touch-icon" href="icon-192.png" />
+  <link rel="icon" type="image/png" href="icon-192.png" />
 </head>
-<body class="bg-parchment text-stone-800 dark:bg-stone-950 dark:text-stone-100 font-sans antialiased transition-colors duration-200">
+<body>
 
-  <!-- Minimal Sticky Top App Bar -->
-  <header class="sticky top-0 z-30 bg-white/95 dark:bg-stone-900/95 backdrop-blur border-b border-stone-200/80 dark:border-stone-800">
-    <div class="max-w-2xl mx-auto px-4 py-2.5 flex items-center justify-between gap-2">
-      <div class="flex items-center gap-2.5 min-w-0">
-        <button id="btnOpenSidebar" type="button" aria-label="Buka panel kontrol" title="Panel Kontrol" class="relative w-9 h-9 rounded-xl bg-pine-700 hover:bg-pine-800 text-white text-sm font-bold flex items-center justify-center shrink-0 transition shadow-sm">
-          ☰
-          <span id="filterActiveDot" class="hidden absolute -top-0.5 -right-0.5 w-2.5 h-2.5 rounded-full bg-amber-400 border-2 border-white dark:border-stone-900"></span>
-        </button>
-        <div class="min-w-0">
-          <p class="text-[10px] font-semibold tracking-wider uppercase text-pine-700 dark:text-emerald-400 truncate">
-            Ibnul Fadani · 30 Juz · 837 Kelompok
-          </p>
-          <h1 class="text-base font-bold tracking-tight text-stone-900 dark:text-stone-50 truncate" id="appTitle">
-            Peta Ayat Mirip Juz 1
-          </h1>
+<div class="mihrab-bg"><div class="mihrab-arch"></div></div>
+
+<main>
+  <!-- TAB 4: PROFIL SANTRI -->
+  <section id="view-profile" class="hidden">
+    <div class="top-bar">
+  <button type="button" class="icon-btn" id="closeProfileBtn" onclick="app.openHub()" title="Kembali">‹</button>
+  <div style="display:flex;gap:6px;align-items:center;">
+    <button type="button" class="icon-btn sound-toggle-btn" onclick="app.toggleSound()" title="Suara"></button>
+    <button type="button" class="icon-btn vibrate-toggle-btn" onclick="app.toggleVibrate()" title="Getar Aktif"></button>
+    <button type="button" class="icon-btn theme-toggle-btn" onclick="app.toggleTheme()" title="Ganti ke Tema Gelap"></button>
+    <button type="button" class="icon-btn" onclick="app.openInfoPage()" title="Info & Pembaruan">i</button>
+  </div>
+</div>
+
+    <div class="profile-logo-wrap">
+      <img
+        src="https://github.com/dukunexcel/rinduQuran/blob/main/icon-512.png?raw=true"
+        alt="Logo Fun Tahfidh"
+        class="profile-app-logo"
+      />
+      <div class="profile-logo-caption">Fun Tahfidh</div>
+    </div>
+
+    <div class="clean-card" id="existingProfilesCard">
+      <h2 class="card-heading">Pilih Profil Kamu</h2>
+      <p class="card-sub">Progres tersimpan terpisah per mode, level, dan halaman.</p>
+      <div class="profiles-list" id="profilesList"></div>
+    </div>
+
+    <!-- PANEL EDIT PROFIL (muncul saat tombol Edit diketuk) -->
+    <div class="clean-card hidden" id="editProfileCard">
+      <div class="profile-card-head">
+        <h2 class="card-heading">Edit Profil Santri</h2>
+        <button type="button" class="btn-link-muted" onclick="app.cancelEditProfile()">Batal</button>
+      </div>
+      <div class="profile-center-form">
+        <div class="emoji-notes-wrap">
+          <div class="emoji-notes-tooltip">Ketuk emoji untuk ganti</div>
+          <label class="emoji-circle-picker" for="editProfileEmojiInput">
+            <input type="text" id="editProfileEmojiInput" class="input-emoji-circle" value="🙂" maxlength="4" aria-label="Edit emoji avatar" />
+            <span class="emoji-edit-badge" aria-hidden="true">✎</span>
+          </label>
         </div>
-      </div>
-
-      <div class="flex items-center gap-1 shrink-0">
-        <button id="btnFontMinus" type="button" title="Perkecil teks Arab" class="w-8 h-9 rounded-lg border border-stone-200 dark:border-stone-700 bg-white dark:bg-stone-800 hover:bg-stone-100 dark:hover:bg-stone-700 text-xs font-semibold flex items-center justify-center transition">A−</button>
-        <button id="btnFontPlus" type="button" title="Perbesar teks Arab" class="w-8 h-9 rounded-lg border border-stone-200 dark:border-stone-700 bg-white dark:bg-stone-800 hover:bg-stone-100 dark:hover:bg-stone-700 text-xs font-semibold flex items-center justify-center transition">A+</button>
-        <button id="btnTheme" type="button" title="Mode Terang / Gelap" class="w-9 h-9 rounded-lg border border-stone-200 dark:border-stone-700 bg-white dark:bg-stone-800 hover:bg-stone-100 dark:hover:bg-stone-700 text-sm flex items-center justify-center transition" aria-label="Ganti tema">🌙</button>
+        <input type="text" id="editProfileNameInput" class="input-name input-name-centered" placeholder="Nama santri..." maxlength="18" />
+        <button type="button" class="btn-primary-navy" onclick="app.saveEditedProfile()">Simpan Perubahan</button>
       </div>
     </div>
-  </header>
 
-  <!-- Main Content: Search + Clean Accordion List -->
-  <main class="max-w-2xl mx-auto px-4 pt-3.5 pb-dock space-y-2.5">
-    <div class="relative">
-      <input id="searchInput" type="search" placeholder="Cari kode (1.14), nama surah, ayat (2:6), atau kata kunci..." class="w-full pl-9 pr-3 py-2.5 rounded-xl border border-stone-200 dark:border-stone-700 bg-white dark:bg-stone-900 text-sm shadow-sm focus:outline-none focus:ring-2 focus:ring-pine-600/40" />
-      <span class="absolute left-3 top-1/2 -translate-y-1/2 text-stone-400 text-sm pointer-events-none">🔍</span>
-    </div>
-
-    <!-- Inline notice only when loading/error or active filter -->
-    <div id="inlineStatus" class="hidden text-xs rounded-xl px-3 py-2 bg-pine-50 dark:bg-pine-900/40 text-pine-800 dark:text-emerald-200 border border-pine-100 dark:border-emerald-900/50 flex items-center justify-between gap-2">
-      <span id="inlineStatusText"></span>
-      <button id="btnResetFilterInline" type="button" class="hidden underline font-semibold shrink-0">Reset</button>
-    </div>
-
-    <section id="cardsContainer" class="space-y-2"></section>
-
-    <div id="emptyState" class="hidden bg-white dark:bg-stone-900 rounded-2xl border border-stone-200 dark:border-stone-800 p-8 text-center space-y-2">
-      <p class="text-sm font-semibold text-stone-700 dark:text-stone-200">Tidak ada kelompok yang cocok</p>
-      <p class="text-xs text-stone-500 dark:text-stone-400">Ubah kata kunci pencarian atau filter di panel kontrol (☰).</p>
-      <button id="btnEmptyReset" type="button" class="mt-1 text-xs font-semibold px-3 py-1.5 rounded-lg bg-pine-700 text-white">Tampilkan Semua</button>
-    </div>
-
-    <footer class="pt-3 text-center text-[11px] text-stone-400 dark:text-stone-500 space-y-1">
-      <p>Membaca <code>data/juz_01.json</code> s/d <code>data/juz_30.json</code> dari repo GitHub Pages.</p>
-      <p>Sumber kelompok: <em>Ensiklopedia Ayat Mutasyabihat</em> (Ibnul Fadani).</p>
-    </footer>
-  </main>
-
-  <!-- Bottom Dock: Prev · Current · Next · Grid Juz (↑) -->
-  <nav aria-label="Navigasi Juz" class="fixed bottom-0 inset-x-0 z-30 bg-white/95 dark:bg-stone-900/95 backdrop-blur border-t border-stone-200/80 dark:border-stone-800 pt-2 dock-safe">
-    <div class="max-w-2xl mx-auto px-4 flex items-center justify-between gap-2">
-      <button id="btnPrevJuz" type="button" aria-label="Juz sebelumnya" title="Juz sebelumnya" class="h-11 w-12 rounded-xl border border-stone-200 dark:border-stone-700 bg-stone-50 dark:bg-stone-800 hover:bg-stone-100 dark:hover:bg-stone-700 text-base font-bold flex items-center justify-center shrink-0 transition disabled:opacity-35">
-        ‹
-      </button>
-
-      <div id="dockCurrentDisplay" class="flex-1 h-11 rounded-xl bg-pine-700 text-white text-sm font-bold flex items-center justify-center gap-2 shadow-sm min-w-0 px-3">
-        <span id="dockJuzLabel" class="truncate">Juz 1</span>
-        <span class="text-[11px] font-medium bg-white/20 px-2 py-0.5 rounded-full shrink-0" id="dockJuzSub">0/44 hafal</span>
-      </div>
-
-      <button id="btnNextJuz" type="button" aria-label="Juz berikutnya" title="Juz berikutnya" class="h-11 w-12 rounded-xl border border-stone-200 dark:border-stone-700 bg-stone-50 dark:bg-stone-800 hover:bg-stone-100 dark:hover:bg-stone-700 text-base font-bold flex items-center justify-center shrink-0 transition disabled:opacity-35">
-        ›
-      </button>
-
-      <button id="btnOpenGrid" type="button" aria-label="Buka Grid Juz" title="Pilih Juz (Grid 1–30)" class="h-11 w-12 rounded-xl border border-pine-600/40 bg-pine-50 dark:bg-pine-900/50 dark:border-emerald-700 hover:bg-pine-100 dark:hover:bg-pine-900 text-pine-800 dark:text-emerald-200 text-base font-bold flex items-center justify-center shrink-0 transition">
-        ▴
-      </button>
-    </div>
-  </nav>
-
-  <!-- Shared Backdrop -->
-  <div id="overlayBackdrop" class="hidden fixed inset-0 z-40 bg-black/45 backdrop-blur-[1px] transition-opacity"></div>
-
-  <!-- Sidebar (Control Panel ONLY) -->
-  <aside id="controlSidebar" aria-label="Panel Kontrol" class="fixed inset-y-0 left-0 w-[85vw] max-w-xs z-50 bg-white dark:bg-stone-900 shadow-2xl border-r border-stone-200 dark:border-stone-800 transform -translate-x-full transition-transform duration-250 ease-out flex flex-col">
-    <div class="px-4 py-3.5 border-b border-stone-200/80 dark:border-stone-800 flex items-center justify-between gap-2">
-      <div>
-        <h2 class="text-sm font-bold text-stone-900 dark:text-stone-50">Panel Kontrol</h2>
-        <p class="text-[11px] text-stone-500 dark:text-stone-400">Filter, progres &amp; pengaturan baca</p>
-      </div>
-      <button id="btnCloseSidebar" type="button" aria-label="Tutup panel" class="w-8 h-8 rounded-lg hover:bg-stone-100 dark:hover:bg-stone-800 text-stone-500 text-lg flex items-center justify-center">×</button>
-    </div>
-
-    <div class="p-4 space-y-4 overflow-y-auto flex-1">
-      <div class="rounded-xl bg-stone-50 dark:bg-stone-800/70 border border-stone-200/70 dark:border-stone-700/70 p-3.5 space-y-2">
-        <div class="flex items-center justify-between text-xs">
-          <span class="text-stone-500 dark:text-stone-400">Progres Juz <strong id="statJuz" class="text-stone-800 dark:text-stone-100">1</strong></span>
-          <span class="font-semibold text-pine-700 dark:text-emerald-400"><span id="statGlobalMastered">0</span>/837 total</span>
+    <!-- FORM BUAT PROFIL BARU -->
+    <div class="clean-card" id="createProfileCard">
+      <h2 class="card-heading">+ Buat Profil Baru</h2>
+      <div class="profile-center-form">
+        <div class="emoji-notes-wrap">
+          <div class="emoji-notes-tooltip">Ketuk emoji untuk ganti</div>
+          <label class="emoji-circle-picker" for="profileEmojiInput">
+            <input type="text" id="profileEmojiInput" class="input-emoji-circle" value="🙂" maxlength="4" aria-label="Emoji avatar" />
+            <span class="emoji-edit-badge" aria-hidden="true">✎</span>
+          </label>
         </div>
-        <p class="text-sm font-bold text-stone-900 dark:text-stone-50">
-          <span id="statMastered">0</span>/<span id="statTotal">0</span> hafal · <span id="statBookmarked">0</span> ditandai
-        </p>
-        <div class="h-2 rounded-full bg-stone-200/80 dark:bg-stone-700 overflow-hidden">
-          <div id="progressBar" class="h-full bg-pine-700 dark:bg-emerald-500 transition-all duration-300" style="width: 0%;"></div>
-        </div>
-        <p class="text-[11px] text-stone-500 dark:text-stone-400" id="visibleCount">0 kelompok tampil</p>
-      </div>
-
-      <div class="space-y-1.5">
-        <p class="text-xs font-semibold text-stone-700 dark:text-stone-300">Filter Status</p>
-        <div class="grid grid-cols-2 gap-1.5">
-          <button data-filter="all" type="button" class="filter-chip py-2 rounded-xl text-xs font-semibold bg-pine-700 text-white transition">Semua</button>
-          <button data-filter="bookmarked" type="button" class="filter-chip py-2 rounded-xl text-xs font-medium bg-stone-100 dark:bg-stone-800 text-stone-700 dark:text-stone-300 transition">Ditandai (★)</button>
-          <button data-filter="mastered" type="button" class="filter-chip py-2 rounded-xl text-xs font-medium bg-stone-100 dark:bg-stone-800 text-stone-700 dark:text-stone-300 transition">Sudah Hafal</button>
-          <button data-filter="unmastered" type="button" class="filter-chip py-2 rounded-xl text-xs font-medium bg-stone-100 dark:bg-stone-800 text-stone-700 dark:text-stone-300 transition">Belum Hafal</button>
-        </div>
-      </div>
-
-      <div class="space-y-1.5">
-        <p class="text-xs font-semibold text-stone-700 dark:text-stone-300">Tampilan &amp; Latihan</p>
-        <div class="grid grid-cols-2 gap-1.5">
-          <button id="btnToggleDiff" type="button" class="py-2 rounded-xl text-xs font-medium border border-amber-300 bg-amber-50 dark:bg-amber-900/30 dark:border-amber-700 text-amber-800 dark:text-amber-200 transition">Warna: ON</button>
-          <button id="btnToggleQuiz" type="button" class="py-2 rounded-xl text-xs font-medium border border-stone-200 dark:border-stone-700 bg-white dark:bg-stone-800 text-stone-700 dark:text-stone-300 transition">Uji: OFF</button>
-        </div>
-      </div>
-
-      <div class="space-y-2 pt-1">
-        <p class="text-xs font-semibold text-stone-700 dark:text-stone-300">Aksi Cepat</p>
-        <button id="btnExpandAll" type="button" class="w-full py-2.5 rounded-xl text-xs font-semibold border border-stone-200 dark:border-stone-700 bg-stone-50 dark:bg-stone-800 hover:bg-stone-100 dark:hover:bg-stone-700 transition">
-          Buka Semua Kelompok
-        </button>
-        <button id="btnFetchSurahs" type="button" class="w-full py-2.5 rounded-xl text-xs font-semibold bg-pine-700 hover:bg-pine-800 text-white shadow-sm transition">
-          Muat Semua Teks Arab Juz Ini
-        </button>
-      </div>
-
-      <div id="statusNotice" class="hidden text-xs rounded-xl px-3 py-2 bg-pine-50 dark:bg-pine-900/40 text-pine-800 dark:text-emerald-200 border border-pine-100 dark:border-emerald-900/50"></div>
-
-      <div class="pt-2 border-t border-stone-200/70 dark:border-stone-800 space-y-1.5">
-        <p class="text-[11px] font-semibold text-stone-500 dark:text-stone-400">Legenda Warna Ayat</p>
-        <div class="flex items-center gap-1.5">
-          <span class="w-6 h-6 rounded-full badge-A text-[10px] font-bold flex items-center justify-center">A</span>
-          <span class="w-6 h-6 rounded-full badge-B text-[10px] font-bold flex items-center justify-center">B</span>
-          <span class="w-6 h-6 rounded-full badge-C text-[10px] font-bold flex items-center justify-center">C</span>
-          <span class="w-6 h-6 rounded-full badge-D text-[10px] font-bold flex items-center justify-center">D</span>
-          <span class="w-6 h-6 rounded-full badge-E text-[10px] font-bold flex items-center justify-center">E</span>
-          <span class="w-6 h-6 rounded-full badge-F text-[10px] font-bold flex items-center justify-center">F</span>
-          <span class="w-6 h-6 rounded-full badge-G text-[10px] font-bold flex items-center justify-center">G</span>
-        </div>
-        <p class="text-[10px] text-stone-400 dark:text-stone-500">Notasi halaman memakai format santri Demak–Kudus (contoh: <strong>7/3</strong> = hal. 3 di Juz 7). Teks Arab Utsmani dimuat per surah dari <code>api.alquran.cloud</code>.</p>
-      </div>
-    </div>
-  </aside>
-
-  <!-- Bottom Sheet for Grid Juz (opened from bottom dock ↑ button) -->
-  <section id="gridSheet" aria-label="Grid Juz 1 sampai 30" class="fixed inset-x-0 bottom-0 z-50 bg-white dark:bg-stone-900 rounded-t-3xl shadow-2xl border-t border-stone-200 dark:border-stone-800 transform translate-y-full transition-transform duration-250 ease-out max-h-[78vh] flex flex-col">
-    <div class="w-10 h-1 rounded-full bg-stone-300 dark:bg-stone-700 mx-auto mt-2.5"></div>
-    <div class="px-4 py-3 border-b border-stone-200/80 dark:border-stone-800 flex items-center justify-between gap-2 max-w-2xl w-full mx-auto">
-      <div>
-        <h2 class="text-sm font-bold text-stone-900 dark:text-stone-50">Pilih Juz (1–30)</h2>
-        <p class="text-[11px] text-stone-500 dark:text-stone-400">Ketuk angka untuk berpindah juz</p>
-      </div>
-      <button id="btnCloseGrid" type="button" aria-label="Tutup grid juz" class="w-8 h-8 rounded-lg hover:bg-stone-100 dark:hover:bg-stone-800 text-stone-500 text-lg flex items-center justify-center">×</button>
-    </div>
-    <div class="p-4 overflow-y-auto flex-1 max-w-2xl w-full mx-auto dock-safe">
-      <div id="juzGrid" class="grid grid-cols-5 gap-2"></div>
-    </div>
-  </section>
-
-  <!-- Mini Sheet: Sumber Halaman Mushaf -->
-  <section id="sourceSheet" aria-label="Sumber Halaman Mushaf" class="fixed inset-x-0 bottom-0 z-50 bg-white dark:bg-stone-900 rounded-t-3xl shadow-2xl border-t border-stone-200 dark:border-stone-800 transform translate-y-full transition-transform duration-250 ease-out">
-    <div class="w-10 h-1 rounded-full bg-stone-300 dark:bg-stone-700 mx-auto mt-2.5"></div>
-    <div class="px-5 py-4 max-w-2xl w-full mx-auto dock-safe space-y-4">
-      <div class="flex items-start justify-between gap-2">
-        <div>
-          <p class="text-[10px] font-bold uppercase tracking-wider text-pine-700 dark:text-emerald-400">Sumber Halaman Mushaf</p>
-          <h2 id="srcTitle" class="text-base font-bold text-stone-900 dark:text-stone-50">Al-Baqarah · 2:3</h2>
-        </div>
-        <button id="btnCloseSource" type="button" aria-label="Tutup info halaman" class="w-8 h-8 rounded-lg hover:bg-stone-100 dark:hover:bg-stone-800 text-stone-500 text-lg flex items-center justify-center">×</button>
-      </div>
-
-      <div id="srcBody" class="grid grid-cols-2 gap-2.5"></div>
-
-      <div class="grid grid-cols-2 gap-2">
-        <a id="srcLinkPage" href="https://quran.com" target="_blank" rel="noopener noreferrer" class="h-11 rounded-xl bg-pine-700 hover:bg-pine-800 text-white text-xs font-bold flex items-center justify-center gap-1.5 transition">
-          Buka Halaman ↗
-        </a>
-        <a id="srcLinkAyat" href="https://quran.com" target="_blank" rel="noopener noreferrer" class="h-11 rounded-xl border border-stone-200 dark:border-stone-700 bg-stone-50 dark:bg-stone-800 hover:bg-stone-100 dark:hover:bg-stone-700 text-stone-800 dark:text-stone-100 text-xs font-bold flex items-center justify-center gap-1.5 transition">
-          Buka Ayat ↗
-        </a>
+        <input type="text" id="profileNameInput" class="input-name input-name-centered" placeholder="Ketik nama santri..." maxlength="18" />
+        <button type="button" class="btn-primary-navy" onclick="app.createProfile()">Simpan &amp; Masuk Menu</button>
       </div>
     </div>
   </section>
 
-  <script>
-    const EMBEDDED_JUZ = null;
-    const JUZ_COUNTS = {"1":44,"2":39,"3":30,"4":25,"5":24,"6":24,"7":59,"8":59,"9":35,"10":27,"11":33,"12":31,"13":22,"14":38,"15":25,"16":35,"17":32,"18":21,"19":28,"20":24,"21":23,"22":12,"23":23,"24":16,"25":12,"26":13,"27":22,"28":13,"29":23,"30":25};
-    const JUZ_CONFIG = {"1":{"totalPages":21,"offset":-1,"labels":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20]},"2":{"totalPages":20,"offset":-1},"3":{"totalPages":20,"offset":-1},"4":{"totalPages":20,"offset":-1},"5":{"totalPages":20,"offset":-1},"6":{"totalPages":20,"offset":-1},"7":{"totalPages":20,"offset":-1},"8":{"totalPages":20,"offset":-1},"9":{"totalPages":20,"offset":-1},"10":{"totalPages":20,"offset":-1},"11":{"totalPages":20,"offset":-1},"12":{"totalPages":20,"offset":-1},"13":{"totalPages":20,"offset":-1},"14":{"totalPages":20,"offset":-1},"15":{"totalPages":20,"offset":-1},"16":{"totalPages":20,"offset":-1},"17":{"totalPages":20,"offset":-1},"18":{"totalPages":20,"offset":-1},"19":{"totalPages":20,"offset":-1},"20":{"totalPages":20,"offset":-1},"21":{"totalPages":20,"offset":-1},"22":{"totalPages":20,"offset":-1},"23":{"totalPages":20,"offset":-1},"24":{"totalPages":20,"offset":-1},"25":{"totalPages":20,"offset":-1},"26":{"totalPages":20,"offset":-1},"27":{"totalPages":20,"offset":-1},"28":{"totalPages":20,"offset":-1},"29":{"totalPages":20,"offset":-1},"30":{"totalPages":23,"offset":-1}};
+  <!-- TAB 1: BERANDA UTAMA -->
+  <section id="view-hub" class="hidden">
+    <div class="top-bar">
+      <button type="button" class="pill" onclick="app.openProfilePage()">
+        <span id="hubAvatar" style="font-size:1.15rem;">🙂</span>
+        <span id="hubProfileName">-</span>
+      </button>
+      <div style="display:flex;gap:6px;align-items:center;">
+        <button type="button" class="icon-btn sound-toggle-btn" id="soundToggleBtn" onclick="app.toggleSound()" title="Suara">🔊</button>
+        <button type="button" class="icon-btn vibrate-toggle-btn" onclick="app.toggleVibrate()" title="Getar Aktif">📳</button>
+        <button type="button" class="icon-btn theme-toggle-btn" onclick="app.toggleTheme()" title="Ganti ke Tema Gelap">🌙</button>
+        <button type="button" class="icon-btn" onclick="app.openInfoPage()" title="Info & Pembaruan">ℹ</button>
+      </div>
+    </div>
 
-    // Precompute 1-based start page in 604-page Mushaf for each Juz using juzConfig
-    const JUZ_START_PAGE = {};
-    (function () {
-      let cursor = 1;
-      for (let j = 1; j <= 30; j++) {
-        JUZ_START_PAGE[j] = cursor;
-        const cfg = JUZ_CONFIG[String(j)];
-        cursor += cfg ? cfg.totalPages : 20;
-      }
-    })();
+    <div class="offline-banner hidden" id="offlineBanner">
+      <span>⚠️</span>
+      <span>Mode Offline aktif: fitur suara/audio daring dinonaktifkan; data yang sudah tersimpan tetap dapat digunakan.</span>
+    </div>
 
-    const STORAGE_KEYS = {
-      state: 'peta_ayat_v3_state',
-      surahPrefix: 'peta_ayat_v3_surah_',
-      theme: 'peta_ayat_v2_theme'
-    };
+    <div class="hub-title-hero">
+      <div class="hub-hero-title-clean">Fun Tahfidh</div>
+      <div class="hub-hero-sub-clean">Semangat muraja'ah hari ini!</div>
+    </div>
 
-    const state = {
-      juz: 1,
-      data: null,
-      filter: 'all',
-      search: '',
-      showDiff: true,
-      quizMode: false,
-      fontSize: 23,
-      bookmarks: {},
-      mastered: {},
-      revealed: {},
-      openGroups: {},
-      ctxOpen: {},       // "juz:gid:label" -> { prev: bool, next: bool }
-      surahMem: {},      // surahNo -> { ayahNo: { t, p, j } }
-      surahErrors: {},
-      sidebarOpen: false,
-      gridOpen: false,
-      sourceOpen: false
-    };
-
-    function safeLoad(key, fallback) {
-      try {
-        const raw = localStorage.getItem(key);
-        return raw ? JSON.parse(raw) : fallback;
-      } catch (e) {
-        return fallback;
-      }
-    }
-
-    function safeSave(key, val) {
-      try {
-        localStorage.setItem(key, JSON.stringify(val));
-        return true;
-      } catch (e) {
-        return false;
-      }
-    }
-
-    function getSurahCache(surahNo) {
-      if (state.surahMem[surahNo]) return state.surahMem[surahNo];
-      const stored = safeLoad(STORAGE_KEYS.surahPrefix + surahNo, null);
-      if (stored) {
-        state.surahMem[surahNo] = stored;
-        return stored;
-      }
-      return null;
-    }
-
-    function getAyatObj(surahNo, ayatNo) {
-      const s = getSurahCache(surahNo);
-      if (!s) return null;
-      const entry = s[String(ayatNo)];
-      if (!entry) return null;
-      if (typeof entry === 'string') return { t: entry, p: null, j: null };
-      return entry;
-    }
-
-    function getAyatText(surahNo, ayatNo) {
-      const obj = getAyatObj(surahNo, ayatNo);
-      return obj ? obj.t : null;
-    }
-
-    // Convert 604-page Mushaf page to Demak-Kudus santri notation (e.g., "7/3", "1/0")
-    function formatSantriPage(mushafPage) {
-      if (!mushafPage || typeof mushafPage !== 'number') return null;
-      let juz = 1;
-      for (let j = 1; j <= 30; j++) {
-        const start = JUZ_START_PAGE[j];
-        const total = (JUZ_CONFIG[String(j)] && JUZ_CONFIG[String(j)].totalPages) || 20;
-        if (mushafPage >= start && mushafPage < start + total) {
-          juz = j;
-          break;
-        }
-      }
-      const cfg = JUZ_CONFIG[String(juz)] || { totalPages: 20, offset: -1 };
-      const start = JUZ_START_PAGE[juz];
-      const idx = mushafPage - start;
-      const pageInJuz = Array.isArray(cfg.labels) && typeof cfg.labels[idx] !== 'undefined'
-        ? cfg.labels[idx]
-        : idx + 1;
-      const maxLabel = Array.isArray(cfg.labels) ? cfg.labels[cfg.labels.length - 1] : cfg.totalPages;
-      return {
-        label: `${juz}/${pageInJuz}`,
-        juz,
-        pageInJuz,
-        totalInJuz: maxLabel,
-        mushafPage
-      };
-    }
-
-    function initFromStorage() {
-      const saved = safeLoad(STORAGE_KEYS.state, null) || safeLoad('peta_ayat_v2_state', null);
-      if (saved) {
-        state.bookmarks = saved.bookmarks || {};
-        state.mastered = saved.mastered || {};
-        if (typeof saved.juz === 'number' && saved.juz >= 1 && saved.juz <= 30) state.juz = saved.juz;
-        if (typeof saved.fontSize === 'number') state.fontSize = Math.min(38, Math.max(18, saved.fontSize));
-        if (typeof saved.showDiff === 'boolean') state.showDiff = saved.showDiff;
-        if (typeof saved.quizMode === 'boolean') state.quizMode = saved.quizMode;
-      }
-      const theme = safeLoad(STORAGE_KEYS.theme, 'light');
-      if (theme === 'dark') {
-        document.documentElement.classList.add('dark');
-        document.getElementById('btnTheme').textContent = '☀️';
-      }
-    }
-
-    function persistState() {
-      safeSave(STORAGE_KEYS.state, {
-        juz: state.juz,
-        bookmarks: state.bookmarks,
-        mastered: state.mastered,
-        fontSize: state.fontSize,
-        showDiff: state.showDiff,
-        quizMode: state.quizMode
-      });
-    }
-
-    function showNotice(msg, isError = false) {
-      const el = document.getElementById('statusNotice');
-      el.textContent = msg;
-      el.classList.remove('hidden', 'bg-rose-50', 'text-rose-800', 'border-rose-200', 'dark:bg-rose-900/30', 'dark:text-rose-200', 'dark:border-rose-800');
-      if (isError) {
-        el.classList.add('bg-rose-50', 'text-rose-800', 'border-rose-200', 'dark:bg-rose-900/30', 'dark:text-rose-200', 'dark:border-rose-800');
-      }
-    }
-
-    function escapeHtml(str) {
-      return String(str)
-        .replace(/&/g, '&amp;')
-        .replace(/</g, '&lt;')
-        .replace(/>/g, '&gt;')
-        .replace(/"/g, '&quot;');
-    }
-
-    function normArabicWord(w) {
-      return w
-        .replace(/[\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06ED\u0640]/g, '')
-        .replace(/[ٱأإآ]/g, 'ا')
-        .replace(/ى/g, 'ي')
-        .replace(/ة/g, 'ه')
-        .replace(/[\u200E\u200F\u06DD\u06E9\u06DE]/g, '')
-        .trim();
-    }
-
-    function lcsMatchedIndices(seqA, seqB) {
-      const n = seqA.length, m = seqB.length;
-      if (n === 0 || m === 0) return [new Set(), new Set()];
-      const stride = m + 1;
-      const dp = new Uint16Array((n + 1) * stride);
-      for (let i = n - 1; i >= 0; i--) {
-        const a = seqA[i];
-        const row = i * stride;
-        const nextRow = (i + 1) * stride;
-        for (let j = m - 1; j >= 0; j--) {
-          if (a && a === seqB[j]) dp[row + j] = dp[nextRow + j + 1] + 1;
-          else dp[row + j] = dp[nextRow + j] >= dp[row + j + 1] ? dp[nextRow + j] : dp[row + j + 1];
-        }
-      }
-      const matchA = new Set(), matchB = new Set();
-      let i = 0, j = 0;
-      while (i < n && j < m) {
-        if (seqA[i] && seqA[i] === seqB[j]) {
-          matchA.add(i); matchB.add(j); i++; j++;
-        } else if (dp[(i + 1) * stride + j] >= dp[i * stride + j + 1]) i++;
-        else j++;
-      }
-      return [matchA, matchB];
-    }
-
-    function computeGroupDiffFlags(tokenized) {
-      const k = tokenized.length;
-      const norms = tokenized.map(arr => arr.map(t => t.norm));
-      if (k < 2) return tokenized.map(arr => arr.map(() => false));
-      if (k === 2) {
-        const [m0, m1] = lcsMatchedIndices(norms[0], norms[1]);
-        return [norms[0].map((_, idx) => !m0.has(idx)), norms[1].map((_, idx) => !m1.has(idx))];
-      }
-      const commonSets = norms.map((seq, i) => {
-        let shared = new Set(seq.map((_, idx) => idx));
-        for (let j = 0; j < k; j++) {
-          if (i === j) continue;
-          const [mi] = lcsMatchedIndices(seq, norms[j]);
-          const next = new Set();
-          shared.forEach(idx => { if (mi.has(idx)) next.add(idx); });
-          shared = next;
-          if (shared.size === 0) break;
-        }
-        return shared;
-      });
-      return norms.map((seq, i) => seq.map((w, idx) => w ? !commonSets[i].has(idx) : false));
-    }
-
-    function buildAyatHtmlList(ayatList) {
-      const tokenized = ayatList.map(a => {
-        const raw = getAyatText(a.surah_no, a.ayat_no);
-        if (!raw) return null;
-        return raw.trim().split(/\s+/).filter(Boolean).map(w => ({ raw: w, norm: normArabicWord(w) }));
-      });
-      const allLoaded = tokenized.every(t => t !== null);
-      const diffFlags = allLoaded ? computeGroupDiffFlags(tokenized) : null;
-
-      return ayatList.map((a, idx) => {
-        const words = tokenized[idx];
-        if (!words) {
-          if (state.surahErrors[a.surah_no]) {
-            return `<div class="text-xs text-rose-600 dark:text-rose-400 flex items-center justify-between gap-2 py-2">
-              <span>Gagal memuat Surah ${escapeHtml(a.surah)} (${escapeHtml(a.ref)}).</span>
-              <button type="button" data-retry-surah="${a.surah_no}" class="underline font-semibold">Coba lagi</button>
-            </div>`;
-          }
-          return `<div class="text-xs text-stone-400 dark:text-stone-500 py-2 animate-pulse">Memuat teks Arab Surah ${escapeHtml(a.surah)} (${escapeHtml(a.ref)})…</div>`;
-        }
-        let html;
-        if (!state.showDiff || !diffFlags) {
-          html = words.map(w => escapeHtml(w.raw)).join(' ');
-        } else {
-          const flags = diffFlags[idx];
-          const out = [];
-          let buf = [];
-          const flush = () => {
-            if (buf.length > 0) {
-              out.push(`<span class="diff-${a.label}">${buf.join(' ')}</span>`);
-              buf = [];
-            }
-          };
-          for (let i = 0; i < words.length; i++) {
-            if (flags[i]) buf.push(escapeHtml(words[i].raw));
-            else { flush(); out.push(escapeHtml(words[i].raw)); }
-          }
-          flush();
-          html = out.join(' ');
-        }
-        return `<div class="arab-text text-stone-900 dark:text-stone-50" style="font-size: ${state.fontSize}px;">${html} <span class="inline-block text-sm text-stone-400 font-sans">﴿${escapeHtml(a.ayat_no)}﴾</span></div>`;
-      });
-    }
-
-    function groupKey(g) { return `${state.juz}:${g.id}`; }
-
-    // --- Overlays ---
-    function closeAllOverlays() {
-      state.sidebarOpen = false;
-      state.gridOpen = false;
-      state.sourceOpen = false;
-      document.getElementById('overlayBackdrop').classList.add('hidden');
-      document.getElementById('controlSidebar').classList.add('-translate-x-full');
-      document.getElementById('gridSheet').classList.add('translate-y-full');
-      document.getElementById('sourceSheet').classList.add('translate-y-full');
-    }
-
-    function openSidebar() {
-      closeAllOverlays();
-      state.sidebarOpen = true;
-      document.getElementById('overlayBackdrop').classList.remove('hidden');
-      document.getElementById('controlSidebar').classList.remove('-translate-x-full');
-    }
-
-    function buildJuzGrid() {
-      const grid = document.getElementById('juzGrid');
-      grid.innerHTML = '';
-      for (let j = 1; j <= 30; j++) {
-        const count = JUZ_COUNTS[j] || 0;
-        let masteredInJuz = 0;
-        Object.keys(state.mastered).forEach(k => {
-          if (k.startsWith(j + ':')) masteredInJuz++;
-        });
-        const cell = document.createElement('button');
-        cell.type = 'button';
-        cell.dataset.gridJuz = String(j);
-        const isActive = j === state.juz;
-        const isComplete = count > 0 && masteredInJuz >= count;
-        cell.className = isActive
-          ? 'h-12 rounded-xl bg-pine-700 text-white font-bold flex flex-col items-center justify-center leading-tight shadow-sm transition'
-          : isComplete
-            ? 'h-12 rounded-xl bg-emerald-100 dark:bg-emerald-900/40 text-emerald-900 dark:text-emerald-200 border border-emerald-300 dark:border-emerald-700 font-semibold flex flex-col items-center justify-center leading-tight transition'
-            : 'h-12 rounded-xl bg-stone-50 dark:bg-stone-800 hover:bg-stone-100 dark:hover:bg-stone-700 text-stone-800 dark:text-stone-100 border border-stone-200/80 dark:border-stone-700 font-semibold flex flex-col items-center justify-center leading-tight transition';
-        cell.innerHTML = `<span class="text-sm">${j}</span><span class="text-[9px] opacity-70">${masteredInJuz}/${count}</span>`;
-        grid.appendChild(cell);
-      }
-    }
-
-    function openGridSheet() {
-      closeAllOverlays();
-      buildJuzGrid();
-      state.gridOpen = true;
-      document.getElementById('overlayBackdrop').classList.remove('hidden');
-      document.getElementById('gridSheet').classList.remove('translate-y-full');
-    }
-
-    function openSourceSheet(surahName, surahNo, ayatNo) {
-      const obj = getAyatObj(surahNo, ayatNo);
-      const mushafPage = obj ? obj.p : null;
-      const santri = formatSantriPage(mushafPage);
-
-      document.getElementById('srcTitle').textContent = `${surahName} · ${surahNo}:${ayatNo}`;
-      const body = document.getElementById('srcBody');
-      if (santri) {
-        body.innerHTML = `
-          <div class="rounded-xl bg-pine-50 dark:bg-pine-900/40 border border-pine-100 dark:border-emerald-900/50 p-3 text-center">
-            <p class="text-[10px] font-semibold uppercase tracking-wider text-pine-700 dark:text-emerald-400">Halaman Juz (Demak–Kudus)</p>
-            <p class="text-2xl font-bold text-pine-800 dark:text-emerald-200 mt-0.5">${santri.label}</p>
-            <p class="text-[11px] text-stone-500 dark:text-stone-400">Hal. ${santri.pageInJuz} dari ${santri.totalInJuz} (Juz ${santri.juz})</p>
+    <!-- KARTU PROGRES BELAJAR HARI INI (KPI) -->
+    <div class="daily-progress-card">
+      <div class="daily-progress-title">Progres Hari Ini</div>
+      <div class="daily-progress-grid">
+        <div class="daily-ring-wrap">
+          <div class="daily-ring" id="dailyTargetRing" style="--pct: 0%;">
+            <div class="daily-ring-inner">
+              <strong id="dailyTargetPct">0%</strong>
+              <span>Target 6j</span>
+            </div>
           </div>
-          <div class="rounded-xl bg-stone-50 dark:bg-stone-800 border border-stone-200/80 dark:border-stone-700 p-3 text-center">
-            <p class="text-[10px] font-semibold uppercase tracking-wider text-stone-500 dark:text-stone-400">Mushaf Standar</p>
-            <p class="text-2xl font-bold text-stone-800 dark:text-stone-100 mt-0.5">${santri.mushafPage}</p>
-            <p class="text-[11px] text-stone-500 dark:text-stone-400">dari 604 halaman</p>
-          </div>
-        `;
-      } else {
-        body.innerHTML = `
-          <div class="col-span-2 rounded-xl bg-stone-50 dark:bg-stone-800 border border-stone-200/80 dark:border-stone-700 p-3 text-center text-xs text-stone-500 dark:text-stone-400">
-            Data halaman mushaf belum dimuat. Buka panel kontrol atau tunggu teks Arab surah selesai diunduh.
-          </div>
-        `;
-      }
-
-      const linkPage = document.getElementById('srcLinkPage');
-      const linkAyat = document.getElementById('srcLinkAyat');
-      linkPage.href = mushafPage ? `https://quran.com/page/${mushafPage}` : `https://quran.com/${surahNo}/${ayatNo}`;
-      linkAyat.href = `https://quran.com/${surahNo}/${ayatNo}`;
-
-      closeAllOverlays();
-      state.sourceOpen = true;
-      document.getElementById('overlayBackdrop').classList.remove('hidden');
-      document.getElementById('sourceSheet').classList.remove('translate-y-full');
-    }
-
-    async function loadJuz(juzNum) {
-      juzNum = Math.min(30, Math.max(1, juzNum));
-      state.juz = juzNum;
-      state.filter = 'all';
-      state.search = '';
-      state.revealed = {};
-      state.openGroups = {};
-      document.getElementById('searchInput').value = '';
-      persistState();
-
-      if (EMBEDDED_JUZ && EMBEDDED_JUZ[juzNum]) {
-        state.data = EMBEDDED_JUZ[juzNum];
-        render();
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-        return;
-      }
-
-      showNotice(`Memuat data Juz ${juzNum}…`);
-      try {
-        const res = await fetch(`data/juz_${String(juzNum).padStart(2, '0')}.json`);
-        if (!res.ok) throw new Error(`HTTP ${res.status}`);
-        state.data = await res.json();
-        document.getElementById('statusNotice').classList.add('hidden');
-      } catch (err) {
-        showNotice(`Gagal memuat data/juz_${String(juzNum).padStart(2, '0')}.json.`, true);
-      }
-      render();
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    }
-
-    function sleep(ms) { return new Promise(r => setTimeout(r, ms)); }
-
-    async function fetchSurahWithRetry(surahNo, retries = 2) {
-      if (getSurahCache(surahNo)) return true;
-      delete state.surahErrors[surahNo];
-      for (let attempt = 0; attempt <= retries; attempt++) {
-        try {
-          const res = await fetch(`https://api.alquran.cloud/v1/surah/${surahNo}/quran-uthmani`);
-          if (!res.ok) throw new Error(`HTTP ${res.status}`);
-          const json = await res.json();
-          const ayahs = json && json.data && json.data.ayahs;
-          if (!Array.isArray(ayahs) || ayahs.length === 0) throw new Error('Data kosong');
-          const map = {};
-          for (const a of ayahs) {
-            map[String(a.numberInSurah)] = { t: a.text, p: a.page || null, j: a.juz || null };
-          }
-          state.surahMem[surahNo] = map;
-          safeSave(STORAGE_KEYS.surahPrefix + surahNo, map);
-          return true;
-        } catch (err) {
-          if (attempt < retries) await sleep(600 * (attempt + 1));
-        }
-      }
-      state.surahErrors[surahNo] = true;
-      return false;
-    }
-
-    async function fetchSurahsForGroup(g) {
-      const needed = [...new Set(g.ayat.map(a => a.surah_no).filter(Boolean))];
-      const missing = needed.filter(s => !getSurahCache(s));
-      if (missing.length === 0) return;
-      for (const sNo of missing) {
-        await fetchSurahWithRetry(sNo, 2);
-        render();
-        await sleep(120);
-      }
-    }
-
-    let fetchRunId = 0;
-    async function fetchSurahsForCurrentJuz() {
-      if (!state.data) return;
-      const runId = ++fetchRunId;
-      const needed = [...new Set(state.data.kelompok.flatMap(g => g.ayat.map(a => a.surah_no)).filter(Boolean))].sort((a, b) => a - b);
-      const missing = needed.filter(s => !getSurahCache(s));
-      if (missing.length === 0) {
-        showNotice(`Semua ${needed.length} surah untuk Juz ${state.juz} sudah tersimpan lokal.`);
-        return;
-      }
-      const btn = document.getElementById('btnFetchSurahs');
-      btn.disabled = true;
-      btn.textContent = 'Memuat…';
-      let okCount = 0;
-      for (let i = 0; i < missing.length; i++) {
-        if (runId !== fetchRunId) return;
-        const sNo = missing[i];
-        showNotice(`Memuat teks Arab (${i + 1}/${missing.length}): Surah #${sNo}…`);
-        if (await fetchSurahWithRetry(sNo, 2)) okCount++;
-        render();
-        if (i + 1 < missing.length) await sleep(180);
-      }
-      btn.disabled = false;
-      btn.textContent = 'Muat Semua Teks Arab Juz Ini';
-      const failed = missing.length - okCount;
-      if (failed === 0) showNotice(`Selesai! ${needed.length} surah Juz ${state.juz} tersimpan lokal.`);
-      else showNotice(`${okCount} surah berhasil, ${failed} gagal. Ketuk "Coba lagi".`, true);
-    }
-
-    function getFilteredGroups() {
-      if (!state.data) return [];
-      const q = state.search.trim().toLowerCase();
-      return state.data.kelompok.filter(g => {
-        const key = groupKey(g);
-        if (state.filter === 'bookmarked' && !state.bookmarks[key]) return false;
-        if (state.filter === 'mastered' && !state.mastered[key]) return false;
-        if (state.filter === 'unmastered' && state.mastered[key]) return false;
-        if (!q) return true;
-        const hay = [g.id, g.judul, g.kunci_ingatan || '', g.catatan || '', ...g.ayat.map(a => `${a.surah} ${a.ref}`)].join(' ').toLowerCase();
-        return hay.includes(q);
-      });
-    }
-
-    function updateStats() {
-      const total = state.data ? state.data.kelompok.length : 0;
-      let mastered = 0, bookmarked = 0;
-      if (state.data) {
-        state.data.kelompok.forEach(g => {
-          const k = groupKey(g);
-          if (state.mastered[k]) mastered++;
-          if (state.bookmarks[k]) bookmarked++;
-        });
-      }
-      document.getElementById('statJuz').textContent = state.juz;
-      document.getElementById('statGlobalMastered').textContent = Object.keys(state.mastered).length;
-      document.getElementById('statTotal').textContent = total;
-      document.getElementById('statMastered').textContent = mastered;
-      document.getElementById('statBookmarked').textContent = bookmarked;
-      document.getElementById('progressBar').style.width = `${total ? Math.round((mastered / total) * 100) : 0}%`;
-
-      document.getElementById('dockJuzLabel').textContent = `Juz ${state.juz}`;
-      document.getElementById('dockJuzSub').textContent = `${mastered}/${total} hafal`;
-      document.getElementById('btnPrevJuz').disabled = state.juz <= 1;
-      document.getElementById('btnNextJuz').disabled = state.juz >= 30;
-    }
-
-    function renderContextAyat(surahNo, targetAyat, labelDir) {
-      if (targetAyat < 1) {
-        return `<div class="rounded-lg border-r-2 border-stone-300 dark:border-stone-600 bg-white/60 dark:bg-stone-900/50 px-3 py-1.5 text-[11px] text-stone-400 italic">Awal surah (tidak ada ayat sebelumnya).</div>`;
-      }
-      const obj = getAyatObj(surahNo, targetAyat);
-      if (!obj) {
-        const sCache = getSurahCache(surahNo);
-        if (sCache) {
-          return `<div class="rounded-lg border-r-2 border-stone-300 dark:border-stone-600 bg-white/60 dark:bg-stone-900/50 px-3 py-1.5 text-[11px] text-stone-400 italic">Akhir surah (tidak ada ayat sesudahnya).</div>`;
-        }
-        return `<div class="rounded-lg bg-white/60 dark:bg-stone-900/50 px-3 py-1.5 text-[11px] text-stone-400 animate-pulse">Memuat ayat ${targetAyat}…</div>`;
-      }
-      const ctxFont = Math.max(16, state.fontSize - 4);
-      const tag = labelDir === 'prev' ? `Ayat −1 (${surahNo}:${targetAyat})` : `Ayat +1 (${surahNo}:${targetAyat})`;
-      return `
-        <div class="rounded-lg border-r-2 border-pine-600/40 dark:border-emerald-500/40 bg-white/70 dark:bg-stone-900/60 px-3 py-2 space-y-1">
-          <div class="flex items-center justify-between text-[10px] font-semibold text-stone-400 dark:text-stone-500">
-            <span>${tag}</span>
-          </div>
-          <div class="arab-ctx text-stone-500 dark:text-stone-400" style="font-size: ${ctxFont}px;">${escapeHtml(obj.t)} <span class="text-xs font-sans">﴿${targetAyat}﴾</span></div>
         </div>
-      `;
-    }
+        <div class="daily-stat-item">
+          <span class="ds-ico">⏱️</span>
+          <strong id="dailyOpenTime">0j 0m</strong>
+          <small>Aktif</small>
+        </div>
+        <div class="daily-stat-item">
+          <span class="ds-ico">🔁</span>
+          <strong id="dailyTikrarStat">0x</strong>
+          <small>Tikrar</small>
+        </div>
+        <div class="daily-stat-item">
+          <span class="ds-ico star-glyph">★</span>
+          <strong id="dailyStarsStat">0</strong>
+          <small>Bintang</small>
+        </div>
+      </div>
+    </div>
 
-    function render() {
-      document.getElementById('appTitle').textContent = state.data ? state.data.judul : `Peta Ayat Mirip Juz ${state.juz}`;
+    <!-- TOMBOL PROMOSI APLIKASI LAIN (FUNFAN) -->
+    <div class="hub-stack" style="margin-top:8px;">
+      <a href="https://madinbuq.github.io/funfan/" target="_blank" rel="noopener noreferrer" class="hub-btn" style="text-decoration:none;">
+        <div class="hub-btn-left">
+          <div class="hub-icon">✨</div>
+          <div>
+            <div class="hub-title">Coba Aplikasi Kami Lainnya</div>
+            <div class="hub-desc">FunFan — belajar &amp; hiburan seru dari BUQ Betengan</div>
+          </div>
+        </div>
+        <div class="hub-right-meta">
+          <span class="hub-badge">BARU</span>
+          <span>↗</span>
+        </div>
+      </a>
+    </div>
 
-      const diffBtn = document.getElementById('btnToggleDiff');
-      diffBtn.textContent = `Warna: ${state.showDiff ? 'ON' : 'OFF'}`;
-      diffBtn.className = state.showDiff
-        ? 'py-2 rounded-xl text-xs font-medium border border-amber-300 bg-amber-50 dark:bg-amber-900/30 dark:border-amber-700 text-amber-800 dark:text-amber-200 transition'
-        : 'py-2 rounded-xl text-xs font-medium border border-stone-200 dark:border-stone-700 bg-white dark:bg-stone-800 text-stone-600 dark:text-stone-400 transition';
+    <!-- PINTU MASUK UTAMA: BACA & TIKRAR -->
+    <div class="hub-stack" style="margin-top:10px;">
+      <button type="button" class="hub-btn primary-mode" onclick="app.selectHubMode('baca')">
+        <div class="hub-btn-left">
+          <div class="hub-icon">📖</div>
+          <div>
+            <div class="hub-title">Baca &amp; Tikrar</div>
+            <div class="hub-desc">Mushaf 15 baris • sorotan • arti/tafsir • loop • counter tikrar</div>
+          </div>
+        </div>
+        <div class="hub-right-meta">
+          <span class="hub-badge">UTAMA</span>
+          <span>›</span>
+        </div>
+      </button>
+    </div>
 
-      const quizBtn = document.getElementById('btnToggleQuiz');
-      quizBtn.textContent = `Uji: ${state.quizMode ? 'ON' : 'OFF'}`;
-      quizBtn.className = state.quizMode
-        ? 'py-2 rounded-xl text-xs font-medium border border-pine-600 bg-pine-50 dark:bg-pine-900/40 dark:border-emerald-600 text-pine-800 dark:text-emerald-200 transition'
-        : 'py-2 rounded-xl text-xs font-medium border border-stone-200 dark:border-stone-700 bg-white dark:bg-stone-800 text-stone-700 dark:text-stone-300 transition';
+    <!-- Shortcut Desktop -->
+    <div class="desktop-only-shortcuts">
+      <button type="button" class="hub-btn" onclick="app.showView('games')">
+        <div class="hub-btn-left">
+          <div class="hub-icon">🎮</div>
+          <div>
+            <div class="hub-title">Games Tahfidh</div>
+            <div class="hub-desc">Susun Ayat • Tasmi' Suara • Sambung Hal.</div>
+          </div>
+        </div>
+        <div class="hub-right-meta"><span>›</span></div>
+      </button>
+      <button type="button" class="hub-btn" onclick="app.showView('bonus')">
+        <div class="hub-btn-left">
+          <div class="hub-icon">🤲</div>
+          <div>
+            <div class="hub-title">Bonus &amp; Pendamping</div>
+            <div class="hub-desc">Doa Khotmil Qur'an &amp; bacaan tambahan</div>
+          </div>
+        </div>
+        <div class="hub-right-meta"><span>›</span></div>
+      </button>
+    </div>
+  </section>
 
-      document.querySelectorAll('.filter-chip').forEach(btn => {
-        const active = btn.dataset.filter === state.filter;
-        btn.className = active
-          ? 'filter-chip py-2 rounded-xl text-xs font-semibold bg-pine-700 text-white transition'
-          : 'filter-chip py-2 rounded-xl text-xs font-medium bg-stone-100 dark:bg-stone-800 text-stone-700 dark:text-stone-300 transition';
-      });
+  <!-- TAB 2: HALAMAN GAMES TAHFIDH -->
+  <section id="view-games" class="hidden">
+    <div class="top-bar">
+      <div style="width:38px;"></div>
+      <div style="display:flex;gap:6px;align-items:center;">
+        <div class="pill pill-tikrar" title="Total tikrar"><span class="tikrar-glyph">🔁</span><span id="gamesTikrarCount">0x</span></div>
+        <div class="pill pill-star" title="Total bintang"><span class="star-glyph">★</span><span id="gamesStarsCount">0</span></div>
+        <button type="button" class="icon-btn sound-toggle-btn" onclick="app.toggleSound()" title="Suara">🔊</button>
+        <button type="button" class="icon-btn vibrate-toggle-btn" onclick="app.toggleVibrate()" title="Getar Aktif">📳</button>
+        <button type="button" class="icon-btn theme-toggle-btn" onclick="app.toggleTheme()" title="Ganti ke Tema Gelap">🌙</button>
+      </div>
+    </div>
 
-      const hasActiveFilter = state.filter !== 'all' || state.search.trim().length > 0;
-      document.getElementById('filterActiveDot').classList.toggle('hidden', !hasActiveFilter);
-      const inlineStatus = document.getElementById('inlineStatus');
-      const inlineReset = document.getElementById('btnResetFilterInline');
-      const groups = getFilteredGroups();
-      if (hasActiveFilter) {
-        const label = state.search.trim() ? `Pencarian: "${state.search.trim()}"` : `Filter: ${state.filter}`;
-        document.getElementById('inlineStatusText').textContent = `${label} · ${groups.length} kelompok`;
-        inlineStatus.classList.remove('hidden');
-        inlineReset.classList.remove('hidden');
-      } else {
-        inlineStatus.classList.add('hidden');
-        inlineReset.classList.add('hidden');
-      }
+    <div class="hub-title-hero">
+      <div class="hub-hero-title-clean">Games</div>
+      <div class="hub-hero-sub-clean">Pilih latihan hafalan favoritmu</div>
+    </div>
 
-      document.getElementById('visibleCount').textContent = `${groups.length} kelompok tampil`;
-      const allOpen = groups.length > 0 && groups.every(g => !!state.openGroups[groupKey(g)]);
-      document.getElementById('btnExpandAll').textContent = allOpen ? 'Tutup Semua Kelompok' : 'Buka Semua Kelompok';
+    <div class="hub-stack">
+      <button type="button" class="hub-btn" onclick="app.selectHubMode('ayat')">
+        <div class="hub-btn-left">
+          <div class="hub-icon">🧩</div>
+          <div>
+            <div class="hub-title">Susun Ayat</div>
+            <div class="hub-desc">Rangkai potongan kata • Level 1 (Bayangan) &amp; Level 2 (Polos)</div>
+          </div>
+        </div>
+        <div class="hub-right-meta"><span class="hub-badge">L1 / L2</span><span>›</span></div>
+      </button>
 
-      const container = document.getElementById('cardsContainer');
-      const emptyState = document.getElementById('emptyState');
+      <button type="button" class="hub-btn" id="hubSuaraBtn" onclick="app.selectHubMode('suara')">
+        <div class="hub-btn-left">
+          <div class="hub-icon">🎙️</div>
+          <div>
+            <div class="hub-title">Tasmi' Suara</div>
+            <div class="hub-desc">Setor hafalan lewat suara • Level 1 &amp; Level 2</div>
+          </div>
+        </div>
+        <div class="hub-right-meta">
+          <span class="mode-offline-tag hidden" id="suaraOfflineTag">ONLINE</span>
+          <span class="hub-badge">L1 / L2</span><span>›</span>
+        </div>
+      </button>
 
-      if (!state.data || groups.length === 0) {
-        container.innerHTML = '';
-        if (state.data) emptyState.classList.remove('hidden');
-        updateStats();
-        return;
-      }
-      emptyState.classList.add('hidden');
+      <button type="button" class="hub-btn" onclick="app.selectHubMode('sambung')">
+        <div class="hub-btn-left">
+          <div class="hub-icon">🔗</div>
+          <div>
+            <div class="hub-title">Sambung Hal.</div>
+            <div class="hub-desc">Hubungkan akhir halaman ke awal halaman • Level 1 &amp; Level 2</div>
+          </div>
+        </div>
+        <div class="hub-right-meta"><span class="hub-badge">L1 / L2</span><span>›</span></div>
+      </button>
+    </div>
+  </section>
 
-      container.innerHTML = groups.map(g => {
-        const k = groupKey(g);
-        const isOpen = !!state.openGroups[k];
-        const isBm = !!state.bookmarks[k];
-        const isMaster = !!state.mastered[k];
-        const firstRef = g.ayat.length ? `${g.ayat[0].surah} ${g.ayat[0].ref}` : '';
-        const previewRefs = g.ayat.length > 1 ? `${firstRef} +${g.ayat.length - 1}` : firstRef;
+  <!-- TAB 3: HALAMAN BONUS & PENDAMPING -->
+  <section id="view-bonus" class="hidden">
+    <div class="top-bar">
+      <div style="width:38px;"></div>
+      <div style="display:flex;gap:6px;align-items:center;">
+        <div class="pill pill-tikrar" title="Total tikrar"><span class="tikrar-glyph">🔁</span><span id="bonusTikrarCount">0x</span></div>
+        <div class="pill pill-star" title="Total bintang"><span class="star-glyph">★</span><span id="bonusStarsCount">0</span></div>
+        <button type="button" class="icon-btn sound-toggle-btn" onclick="app.toggleSound()" title="Suara">🔊</button>
+        <button type="button" class="icon-btn vibrate-toggle-btn" onclick="app.toggleVibrate()" title="Getar Aktif">📳</button>
+        <button type="button" class="icon-btn theme-toggle-btn" onclick="app.toggleTheme()" title="Ganti ke Tema Gelap">🌙</button>
+      </div>
+    </div>
 
-        let bodyHtml = '';
-        if (isOpen) {
-          const isBlurred = state.quizMode && !state.revealed[k];
-          const arabicBlocks = buildAyatHtmlList(g.ayat);
-          const ayatRows = g.ayat.map((a, idx) => {
-            const obj = getAyatObj(a.surah_no, a.ayat_no);
-            const santri = obj ? formatSantriPage(obj.p) : null;
-            const ctxKey = `${k}:${a.label}`;
-            const ctx = state.ctxOpen[ctxKey] || { prev: false, next: false };
+    <div class="hub-title-hero">
+      <div class="hub-hero-title-clean" id="bonusSectionLabel">Bonus &amp; Pendamping</div>
+      <div class="hub-hero-sub-clean">Kumpulan doa &amp; bacaan tambahan</div>
+    </div>
 
-            const pageBadge = santri
-              ? `<button type="button" data-source-surah="${escapeHtml(a.surah)}" data-source-sno="${a.surah_no}" data-source-ano="${a.ayat_no}" title="Lihat sumber halaman mushaf" class="text-[11px] font-bold px-2 py-0.5 rounded-md bg-pine-50 text-pine-800 dark:bg-pine-900/50 dark:text-emerald-300 border border-pine-100 dark:border-emerald-800 hover:bg-pine-100 dark:hover:bg-pine-900 transition shrink-0">${santri.label}</button>`
-              : `<button type="button" data-source-surah="${escapeHtml(a.surah)}" data-source-sno="${a.surah_no}" data-source-ano="${a.ayat_no}" title="Lihat sumber halaman mushaf" class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-stone-100 text-stone-500 dark:bg-stone-800 dark:text-stone-400 border border-stone-200 dark:border-stone-700 shrink-0">Hal.</button>`;
+    <div class="bonus-search-wrap" id="bonusSearchWrap">
+      <span class="bonus-search-icon">🔍</span>
+      <input
+        type="search"
+        id="bonusSearchInput"
+        class="bonus-search-input"
+        placeholder="Cari doa atau bacaan bonus..."
+        oninput="app.filterBonusMenu(this.value)"
+      />
+      <button type="button" id="bonusSearchClear" class="bonus-search-clear hidden" onclick="app.clearBonusSearch()" title="Hapus pencarian">✕</button>
+    </div>
 
-            const prevHtml = ctx.prev ? renderContextAyat(a.surah_no, a.ayat_no - 1, 'prev') : '';
-            const nextHtml = ctx.next ? renderContextAyat(a.surah_no, a.ayat_no + 1, 'next') : '';
+    <div class="bonus-list" id="bonusMenuList"></div>
+  </section>
 
-            return `
-            <div class="p-3.5 rounded-xl bg-stone-50/90 dark:bg-stone-800/60 border border-stone-200/70 dark:border-stone-700/70 space-y-2">
-              <div class="flex items-center justify-between gap-2">
-                <div class="flex items-center gap-2 min-w-0">
-                  <span class="w-6 h-6 rounded-full badge-${a.label} text-xs font-bold flex items-center justify-center shrink-0">${escapeHtml(a.label)}</span>
-                  <span class="text-sm font-semibold text-stone-800 dark:text-stone-100 truncate">${escapeHtml(a.surah)}</span>
+  <!-- VIEW 2: BERANDA MODE (PILIH JUZ, LEVEL 1/2 UNTUK GAME, & GRID HALAMAN) -->
+  <section id="view-home" class="hidden">
+    <div class="top-bar">
+      <button type="button" class="icon-btn" onclick="app.openHub()" title="Kembali ke Menu Utama">‹</button>
+      <button type="button" class="pill" onclick="app.openProfilePage()">
+        <span id="topAvatar" style="font-size:1.1rem;">🙂</span>
+        <span id="topProfileName">-</span>
+      </button>
+      <div class="pill pill-timer" title="Akumulasi waktu belajar">
+        <span>⏱️</span>
+        <span id="totalStudyTimeTop">00:00</span>
+      </div>
+      <div class="pill pill-star" title="Total bintang">
+        <span class="star-glyph">★</span>
+        <span id="totalStarsTop">0</span>
+      </div>
+    </div>
+
+    <div id="homeContentArea">
+      <div class="monument-header" id="juzHeaderBlock">
+        <div class="juz-row">
+          <button type="button" class="icon-btn" onclick="app.changeJuz(-1)" title="Juz Sebelumnya">‹</button>
+
+          <div class="juz-center-slot">
+            <div class="juz-trigger-box" id="juzTitleTrigger" onclick="app.toggleJuzWheel(event)" title="Ketuk untuk memilih Juz">
+              <div class="juz-title"><span id="homeJuzTitle">Juz -</span> <span class="juz-caret">▾</span></div>
+              <div class="surah-sub" id="homeSurahSubtitle">-</div>
+            </div>
+
+            <div class="juz-wheel-popover hidden" id="juzWheelPopover" onclick="event.stopPropagation()">
+              <div class="juz-wheel-wrap">
+                <div class="juz-wheel-line-top"></div>
+                <div class="juz-wheel-line-bottom"></div>
+                <div class="juz-wheel-stage" id="juzWheelStage" onscroll="app.onJuzWheelScroll()">
+                  <div class="juz-wheel-spacer"></div>
+                  <div id="juzWheelItems"></div>
+                  <div class="juz-wheel-spacer"></div>
                 </div>
-                <div class="flex items-center gap-1.5 shrink-0">
-                  ${pageBadge}
-                  <span class="text-xs font-mono font-semibold text-pine-700 dark:text-emerald-400 bg-white dark:bg-stone-900 px-2 py-0.5 rounded-md border border-stone-200 dark:border-stone-700">${escapeHtml(a.ref)}</span>
-                </div>
-              </div>
-
-              ${prevHtml}
-              ${arabicBlocks[idx]}
-              ${nextHtml}
-
-              <!-- Micro Action Row: Ayat -1 | Ayat +1 | Sumber Halaman -->
-              <div class="pt-1 flex items-center justify-between gap-1.5 border-t border-stone-200/50 dark:border-stone-700/50">
-                <div class="flex items-center gap-1.5">
-                  <button type="button" data-ctx-prev="${escapeHtml(ctxKey)}" data-sno="${a.surah_no}" class="h-7 px-2.5 rounded-lg text-[11px] font-semibold transition ${ctx.prev ? 'bg-pine-700 text-white' : 'bg-white dark:bg-stone-900 text-stone-600 dark:text-stone-300 border border-stone-200 dark:border-stone-700 hover:bg-stone-100 dark:hover:bg-stone-800'}">
-                    ‹ Ayat −1
-                  </button>
-                  <button type="button" data-ctx-next="${escapeHtml(ctxKey)}" data-sno="${a.surah_no}" class="h-7 px-2.5 rounded-lg text-[11px] font-semibold transition ${ctx.next ? 'bg-pine-700 text-white' : 'bg-white dark:bg-stone-900 text-stone-600 dark:text-stone-300 border border-stone-200 dark:border-stone-700 hover:bg-stone-100 dark:hover:bg-stone-800'}">
-                    Ayat +1 ›
-                  </button>
-                </div>
-                <button type="button" data-source-surah="${escapeHtml(a.surah)}" data-source-sno="${a.surah_no}" data-source-ano="${a.ayat_no}" class="h-7 px-2.5 rounded-lg text-[11px] font-semibold bg-white dark:bg-stone-900 text-pine-700 dark:text-emerald-400 border border-stone-200 dark:border-stone-700 hover:bg-pine-50 dark:hover:bg-stone-800 transition">
-                  ↗ Mushaf${santri ? ' ' + santri.label : ''}
-                </button>
               </div>
             </div>
-          `;
-          }).join('');
+          </div>
 
-          const noteHtml = g.catatan
-            ? `<p class="text-xs italic text-stone-500 dark:text-stone-400 px-1">${escapeHtml(g.catatan)}</p>`
-            : '';
+          <button type="button" class="icon-btn" onclick="app.changeJuz(1)" title="Juz Berikutnya">›</button>
+        </div>
+      </div>
 
-          bodyHtml = `
-            <div class="px-3.5 pb-4 pt-2 border-t border-stone-100 dark:border-stone-800 space-y-3">
-              ${ayatRows}
-              ${noteHtml}
-              <div class="rounded-xl bg-cream/85 dark:bg-stone-800/90 border border-stone-200/80 dark:border-stone-700 p-3.5">
-                <div class="flex items-center justify-between gap-2 mb-1.5">
-                  <span class="inline-block text-[10px] font-bold uppercase tracking-wider bg-pine-700 text-white px-2 py-0.5 rounded">Kunci Ingatan</span>
-                  ${state.quizMode ? `<button type="button" data-reveal="${escapeHtml(k)}" class="text-[11px] font-semibold text-pine-700 dark:text-emerald-400 hover:underline">${isBlurred ? 'Ketuk untuk lihat' : 'Sembunyikan'}</button>` : ''}
-                </div>
-                <p class="text-[13px] leading-relaxed text-stone-700 dark:text-stone-200 ${isBlurred ? 'kunci-blur cursor-pointer' : 'kunci-clear'}" ${isBlurred ? `data-reveal="${escapeHtml(k)}"` : ''}>${escapeHtml(g.kunci_ingatan)}</p>
-              </div>
-            </div>
-          `;
-        }
+      <!-- LEVEL 1 & LEVEL 2 (HANYA MUNCUL UNTUK MODE GAME) -->
+      <div class="segmented" id="levelSegmentedControl">
+        <div class="seg-item active" id="lvl1Card" onclick="app.setLevel(1)">
+          <strong>⛅ Level 1</strong>
+          <span>Dengan bayangan ayat</span>
+        </div>
+        <div class="seg-item" id="lvl2Card" onclick="app.setLevel(2)">
+          <strong>🌙 Level 2</strong>
+          <span>Tanpa bayangan ayat</span>
+        </div>
+      </div>
 
-        return `
-          <article class="bg-white dark:bg-stone-900 rounded-2xl border ${isMaster ? 'border-emerald-300 dark:border-emerald-800' : isOpen ? 'border-pine-600/50 dark:border-emerald-700/60' : 'border-stone-200/80 dark:border-stone-800'} shadow-sm overflow-hidden transition-colors">
-            <div data-toggle="${escapeHtml(k)}" role="button" tabindex="0" aria-expanded="${isOpen}" class="px-3.5 py-3 flex items-center justify-between gap-2.5 cursor-pointer select-none ${isOpen ? 'bg-pine-700 text-white' : 'hover:bg-stone-50 dark:hover:bg-stone-800/60'} transition-colors">
-              <div class="flex items-center gap-2.5 min-w-0 flex-1">
-                <span class="text-xs font-bold px-2 py-1 rounded-lg shrink-0 ${isOpen ? 'bg-white/20 text-white' : isMaster ? 'bg-emerald-100 text-emerald-800 dark:bg-emerald-900/50 dark:text-emerald-200' : 'bg-pine-50 text-pine-800 dark:bg-stone-800 dark:text-emerald-300'}">${escapeHtml(g.id)}</span>
-                <div class="min-w-0 flex-1">
-                  <h2 class="text-sm font-semibold leading-snug ${isOpen ? '' : 'truncate'}">${escapeHtml(g.judul)}</h2>
-                  <p class="text-[11px] ${isOpen ? 'text-emerald-100' : 'text-stone-500 dark:text-stone-400'} truncate">${escapeHtml(previewRefs)} · ${g.jumlah_ayat} ayat</p>
-                </div>
-              </div>
+      <div class="surah-bar">
+        <span class="title" id="stripSurahName">-</span>
+        <span class="ar arabic" id="stripSurahAr">-</span>
+      </div>
 
-              <div class="flex items-center gap-1 shrink-0">
-                <button type="button" data-bookmark="${escapeHtml(k)}" title="Tandai untuk murajaah" class="w-8 h-8 rounded-lg ${isBm ? 'bg-amber-400 text-stone-900' : isOpen ? 'bg-white/10 text-white hover:bg-white/20' : 'text-stone-400 hover:bg-stone-100 dark:hover:bg-stone-700'} flex items-center justify-center text-sm transition">${isBm ? '★' : '☆'}</button>
-                <button type="button" data-master="${escapeHtml(k)}" title="Tandai sudah hafal" class="w-8 h-8 rounded-lg ${isMaster ? 'bg-emerald-400 text-stone-900 font-bold' : isOpen ? 'bg-white/10 text-white hover:bg-white/20' : 'text-stone-400 hover:bg-stone-100 dark:hover:bg-stone-700'} flex items-center justify-center text-sm transition">✓</button>
-                <span class="chev ${isOpen ? 'chev-open text-white' : 'text-stone-400'} w-5 text-center text-xs">▾</span>
-              </div>
-            </div>
-            ${bodyHtml}
-          </article>
-        `;
-      }).join('');
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:8px;">
+        <button type="button" class="bulb-pill" id="downloadJuzBtn" onclick="app.downloadCurrentJuz()">↻ muat ulang</button>
+        <button type="button" class="btn-reset-pill" onclick="app.resetCurrentJuzProgress()">↻ Reset Juz</button>
+      </div>
 
-      updateStats();
-    }
+      <div id="sambungJumpContainer" class="hidden"></div>
+      <div class="pages-grid" id="pagesGrid"></div>
 
-    function resetFilters() {
-      state.filter = 'all';
-      state.search = '';
-      document.getElementById('searchInput').value = '';
-      render();
-    }
+      <div style="text-align:center;">
+        <div class="total-stars-pill">
+          <span class="star-glyph">★</span>
+          <span id="juzStarsCounter">0/60</span>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    // --- Event Listeners ---
-    document.getElementById('btnOpenSidebar').addEventListener('click', openSidebar);
-    document.getElementById('btnCloseSidebar').addEventListener('click', closeAllOverlays);
-    document.getElementById('btnOpenGrid').addEventListener('click', openGridSheet);
-    document.getElementById('btnCloseGrid').addEventListener('click', closeAllOverlays);
-    document.getElementById('btnCloseSource').addEventListener('click', closeAllOverlays);
-    document.getElementById('overlayBackdrop').addEventListener('click', closeAllOverlays);
-    document.getElementById('btnResetFilterInline').addEventListener('click', resetFilters);
-    document.getElementById('btnEmptyReset').addEventListener('click', resetFilters);
+  <!-- VIEW 3: ARENA MUSHAF 15 BARIS (BACA & TIKRAR / SUSUN AYAT / TASMI' SUARA) -->
+  <section id="view-arena" class="hidden" style="flex:1;min-height:0;display:flex;flex-direction:column;">
+    <div class="arena-header">
+      <button type="button" class="icon-btn" id="arenaExitBtn" onclick="app.handleArenaTopLeftBtn()" title="Tutup">✕</button>
+      <button type="button" class="icon-btn" id="arenaNextBtn" onclick="app.stepArenaPage(1)" title="Halaman Berikutnya">‹</button>
+      <div class="arena-title-center">
+        <div class="arena-surah-hal" id="arenaHeaderTitle">-</div>
+        <div class="arena-surah-ar arabic" id="arenaHeaderAr">-</div>
+      </div>
+      <button type="button" class="icon-btn" id="arenaPrevBtn" onclick="app.stepArenaPage(-1)" title="Halaman Sebelumnya">›</button>
+      <div class="pill pill-star" style="padding:5px 10px;">
+        <span class="star-glyph">★</span>
+        <span id="arenaStarsTop">0</span>
+      </div>
+    </div>
 
-    document.getElementById('juzGrid').addEventListener('click', (e) => {
-      const cell = e.target.closest('[data-grid-juz]');
-      if (!cell) return;
-      closeAllOverlays();
-      loadJuz(Number(cell.dataset.gridJuz));
-    });
+    <div class="arena-status-row">
+      <div class="hearts-box" id="heartsDisplay">❤️❤️❤️❤️❤️</div>
+      <div class="pill pill-timer" id="arenaTimerPill" style="padding:4px 12px;font-size:0.82rem;">
+        <span>⏱️</span>
+        <span id="arenaTimerDisplay">00:00</span>
+      </div>
+      <button type="button" class="btn-reset-pill" onclick="app.games.resetCurrentPage()">↻ Reset</button>
+    </div>
 
-    document.getElementById('btnPrevJuz').addEventListener('click', () => {
-      if (state.juz > 1) loadJuz(state.juz - 1);
-    });
-    document.getElementById('btnNextJuz').addEventListener('click', () => {
-      if (state.juz < 30) loadJuz(state.juz + 1);
-    });
+    <div class="mushaf-15-frame" id="mushafCard"></div>
+    <div class="bottom-dock" id="bottomDock"></div>
+  </section>
 
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && (state.sidebarOpen || state.gridOpen || state.sourceOpen)) closeAllOverlays();
-    });
+  <!-- VIEW 4: SAMBUNG HALAMAN -->
+  <section id="view-sambung" class="hidden" style="flex:1;min-height:0;display:flex;flex-direction:column;">
+    <div class="arena-header">
+      <button type="button" class="icon-btn" id="sambungExitBtn" onclick="app.handleSambungTopLeftBtn()" title="Tutup">✕</button>
+      <button type="button" class="icon-btn" onclick="app.stepSambungJuz(1)" title="Juz Berikutnya">‹</button>
+      <div class="arena-title-center">
+        <div class="arena-surah-hal" id="sambungHeaderTitle">Sambung Halaman</div>
+        <div class="arena-surah-ar arabic" id="sambungHeaderAr">-</div>
+      </div>
+      <button type="button" class="icon-btn" onclick="app.stepSambungJuz(-1)" title="Juz Sebelumnya">›</button>
+      <div class="pill pill-timer" id="sambungTimerPill" style="padding:4px 10px;font-size:0.78rem;">
+        <span>⏱️</span>
+        <span id="sambungTimerDisplay">00:00</span>
+      </div>
+    </div>
 
-    document.getElementById('btnFontMinus').addEventListener('click', () => {
-      state.fontSize = Math.max(18, state.fontSize - 2);
-      persistState();
-      render();
-    });
-    document.getElementById('btnFontPlus').addEventListener('click', () => {
-      state.fontSize = Math.min(38, state.fontSize + 2);
-      persistState();
-      render();
-    });
-    document.getElementById('btnTheme').addEventListener('click', () => {
-      const isDark = document.documentElement.classList.toggle('dark');
-      document.getElementById('btnTheme').textContent = isDark ? '☀️' : '🌙';
-      safeSave(STORAGE_KEYS.theme, isDark ? 'dark' : 'light');
-    });
-    document.getElementById('searchInput').addEventListener('input', (e) => {
-      state.search = e.target.value;
-      render();
-    });
-    document.querySelectorAll('.filter-chip').forEach(btn => {
-      btn.addEventListener('click', () => {
-        state.filter = btn.dataset.filter;
-        render();
-      });
-    });
-    document.getElementById('btnToggleDiff').addEventListener('click', () => {
-      state.showDiff = !state.showDiff;
-      persistState();
-      render();
-    });
-    document.getElementById('btnToggleQuiz').addEventListener('click', () => {
-      state.quizMode = !state.quizMode;
-      state.revealed = {};
-      persistState();
-      render();
-    });
-    document.getElementById('btnExpandAll').addEventListener('click', () => {
-      const groups = getFilteredGroups();
-      const allOpen = groups.length > 0 && groups.every(g => !!state.openGroups[groupKey(g)]);
-      if (allOpen) {
-        state.openGroups = {};
-      } else {
-        groups.forEach(g => { state.openGroups[groupKey(g)] = true; });
-        fetchSurahsForCurrentJuz();
-      }
-      render();
-    });
-    document.getElementById('btnFetchSurahs').addEventListener('click', fetchSurahsForCurrentJuz);
+    <div class="arena-status-row">
+      <div class="hearts-box" id="sambungHeartsDisplay">❤️❤️❤️❤️❤️</div>
+      <div style="font-size:0.78rem;font-weight:700;color:var(--slate-blue);" id="sambungProgressText">0/0 halaman</div>
+      <button type="button" class="btn-reset-pill" onclick="app.games.resetSambungHalaman()">↻ Reset</button>
+    </div>
 
-    document.getElementById('cardsContainer').addEventListener('click', async (e) => {
-      const bmBtn = e.target.closest('[data-bookmark]');
-      if (bmBtn) {
-        e.stopPropagation();
-        const k = bmBtn.dataset.bookmark;
-        if (state.bookmarks[k]) delete state.bookmarks[k]; else state.bookmarks[k] = true;
-        persistState();
-        render();
-        return;
-      }
-      const mBtn = e.target.closest('[data-master]');
-      if (mBtn) {
-        e.stopPropagation();
-        const k = mBtn.dataset.master;
-        if (state.mastered[k]) delete state.mastered[k]; else state.mastered[k] = true;
-        persistState();
-        render();
-        return;
-      }
-      const rBtn = e.target.closest('[data-reveal]');
-      if (rBtn) {
-        e.stopPropagation();
-        const k = rBtn.dataset.reveal;
-        state.revealed[k] = !state.revealed[k];
-        render();
-        return;
-      }
-      const prevCtxBtn = e.target.closest('[data-ctx-prev]');
-      if (prevCtxBtn) {
-        e.stopPropagation();
-        const ck = prevCtxBtn.dataset.ctxPrev;
-        const sNo = Number(prevCtxBtn.dataset.sno);
-        if (!state.ctxOpen[ck]) state.ctxOpen[ck] = { prev: false, next: false };
-        state.ctxOpen[ck].prev = !state.ctxOpen[ck].prev;
-        render();
-        if (state.ctxOpen[ck].prev && !getSurahCache(sNo)) {
-          await fetchSurahWithRetry(sNo, 2);
-          render();
-        }
-        return;
-      }
-      const nextCtxBtn = e.target.closest('[data-ctx-next]');
-      if (nextCtxBtn) {
-        e.stopPropagation();
-        const ck = nextCtxBtn.dataset.ctxNext;
-        const sNo = Number(nextCtxBtn.dataset.sno);
-        if (!state.ctxOpen[ck]) state.ctxOpen[ck] = { prev: false, next: false };
-        state.ctxOpen[ck].next = !state.ctxOpen[ck].next;
-        render();
-        if (state.ctxOpen[ck].next && !getSurahCache(sNo)) {
-          await fetchSurahWithRetry(sNo, 2);
-          render();
-        }
-        return;
-      }
-      const srcBtn = e.target.closest('[data-source-sno]');
-      if (srcBtn) {
-        e.stopPropagation();
-        const sName = srcBtn.dataset.sourceSurah;
-        const sNo = Number(srcBtn.dataset.sourceSno);
-        const aNo = Number(srcBtn.dataset.sourceAno);
-        if (!getSurahCache(sNo)) {
-          await fetchSurahWithRetry(sNo, 2);
-          render();
-        }
-        openSourceSheet(sName, sNo, aNo);
-        return;
-      }
-      const retryBtn = e.target.closest('[data-retry-surah]');
-      if (retryBtn) {
-        e.stopPropagation();
-        const sNo = Number(retryBtn.dataset.retrySurah);
-        delete state.surahErrors[sNo];
-        render();
-        await fetchSurahWithRetry(sNo, 2);
-        render();
-        return;
-      }
-      const toggleEl = e.target.closest('[data-toggle]');
-      if (toggleEl) {
-        const k = toggleEl.dataset.toggle;
-        const willOpen = !state.openGroups[k];
-        state.openGroups[k] = willOpen;
-        render();
-        if (willOpen && state.data) {
-          const gid = k.split(':')[1];
-          const g = state.data.kelompok.find(x => x.id === gid);
-          if (g) fetchSurahsForGroup(g);
-        }
-      }
-    });
+    <div id="sambungErrorArea" class="hidden"></div>
 
-    initFromStorage();
-    loadJuz(state.juz);
+    <div id="sambungBodyArea" style="flex:1;min-height:0;display:flex;flex-direction:column;">
+      <div class="nadhom-sheet">
+        <div class="nadhom-caption">
+          <div>← Akhir Halaman (Petunjuk)</div>
+          <div>Hal</div>
+          <div>Awal Halaman (Soal) →</div>
+        </div>
+        <div id="matrixBody" style="display:flex;flex-direction:column;gap:3px;"></div>
+      </div>
 
-    if ('serviceWorker' in navigator) { navigator.serviceWorker.register('sw.js').catch(() => {}); }
-  </script>
+      <div class="bottom-dock">
+        <div class="dock-top">
+          <div class="dock-hint-text" id="sambungPromptLabel">Lengkapi ayat awal halaman aktif:</div>
+          <button type="button" class="bulb-pill" onclick="app.games.useSambungHint()" title="Buka ayat aktif">💡 ∞</button>
+        </div>
+        <div class="tiles-grid" id="sambungChoicesGrid"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIEW 5: HALAMAN INFO DEVELOPER, RILIS FITUR & KARTU INFO/IKLAN -->
+  <section id="view-info" class="hidden">
+    <div class="top-bar">
+      <button type="button" class="icon-btn" onclick="app.openHub()" title="Kembali ke Menu Utama">‹</button>
+      <div style="font-size:1.05rem;font-weight:800;color:var(--navy-deep);">Info &amp; Pembaruan</div>
+      <div style="width:38px;"></div>
+    </div>
+
+    <div class="info-hero-card" id="infoHeroContent"></div>
+    <div class="info-feed-list" id="infoFeedList"></div>
+    <div id="infoPromoArea"></div>
+  </section>
+</main>
+
+<!-- MOBILE BOTTOM DECK MENU (HANYA ANDROID / IOS) -->
+<nav class="mobile-deck-nav hidden" id="mobileDeckNav" aria-label="Menu Navigasi Bawah">
+  <button type="button" class="deck-item active" id="deck-hub" onclick="app.openDeckMenu('hub')">
+    <span class="deck-ico">
+      <!-- Ikon Beranda / Rumah Minimalis -->
+      <svg viewBox="0 0 24 24"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/><path d="M9 20v-6h6v6"/></svg>
+    </span>
+    <span>Beranda</span>
+  </button>
+
+  <button type="button" class="deck-item" id="deck-games" onclick="app.openDeckMenu('games')">
+    <span class="deck-ico">
+      <!-- Ikon Games (Gamepad) -->
+      <svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="5"/><path d="M6 12h4M8 10v4"/><circle cx="15.5" cy="11" r=".8" fill="currentColor"/><circle cx="17.5" cy="13" r=".8" fill="currentColor"/></svg>
+    </span>
+    <span>Games</span>
+  </button>
+
+  <button type="button" class="deck-item" id="deck-bonus" onclick="app.openDeckMenu('bonus')">
+    <span class="deck-ico">
+      <!-- Ikon Bonus (Kilau / Koleksi) -->
+      <svg viewBox="0 0 24 24"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/><path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8L19 16z"/></svg>
+    </span>
+    <span>Bonus</span>
+  </button>
+
+  <button type="button" class="deck-item" id="deck-profile" onclick="app.openDeckMenu('profile')">
+    <span class="deck-ico">
+      <!-- Ikon Profil -->
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M5 20a7 7 0 0 1 14 0"/></svg>
+    </span>
+    <span>Profil</span>
+  </button>
+</nav>
+
+<!-- TOMBOL MELAYANG PILIH JUZ (MODE BACA & GAMES) -->
+<button type="button" class="floating-juz-btn hidden" id="floatingJuzBtn" title="Pilih Juz 1-30">
+  <span class="fj-lbl">JUZ</span>
+  <span class="fj-num" id="floatingJuzNum">30</span>
+</button>
+
+<!-- RODA PUTAR SETENGAH LINGKARAN (EDGE WHEEL) JUZ 1-30 -->
+<div class="juz-dial-backdrop hidden" id="juzDialBackdrop" onclick="app.closeJuzDial()">
+  <div class="juz-edge-wheel side-right" id="juzEdgeWheel" onclick="event.stopPropagation()">
+    <div class="juz-edge-pointer"></div>
+    <div class="juz-clock-face" id="juzClockFace"></div>
+    <div class="juz-clock-center" onclick="app.confirmJuzFromDial()">
+      <small>JUZ</small>
+      <strong id="juzDialCenterNum">30</strong>
+    </div>
+  </div>
+</div>
+
+<script src="js/utils.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/data-loader.js"></script>
+<script src="js/offline-manager.js"></script>
+<script src="js/audio-voice.js"></script>
+<script src="js/mode-baca.js"></script>
+<script src="js/mode-games.js"></script>
+<script src="js/app.js"></script>
 </body>
 </html>
