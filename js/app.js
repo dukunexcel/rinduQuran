@@ -168,6 +168,7 @@ const app = {
     }
 
     this.cancelEditProfile();
+    this.initAvatarWheel('profileAvatarStage', 'profileAvatarTema', 'profileEmojiInput', emojiInput ? emojiInput.value : '');
 
     if (!existingCard || !listEl) return;
 
@@ -344,6 +345,111 @@ const app = {
     setText('profileStarsCount', totalStars);
     setText('dailyTikrarStat', `${totalTikrar}x`);
     setText('dailyStarsStat', totalStars);
+  },
+
+  AVATAR_RODA: {
+    Hewan: ['🦁','🐱','🐼','🦊','🐸','🦉','🐝','🐬','🐰','🐯','🐨','🐧'],
+    Wajah: ['🙂','😀','😄','😁','😆','😊','😎','🤓','🥳','😇','🤩','😉'],
+    Bunga: ['🌸','🌺','🌻','🌹','🌷','🌼','💐','🪷','🏵️','💮','🍀','🌿']
+  },
+
+  initAvatarWheel(stageId, labelId, inputId, initialEmoji = '') {
+    const panggung = document.getElementById(stageId);
+    const label = document.getElementById(labelId);
+    const input = document.getElementById(inputId);
+    if (!panggung || !input) return;
+
+    const tema = Object.keys(this.AVATAR_RODA);
+    const acak = arr => arr[Math.floor(Math.random() * arr.length)];
+    const pilihan = tema.map(t => acak(this.AVATAR_RODA[t]));
+    let aktif = 1; // default: Wajah
+    let mekar = false;
+    let x0 = null, geser = false;
+
+    if (initialEmoji) {
+      const idx = tema.findIndex(t => this.AVATAR_RODA[t].includes(initialEmoji));
+      if (idx >= 0) {
+        aktif = idx;
+        pilihan[idx] = initialEmoji;
+      }
+    }
+
+    panggung.innerHTML = '';
+    const buat = (cls, text, fn) => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = cls;
+      b.textContent = text;
+      b.onclick = fn;
+      panggung.appendChild(b);
+      return b;
+    };
+
+    const bingkai = tema.map((t, i) =>
+      buat('bingkai', '', () => {
+        if (i === aktif) { mekar = !mekar; gambar(); }
+        else pindah(i);
+      })
+    );
+
+    const kelopak = Array.from({ length: 12 }, (_, i) => {
+      const k = buat('kelopak', '', () => {
+        pilihan[aktif] = k.firstChild.textContent;
+        mekar = false;
+        gambar();
+      });
+      const luar = i % 2;
+      const sudut = i * 30;
+      const r = luar ? 128 : 84;
+      const rad = sudut * Math.PI / 180;
+      k.style.cssText = `--x:${r * Math.sin(rad)}px;--y:${-r * Math.cos(rad)}px;--s:${sudut + 45}deg;transition-delay:${i * 25}ms`;
+      k.appendChild(document.createElement('span'));
+      return k;
+    });
+
+    const pindah = (i) => {
+      aktif = (i + 3) % 3;
+      mekar = false;
+      gambar();
+    };
+
+    buat('panah kiri', '‹', () => pindah(aktif - 1)).setAttribute('aria-label', 'Tema sebelumnya');
+    buat('panah kanan', '›', () => pindah(aktif + 1)).setAttribute('aria-label', 'Tema berikutnya');
+
+    const gambar = () => {
+      const av = pilihan[aktif];
+      input.value = av;
+      panggung.classList.toggle('mekar', mekar);
+      bingkai.forEach((f, i) => {
+        f.textContent = pilihan[i];
+        f.dataset.pos = ['tengah', 'kanan', 'kiri'][(i - aktif + 3) % 3];
+        f.setAttribute('aria-label', `${tema[i]} ${pilihan[i]}`);
+        if (i === aktif) f.setAttribute('aria-expanded', mekar);
+        else f.removeAttribute('aria-expanded');
+      });
+      kelopak.forEach((k, i) => {
+        const e = this.AVATAR_RODA[tema[aktif]][i];
+        k.firstChild.textContent = e;
+        k.classList.toggle('pilih', e === av);
+      });
+      if (label) label.textContent = `Tema ${tema[aktif]}`;
+    };
+
+    panggung.onpointerdown = (e) => { x0 = e.clientX; geser = false; };
+    panggung.onpointerup = (e) => {
+      const d = e.clientX - x0;
+      if (x0 !== null && Math.abs(d) > 40) {
+        geser = true;
+        pindah(aktif + (d < 0 ? 1 : -1));
+      }
+      x0 = null;
+    };
+    panggung.onpointercancel = () => { x0 = null; };
+    panggung.addEventListener('click', (e) => {
+      if (geser) { e.stopPropagation(); geser = false; }
+    }, true);
+
+    gambar();
   },
 
   openHub() {
