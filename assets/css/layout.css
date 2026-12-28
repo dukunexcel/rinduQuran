@@ -144,6 +144,11 @@ main {
 }
 
 /* HUB MENU UTAMA (BARIS TOMBOL KE BAWAH) */
+a.hub-btn {
+  text-decoration: none;
+  color: inherit;
+}
+
 .hub-btn:active {
   transform: scale(0.985);
 }
@@ -1676,29 +1681,9 @@ main {
 .avatar-panggung .kelopak.pilih {
   background: var(--navy-deep, #0f5c4d);
 }
-.avatar-panggung.mekar .bingkai:not([data-pos="tengah"]),
-.avatar-panggung.mekar .panah {
+.avatar-panggung.mekar .bingkai:not([data-pos="tengah"]) {
   opacity: 0;
   visibility: hidden;
-}
-.avatar-panggung .panah {
-  z-index: 4;
-  width: 36px;
-  height: 36px;
-  font-size: 1.7rem;
-  border: 2px solid var(--mist-gray, #cbdccf);
-  color: var(--navy-deep, #14342b);
-  display: grid;
-  place-items: center;
-}
-.avatar-panggung .panah.kiri {
-  left: 4px;
-  transform: translateY(-50%);
-}
-.avatar-panggung .panah.kanan {
-  left: auto;
-  right: 4px;
-  transform: translateY(-50%);
 }
 @media (prefers-reduced-motion: reduce) {
   .avatar-panggung, .avatar-panggung button { transition: none !important; }

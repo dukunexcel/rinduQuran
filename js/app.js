@@ -413,9 +413,6 @@ const app = {
       gambar();
     };
 
-    buat('panah kiri', '‹', () => pindah(aktif - 1)).setAttribute('aria-label', 'Tema sebelumnya');
-    buat('panah kanan', '›', () => pindah(aktif + 1)).setAttribute('aria-label', 'Tema berikutnya');
-
     const gambar = () => {
       const av = pilihan[aktif];
       input.value = av;
