@@ -1,0 +1,748 @@
+{
+  "juz": 10,
+  "judul": "Peta Ayat Mirip Juz 10",
+  "sumber": "Ibnul Fadani · Ensiklopedia Ayat Mutasyabihat",
+  "sumber_teks_arab": "Mushaf Utsmani riwayat Hafsh 'an 'Ashim (diambil otomatis via referensi surah:ayat)",
+  "total_kelompok": 27,
+  "kelompok": [
+    {
+      "id": "10.01",
+      "halaman": 2,
+      "judul": "(Wa lakin) liyaqdhiyallahu amran kana maf'ula",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 42 (posisi kedua pasukan di lembah) memakai wa lakin, lalu liyahlika man halaka 'an bayyinah. Ayat 44 (pasukan terlihat sedikit di mata lawan) langsung liyaqdhiya, lalu wa ilallahi turja'ul umur.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Anfal",
+          "surah_no": 8,
+          "ayat_no": 42,
+          "ref": "8:42"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Anfal",
+          "surah_no": 8,
+          "ayat_no": 44,
+          "ref": "8:44"
+        }
+      ]
+    },
+    {
+      "id": "10.02",
+      "halaman": 2,
+      "judul": "(Idz / Wa idz) yaqulul munafiquna walladzina fi qulubihim maradh …",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Anfal (Badar): idz tanpa wa, mereka mencela kaum muslimin, gharra ha'ula'i dinuhum. Al-Ahzab (Khandaq): wa idz, mereka mencela janji Allah, ma wa'adanallahu wa rasuluhu illa ghurura.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Anfal",
+          "surah_no": 8,
+          "ayat_no": 49,
+          "ref": "8:49"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Ahzab",
+          "surah_no": 33,
+          "ayat_no": 12,
+          "ref": "33:12"
+        }
+      ]
+    },
+    {
+      "id": "10.03",
+      "halaman": 2,
+      "judul": "(Lam yaku mughayyiran ni'matan an'amaha 'ala qaumin / La yughayyiru ma bi qaumin) hatta yughayyiru ma bi anfusihim",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Anfal: lam yaku mughayyiran ni'matan an'amaha 'ala qaumin (ada kata ni'mah). Ar-Ra'd: innallaha la yughayyiru ma bi qaumin. Ujungnya sama: hatta yughayyiru ma bi anfusihim.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Anfal",
+          "surah_no": 8,
+          "ayat_no": 53,
+          "ref": "8:53"
+        },
+        {
+          "label": "B",
+          "surah": "Ar-Ra'd",
+          "surah_no": 13,
+          "ayat_no": 11,
+          "ref": "13:11"
+        }
+      ]
+    },
+    {
+      "id": "10.04",
+      "halaman": 3,
+      "judul": "Wa in yuridu (an yakhda'uka / khiyanataka)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 62 (musuh yang menawarkan damai): an yakhda'uka fa inna hasbakallah. Ayat 71 (tawanan Badar): khiyanataka fa qad khanullaha min qabl.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Anfal",
+          "surah_no": 8,
+          "ayat_no": 62,
+          "ref": "8:62"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Anfal",
+          "surah_no": 8,
+          "ayat_no": 71,
+          "ref": "8:71"
+        }
+      ]
+    },
+    {
+      "id": "10.05",
+      "halaman": 3,
+      "judul": "Wa ulul arhami ba'dhuhum aula bi ba'dhin fi kitabillah …",
+      "jumlah_ayat": 2,
+      "catatan": "Potongan yang ditampilkan sama persis. Bedanya ada di bagian yang dipotong (…), lihat kunci.",
+      "kunci_ingatan": "Al-Anfal, ayat terakhir surah: ditutup innallaha bi kulli syai'in 'alim. Al-Ahzab: disambung minal mu'minina wal muhajirin.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Anfal",
+          "surah_no": 8,
+          "ayat_no": 75,
+          "ref": "8:75"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Ahzab",
+          "surah_no": 33,
+          "ayat_no": 6,
+          "ref": "33:6"
+        }
+      ]
+    },
+    {
+      "id": "10.06",
+      "halaman": 3,
+      "judul": "Wa'lamu / Fa'lamu annakum ghairu mu'jizillah",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 2: fa sihu fil ardhi … wa'lamu (dengan wa). Ayat 3: wa in tawallaitum fa'lamu (dengan fa, karena jawaban syarat).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "At-Tawbah",
+          "surah_no": 9,
+          "ayat_no": 2,
+          "ref": "9:2"
+        },
+        {
+          "label": "B",
+          "surah": "At-Tawbah",
+          "surah_no": 9,
+          "ayat_no": 3,
+          "ref": "9:3"
+        }
+      ]
+    },
+    {
+      "id": "10.07",
+      "halaman": 4,
+      "judul": "Fa in tabu wa aqamush shalata wa atauz zakata (fa khallu sabilahum / fa ikhwanukum fid din)",
+      "jumlah_ayat": 2,
+      "catatan": "Potongan yang ditampilkan sama persis. Bedanya ada di bagian yang dipotong (…), lihat kunci.",
+      "kunci_ingatan": "Ayat 5: fa khallu sabilahum (bebaskan jalan mereka). Ayat 11: fa ikhwanukum fid din (mereka saudara kalian seagama). Dari dibebaskan, naik menjadi saudara.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "At-Tawbah",
+          "surah_no": 9,
+          "ayat_no": 5,
+          "ref": "9:5"
+        },
+        {
+          "label": "B",
+          "surah": "At-Tawbah",
+          "surah_no": 9,
+          "ayat_no": 11,
+          "ref": "9:11"
+        }
+      ]
+    },
+    {
+      "id": "10.08",
+      "halaman": 4,
+      "judul": "Kaifa (yakunu lil-musyrikina 'ahdun / wa in yazhharu 'alaikum)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 8 hanya mengulang satu kata, kaifa, lalu langsung wa in yazhharu 'alaikum.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "At-Tawbah",
+          "surah_no": 9,
+          "ayat_no": 7,
+          "ref": "9:7"
+        },
+        {
+          "label": "B",
+          "surah": "At-Tawbah",
+          "surah_no": 9,
+          "ayat_no": 8,
+          "ref": "9:8"
+        }
+      ]
+    },
+    {
+      "id": "10.09",
+      "halaman": 4,
+      "judul": "La yarqubu(na) fi(kum / mu'minin) illan wa la dzimmah",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 8: la yarqubu fikum (tanpa nun, karena jawaban syarat in yazhharu; \"kalian\"). Ayat 10: la yarqubuna fi mu'minin (dengan nun; \"orang mukmin\" mana pun).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "At-Tawbah",
+          "surah_no": 9,
+          "ayat_no": 8,
+          "ref": "9:8"
+        },
+        {
+          "label": "B",
+          "surah": "At-Tawbah",
+          "surah_no": 9,
+          "ayat_no": 10,
+          "ref": "9:10"
+        }
+      ]
+    },
+    {
+      "id": "10.10",
+      "halaman": 5,
+      "judul": "Wallahu la yahdil qauma(zh zhalimin / l fasiqin / l kafirin)",
+      "jumlah_ayat": 4,
+      "catatan": null,
+      "kunci_ingatan": "Ikuti kata kunci di ayatnya: memakmurkan masjid tanpa iman = zhalimin. Lebih cinta dunia daripada jihad = fasiqin. Nasi' tambahan kekafiran = kafirin. Istighfar untuk munafik (ayat 80) = fasiqin.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "At-Tawbah",
+          "surah_no": 9,
+          "ayat_no": 19,
+          "ref": "9:19"
+        },
+        {
+          "label": "B",
+          "surah": "At-Tawbah",
+          "surah_no": 9,
+          "ayat_no": 24,
+          "ref": "9:24"
+        },
+        {
+          "label": "C",
+          "surah": "At-Tawbah",
+          "surah_no": 9,
+          "ayat_no": 37,
+          "ref": "9:37"
+        },
+        {
+          "label": "D",
+          "surah": "At-Tawbah",
+          "surah_no": 9,
+          "ayat_no": 80,
+          "ref": "9:80"
+        }
+      ]
+    },
+    {
+      "id": "10.11",
+      "halaman": 5,
+      "judul": "(Tsumma / Fa) anzalallahu s a k in a t a h u ( 'a la r a su li h i w a ' a la l mu'minin / 'alaih)",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Hunain: tsumma anzala, sesudah kaum muslimin sempat lari. Hudaibiyah: fa anzala. Keduanya 'ala rasulihi wa 'alal mu'minin. Gua Tsur: fa anzala … 'alaihi, hanya satu orang.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "At-Tawbah",
+          "surah_no": 9,
+          "ayat_no": 26,
+          "ref": "9:26"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Fath",
+          "surah_no": 48,
+          "ayat_no": 26,
+          "ref": "48:26"
+        },
+        {
+          "label": "C",
+          "surah": "At-Tawbah",
+          "surah_no": 9,
+          "ayat_no": 40,
+          "ref": "9:40"
+        }
+      ]
+    },
+    {
+      "id": "10.12",
+      "halaman": 5,
+      "judul": "Yuriduna (an yuthfi'u / liyuthfi'u) nurallahi bi afwahihim …",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "At-Taubah: an yuthfi'u … wa ya'ballahu illa an yutimma nurah. Ash-Shaff: liyuthfi'u … wallahu mutimmu nurih.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "At-Tawbah",
+          "surah_no": 9,
+          "ayat_no": 32,
+          "ref": "9:32"
+        },
+        {
+          "label": "B",
+          "surah": "As-Saf",
+          "surah_no": 61,
+          "ayat_no": 8,
+          "ref": "61:8"
+        }
+      ]
+    },
+    {
+      "id": "10.13",
+      "halaman": 6,
+      "judul": "Huwalladzi arsala rasulahu bil-huda wa dinil haqqi liyuzhhirahu 'alad dini kullih …",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "At-Taubah 33 dan Ash-Shaff 9: walau karihal musyrikun, didahului ayat walau karihal kafirun. Al-Fath 28: wa kafa billahi syahida.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "At-Tawbah",
+          "surah_no": 9,
+          "ayat_no": 33,
+          "ref": "9:33"
+        },
+        {
+          "label": "B",
+          "surah": "As-Saf",
+          "surah_no": 61,
+          "ayat_no": 9,
+          "ref": "61:9"
+        },
+        {
+          "label": "C",
+          "surah": "Al-Fath",
+          "surah_no": 48,
+          "ayat_no": 28,
+          "ref": "48:28"
+        }
+      ]
+    },
+    {
+      "id": "10.14",
+      "halaman": 6,
+      "judul": "Dzalikad dinul qayyim …",
+      "jumlah_ayat": 3,
+      "catatan": "Potongan yang ditampilkan sama persis. Bedanya ada di bagian yang dipotong (…), lihat kunci.",
+      "kunci_ingatan": "Yusuf dan Ar-Rum: dzalikad dinul qayyimu wa lakinna aktsaran nasi la ya'lamun. At-Taubah (bulan haram): dzalikad dinul qayyimu fala tazhlimu fihinna anfusakum.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "At-Tawbah",
+          "surah_no": 9,
+          "ayat_no": 36,
+          "ref": "9:36"
+        },
+        {
+          "label": "B",
+          "surah": "Yusuf",
+          "surah_no": 12,
+          "ayat_no": 40,
+          "ref": "12:40"
+        },
+        {
+          "label": "C",
+          "surah": "Ar-Rum",
+          "surah_no": 30,
+          "ayat_no": 30,
+          "ref": "30:30"
+        }
+      ]
+    },
+    {
+      "id": "10.15",
+      "halaman": 6,
+      "judul": "(Wa yastabdil / Wa yastakhlifu rabbi) qauman ghairakum wa la tadhurru(hu / nahu) syai'a",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "At-Taubah: wa yastabdil qauman ghairakum wa la tadhurruhu syai'a, wallahu 'ala kulli syai'in qadir. Hud: wa yastakhlifu rabbi qauman ghairakum wa la tadhurrunahu syai'a, inna rabbi 'ala kulli syai'in hafizh.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "At-Tawbah",
+          "surah_no": 9,
+          "ayat_no": 39,
+          "ref": "9:39"
+        },
+        {
+          "label": "B",
+          "surah": "Hud",
+          "surah_no": 11,
+          "ayat_no": 57,
+          "ref": "11:57"
+        }
+      ]
+    },
+    {
+      "id": "10.16",
+      "halaman": 7,
+      "judul": "Jahadu bi amwalihim wa anfusihim (fi sabilillah)",
+      "jumlah_ayat": 4,
+      "catatan": null,
+      "kunci_ingatan": "Yang ada fi sabilillah: ayat 41 dan 81. Yang tanpa fi sabilillah: ayat 44 dan 88.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "At-Tawbah",
+          "surah_no": 9,
+          "ayat_no": 41,
+          "ref": "9:41"
+        },
+        {
+          "label": "B",
+          "surah": "At-Tawbah",
+          "surah_no": 9,
+          "ayat_no": 81,
+          "ref": "9:81"
+        },
+        {
+          "label": "C",
+          "surah": "At-Tawbah",
+          "surah_no": 9,
+          "ayat_no": 44,
+          "ref": "9:44"
+        },
+        {
+          "label": "D",
+          "surah": "At-Tawbah",
+          "surah_no": 9,
+          "ayat_no": 88,
+          "ref": "9:88"
+        }
+      ]
+    },
+    {
+      "id": "10.17",
+      "halaman": 7,
+      "judul": "(La / Innama) yasta'dzinukalladzina (yu'minuna / la yu'minuna) billahi wal yaumil akhir",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 44: la yasta'dzinuka + yu'minuna (orang beriman tidak minta izin). Ayat 45: innama yasta'dzinuka + la yu'minuna (yang minta izin justru yang tidak beriman). Letak la pindah.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "At-Tawbah",
+          "surah_no": 9,
+          "ayat_no": 44,
+          "ref": "9:44"
+        },
+        {
+          "label": "B",
+          "surah": "At-Tawbah",
+          "surah_no": 9,
+          "ayat_no": 45,
+          "ref": "9:45"
+        }
+      ]
+    },
+    {
+      "id": "10.18",
+      "halaman": 7,
+      "judul": "Wa inna jahannama l a m u h i th atun b il -k a fi r in",
+      "jumlah_ayat": 2,
+      "catatan": "Potongan yang ditampilkan sama persis. Bedanya ada di bagian yang dipotong (…), lihat kunci.",
+      "kunci_ingatan": "Kalimatnya sama. Pegangan konteksnya: At-Taubah sesudah orang munafik yang minta izin (i'dzan li wa la taftinni). Al-'Ankabut sesudah yasta'jilunaka bil-'adzab, dan di Al-'Ankabut kalimat yasta'jilunaka bil-'adzab diulang dua kali (ayat 53 dan 54).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "At-Tawbah",
+          "surah_no": 9,
+          "ayat_no": 49,
+          "ref": "9:49"
+        },
+        {
+          "label": "B",
+          "surah": "Al-'Ankabut",
+          "surah_no": 29,
+          "ayat_no": 54,
+          "ref": "29:54"
+        }
+      ]
+    },
+    {
+      "id": "10.19",
+      "halaman": 8,
+      "judul": "(Annahum / Bi annahum / Innahum) kafaru billahi wa (bi)rasulih",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Hanya ayat 54 yang wa bi rasulihi, karena didahului ma mana'ahum … illa. Ayat 80 dan 84: wa rasulihi.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "At-Tawbah",
+          "surah_no": 9,
+          "ayat_no": 54,
+          "ref": "9:54"
+        },
+        {
+          "label": "B",
+          "surah": "At-Tawbah",
+          "surah_no": 9,
+          "ayat_no": 80,
+          "ref": "9:80"
+        },
+        {
+          "label": "C",
+          "surah": "At-Tawbah",
+          "surah_no": 9,
+          "ayat_no": 84,
+          "ref": "9:84"
+        }
+      ]
+    },
+    {
+      "id": "10.20",
+      "halaman": 8,
+      "judul": "(Fa / Wa) la tu'jibka amwaluhum wa (la) auladuhum, innama yuridullahu (li / an) yu'adzdzibahum biha fil (hayatid) dunya",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 55 serba lengkap: fa la … wa la auladuhum … liyu'adzdzibahum … fil hayatid dunya. Ayat 85 serba ringkas: wa la … wa auladuhum … an yu'adzdzibahum … fid dunya.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "At-Tawbah",
+          "surah_no": 9,
+          "ayat_no": 55,
+          "ref": "9:55"
+        },
+        {
+          "label": "B",
+          "surah": "At-Tawbah",
+          "surah_no": 9,
+          "ayat_no": 85,
+          "ref": "9:85"
+        }
+      ]
+    },
+    {
+      "id": "10.21",
+      "halaman": 8,
+      "judul": "Yahlifuna (billahi / lakum) …",
+      "jumlah_ayat": 4,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 56: wa yahlifuna billahi innahum laminkum. Ayat 62: yahlifuna billahi lakum liyurdhukum. Ayat 74: yahlifuna billahi ma qalu. Ayat 96: yahlifuna lakum litardhau 'anhum, satu-satunya tanpa billah.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "At-Tawbah",
+          "surah_no": 9,
+          "ayat_no": 56,
+          "ref": "9:56"
+        },
+        {
+          "label": "B",
+          "surah": "At-Tawbah",
+          "surah_no": 9,
+          "ayat_no": 62,
+          "ref": "9:62"
+        },
+        {
+          "label": "C",
+          "surah": "At-Tawbah",
+          "surah_no": 9,
+          "ayat_no": 74,
+          "ref": "9:74"
+        },
+        {
+          "label": "D",
+          "surah": "At-Tawbah",
+          "surah_no": 9,
+          "ayat_no": 96,
+          "ref": "9:96"
+        }
+      ]
+    },
+    {
+      "id": "10.22",
+      "halaman": 9,
+      "judul": "Wa'adallahul (munafiqina wal m u n a fi q ati wal ku ff a r a / mu'minina wal mu'minati) …",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Dua janji dengan pembuka yang sama. Ayat 68: munafik laki-laki, munafik perempuan, dan orang kafir, nara jahannama khalidina fiha. Ayat 72: mukmin laki-laki dan perempuan, jannatin tajri min tahtihal anhar.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "At-Tawbah",
+          "surah_no": 9,
+          "ayat_no": 68,
+          "ref": "9:68"
+        },
+        {
+          "label": "B",
+          "surah": "At-Tawbah",
+          "surah_no": 9,
+          "ayat_no": 72,
+          "ref": "9:72"
+        }
+      ]
+    },
+    {
+      "id": "10.23",
+      "halaman": 9,
+      "judul": "(Alam ya'tihim / Alam ya'tikum) naba'ulladzina min qablihim/kum, qaumi Nuhin wa 'Adin wa Tsamud …",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "At-Taubah: \"mereka\" (ya'tihim … qablihim), lalu daftarnya dirinci sampai qaumi Ibrahima wa ashhabi Madyana wal mu'tafikat. Ibrahim: \"kalian\" (ya'tikum … qablikum), lalu walladzina min ba'dihim la ya'lamuhum illallah. Ghafir: mitsla da'bi qaumi Nuhin.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "At-Tawbah",
+          "surah_no": 9,
+          "ayat_no": 70,
+          "ref": "9:70"
+        },
+        {
+          "label": "B",
+          "surah": "Ibrahim",
+          "surah_no": 14,
+          "ayat_no": 9,
+          "ref": "14:9"
+        },
+        {
+          "label": "C",
+          "surah": "Ghafir",
+          "surah_no": 40,
+          "ayat_no": 31,
+          "ref": "40:31"
+        }
+      ]
+    },
+    {
+      "id": "10.24",
+      "halaman": 9,
+      "judul": "(Wa) dzalika (huwa) al-fauzul 'azhim",
+      "jumlah_ayat": 4,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 89 dan 100: dzalikal fauzul 'azhim. Ayat 72 (sesudah ridhwanun minallahi akbar): dzalika huwal fauz. Ayat 111 (sesudah fastabsyiru): wa dzalika huwal fauz. Makin tinggi nikmatnya, makin banyak penguatnya.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "At-Tawbah",
+          "surah_no": 9,
+          "ayat_no": 72,
+          "ref": "9:72"
+        },
+        {
+          "label": "B",
+          "surah": "At-Tawbah",
+          "surah_no": 9,
+          "ayat_no": 89,
+          "ref": "9:89"
+        },
+        {
+          "label": "C",
+          "surah": "At-Tawbah",
+          "surah_no": 9,
+          "ayat_no": 100,
+          "ref": "9:100"
+        },
+        {
+          "label": "D",
+          "surah": "At-Tawbah",
+          "surah_no": 9,
+          "ayat_no": 111,
+          "ref": "9:111"
+        }
+      ]
+    },
+    {
+      "id": "10.25",
+      "halaman": 10,
+      "judul": "Ya ayyuhan nabiyyu jahidil kuffara wal munafiqina waghluzh 'alaihim …",
+      "jumlah_ayat": 2,
+      "catatan": "Lafaznya identik. Bedakan dari ayat sebelum atau sesudahnya, lihat kunci.",
+      "kunci_ingatan": "Kembar persis. Kalau tasmi' sampai wa bi'sal mashir, lanjutannya: At-Taubah yahlifuna billahi ma qalu; At-Tahrim dharaballahu matsalan lilladzina kafaru imra'ata Nuh.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "At-Tawbah",
+          "surah_no": 9,
+          "ayat_no": 73,
+          "ref": "9:73"
+        },
+        {
+          "label": "B",
+          "surah": "At-Tahrim",
+          "surah_no": 66,
+          "ayat_no": 9,
+          "ref": "66:9"
+        }
+      ]
+    },
+    {
+      "id": "10.26",
+      "halaman": 10,
+      "judul": "Istaghfir lahum au la tastaghfir lahum / Sawa'un 'alaihim astaghfarta lahum am lam tastaghfir lahum",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "At-Taubah: perintah (istaghfir … au la tastaghfir), dengan angka sab'ina marratan, lalu fa lan yaghfirallahu. Al-Munafiqun: sawa'un 'alaihim astaghfarta … am lam, tanpa angka, lalu lan yaghfirallahu.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "At-Tawbah",
+          "surah_no": 9,
+          "ayat_no": 80,
+          "ref": "9:80"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Munafiqun",
+          "surah_no": 63,
+          "ayat_no": 6,
+          "ref": "63:6"
+        }
+      ]
+    },
+    {
+      "id": "10.27",
+      "halaman": 10,
+      "judul": "Radhu bi an yakunu ma'al khawalifi wa thubi'a / wa thaba'allahu 'ala qulubihim fahum la (yafqahun / ya'lamun)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 87: wa thubi'a … la yafqahun (pasif, pemahaman). Ayat 93: wa thaba'allahu … la ya'lamun (Allah disebut, ilmu). Yang lebih tinggi berpasangan dengan yang lebih tinggi.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "At-Tawbah",
+          "surah_no": 9,
+          "ayat_no": 87,
+          "ref": "9:87"
+        },
+        {
+          "label": "B",
+          "surah": "At-Tawbah",
+          "surah_no": 9,
+          "ayat_no": 93,
+          "ref": "9:93"
+        }
+      ]
+    }
+  ]
+}

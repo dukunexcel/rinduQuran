@@ -1,0 +1,328 @@
+{
+  "juz": 26,
+  "judul": "Peta Ayat Mirip Juz 26",
+  "sumber": "Ibnul Fadani · Ensiklopedia Ayat Mutasyabihat",
+  "sumber_teks_arab": "Mushaf Utsmani riwayat Hafsh 'an 'Ashim (diambil otomatis via referensi surah:ayat)",
+  "total_kelompok": 13,
+  "kelompok": [
+    {
+      "id": "26.01",
+      "halaman": 2,
+      "judul": "Wa yauma yu'radhul ladzina kafaru 'alan nar (adzhabtum thayyibatikum / alaisa hadza bil haqq)",
+      "jumlah_ayat": 2,
+      "catatan": "Potongan yang ditampilkan sama persis. Bedanya ada di bagian yang dipotong (…), lihat kunci.",
+      "kunci_ingatan": "Ayat 20 (urutan pertama): adzhabtum thayyibatikum → tastakbirun … tafsuqun. Ayat 34: alaisa hadza bil haqq → takfurun.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Ahqaf",
+          "surah_no": 46,
+          "ayat_no": 20,
+          "ref": "46:20"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Ahqaf",
+          "surah_no": 46,
+          "ayat_no": 34,
+          "ref": "46:34"
+        }
+      ]
+    },
+    {
+      "id": "26.02",
+      "halaman": 2,
+      "judul": "(Qala / Qul) innamal 'ilmu 'indallah (wa uballighukum / wa innama ana nadzirun mubin)",
+      "jumlah_ayat": 2,
+      "catatan": "Potongan yang ditampilkan sama persis. Bedanya ada di bagian yang dipotong (…), lihat kunci. ﷺ):",
+      "kunci_ingatan": "Al-Ahqaf (Hud): qala … wa uballighukum. Al-Mulk (Nabi qul … wa innama ana nadzirun mubin.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Ahqaf",
+          "surah_no": 46,
+          "ayat_no": 23,
+          "ref": "46:23"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Mulk",
+          "surah_no": 67,
+          "ayat_no": 26,
+          "ref": "67:26"
+        }
+      ]
+    },
+    {
+      "id": "26.03",
+      "halaman": 2,
+      "judul": "Karihu ma (anzalallah / nazzalallah)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 9: karihu ma anzalallah fa ahbatha a'malahum. Ayat 26: qalu lilladzina karihu ma nazzalallah. Ayat 20: nuzzilat dulu, lalu unzilat.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Muhammad",
+          "surah_no": 47,
+          "ayat_no": 9,
+          "ref": "47:9"
+        },
+        {
+          "label": "B",
+          "surah": "Muhammad",
+          "surah_no": 47,
+          "ayat_no": 26,
+          "ref": "47:26"
+        }
+      ]
+    },
+    {
+      "id": "26.04",
+      "halaman": 3,
+      "judul": "Min ba'di ma tabayyana lahumul huda (asy-syaithanu sawwala lahum / lan yadhurrullaha syai'a)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 25: irtaddu 'ala adbarihim … asy-syaithanu sawwala lahum. Ayat 32: kafaru wa shaddu … wa syaqqur rasul … lan yadhurrullah.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Muhammad",
+          "surah_no": 47,
+          "ayat_no": 25,
+          "ref": "47:25"
+        },
+        {
+          "label": "B",
+          "surah": "Muhammad",
+          "surah_no": 47,
+          "ayat_no": 32,
+          "ref": "47:32"
+        }
+      ]
+    },
+    {
+      "id": "26.05",
+      "halaman": 3,
+      "judul": "(Wa yahdiyaka / wa yahdiyakum) shirathan mustaqima",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 2 (Nabi wa yahdiyaka. Ayat 20 (sahabat): wa litakuna ayatan lil mu'minina wa yahdiyakum.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Fath",
+          "surah_no": 48,
+          "ayat_no": 2,
+          "ref": "48:2"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Fath",
+          "surah_no": 48,
+          "ayat_no": 20,
+          "ref": "48:20"
+        }
+      ]
+    },
+    {
+      "id": "26.06",
+      "halaman": 3,
+      "judul": "Wa lillahi junudus samawati wal ardh, wa kanallahu ('aliman / 'azizan) hakima",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 4 (sakinah, iman bertambah): 'aliman hakima. Ayat 7 (sesudah azab bagi munafik): 'azizan hakima.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Fath",
+          "surah_no": 48,
+          "ayat_no": 4,
+          "ref": "48:4"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Fath",
+          "surah_no": 48,
+          "ayat_no": 7,
+          "ref": "48:7"
+        }
+      ]
+    },
+    {
+      "id": "26.07",
+      "halaman": 4,
+      "judul": "Sayaqulu (laka) al-mukhallafun",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 11 (minta istighfar): sayaqulu laka al-mukhallafuna minal a'rab. Ayat 15 (minta ikut ke ghanimah): sayaqulul mukhallafuna idzan thalaqtum.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Fath",
+          "surah_no": 48,
+          "ayat_no": 11,
+          "ref": "48:11"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Fath",
+          "surah_no": 48,
+          "ayat_no": 15,
+          "ref": "48:15"
+        }
+      ]
+    },
+    {
+      "id": "26.08",
+      "halaman": 4,
+      "judul": "(Bal kanallahu / wa kanallahu) bima ta'maluna (khabira / bashira)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 11 (lisan beda dengan hati): bal … khabira. Ayat 24 (peristiwa di Makkah yang terlihat): wa … bashira.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Fath",
+          "surah_no": 48,
+          "ayat_no": 11,
+          "ref": "48:11"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Fath",
+          "surah_no": 48,
+          "ayat_no": 24,
+          "ref": "48:24"
+        }
+      ]
+    },
+    {
+      "id": "26.09",
+      "halaman": 4,
+      "judul": "'Anil yamini wa 'anisy syimali (qa'id / 'izin)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Qaf: idz yatalaqqal mutalaqqiyani 'anil yamini wa 'anisy syimali qa'id. Al-Ma'arij: 'anil yamini wa 'anisy syimali 'izin.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Qaf",
+          "surah_no": 50,
+          "ayat_no": 17,
+          "ref": "50:17"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Ma'arij",
+          "surah_no": 70,
+          "ayat_no": 37,
+          "ref": "70:37"
+        }
+      ]
+    },
+    {
+      "id": "26.10",
+      "halaman": 4,
+      "judul": "(Wa qala / Qala) qarinuh",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 23 (kepada manusia, menyambung deretan): wa qala qarinuhu hadza ma ladayya 'atid. Ayat 27 (kepada Allah, kalimat baru): qala qarinuhu rabbana ma athghaituh.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Qaf",
+          "surah_no": 50,
+          "ayat_no": 23,
+          "ref": "50:23"
+        },
+        {
+          "label": "B",
+          "surah": "Qaf",
+          "surah_no": 50,
+          "ayat_no": 27,
+          "ref": "50:27"
+        }
+      ]
+    },
+    {
+      "id": "26.11",
+      "halaman": 5,
+      "judul": "Wa minal laili fasabbihhu wa ( a d b a r a s s u j u d / id b a r a n n u j u m )",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Qaf: wa adbaras sujud (a-, sesudah sujud). Ath-Thur: wa idbaran nujum (i-, saat bintang pergi).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Qaf",
+          "surah_no": 50,
+          "ayat_no": 40,
+          "ref": "50:40"
+        },
+        {
+          "label": "B",
+          "surah": "At-Tur",
+          "surah_no": 52,
+          "ayat_no": 49,
+          "ref": "52:49"
+        }
+      ]
+    },
+    {
+      "id": "26.12",
+      "halaman": 5,
+      "judul": "Innama tu'aduna (lashadiq / lawaqi')",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Adz-Dzariyat: lashadiq, lalu wa innad dina lawaqi'. Al-Mursalat: innama tu'aduna lawaqi'. Ath-Thur: inna 'adzaba rabbika lawaqi'.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Adh- Dhariyat",
+          "surah_no": 51,
+          "ayat_no": 5,
+          "ref": "51:5"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Mursalat",
+          "surah_no": 77,
+          "ayat_no": 7,
+          "ref": "77:7"
+        },
+        {
+          "label": "C",
+          "surah": "At-Tur",
+          "surah_no": 52,
+          "ayat_no": 7,
+          "ref": "52:7"
+        }
+      ]
+    },
+    {
+      "id": "26.13",
+      "halaman": 5,
+      "judul": "(Wa fi / walladzina fi) amwalihim haqq (lis sa'ili wal mahrum / ma'lum)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Adz-Dzariyat (sesudah tahajud dan istighfar): haqqun lis sa'ili wal mahrum. Al-Ma'arij (sesudah shalat wajib): haqqun ma'lum.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Adh- Dhariyat",
+          "surah_no": 51,
+          "ayat_no": 19,
+          "ref": "51:19"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Ma'arij",
+          "surah_no": 70,
+          "ayat_no": 24,
+          "ref": "70:24"
+        }
+      ]
+    }
+  ]
+}

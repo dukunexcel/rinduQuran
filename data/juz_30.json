@@ -1,0 +1,672 @@
+{
+  "juz": 30,
+  "judul": "Peta Ayat Mirip Juz 30",
+  "sumber": "Ibnul Fadani · Ensiklopedia Ayat Mutasyabihat",
+  "sumber_teks_arab": "Mushaf Utsmani riwayat Hafsh 'an 'Ashim (diambil otomatis via referensi surah:ayat)",
+  "total_kelompok": 25,
+  "kelompok": [
+    {
+      "id": "30.01",
+      "halaman": 2,
+      "judul": "(Tsumma) kalla (saya'lamun / saufa ta'lamun)",
+      "jumlah_ayat": 4,
+      "catatan": null,
+      "kunci_ingatan": "An-Naba' (tentang \"mereka\"): kalla saya'lamun, tsumma kalla saya'lamun. At-Takatsur (menegur \"kamu\"): kalla saufa ta'lamun, tsumma kalla saufa ta'lamun.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Naba",
+          "surah_no": 78,
+          "ayat_no": 4,
+          "ref": "78:4"
+        },
+        {
+          "label": "B",
+          "surah": "An-Naba",
+          "surah_no": 78,
+          "ayat_no": 5,
+          "ref": "78:5"
+        },
+        {
+          "label": "C",
+          "surah": "At-Takathur",
+          "surah_no": 102,
+          "ayat_no": 3,
+          "ref": "102:3"
+        },
+        {
+          "label": "D",
+          "surah": "At-Takathur",
+          "surah_no": 102,
+          "ayat_no": 4,
+          "ref": "102:4"
+        }
+      ]
+    },
+    {
+      "id": "30.02",
+      "halaman": 2,
+      "judul": "Jaza'an (wifaqa / min rabbika 'atha'an hisaba)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Neraka: jaza'an wifaqa (setimpal, pendek). Surga: jaza'an min rabbika 'atha'an hisaba (pemberian, panjang).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Naba",
+          "surah_no": 78,
+          "ayat_no": 26,
+          "ref": "78:26"
+        },
+        {
+          "label": "B",
+          "surah": "An-Naba",
+          "surah_no": 78,
+          "ayat_no": 36,
+          "ref": "78:36"
+        }
+      ]
+    },
+    {
+      "id": "30.03",
+      "halaman": 2,
+      "judul": "Fa idza ja'ati (th- thammatul kubra / sh-shakhkhah)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "An-Nazi'at (surah yang menakutkan, ada Fir'aun): ath-thammatul kubra. 'Abasa (sesudah ansyarah): ash-shakhkhah.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nazi'at",
+          "surah_no": 79,
+          "ayat_no": 34,
+          "ref": "79:34"
+        },
+        {
+          "label": "B",
+          "surah": "'Abasa",
+          "surah_no": 80,
+          "ayat_no": 33,
+          "ref": "80:33"
+        }
+      ]
+    },
+    {
+      "id": "30.04",
+      "halaman": 2,
+      "judul": "Wa idzal biharu (sujjirat / fujjirat)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "At-Takwir (ada su'irat): sujjirat. Al-Infithar (ada infatharat, intatsarat): fujjirat.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "At-Takwir",
+          "surah_no": 81,
+          "ayat_no": 6,
+          "ref": "81:6"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Infitar",
+          "surah_no": 82,
+          "ayat_no": 3,
+          "ref": "82:3"
+        }
+      ]
+    },
+    {
+      "id": "30.05",
+      "halaman": 3,
+      "judul": "'Alimat nafsun ma (ahdharat / qaddamat wa akhkharat)",
+      "jumlah_ayat": 2,
+      "catatan": "Potongan yang ditampilkan sama persis. Bedanya ada di bagian yang dipotong (…), lihat kunci.",
+      "kunci_ingatan": "At-Takwir (sesudah nusyirat, uzlifat): ma ahdharat. Al-Infithar (sesudah bu'tsirat): ma qaddamat wa akhkharat.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "At-Takwir",
+          "surah_no": 81,
+          "ayat_no": 14,
+          "ref": "81:14"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Infitar",
+          "surah_no": 82,
+          "ayat_no": 5,
+          "ref": "82:5"
+        }
+      ]
+    },
+    {
+      "id": "30.06",
+      "halaman": 3,
+      "judul": "(Wa ma / Tsumma ma) adraka ma yaumud din",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 17: wa ma adraka ma yaumud din. Ayat 18: tsumma ma adraka ma yaumud din.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Infitar",
+          "surah_no": 82,
+          "ayat_no": 17,
+          "ref": "82:17"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Infitar",
+          "surah_no": 82,
+          "ayat_no": 18,
+          "ref": "82:18"
+        }
+      ]
+    },
+    {
+      "id": "30.07",
+      "halaman": 3,
+      "judul": "Kalla inna kitabal (fujjari lafi sijjin / abrari lafi 'illiyyin) … kitabun marqum",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 7–9: kitabal fujjari lafi sijjin … kitabun marqum → wailun. Ayat 18–20: kitabal abrari lafi 'illiyyin … kitabun marqum → yasyhaduhul muqarrabun.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Mutaffifin",
+          "surah_no": 83,
+          "ayat_no": 7,
+          "ref": "83:7–9"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Mutaffifin",
+          "surah_no": 83,
+          "ayat_no": 18,
+          "ref": "83:18–20"
+        }
+      ]
+    },
+    {
+      "id": "30.08",
+      "halaman": 3,
+      "judul": "Wa adzinat lirabbiha wa huqqat",
+      "jumlah_ayat": 2,
+      "catatan": "Lafaznya identik. Bedakan dari ayat sebelum atau sesudahnya, lihat kunci.",
+      "kunci_ingatan": "Sama persis. Ayat 2 → langit (insyaqqat). Ayat 5 → bumi (muddat … takhallat).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Inshiqaq",
+          "surah_no": 84,
+          "ayat_no": 2,
+          "ref": "84:2"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Inshiqaq",
+          "surah_no": 84,
+          "ayat_no": 5,
+          "ref": "84:5"
+        }
+      ]
+    },
+    {
+      "id": "30.09",
+      "halaman": 4,
+      "judul": "Balilladzina kafaru (yukadzdzibun / fi takdzib)",
+      "jumlah_ayat": 2,
+      "catatan": "Potongan yang ditampilkan sama persis. Bedanya ada di bagian yang dipotong (…), lihat kunci.",
+      "kunci_ingatan": "Al-Insyiqaq (fashilah -un): yukadzdzibun. Al-Buruj (sesudah Fir'aun dan Tsamud): fi takdzib.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Inshiqaq",
+          "surah_no": 84,
+          "ayat_no": 22,
+          "ref": "84:22"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Buruj",
+          "surah_no": 85,
+          "ayat_no": 19,
+          "ref": "85:19"
+        }
+      ]
+    },
+    {
+      "id": "30.10",
+      "halaman": 4,
+      "judul": "(Sabbihisma / Iqra' bismi) rabbika (al-a'la) alladzi khalaq (fa sawwa / khalaqal insan)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-A'la (fashilah -a): sabbihisma rabbikal a'la, alladzi khalaqa fa sawwa. Al-'Alaq: iqra' bismi rabbikalladzi khalaq, khalaqal insana min 'alaq.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'la",
+          "surah_no": 87,
+          "ayat_no": 1,
+          "ref": "87:1–2"
+        },
+        {
+          "label": "B",
+          "surah": "Al-'Alaq",
+          "surah_no": 96,
+          "ayat_no": 1,
+          "ref": "96:1–2"
+        }
+      ]
+    },
+    {
+      "id": "30.11",
+      "halaman": 4,
+      "judul": "Wujuhun yauma'idzin (khasyi'ah / na'imah)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 2 (neraka): wujuhun yauma'idzin khasyi'ah. Ayat 8 (surga): wujuhun yauma'idzin na'imah, tanpa wa.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Ghashiyah",
+          "surah_no": 88,
+          "ayat_no": 2,
+          "ref": "88:2"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Ghashiyah",
+          "surah_no": 88,
+          "ayat_no": 8,
+          "ref": "88:8"
+        }
+      ]
+    },
+    {
+      "id": "30.12",
+      "halaman": 4,
+      "judul": "(Fa ammal insanu / Wa amma) idza mabtalahu",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 15 (dimuliakan): fa ammal insanu idza mabtalahu rabbuhu → rabbi akraman. Ayat 16 (disempitkan): wa amma idza mabtalahu → rabbi ahanan.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Fajr",
+          "surah_no": 89,
+          "ayat_no": 15,
+          "ref": "89:15"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Fajr",
+          "surah_no": 89,
+          "ayat_no": 16,
+          "ref": "89:16"
+        }
+      ]
+    },
+    {
+      "id": "30.13",
+      "halaman": 5,
+      "judul": "(La uqsimu / Wa anta hillun) bi hadzal balad",
+      "jumlah_ayat": 2,
+      "catatan": "Potongan yang ditampilkan sama persis. Bedanya ada di bagian yang dipotong (…), lihat kunci.",
+      "kunci_ingatan": "Ayat 1: la uqsimu bi hadzal balad. Ayat 2: wa anta hillun bi hadzal balad.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Balad",
+          "surah_no": 90,
+          "ayat_no": 1,
+          "ref": "90:1"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Balad",
+          "surah_no": 90,
+          "ayat_no": 2,
+          "ref": "90:2"
+        }
+      ]
+    },
+    {
+      "id": "30.14",
+      "halaman": 5,
+      "judul": "Laqad khalaqnal insana fi (kabad / ahsani taqwim)",
+      "jumlah_ayat": 2,
+      "catatan": "Potongan yang ditampilkan sama persis. Bedanya ada di bagian yang dipotong (…), lihat kunci.",
+      "kunci_ingatan": "Al-Balad (sesudah wa walidin wa ma walad): fi kabad. At-Tin (sesudah hadzal baladil amin): fi ahsani taqwim.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Balad",
+          "surah_no": 90,
+          "ayat_no": 4,
+          "ref": "90:4"
+        },
+        {
+          "label": "B",
+          "surah": "At-Tin",
+          "surah_no": 95,
+          "ayat_no": 4,
+          "ref": "95:4"
+        }
+      ]
+    },
+    {
+      "id": "30.15",
+      "halaman": 5,
+      "judul": "Fa sanuyassiruhu lil (yusra / 'usra)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 7 (memberi, bertakwa): lil yusra. Ayat 10 (kikir, mendustakan): lil 'usra.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Layl",
+          "surah_no": 92,
+          "ayat_no": 7,
+          "ref": "92:7"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Layl",
+          "surah_no": 92,
+          "ayat_no": 10,
+          "ref": "92:10"
+        }
+      ]
+    },
+    {
+      "id": "30.16",
+      "halaman": 5,
+      "judul": "(Fa amma / Wa amma) (al- yatima / as-sa'ila / bi ni'mati rabbika)",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Yatim → fa la taqhar. Peminta → fa la tanhar. Nikmat → fa haddits. Yang pertama fa amma, sisanya wa amma.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ad-Duhaa",
+          "surah_no": 93,
+          "ayat_no": 9,
+          "ref": "93:9"
+        },
+        {
+          "label": "B",
+          "surah": "Ad-Duhaa",
+          "surah_no": 93,
+          "ayat_no": 10,
+          "ref": "93:10"
+        },
+        {
+          "label": "C",
+          "surah": "Ad-Duhaa",
+          "surah_no": 93,
+          "ayat_no": 11,
+          "ref": "93:11"
+        }
+      ]
+    },
+    {
+      "id": "30.17",
+      "halaman": 6,
+      "judul": "(Fa inna / Inna) ma'al 'usri yusra",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 5: fa inna ma'al 'usri yusra. Ayat 6: inna ma'al 'usri yusra (tanpa fa).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ash-Sharh",
+          "surah_no": 94,
+          "ayat_no": 5,
+          "ref": "94:5"
+        },
+        {
+          "label": "B",
+          "surah": "Ash-Sharh",
+          "surah_no": 94,
+          "ayat_no": 6,
+          "ref": "94:6"
+        }
+      ]
+    },
+    {
+      "id": "30.18",
+      "halaman": 6,
+      "judul": "Iqra' (bismi rabbika / wa rabbukal akram) … 'allama",
+      "jumlah_ayat": 4,
+      "catatan": null,
+      "kunci_ingatan": "Umum lalu rinci: iqra' bismi rabbika → iqra' wa rabbukal akram; alladzi khalaq → khalaqal insan; 'allama bil qalam → 'allamal insan.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-'Alaq",
+          "surah_no": 96,
+          "ayat_no": 1,
+          "ref": "96:1"
+        },
+        {
+          "label": "B",
+          "surah": "Al-'Alaq",
+          "surah_no": 96,
+          "ayat_no": 3,
+          "ref": "96:3"
+        },
+        {
+          "label": "C",
+          "surah": "Al-'Alaq",
+          "surah_no": 96,
+          "ayat_no": 4,
+          "ref": "96:4"
+        },
+        {
+          "label": "D",
+          "surah": "Al-'Alaq",
+          "surah_no": 96,
+          "ayat_no": 5,
+          "ref": "96:5"
+        }
+      ]
+    },
+    {
+      "id": "30.19",
+      "halaman": 6,
+      "judul": "Lailatul qadr (tiga kali)",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 1: fi lailatil qadr. Ayat 2: ma lailatul qadr. Ayat 3: lailatul qadri khairun min alfi syahr.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Qadr",
+          "surah_no": 97,
+          "ayat_no": 1,
+          "ref": "97:1"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Qadr",
+          "surah_no": 97,
+          "ayat_no": 2,
+          "ref": "97:2"
+        },
+        {
+          "label": "C",
+          "surah": "Al-Qadr",
+          "surah_no": 97,
+          "ayat_no": 3,
+          "ref": "97:3"
+        }
+      ]
+    },
+    {
+      "id": "30.20",
+      "halaman": 7,
+      "judul": "(Fa man / Wa man) ya'mal mitsqala dzarratin (khairan / syarran) yarah",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 7: fa man … khairan yarah. Ayat 8: wa man … syarran yarah.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Az-Zalzalah",
+          "surah_no": 99,
+          "ayat_no": 7,
+          "ref": "99:7"
+        },
+        {
+          "label": "B",
+          "surah": "Az-Zalzalah",
+          "surah_no": 99,
+          "ayat_no": 8,
+          "ref": "99:8"
+        }
+      ]
+    },
+    {
+      "id": "30.21",
+      "halaman": 7,
+      "judul": "(Fa amma man tsaqulat / Wa amma man khaffat) mawazinuh",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 6: fa amma man tsaqulat mawazinuh. Ayat 8: wa amma man khaffat mawazinuh.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Qari'ah",
+          "surah_no": 101,
+          "ayat_no": 6,
+          "ref": "101:6"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Qari'ah",
+          "surah_no": 101,
+          "ayat_no": 8,
+          "ref": "101:8"
+        }
+      ]
+    },
+    {
+      "id": "30.22",
+      "halaman": 7,
+      "judul": "(Latarawunnal jahim / Tsumma latarawunnaha 'ainal yaqin)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 6: latarawunnal jahim. Ayat 7: tsumma latarawunnaha 'ainal yaqin.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "At-Takathur",
+          "surah_no": 102,
+          "ayat_no": 6,
+          "ref": "102:6"
+        },
+        {
+          "label": "B",
+          "surah": "At-Takathur",
+          "surah_no": 102,
+          "ayat_no": 7,
+          "ref": "102:7"
+        }
+      ]
+    },
+    {
+      "id": "30.23",
+      "halaman": 7,
+      "judul": "Alladzina hum ('an shalatihim sahun / yura'un)",
+      "jumlah_ayat": 2,
+      "catatan": "Potongan yang ditampilkan sama persis. Bedanya ada di bagian yang dipotong (…), lihat kunci.",
+      "kunci_ingatan": "Ayat 5: alladzina hum 'an shalatihim sahun. Ayat 6: alladzina hum yura'un. Ayat 7: wa yamna'unal ma'un (tanpa alladzina hum).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Ma'un",
+          "surah_no": 107,
+          "ayat_no": 5,
+          "ref": "107:5"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Ma'un",
+          "surah_no": 107,
+          "ayat_no": 6,
+          "ref": "107:6"
+        }
+      ]
+    },
+    {
+      "id": "30.24",
+      "halaman": 8,
+      "judul": "La a'budu ma ta'budun … wa la antum 'abiduna ma a'bud",
+      "jumlah_ayat": 4,
+      "catatan": null,
+      "kunci_ingatan": "Urutan: la a'budu ma ta'budun → wa la antum 'abiduna ma a'bud → wa la ana 'abidun ma 'abadtum → wa la antum 'abiduna ma a'bud. Ayat 3 = ayat 5.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Kafirun",
+          "surah_no": 109,
+          "ayat_no": 2,
+          "ref": "109:2"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Kafirun",
+          "surah_no": 109,
+          "ayat_no": 3,
+          "ref": "109:3"
+        },
+        {
+          "label": "C",
+          "surah": "Al-Kafirun",
+          "surah_no": 109,
+          "ayat_no": 4,
+          "ref": "109:4"
+        },
+        {
+          "label": "D",
+          "surah": "Al-Kafirun",
+          "surah_no": 109,
+          "ayat_no": 5,
+          "ref": "109:5"
+        }
+      ]
+    },
+    {
+      "id": "30.25",
+      "halaman": 8,
+      "judul": "(Rabbin / Malikin / Ilahin) nas",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Urutan: rabbin nas → malikin nas → ilahin nas (pelihara → raja → sembahan).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nas",
+          "surah_no": 114,
+          "ayat_no": 1,
+          "ref": "114:1"
+        },
+        {
+          "label": "B",
+          "surah": "An-Nas",
+          "surah_no": 114,
+          "ayat_no": 2,
+          "ref": "114:2"
+        },
+        {
+          "label": "C",
+          "surah": "An-Nas",
+          "surah_no": 114,
+          "ayat_no": 3,
+          "ref": "114:3"
+        }
+      ]
+    }
+  ]
+}

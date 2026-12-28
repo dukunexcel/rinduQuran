@@ -1,0 +1,707 @@
+{
+  "juz": 15,
+  "judul": "Peta Ayat Mirip Juz 15",
+  "sumber": "Ibnul Fadani · Ensiklopedia Ayat Mutasyabihat",
+  "sumber_teks_arab": "Mushaf Utsmani riwayat Hafsh 'an 'Ashim (diambil otomatis via referensi surah:ayat)",
+  "total_kelompok": 25,
+  "kelompok": [
+    {
+      "id": "15.01",
+      "halaman": 2,
+      "judul": "Wa yubasysyirul mu'minina … anna lahum ajran kabira / hasana",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Isra': ajran kabira (sebaris dengan hashira, alima). Al-Kahf: ajran hasana (sebaris dengan 'iwaja, abada). Al-Kahf 3 langsung menyambung makitsina fihi abada, bunyi yang sama dengan hasana.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Isra",
+          "surah_no": 17,
+          "ayat_no": 9,
+          "ref": "17:9"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Kahf",
+          "surah_no": 18,
+          "ayat_no": 2,
+          "ref": "18:2"
+        }
+      ]
+    },
+    {
+      "id": "15.02",
+      "halaman": 2,
+      "judul": "(Wa) la taj'al ma'allahi ilahan akhara fatuq'uda madzmuman makhdzula / fatulqa fi jahannama maluman madhura",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Syirik dua kali: ayat 22 di dunia (fatuq'uda madzmuman makhdzula), ayat 39 di akhirat (fatulqa fi jahannama maluman madhura). Fatuq'uda (duduk) muncul di ayat 22 dan 29; fatulqa (dilempar) hanya di ayat 39. Pasangan malum: ayat 29 mahsura, ayat 39 madhura.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Isra",
+          "surah_no": 17,
+          "ayat_no": 22,
+          "ref": "17:22"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Isra",
+          "surah_no": 17,
+          "ayat_no": 39,
+          "ref": "17:39"
+        }
+      ]
+    },
+    {
+      "id": "15.03",
+      "halaman": 2,
+      "judul": "Wa la tamsyi fil ardhi maraha, innaka lan takhriqal ardha … / innallaha la yuhibbu …",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Isra': lan takhriqal ardha wa lan tablughal jibala thula (bumi dan gunung). Luqman: la yuhibbu kulla mukhtalin fakhur, didahului wa la tusha''ir khaddaka. Al-Hadid 23: wallahu la yuhibbu kulla mukhtalin fakhur. An-Nisa' 36: innallaha la yuhibbu man kana mukhtalan fakhura.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Isra",
+          "surah_no": 17,
+          "ayat_no": 37,
+          "ref": "17:37"
+        },
+        {
+          "label": "B",
+          "surah": "Luqman",
+          "surah_no": 31,
+          "ayat_no": 18,
+          "ref": "31:18"
+        }
+      ]
+    },
+    {
+      "id": "15.04",
+      "halaman": 3,
+      "judul": "Wa laqad sharrafna / dharabna (linnasi) fi hadzal qur'ani (linnasi) …",
+      "jumlah_ayat": 5,
+      "catatan": null,
+      "kunci_ingatan": "Al-Isra' 41: tanpa nas (liyadzdzakkaru … nufura). Al-Isra' 89: linnasi dulu (… fa aba aktsarun nasi illa kufura). Al-Kahf 54: fi hadzal qur'ani linnas (… jadala). Dharabna hanya di Ar-Rum 58 dan Az-Zumar 27.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Isra",
+          "surah_no": 17,
+          "ayat_no": 41,
+          "ref": "17:41"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Isra",
+          "surah_no": 17,
+          "ayat_no": 89,
+          "ref": "17:89"
+        },
+        {
+          "label": "C",
+          "surah": "Al-Kahf",
+          "surah_no": 18,
+          "ayat_no": 54,
+          "ref": "18:54"
+        },
+        {
+          "label": "D",
+          "surah": "Ar-Rum",
+          "surah_no": 30,
+          "ayat_no": 58,
+          "ref": "30:58"
+        },
+        {
+          "label": "E",
+          "surah": "Az-Zumar",
+          "surah_no": 39,
+          "ayat_no": 27,
+          "ref": "39:27"
+        }
+      ]
+    },
+    {
+      "id": "15.05",
+      "halaman": 3,
+      "judul": "Unzhur kaifa dharabu lakal amtsala fadhallu fala yastathi'una sabila",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat kembar: unzhur kaifa dharabu lakal amtsal. Al-Isra' 21 berbeda: unzhur kaifa fadhdhalna ba'dhahum 'ala ba'dh. Di Al-Isra' 47 dan Al-Furqan 8 sama-sama ada tuduhan in tattabi'una illa rajulan mashura, lalu datang ayat kembar ini.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Isra",
+          "surah_no": 17,
+          "ayat_no": 48,
+          "ref": "17:48"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Furqan",
+          "surah_no": 25,
+          "ayat_no": 9,
+          "ref": "25:9"
+        }
+      ]
+    },
+    {
+      "id": "15.06",
+      "halaman": 4,
+      "judul": "A'idza kunna 'izhaman wa rufatan / A'idza mitna wa kunna turaban wa 'izhaman …",
+      "jumlah_ayat": 6,
+      "catatan": null,
+      "kunci_ingatan": "Al-Isra' (dua kali): 'izhaman wa rufatan … khalqan jadida, tanpa mitna. Selebihnya: mitna wa kunna turaban wa 'izhaman. Ash-Shaffat 53: lamadinun. An-Naml 67: wa aba'una … lamukhrajun.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Isra",
+          "surah_no": 17,
+          "ayat_no": 49,
+          "ref": "17:49"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Isra",
+          "surah_no": 17,
+          "ayat_no": 98,
+          "ref": "17:98"
+        },
+        {
+          "label": "C",
+          "surah": "Al-Mu'minun",
+          "surah_no": 23,
+          "ayat_no": 82,
+          "ref": "23:82"
+        },
+        {
+          "label": "D",
+          "surah": "As-Saffat",
+          "surah_no": 37,
+          "ayat_no": 16,
+          "ref": "37:16"
+        },
+        {
+          "label": "E",
+          "surah": "As-Saffat",
+          "surah_no": 37,
+          "ayat_no": 53,
+          "ref": "37:53"
+        },
+        {
+          "label": "F",
+          "surah": "Al-Waqi'ah",
+          "surah_no": 56,
+          "ayat_no": 47,
+          "ref": "56:47"
+        }
+      ]
+    },
+    {
+      "id": "15.07",
+      "halaman": 4,
+      "judul": "Qulid'ul ladzina za'amtum min dunihi / min dunillah",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Isra': min dunihi, karena tepat sebelumnya wa rabbuka a'lam. Saba': min dunillah, karena sebelumnya ada Iblis. Al-Isra' bicara kasyfadh dhurr; Saba' bicara mitsqala dzarrah.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Isra",
+          "surah_no": 17,
+          "ayat_no": 56,
+          "ref": "17:56"
+        },
+        {
+          "label": "B",
+          "surah": "Saba",
+          "surah_no": 34,
+          "ayat_no": 22,
+          "ref": "34:22"
+        }
+      ]
+    },
+    {
+      "id": "15.08",
+      "halaman": 4,
+      "judul": "Kana dzalika fil kitabi masthura",
+      "jumlah_ayat": 2,
+      "catatan": "Potongan yang ditampilkan sama persis. Bedanya ada di bagian yang dipotong (…), lihat kunci.",
+      "kunci_ingatan": "Hanya dua ayat yang ditutup kana dzalika fil kitabi masthura: Al-Isra' 58 (negeri yang dibinasakan) dan Al-Ahzab 6 (hak kerabat).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Isra",
+          "surah_no": 17,
+          "ayat_no": 58,
+          "ref": "17:58"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Ahzab",
+          "surah_no": 33,
+          "ayat_no": 6,
+          "ref": "33:6"
+        }
+      ]
+    },
+    {
+      "id": "15.09",
+      "halaman": 5,
+      "judul": "Tsumma la tajidu lakum wakila / 'alaina bihi tabi'a / laka 'alaina nashira / laka bihi 'alaina wakila",
+      "jumlah_ayat": 4,
+      "catatan": null,
+      "kunci_ingatan": "68 (dibenamkan): wakila. 69 (ditenggelamkan): tabi'a. 75 (azab berlipat): nashira. 86 (wahyu dicabut): wakila. Dua yang pertama untuk kaum (lakum), dua yang terakhir untuk Nabi (laka). Bihi ada di 69 dan 86 saja, dan letaknya bertukar: 69 'alaina bihi, 86 bihi 'alaina.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Isra",
+          "surah_no": 17,
+          "ayat_no": 68,
+          "ref": "17:68"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Isra",
+          "surah_no": 17,
+          "ayat_no": 69,
+          "ref": "17:69"
+        },
+        {
+          "label": "C",
+          "surah": "Al-Isra",
+          "surah_no": 17,
+          "ayat_no": 75,
+          "ref": "17:75"
+        },
+        {
+          "label": "D",
+          "surah": "Al-Isra",
+          "surah_no": 17,
+          "ayat_no": 86,
+          "ref": "17:86"
+        }
+      ]
+    },
+    {
+      "id": "15.10",
+      "halaman": 5,
+      "judul": "Wa idza an'amna 'alal insani a'radha wa na-a bijanibihi, wa idza massahusy syarru kana ya'usa / fa dzu du'a'in 'aridh",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Isra': kana ya'usa. Fushshilat 51: fa dzu du'a'in 'aridh. Fushshilat punya keduanya: ayat 49 fa ya'usun qanuth, ayat 51 fa dzu du'a'in 'aridh.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Isra",
+          "surah_no": 17,
+          "ayat_no": 83,
+          "ref": "17:83"
+        },
+        {
+          "label": "B",
+          "surah": "Fussilat",
+          "surah_no": 41,
+          "ayat_no": 51,
+          "ref": "41:51"
+        }
+      ]
+    },
+    {
+      "id": "15.11",
+      "halaman": 5,
+      "judul": "Wa ma mana'an nasa an yu'minu idz ja'ahumul huda (wa yastaghfiru rabbahum) illa an …",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Kahf: wa yastaghfiru rabbahum … sunnatul awwalin. Al-Isra': tanpa istighfar, illa an qalu aba'atsallahu basyaran rasula. Ingat rangkaian kaum Nuh, Hud, Shalih, Syu'aib, semuanya berseru istaghfiru rabbakum.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Isra",
+          "surah_no": 17,
+          "ayat_no": 94,
+          "ref": "17:94"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Kahf",
+          "surah_no": 18,
+          "ayat_no": 55,
+          "ref": "18:55"
+        }
+      ]
+    },
+    {
+      "id": "15.12",
+      "halaman": 6,
+      "judul": "Dzalika jaza'uhum (jahannamu) bi annahum kafaru / bima kafaru",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Isra': dzalika jaza'uhum bi annahum kafaru (Jahannam baru disebut di ayat 97). Al-Kahf: dzalika jaza'uhum jahannamu bima kafaru, lalu ayat 107 jannatul firdaus.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Isra",
+          "surah_no": 17,
+          "ayat_no": 98,
+          "ref": "17:98"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Kahf",
+          "surah_no": 18,
+          "ayat_no": 106,
+          "ref": "18:106"
+        }
+      ]
+    },
+    {
+      "id": "15.13",
+      "halaman": 6,
+      "judul": "Qadirun / biqadirin 'ala an yakhluqa mitslahum / yuhyiyal mauta",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Ba' datang bersama penafian ganda: Yasin (awalaisa) dan Al-Ahqaf (awalam … wa lam ya'ya) → biqadirin. Al-Isra' hanya satu penafian → qadirun. Al-Ahqaf satu-satunya yang yuhyiyal mauta.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Isra",
+          "surah_no": 17,
+          "ayat_no": 99,
+          "ref": "17:99"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Ahqaf",
+          "surah_no": 46,
+          "ayat_no": 33,
+          "ref": "46:33"
+        },
+        {
+          "label": "C",
+          "surah": "Ya-Sin",
+          "surah_no": 36,
+          "ayat_no": 81,
+          "ref": "36:81"
+        }
+      ]
+    },
+    {
+      "id": "15.14",
+      "halaman": 6,
+      "judul": "Inni la- azhunnuka ya m u s a m a s h ura / W a in ni l a - azhunnuka ya fir'aunu matsbura",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Fir'aun: ya musa mashura (tersihir). Musa: wa inni … ya fir'aunu matsbura (binasa). Balasan Musa diawali wawu, karena ia menjawab.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Isra",
+          "surah_no": 17,
+          "ayat_no": 101,
+          "ref": "17:101"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Isra",
+          "surah_no": 17,
+          "ayat_no": 102,
+          "ref": "17:102"
+        }
+      ]
+    },
+    {
+      "id": "15.15",
+      "halaman": 7,
+      "judul": "Tsalatsatun rabi'uhum kalbuhum … khamsatun sadisuhum kalbuhum … sab'atun wa tsaminuhum kalbuhum",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Tiga, lima: tanpa wawu, lalu rajman bil ghaib. Tujuh: wa tsaminuhum, tanpa rajman bil ghaib. Wawu muncul tepat saat dugaannya benar.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Kahf",
+          "surah_no": 18,
+          "ayat_no": 22,
+          "ref": "18:22"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Kahf",
+          "surah_no": 18,
+          "ayat_no": 22,
+          "ref": "18:22"
+        },
+        {
+          "label": "C",
+          "surah": "Al-Kahf",
+          "surah_no": 18,
+          "ayat_no": 22,
+          "ref": "18:22"
+        }
+      ]
+    },
+    {
+      "id": "15.16",
+      "halaman": 7,
+      "judul": "Yuhallauna fiha min asawira min dzahabin (wa yalbasuna tsiyaban khudhran / wa lu'lu'an wa libasuhum fiha harir)",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Al-Kahf: emas + pakaian hijau (tsiyaban khudhran min sundusin wa istabraq). Al-Hajj dan Fathir: emas + mutiara (wa lu'lu'an) + libasuhum fiha harir.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Kahf",
+          "surah_no": 18,
+          "ayat_no": 31,
+          "ref": "18:31"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Hajj",
+          "surah_no": 22,
+          "ayat_no": 23,
+          "ref": "22:23"
+        },
+        {
+          "label": "C",
+          "surah": "Fatir",
+          "surah_no": 35,
+          "ayat_no": 33,
+          "ref": "35:33"
+        }
+      ]
+    },
+    {
+      "id": "15.17",
+      "halaman": 8,
+      "judul": "Wa la'in rudidtu / ruji'tu ila rabbi la-ajidanna khairan minha munqalaba / inna li 'indahu lal husna",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Kahf: rudidtu (berat hati berpisah dengan kebun) → khairan minha munqalaba. Fushshilat: ruji'tu → inna li 'indahu lal husna.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Kahf",
+          "surah_no": 18,
+          "ayat_no": 36,
+          "ref": "18:36"
+        },
+        {
+          "label": "B",
+          "surah": "Fussilat",
+          "surah_no": 41,
+          "ayat_no": 50,
+          "ref": "41:50"
+        }
+      ]
+    },
+    {
+      "id": "15.18",
+      "halaman": 8,
+      "judul": "Wa la usyriku birabbi / bihi ahada",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Al-Kahf 38 (orang beriman): wa la usyriku birabbi ahada. Al-Kahf 42 (yang menyesal): ya laitani lam usyrik birabbi ahada. Al-Jinn: ad'u rabbi wa la usyriku bihi ahada. Penyesalan di ayat 42 adalah gema dari nasihat di ayat 38.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Kahf",
+          "surah_no": 18,
+          "ayat_no": 38,
+          "ref": "18:38"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Kahf",
+          "surah_no": 18,
+          "ayat_no": 42,
+          "ref": "18:42"
+        },
+        {
+          "label": "C",
+          "surah": "Al-Jinn",
+          "surah_no": 72,
+          "ayat_no": 20,
+          "ref": "72:20"
+        }
+      ]
+    },
+    {
+      "id": "15.19",
+      "halaman": 8,
+      "judul": "(Wa lam takun / Fama kana) lahu (min) fi'atin yanshurunahu min dunillahi wa ma kana muntashira / minal muntashirin",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Kahf: wa lam takun … fi'atun … muntashira. Al-Qashash (Qarun): fama kana … min fi'atin … minal muntashirin.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Kahf",
+          "surah_no": 18,
+          "ayat_no": 43,
+          "ref": "18:43"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Qasas",
+          "surah_no": 28,
+          "ayat_no": 81,
+          "ref": "28:81"
+        }
+      ]
+    },
+    {
+      "id": "15.20",
+      "halaman": 9,
+      "judul": "Wal baqiyatush shalihatu khairun 'inda rabbika tsawaban wa khairun amala / maradda",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Kahf (harta dan anak): wa khairun amala. Maryam: wa khairun maradda. Harta dan anak adalah tempat orang menaruh amal (harapan).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Kahf",
+          "surah_no": 18,
+          "ayat_no": 46,
+          "ref": "18:46"
+        },
+        {
+          "label": "B",
+          "surah": "Maryam",
+          "surah_no": 19,
+          "ayat_no": 76,
+          "ref": "19:76"
+        }
+      ]
+    },
+    {
+      "id": "15.21",
+      "halaman": 9,
+      "judul": "Nadu syuraka'iya / Ud'u syuraka'akum fada'auhum falam yastajibu lahum",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Kahf: nadu syuraka'iya (sekutu-sekutu-Ku, yang kalian sangka) → maubiqa. Al-Qashash: ud'u syuraka'akum (sekutu-sekutu kalian) → wa ra'awul 'adzab. Bagian tengahnya kembar: fada'auhum falam yastajibu lahum.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Kahf",
+          "surah_no": 18,
+          "ayat_no": 52,
+          "ref": "18:52"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Qasas",
+          "surah_no": 28,
+          "ayat_no": 64,
+          "ref": "28:64"
+        }
+      ]
+    },
+    {
+      "id": "15.22",
+      "halaman": 9,
+      "judul": "Wa man azhlamu mimman dzukkira bi ayati rabbihi fa a'radha / tsumma a'radha 'anha",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Kahf: fa a'radha 'anha wa nasiya ma qaddamat yadah (langsung berpaling). As-Sajdah: tsumma a'radha 'anha, inna minal mujrimina muntaqimun. As-Sajdah ditutup dengan muntaqimun, karena sejak ayat 12 sudah membicarakan al-mujrimun.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Kahf",
+          "surah_no": 18,
+          "ayat_no": 57,
+          "ref": "18:57"
+        },
+        {
+          "label": "B",
+          "surah": "As-Sajdah",
+          "surah_no": 32,
+          "ayat_no": 22,
+          "ref": "32:22"
+        }
+      ]
+    },
+    {
+      "id": "15.23",
+      "halaman": 10,
+      "judul": "Fattakhadza / Wattakhadza sabilahu fil bahri saraba / 'ajaba",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 61: nasiya … fattakhadza … saraba (langsung). Ayat 63: … an adzkurah, wattakhadza … 'ajaba (terpisah oleh kalimat setan). Saraba (lorong) dalam narasi, 'ajaba (aneh) dalam ucapan orang yang terheran-heran.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Kahf",
+          "surah_no": 18,
+          "ayat_no": 61,
+          "ref": "18:61"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Kahf",
+          "surah_no": 18,
+          "ayat_no": 63,
+          "ref": "18:63"
+        }
+      ]
+    },
+    {
+      "id": "15.24",
+      "halaman": 10,
+      "judul": "(Alam aqul (laka)) innaka lan tastathi'a ma'iya shabra",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "67: innaka lan tastathi'a (pertama kali). 72: alam aqul innaka (mengingatkan). 75: alam aqul laka innaka (lebih keras). Ayat 75 sudah masuk Juz 16, tapi dihafal sebagai satu rangkaian.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Kahf",
+          "surah_no": 18,
+          "ayat_no": 67,
+          "ref": "18:67"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Kahf",
+          "surah_no": 18,
+          "ayat_no": 72,
+          "ref": "18:72"
+        },
+        {
+          "label": "C",
+          "surah": "Al-Kahf",
+          "surah_no": 18,
+          "ayat_no": 75,
+          "ref": "18:75"
+        }
+      ]
+    },
+    {
+      "id": "15.25",
+      "halaman": 10,
+      "judul": "Laqad ji'ta syai'an imra / nukra",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Perahu (rusak, tidak tenggelam): imra. Anak (dibunuh): nukra, lebih berat. Urutannya naik: lubang dulu, nyawa kemudian.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Kahf",
+          "surah_no": 18,
+          "ayat_no": 71,
+          "ref": "18:71"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Kahf",
+          "surah_no": 18,
+          "ayat_no": 74,
+          "ref": "18:74"
+        }
+      ]
+    }
+  ]
+}

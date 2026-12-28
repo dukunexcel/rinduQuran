@@ -1,0 +1,311 @@
+{
+  "juz": 22,
+  "judul": "Peta Ayat Mirip Juz 22",
+  "sumber": "Ibnul Fadani · Ensiklopedia Ayat Mutasyabihat",
+  "sumber_teks_arab": "Mushaf Utsmani riwayat Hafsh 'an 'Ashim (diambil otomatis via referensi surah:ayat)",
+  "total_kelompok": 12,
+  "kelompok": [
+    {
+      "id": "22.01",
+      "halaman": 2,
+      "judul": "Sunnatallahi (fil ladzina khalau / allati qad khalat) min qabl …",
+      "jumlah_ayat": 4,
+      "catatan": null,
+      "kunci_ingatan": "Al-Ahzab 38: fil ladzina khalau … wa kana amrullahi qadaran maqdura. Al-Ahzab 62: fil ladzina khalau … wa lan tajida … tabdila. Al-Fath: allati qad khalat min qabl … tabdila. Ghafir: allati qad khalat fi 'ibadih. Fathir: fa lan tajida … tabdila, wa lan tajida … tahwila.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Ahzab",
+          "surah_no": 33,
+          "ayat_no": 38,
+          "ref": "33:38"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Ahzab",
+          "surah_no": 33,
+          "ayat_no": 62,
+          "ref": "33:62"
+        },
+        {
+          "label": "C",
+          "surah": "Al-Fath",
+          "surah_no": 48,
+          "ayat_no": 23,
+          "ref": "48:23"
+        },
+        {
+          "label": "D",
+          "surah": "Ghafir",
+          "surah_no": 40,
+          "ayat_no": 85,
+          "ref": "40:85"
+        }
+      ]
+    },
+    {
+      "id": "22.02",
+      "halaman": 2,
+      "judul": "(Wa sabbihuhu / Wa tusabbihuhu) bukratan wa ashila",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Ahzab: wa sabbihuhu (perintah, sesudah udzkurullah). Al-Fath: wa tusabbihuhu (sambungan li tu'minu).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Ahzab",
+          "surah_no": 33,
+          "ayat_no": 42,
+          "ref": "33:42"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Fath",
+          "surah_no": 48,
+          "ayat_no": 9,
+          "ref": "48:9"
+        }
+      ]
+    },
+    {
+      "id": "22.03",
+      "halaman": 2,
+      "judul": "(Ya ayyuhan nabiyyu) inna arsalnaka syahidan wa mubasysyiran wa nadzira",
+      "jumlah_ayat": 2,
+      "catatan": "Potongan yang ditampilkan sama persis. Bedanya ada di bagian yang dipotong (…), lihat kunci.",
+      "kunci_ingatan": "Al-Ahzab: ya ayyuhan nabiyyu inna arsalnaka … plus wa da'iyan ilallah … wa sirajan munira. Al-Fath: inna arsalnaka … saja.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Ahzab",
+          "surah_no": 33,
+          "ayat_no": 45,
+          "ref": "33:45"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Fath",
+          "surah_no": 48,
+          "ayat_no": 8,
+          "ref": "48:8"
+        }
+      ]
+    },
+    {
+      "id": "22.04",
+      "halaman": 3,
+      "judul": "Ya'lamu ma yaliju fil ardhi … wa huwa (ar- rahimul ghafur / ma'akum aina ma kuntum)",
+      "jumlah_ayat": 2,
+      "catatan": "Potongan yang ditampilkan sama persis. Bedanya ada di bagian yang dipotong (…), lihat kunci.",
+      "kunci_ingatan": "Saba': wa huwar rahimul ghafur (rahim dulu). Al-Hadid: wa huwa ma'akum aina ma kuntum.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Saba",
+          "surah_no": 34,
+          "ayat_no": 2,
+          "ref": "34:2"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Hadid",
+          "surah_no": 57,
+          "ayat_no": 4,
+          "ref": "57:4"
+        }
+      ]
+    },
+    {
+      "id": "22.05",
+      "halaman": 3,
+      "judul": "Inna fi dzalika (la-ayatan likulli 'abdin munib / la-ayatin likulli shabbarin syakur)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 9 (bukti kebangkitan): la-ayatan likulli 'abdin munib. Ayat 19 (kisah Saba'): la-ayatin likulli shabbarin syakur.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Saba",
+          "surah_no": 34,
+          "ayat_no": 9,
+          "ref": "34:9"
+        },
+        {
+          "label": "B",
+          "surah": "Saba",
+          "surah_no": 34,
+          "ayat_no": 19,
+          "ref": "34:19"
+        }
+      ]
+    },
+    {
+      "id": "22.06",
+      "halaman": 3,
+      "judul": "Wa ma kana (lahu 'alaihim / lana 'alaikum) min sulthan",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Saba': lahu 'alaihim … illa lina'lam. Ash-Shaffat: lana 'alaikum … bal kuntum qauman thaghin. Ibrahim: liya 'alaikum … illa an da'autukum.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Saba",
+          "surah_no": 34,
+          "ayat_no": 21,
+          "ref": "34:21"
+        },
+        {
+          "label": "B",
+          "surah": "As-Saffat",
+          "surah_no": 37,
+          "ayat_no": 30,
+          "ref": "37:30"
+        }
+      ]
+    },
+    {
+      "id": "22.07",
+      "halaman": 4,
+      "judul": "Wa ma arsalna (min qablika) fi qaryatin min nadzirin illa qala mutrafuha …",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Saba' (berita): wa ma arsalna fi qaryatin … inna bima ursiltum bihi kafirun. Az-Zukhruf (menghibur Nabi): wa kadzalika ma arsalna min qablika … inna wajadna aba'ana.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Saba",
+          "surah_no": 34,
+          "ayat_no": 34,
+          "ref": "34:34"
+        },
+        {
+          "label": "B",
+          "surah": "Az-Zukhruf",
+          "surah_no": 43,
+          "ayat_no": 23,
+          "ref": "43:23"
+        }
+      ]
+    },
+    {
+      "id": "22.08",
+      "halaman": 4,
+      "judul": "Qul inna rabbi yabsuthur rizqa liman yasya'u (min 'ibadihi) wa yaqdiru (lah)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 36 (orang kafir): liman yasya'u wa yaqdir. Ayat 39 (orang beriman): liman yasya'u min 'ibadihi wa yaqdiru lah.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Saba",
+          "surah_no": 34,
+          "ayat_no": 36,
+          "ref": "34:36"
+        },
+        {
+          "label": "B",
+          "surah": "Saba",
+          "surah_no": 34,
+          "ayat_no": 39,
+          "ref": "34:39"
+        }
+      ]
+    },
+    {
+      "id": "22.09",
+      "halaman": 4,
+      "judul": "(Wa) kadzdzaballadzina min qablihim (wa ma balaghu / fa atahumul 'adzab)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Saba': wa kadzdzaba … wa ma balaghu mi'syar. Az-Zumar: kadzdzaba … fa atahumul 'adzab.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Saba",
+          "surah_no": 34,
+          "ayat_no": 45,
+          "ref": "34:45"
+        },
+        {
+          "label": "B",
+          "surah": "Az-Zumar",
+          "surah_no": 39,
+          "ayat_no": 25,
+          "ref": "39:25"
+        }
+      ]
+    },
+    {
+      "id": "22.10",
+      "halaman": 5,
+      "judul": "Mukhtalifan alwanuha / mukhtalifun alwanuha / mukhtalifun alwanuhu",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Buah dan gunung: alwanuha. Manusia, hewan, dan ternak: alwanuhu.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Fatir",
+          "surah_no": 35,
+          "ayat_no": 27,
+          "ref": "35:27"
+        },
+        {
+          "label": "B",
+          "surah": "Fatir",
+          "surah_no": 35,
+          "ayat_no": 28,
+          "ref": "35:28"
+        }
+      ]
+    },
+    {
+      "id": "22.11",
+      "halaman": 5,
+      "judul": "Innallaha bi'ibadihi la- khabirun bashir / innahu bi'ibadihi khabirun bashir",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Fathir: innallaha bi'ibadihi la-khabirun bashir (nama terang + lam). Asy-Syura: innahu bi'ibadihi khabirun bashir. Al-Isra': innahu kana bi'ibadihi khabiran bashira.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Fatir",
+          "surah_no": 35,
+          "ayat_no": 31,
+          "ref": "35:31"
+        },
+        {
+          "label": "B",
+          "surah": "Ash-Shuraa",
+          "surah_no": 42,
+          "ayat_no": 27,
+          "ref": "42:27"
+        }
+      ]
+    },
+    {
+      "id": "22.12",
+      "halaman": 5,
+      "judul": "Qul ara'aitum (syuraka'akumul ladzina / ma) tad'una min dunillah …",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Fathir: syuraka'akumul ladzina tad'una … am atainahum kitaban. Al-Ahqaf: ma tad'una … i'tuni bikitabin min qabli hadza.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Fatir",
+          "surah_no": 35,
+          "ayat_no": 40,
+          "ref": "35:40"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Ahqaf",
+          "surah_no": 46,
+          "ayat_no": 4,
+          "ref": "46:4"
+        }
+      ]
+    }
+  ]
+}

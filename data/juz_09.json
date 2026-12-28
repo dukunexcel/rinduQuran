@@ -1,0 +1,919 @@
+{
+  "juz": 9,
+  "judul": "Peta Ayat Mirip Juz 9",
+  "sumber": "Ibnul Fadani · Ensiklopedia Ayat Mutasyabihat",
+  "sumber_teks_arab": "Mushaf Utsmani riwayat Hafsh 'an 'Ashim (diambil otomatis via referensi surah:ayat)",
+  "total_kelompok": 35,
+  "kelompok": [
+    {
+      "id": "9.01",
+      "halaman": 2,
+      "judul": "(Afa / Awa) amina ahlul qura an ya'tiyahum ba'suna (bayatan wa hum na'imun / dhuhan wa hum yal'abun)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Malam dulu (97): afa amina … bayatan wa hum na'imun. Pagi kemudian (98): awa amina … dhuhan wa hum yal'abun. Hurufnya ikut berganti: fa di ayat pertama, wa di ayat kedua.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 97,
+          "ref": "7:97"
+        },
+        {
+          "label": "B",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 98,
+          "ref": "7:98"
+        }
+      ]
+    },
+    {
+      "id": "9.02",
+      "halaman": 2,
+      "judul": "Fa ma kanu liyu'minu bima kadzdzabu (bihi) min qabl, kadzalika (yathba'ullahu / nathba'u) 'ala qulubil (kafirin / mu'tadin)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-A'raf: tanpa bihi, yathba'ullahu, al-kafirin. Yunus: bihi, nathba'u, al-mu'tadin. Yunus serba \"Kami\", mengikuti najjainahu dan ba'atsna di ayat-ayat sebelumnya.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 101,
+          "ref": "7:101"
+        },
+        {
+          "label": "B",
+          "surah": "Yunus",
+          "surah_no": 10,
+          "ayat_no": 74,
+          "ref": "10:74"
+        }
+      ]
+    },
+    {
+      "id": "9.03",
+      "halaman": 2,
+      "judul": "Tsumma ba'atsna min ba'dihim Musa (wa Harun) … ila Fir'auna wa mala'ihi",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-A'raf: Musa sendiri, bi ayatina sebelum ila Fir'aun, lalu fa zhalamu biha. Yunus: Musa wa Harun, bi ayatina sesudah wa mala'ihi, lalu fastakbaru.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 103,
+          "ref": "7:103"
+        },
+        {
+          "label": "B",
+          "surah": "Yunus",
+          "surah_no": 10,
+          "ayat_no": 75,
+          "ref": "10:75"
+        }
+      ]
+    },
+    {
+      "id": "9.04",
+      "halaman": 3,
+      "judul": "Qala (in kunta ji'ta bi ayatin) f a ' ti b i (h a / h i) in k u n t a m i n a sh shadiqin",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-A'raf: in kunta ji'ta bi ayatin fa'ti biha (ayah, feminin, maka -ha). Asy-Syu'ara': fa'ti bihi (merujuk ke syai'in mubin). Tongkat dan tangan sesudahnya sama persis.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 106,
+          "ref": "7:106"
+        },
+        {
+          "label": "B",
+          "surah": "Ash-Shu'ara",
+          "surah_no": 26,
+          "ayat_no": 31,
+          "ref": "26:31"
+        }
+      ]
+    },
+    {
+      "id": "9.05",
+      "halaman": 3,
+      "judul": "Qala(l mala'u min qaumi Fir'aun / li- mala'i haulahu) inna hadza lasahirun 'alim",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-A'raf: qalal mala'u min qaumi Fir'aun. Asy-Syu'ara': qala lil-mala'i haulahu.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 109,
+          "ref": "7:109"
+        },
+        {
+          "label": "B",
+          "surah": "Ash-Shu'ara",
+          "surah_no": 26,
+          "ayat_no": 34,
+          "ref": "26:34"
+        }
+      ]
+    },
+    {
+      "id": "9.06",
+      "halaman": 3,
+      "judul": "Yuridu an yukhrijakum min ardhikum (bi sihrihi) fa madza ta'murun",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-A'raf ringkas: min ardhikum fa madza ta'murun. Asy-Syu'ara' lengkap: min ardhikum bi sihrihi.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 110,
+          "ref": "7:110"
+        },
+        {
+          "label": "B",
+          "surah": "Ash-Shu'ara",
+          "surah_no": 26,
+          "ayat_no": 35,
+          "ref": "26:35"
+        }
+      ]
+    },
+    {
+      "id": "9.07",
+      "halaman": 4,
+      "judul": "Arjih wa akhahu wa (arsil / ib'ats) fil mada'ini hasyirin, ya'tuka bi kulli (sahirin / sahharin) 'alim",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-A'raf: wa arsil … bi kulli sahirin 'alim (sama dengan lasahirun 'alim di ayat 109). Asy-Syu'ara': wab'ats … bi kulli sahharin 'alim.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 111,
+          "ref": "7:111"
+        },
+        {
+          "label": "B",
+          "surah": "Ash-Shu'ara",
+          "surah_no": 26,
+          "ayat_no": 36,
+          "ref": "26:36"
+        }
+      ]
+    },
+    {
+      "id": "9.08",
+      "halaman": 4,
+      "judul": "(Wa ja'as / Falamma ja'as) s a h a ra t u ( F ir 'a u n a qalu inna / qalu li Fir'auna a-inna) lana la-ajran",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-A'raf: wa ja'as saharatu Fir'auna qalu inna lana (tanpa lamma, Fir'aun di depan, tanpa hamzah tanya). Asy-Syu'ara': falamma ja'as saharatu qalu li Fir'auna a-inna lana.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 113,
+          "ref": "7:113"
+        },
+        {
+          "label": "B",
+          "surah": "Ash-Shu'ara",
+          "surah_no": 26,
+          "ayat_no": 41,
+          "ref": "26:41"
+        }
+      ]
+    },
+    {
+      "id": "9.09",
+      "halaman": 4,
+      "judul": "Qala na'am wa innakum (idzan) laminal muqarrabin",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-A'raf: wa innakum laminal muqarrabin. Asy-Syu'ara': wa innakum idzan laminal muqarrabin. Pola yang sama dengan dua kelompok sebelumnya: Al-A'raf ringkas, Asy-Syu'ara' lengkap.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 114,
+          "ref": "7:114"
+        },
+        {
+          "label": "B",
+          "surah": "Ash-Shu'ara",
+          "surah_no": 26,
+          "ayat_no": 42,
+          "ref": "26:42"
+        }
+      ]
+    },
+    {
+      "id": "9.10",
+      "halaman": 5,
+      "judul": "Imma an tulqiya wa imma an nakuna (nahnul mulqin / awwala man alqa)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-A'raf: nahnul mulqin (ujung ayat surah ini berbunyi -in). Thaha: awwala man alqa (ujung ayat Thaha berbunyi -a).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 115,
+          "ref": "7:115"
+        },
+        {
+          "label": "B",
+          "surah": "Taha",
+          "surah_no": 20,
+          "ayat_no": 65,
+          "ref": "20:65"
+        }
+      ]
+    },
+    {
+      "id": "9.11",
+      "halaman": 5,
+      "judul": "Qala (bal / lahum Musa) alqu …",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Al-A'raf: qala alqu, falamma alqau sahharu a'yunan nas. Thaha: qala bal alqu, fa idza hibaluhum. Asy-Syu'ara': qala lahum Musa alqu ma antum mulqun.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 116,
+          "ref": "7:116"
+        },
+        {
+          "label": "B",
+          "surah": "Taha",
+          "surah_no": 20,
+          "ayat_no": 66,
+          "ref": "20:66"
+        },
+        {
+          "label": "C",
+          "surah": "Ash-Shu'ara",
+          "surah_no": 26,
+          "ayat_no": 43,
+          "ref": "26:43"
+        }
+      ]
+    },
+    {
+      "id": "9.12",
+      "halaman": 5,
+      "judul": "(Wa auhaina ila Musa an alqi 'ashaka / Fa alqa Musa 'ashahu) fa idza hiya talqafu ma ya'fikun",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-A'raf: wahyu dulu (wa auhaina ila Musa an alqi 'ashak). Asy-Syu'ara': langsung kejadiannya (fa alqa Musa 'ashahu). Separuh akhirnya sama: fa idza hiya talqafu ma ya'fikun.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 117,
+          "ref": "7:117"
+        },
+        {
+          "label": "B",
+          "surah": "Ash-Shu'ara",
+          "surah_no": 26,
+          "ayat_no": 45,
+          "ref": "26:45"
+        }
+      ]
+    },
+    {
+      "id": "9.13",
+      "halaman": 6,
+      "judul": "(Wa / Fa) ulqiyas saharatu (sajidin / sujjadan), qalu amanna bi rabbi (al-'alamin, rabbi Musa wa Harun / Haruna wa Musa)",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Al-A'raf: wa ulqiya (dengan wa, satu-satunya di kelompok ini). Asy-Syu'ara': fa ulqiya, sisanya sama dengan Al-A'raf. Thaha: fa ulqiya … sujjadan … bi rabbi Haruna wa Musa, tanpa rabbil 'alamin (ujung ayat Thaha berbunyi -a).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 120,
+          "ref": "7:120"
+        },
+        {
+          "label": "B",
+          "surah": "Ash-Shu'ara",
+          "surah_no": 26,
+          "ayat_no": 46,
+          "ref": "26:46"
+        },
+        {
+          "label": "C",
+          "surah": "Taha",
+          "surah_no": 20,
+          "ayat_no": 70,
+          "ref": "20:70"
+        }
+      ]
+    },
+    {
+      "id": "9.14",
+      "halaman": 6,
+      "judul": "Qala (Fir'aunu) amantum (bihi / lahu) qabla an adzana lakum",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Al-A'raf: qala Fir'aunu amantum bihi … inna hadza lamakrun. Thaha dan Asy-Syu'ara': qala amantum lahu … innahu lakabirukumulladzi 'allamakumus sihr.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 123,
+          "ref": "7:123"
+        },
+        {
+          "label": "B",
+          "surah": "Taha",
+          "surah_no": 20,
+          "ayat_no": 71,
+          "ref": "20:71"
+        },
+        {
+          "label": "C",
+          "surah": "Ash-Shu'ara",
+          "surah_no": 26,
+          "ayat_no": 49,
+          "ref": "26:49"
+        }
+      ]
+    },
+    {
+      "id": "9.15",
+      "halaman": 7,
+      "judul": "(Fasaufa / Falasaufa) ta'lamun, la- uqaththi'anna … (tsumma / wa) la- ushallibannakum",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Al-A'raf: fasaufa ta'lamun, la-uqaththi'anna … tsumma la-ushallibannakum ajma'in. Asy-Syu'ara': falasaufa ta'lamun … wa la-ushallibannakum ajma'in. Thaha: fala-uqaththi'anna … wa la-ushallibannakum fi judzu'in nakhl.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 124,
+          "ref": "7:124"
+        },
+        {
+          "label": "B",
+          "surah": "Ash-Shu'ara",
+          "surah_no": 26,
+          "ayat_no": 49,
+          "ref": "26:49"
+        },
+        {
+          "label": "C",
+          "surah": "Taha",
+          "surah_no": 20,
+          "ayat_no": 71,
+          "ref": "20:71"
+        }
+      ]
+    },
+    {
+      "id": "9.16",
+      "halaman": 7,
+      "judul": "Qalu (la dhaira) inna ila rabbina munqalibun",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Asy-Syu'ara' yang panjang punya tambahan la dhaira. Al-A'raf langsung inna ila rabbina munqalibun.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 125,
+          "ref": "7:125"
+        },
+        {
+          "label": "B",
+          "surah": "Ash-Shu'ara",
+          "surah_no": 26,
+          "ayat_no": 50,
+          "ref": "26:50"
+        }
+      ]
+    },
+    {
+      "id": "9.17",
+      "halaman": 7,
+      "judul": "(Fa ma / Wa ma) nahnu (laka / lakuma) bi mu'minin",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Al-A'raf: fa ma nahnu laka. Yunus: wa ma nahnu lakuma (berdua). Hud: dua kali wa ma nahnu, yang kedua laka bi mu'minin.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 132,
+          "ref": "7:132"
+        },
+        {
+          "label": "B",
+          "surah": "Yunus",
+          "surah_no": 10,
+          "ayat_no": 78,
+          "ref": "10:78"
+        },
+        {
+          "label": "C",
+          "surah": "Hud",
+          "surah_no": 11,
+          "ayat_no": 53,
+          "ref": "11:53"
+        }
+      ]
+    },
+    {
+      "id": "9.18",
+      "halaman": 8,
+      "judul": "Falamma kasyafna 'anhumu(r rijza ila ajalin hum balighuhu / l 'adzaba) idza hum yankutsun",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-A'raf: ar-rijza ila ajalin hum balighuh. Az-Zukhruf: al-'adzab, langsung idza hum yankutsun.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 135,
+          "ref": "7:135"
+        },
+        {
+          "label": "B",
+          "surah": "Az-Zukhruf",
+          "surah_no": 43,
+          "ayat_no": 50,
+          "ref": "43:50"
+        }
+      ]
+    },
+    {
+      "id": "9.19",
+      "halaman": 8,
+      "judul": "Wa jawazna bi bani Isra'ilal bahra, (fa atau / fa atba'ahum) …",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Empat kata pertama sama. Al-A'raf: fa atau 'ala qaumin ya'kufuna 'ala ashnamin lahum (kisah Bani Israil sesudah selamat). Yunus: fa atba'ahum Fir'aunu wa junuduhu (kisah Fir'aun tenggelam).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 138,
+          "ref": "7:138"
+        },
+        {
+          "label": "B",
+          "surah": "Yunus",
+          "surah_no": 10,
+          "ayat_no": 90,
+          "ref": "10:90"
+        }
+      ]
+    },
+    {
+      "id": "9.20",
+      "halaman": 8,
+      "judul": "'Ijlan jasadan lahu khuwar",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-A'raf: yang membuat disebut \"kaum Musa\" (wattakhadza qaumu Musa min ba'dihi min huliyyihim). Thaha: yang membuat adalah Samiri (fa akhraja lahum). Empat kata 'ijlan jasadan lahu khuwar sama.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 148,
+          "ref": "7:148"
+        },
+        {
+          "label": "B",
+          "surah": "Taha",
+          "surah_no": 20,
+          "ayat_no": 88,
+          "ref": "20:88"
+        }
+      ]
+    },
+    {
+      "id": "9.21",
+      "halaman": 9,
+      "judul": "(Wa lamma / Fa) raja'a Musa ila qaumihi ghadhbana asifa, qala …",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-A'raf: wa lamma raja'a … qala bi'sama khalaftumuni min ba'di, lalu Musa melempar luh dan menarik kepala Harun. Thaha: fa raja'a … qala ya qaumi alam ya'idkum rabbukum wa'dan hasana.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 150,
+          "ref": "7:150"
+        },
+        {
+          "label": "B",
+          "surah": "Taha",
+          "surah_no": 20,
+          "ayat_no": 86,
+          "ref": "20:86"
+        }
+      ]
+    },
+    {
+      "id": "9.22",
+      "halaman": 9,
+      "judul": "(Wa min qaumi Musa / Wa mimman khalaqna) ummatun yahduna bil- haqqi wa bihi ya'dilun",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 159, di tengah kisah Bani Israil: wa min qaumi Musa. Ayat 181, sesudah wa lillahil asma'ul husna: wa mimman khalaqna. Lima kata sesudahnya sama.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 159,
+          "ref": "7:159"
+        },
+        {
+          "label": "B",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 181,
+          "ref": "7:181"
+        }
+      ]
+    },
+    {
+      "id": "9.23",
+      "halaman": 9,
+      "judul": "Man yahdillahu fa huwal muhtadi / muhtad, wa man yudhlil (fa ula'ika humul khasirun / falan tajida …)",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Al-A'raf: al-muhtadi dengan ya', lalu fa ula'ika humul khasirun. Al-Isra' dan Al-Kahf: al-muhtad tanpa ya', lalu falan tajida lahum auliya' (Al-Isra') atau falan tajida lahu waliyyan mursyida (Al-Kahf).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 178,
+          "ref": "7:178"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Isra",
+          "surah_no": 17,
+          "ayat_no": 97,
+          "ref": "17:97"
+        },
+        {
+          "label": "C",
+          "surah": "Al-Kahf",
+          "surah_no": 18,
+          "ayat_no": 17,
+          "ref": "18:17"
+        }
+      ]
+    },
+    {
+      "id": "9.24",
+      "halaman": 10,
+      "judul": "(Ula'ika) kal- an'ami bal hum adhallu (sabila)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-A'raf: ula'ika kal-an'ami bal hum adhall, lalu ula'ika humul ghafilun. Al-Furqan: in hum illa kal- an'ami bal hum adhallu sabila.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 179,
+          "ref": "7:179"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Furqan",
+          "surah_no": 25,
+          "ayat_no": 44,
+          "ref": "25:44"
+        }
+      ]
+    },
+    {
+      "id": "9.25",
+      "halaman": 10,
+      "judul": "Yas'alunaka 'anis sa'ah … qul innama 'ilmuha 'inda (rabbi / Allah)",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Al-A'raf 187 memuat dua kali innama 'ilmuha 'inda: pertama 'inda rabbi, kedua 'indallah. Al-Ahzab: yas'alukan nasu, lalu 'indallah. An-Nazi'at: hanya yas'alunaka 'anis sa'ati ayyana mursaha. Asy-Syura 17: la'allas sa'ata qarib; Al-Ahzab 63: la'allas sa'ata takunu qariba.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 187,
+          "ref": "7:187"
+        },
+        {
+          "label": "B",
+          "surah": "An-Nazi'at",
+          "surah_no": 79,
+          "ayat_no": 42,
+          "ref": "79:42"
+        },
+        {
+          "label": "C",
+          "surah": "Al-Ahzab",
+          "surah_no": 33,
+          "ayat_no": 63,
+          "ref": "33:63"
+        }
+      ]
+    },
+    {
+      "id": "9.26",
+      "halaman": 10,
+      "judul": "Fasta'idz billah, innahu (sami'un 'alim / huwas sami'ul 'alim)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-A'raf: innahu sami'un 'alim (polos). Fushshilat: innahu huwas sami'ul 'alim (ada huwa, ada al).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 200,
+          "ref": "7:200"
+        },
+        {
+          "label": "B",
+          "surah": "Fussilat",
+          "surah_no": 41,
+          "ayat_no": 36,
+          "ref": "41:36"
+        }
+      ]
+    },
+    {
+      "id": "9.27",
+      "halaman": 11,
+      "judul": "Wa athi'ullaha wa rasulahu (in kuntum mu'minin / wa la tawallau 'anhu / wa la tanaza'u)",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 1 (pembagian harta rampasan): in kuntum mu'minin. Ayat 20 (diawali ya ayyuhalladzina amanu, tanpa wa): wa la tawallau 'anhu wa antum tasma'un. Ayat 46 (di medan perang): wa la tanaza'u fa tafsyalu.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Anfal",
+          "surah_no": 8,
+          "ayat_no": 1,
+          "ref": "8:1"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Anfal",
+          "surah_no": 8,
+          "ayat_no": 20,
+          "ref": "8:20"
+        },
+        {
+          "label": "C",
+          "surah": "Al-Anfal",
+          "surah_no": 8,
+          "ayat_no": 46,
+          "ref": "8:46"
+        }
+      ]
+    },
+    {
+      "id": "9.28",
+      "halaman": 11,
+      "judul": "(Innamal mu'minuna) alladzina idza dzukirallahu wajilat qulubuhum …",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Anfal: diawali innamal mu'minun, lanjut ke ayat yang menambah iman dan tawakal. Al-Hajj: langsung alladzina, lanjut ke sabar, shalat, dan infak.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Anfal",
+          "surah_no": 8,
+          "ayat_no": 2,
+          "ref": "8:2"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Hajj",
+          "surah_no": 22,
+          "ayat_no": 35,
+          "ref": "22:35"
+        }
+      ]
+    },
+    {
+      "id": "9.29",
+      "halaman": 11,
+      "judul": "Ula'ika humul mu'minuna haqqa, lahum (darajatun 'inda rabbihim wa) maghfiratun wa rizqun karim",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Awal surah (ayat 4) lebih lengkap: lahum darajatun 'inda rabbihim wa maghfiratun. Akhir surah (ayat 74): lahum maghfiratun wa rizqun karim.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Anfal",
+          "surah_no": 8,
+          "ayat_no": 4,
+          "ref": "8:4"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Anfal",
+          "surah_no": 8,
+          "ayat_no": 74,
+          "ref": "8:74"
+        }
+      ]
+    },
+    {
+      "id": "9.30",
+      "halaman": 12,
+      "judul": "(An yuhiqqa / Liyuhiqqa) al- haqqa …",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 7: an yuhiqqal haqqa bi kalimatihi wa yaqtha'a dabiral kafirin. Ayat 8: liyuhiqqal haqqa wa yubthilal bathila walau karihal mujrimun. Ayat 7 ditutup al-kafirin, ayat 8 al-mujrimun.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Anfal",
+          "surah_no": 8,
+          "ayat_no": 7,
+          "ref": "8:7"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Anfal",
+          "surah_no": 8,
+          "ayat_no": 8,
+          "ref": "8:8"
+        }
+      ]
+    },
+    {
+      "id": "9.31",
+      "halaman": 12,
+      "judul": "Ya ayyuhalladzina amanu idza laqitum (alladzina kafaru zahfan / fi'atan) …",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 15: larangan lari (fala tuwalluhumul adbar). Ayat 45: perintah teguh dan berdzikir (fatsbutu wadzkurullaha katsiran).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Anfal",
+          "surah_no": 8,
+          "ayat_no": 15,
+          "ref": "8:15"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Anfal",
+          "surah_no": 8,
+          "ayat_no": 45,
+          "ref": "8:45"
+        }
+      ]
+    },
+    {
+      "id": "9.32",
+      "halaman": 12,
+      "judul": "Inna syarrad dawabbi 'indallahi (ash- shummul bukmu … / alladzina kafaru …)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 22: ash-shummul bukmulladzina la ya'qilun. Ayat 55: alladzina kafaru fa hum la yu'minun.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Anfal",
+          "surah_no": 8,
+          "ayat_no": 22,
+          "ref": "8:22"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Anfal",
+          "surah_no": 8,
+          "ayat_no": 55,
+          "ref": "8:55"
+        }
+      ]
+    },
+    {
+      "id": "9.33",
+      "halaman": 13,
+      "judul": "(Wa) idza tutla 'alaihi(m) ayatuna qal(u / a) … asathirul awwalin",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Al-Anfal: jamak dan panjang, wa idza tutla 'alaihim … qalu qad sami'na lau nasya'u laqulna mitsla hadza. Al-Qalam dan Al-Muthaffifin: tunggal dan pendek, idza tutla 'alaihi ayatuna qala asathirul awwalin. Lanjutannya: Al-Qalam sanasimuhu 'alal khurthum, Al-Muthaffifin kalla bal rana.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Anfal",
+          "surah_no": 8,
+          "ayat_no": 31,
+          "ref": "8:31"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Qalam",
+          "surah_no": 68,
+          "ayat_no": 15,
+          "ref": "68:15"
+        },
+        {
+          "label": "C",
+          "surah": "Al-Mutaffifin",
+          "surah_no": 83,
+          "ayat_no": 13,
+          "ref": "83:13"
+        }
+      ]
+    },
+    {
+      "id": "9.34",
+      "halaman": 13,
+      "judul": "(Faqad madhat / Wa qad khalat / Fahal yanzhuruna illa) sunnatul awwalin",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Al-Anfal: faqad madhat sunnatul awwalin. Al-Hijr: wa qad khalat sunnatul awwalin. Fathir: fahal yanzhuruna illa sunnatal awwalin.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Anfal",
+          "surah_no": 8,
+          "ayat_no": 38,
+          "ref": "8:38"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Hijr",
+          "surah_no": 15,
+          "ayat_no": 13,
+          "ref": "15:13"
+        },
+        {
+          "label": "C",
+          "surah": "Fatir",
+          "surah_no": 35,
+          "ayat_no": 43,
+          "ref": "35:43"
+        }
+      ]
+    },
+    {
+      "id": "9.35",
+      "halaman": 13,
+      "judul": "(Annallaha / Huwa) maulakum, (fa)ni'mal maula wa ni'man nashir",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Anfal: fa'lamu annallaha maulakum, ni'mal maula (tanpa fa). Al-Hajj: wa'tashimu billahi huwa maulakum, fa ni'mal maula (dengan fa).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Anfal",
+          "surah_no": 8,
+          "ayat_no": 40,
+          "ref": "8:40"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Hajj",
+          "surah_no": 22,
+          "ayat_no": 78,
+          "ref": "22:78"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,541 @@
+{
+  "juz": 18,
+  "judul": "Peta Ayat Mirip Juz 18",
+  "sumber": "Ibnul Fadani · Ensiklopedia Ayat Mutasyabihat",
+  "sumber_teks_arab": "Mushaf Utsmani riwayat Hafsh 'an 'Ashim (diambil otomatis via referensi surah:ayat)",
+  "total_kelompok": 21,
+  "kelompok": [
+    {
+      "id": "18.01",
+      "halaman": 2,
+      "judul": "Walladzina hum 'ala shalawatihim / shalatihim yuhafizhun",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Mu'minun: 'ala shalawatihim yuhafizhun (jamak), daftar dibuka khusyuk. Al-Ma'arij: 'ala shalatihim yuhafizhun (tunggal), daftar dibuka da'imun. Ayat furuj dan amanat kembar di keduanya. Al-Ma'arij menambah bisyahadatihim qa'imun.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Mu'minun",
+          "surah_no": 23,
+          "ayat_no": 9,
+          "ref": "23:9"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Ma'arij",
+          "surah_no": 70,
+          "ayat_no": 34,
+          "ref": "70:34"
+        }
+      ]
+    },
+    {
+      "id": "18.02",
+      "halaman": 2,
+      "judul": "Lakum fiha fawakihu katsiratun wa minha / fakihatun katsiratun minha ta'kulun",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Mu'minun (jannat dunia): fawakihu … wa minha ta'kulun. Az-Zukhruf (al-jannah): fakihatun … minha ta'kulun.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Mu'minun",
+          "surah_no": 23,
+          "ayat_no": 19,
+          "ref": "23:19"
+        },
+        {
+          "label": "B",
+          "surah": "Az-Zukhruf",
+          "surah_no": 43,
+          "ayat_no": 73,
+          "ref": "43:73"
+        }
+      ]
+    },
+    {
+      "id": "18.03",
+      "halaman": 2,
+      "judul": "Wa 'alaiha wa 'alal fulki tuhmalun",
+      "jumlah_ayat": 2,
+      "catatan": "Potongan yang ditampilkan sama persis. Bedanya ada di bagian yang dipotong (…), lihat kunci.",
+      "kunci_ingatan": "Al-Mu'minun: … wa minha ta'kulun (ayat 21), lalu wa 'alaiha jadi ayat 22. Ghafir: … litablughu 'alaiha hajatan fi shudurikum wa 'alaiha dalam satu ayat.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Mu'minun",
+          "surah_no": 23,
+          "ayat_no": 22,
+          "ref": "23:22"
+        },
+        {
+          "label": "B",
+          "surah": "Ghafir",
+          "surah_no": 40,
+          "ayat_no": 80,
+          "ref": "40:80"
+        }
+      ]
+    },
+    {
+      "id": "18.04",
+      "halaman": 3,
+      "judul": "Faqalal mala'ul ladzina kafaru min qaumihi / Wa qalal mala'u min qaumihil ladzina kafaru",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Kaum Nuh (satu sifat): fa qalal mala'ul ladzina kafaru min qaumih. Kaum kedua (sifat bertumpuk): wa qalal mala'u min qaumihil ladzina kafaru wa kadzdzabu … wa atrafnahum.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Mu'minun",
+          "surah_no": 23,
+          "ayat_no": 24,
+          "ref": "23:24"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Mu'minun",
+          "surah_no": 23,
+          "ayat_no": 33,
+          "ref": "23:33"
+        }
+      ]
+    },
+    {
+      "id": "18.05",
+      "halaman": 3,
+      "judul": "Walau sya'allahu / Lau sya'a r a b b u n a l a - a n z a la m a l a'ikah",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Mu'minun: lau sya'allahu … ma sami'na bihadza. Fushshilat: lau sya'a rabbuna … fa inna bima ursiltum bihi kafirun. Al-Qashash: … wa ma sami'na bihadza.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Mu'minun",
+          "surah_no": 23,
+          "ayat_no": 24,
+          "ref": "23:24"
+        },
+        {
+          "label": "B",
+          "surah": "Fussilat",
+          "surah_no": 41,
+          "ayat_no": 14,
+          "ref": "41:14"
+        }
+      ]
+    },
+    {
+      "id": "18.06",
+      "halaman": 3,
+      "judul": "Qala rabbinshurni bima kadzdzabun",
+      "jumlah_ayat": 2,
+      "catatan": "Lafaznya identik. Bedakan dari ayat sebelum atau sesudahnya, lihat kunci.",
+      "kunci_ingatan": "Doanya kembar. Sesudah Nuh: fa auhaina ilaihi anishna'il fulk. Sesudah rasul kedua: qala 'amma qalilin layushbihunna nadimin.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Mu'minun",
+          "surah_no": 23,
+          "ayat_no": 26,
+          "ref": "23:26"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Mu'minun",
+          "surah_no": 23,
+          "ayat_no": 39,
+          "ref": "23:39"
+        }
+      ]
+    },
+    {
+      "id": "18.07",
+      "halaman": 4,
+      "judul": "Fa bu'dan lil qaumizh zhalimin / liqaumin la yu'minun",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 41 (satu kaum yang dirinci): lil qaumizh zhalimin. Ayat 44 (rusulana tatra, banyak umat sekaligus): liqaumin la yu'minun.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Mu'minun",
+          "surah_no": 23,
+          "ayat_no": 41,
+          "ref": "23:41"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Mu'minun",
+          "surah_no": 23,
+          "ayat_no": 44,
+          "ref": "23:44"
+        }
+      ]
+    },
+    {
+      "id": "18.08",
+      "halaman": 4,
+      "judul": "Wa'malu shalihan inni bima ta'maluna 'alim / bashir",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Mu'minun (ya ayyuhar rusul): 'alim. Saba' (Dawud, baju besi): bashir.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Mu'minun",
+          "surah_no": 23,
+          "ayat_no": 51,
+          "ref": "23:51"
+        },
+        {
+          "label": "B",
+          "surah": "Saba",
+          "surah_no": 34,
+          "ayat_no": 11,
+          "ref": "34:11"
+        }
+      ]
+    },
+    {
+      "id": "18.09",
+      "halaman": 4,
+      "judul": "Qad kanat / Alam takun / Afalam takun ayati tutla 'alaikum",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Al-Mu'minun 66 (dunia): qad kanat … tankishun. Al-Mu'minun 105 (neraka): alam takun … tukadzdzibun. Al-Jatsiyah: afalam takun … fastakbartum.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Mu'minun",
+          "surah_no": 23,
+          "ayat_no": 66,
+          "ref": "23:66"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Mu'minun",
+          "surah_no": 23,
+          "ayat_no": 105,
+          "ref": "23:105"
+        },
+        {
+          "label": "C",
+          "surah": "Al-Jathiyah",
+          "surah_no": 45,
+          "ayat_no": 31,
+          "ref": "45:31"
+        }
+      ]
+    },
+    {
+      "id": "18.10",
+      "halaman": 5,
+      "judul": "Bal ja'ahum / Laqad ji'nakum bil haqqi wa aktsaruhum / wa lakinna aktsarakum lil haqqi karihun",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Mu'minun (tentang mereka): bal ja'ahum … wa aktsaruhum. Az-Zukhruf (kepada mereka di neraka): laqad ji'nakum … wa lakinna aktsarakum.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Mu'minun",
+          "surah_no": 23,
+          "ayat_no": 70,
+          "ref": "23:70"
+        },
+        {
+          "label": "B",
+          "surah": "Az-Zukhruf",
+          "surah_no": 43,
+          "ayat_no": 78,
+          "ref": "43:78"
+        }
+      ]
+    },
+    {
+      "id": "18.11",
+      "halaman": 5,
+      "judul": "(Qul) huwal ladzi dzara'akum fil ardhi wa ilaihi tuhsyarun",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Mu'minun: wa huwalladzi dzara'akum. Al-Mulk (surah penuh qul): qul huwalladzi dzara'akum.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Mu'minun",
+          "surah_no": 23,
+          "ayat_no": 79,
+          "ref": "23:79"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Mulk",
+          "surah_no": 67,
+          "ayat_no": 24,
+          "ref": "67:24"
+        }
+      ]
+    },
+    {
+      "id": "18.12",
+      "halaman": 5,
+      "judul": "Laqad wu'idna nahnu wa a b a ' u n a h a d z a / h a d z a n a h n u w a aba'una min qabl",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Mu'minun: nahnu wa aba'una hadza. An-Naml: hadza nahnu wa aba'una. Di An-Naml hadza maju, sejajar dengan turaban wa aba'una.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Mu'minun",
+          "surah_no": 23,
+          "ayat_no": 83,
+          "ref": "23:83"
+        },
+        {
+          "label": "B",
+          "surah": "An-Naml",
+          "surah_no": 27,
+          "ayat_no": 68,
+          "ref": "27:68"
+        }
+      ]
+    },
+    {
+      "id": "18.13",
+      "halaman": 6,
+      "judul": "Sayaquluna lillah, qul afala tadzakkarun / afala tattaqun / fa anna tusharun",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Bumi → tadzakkarun. Langit dan Arasy → tattaqun. Kerajaan segala sesuatu → tusharun. Naik dari merenung, ke takut, ke heran.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Mu'minun",
+          "surah_no": 23,
+          "ayat_no": 85,
+          "ref": "23:85"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Mu'minun",
+          "surah_no": 23,
+          "ayat_no": 87,
+          "ref": "23:87"
+        },
+        {
+          "label": "C",
+          "surah": "Al-Mu'minun",
+          "surah_no": 23,
+          "ayat_no": 89,
+          "ref": "23:89"
+        }
+      ]
+    },
+    {
+      "id": "18.14",
+      "halaman": 6,
+      "judul": "Idfa' billati hiya ahsan (as- sayyi'ah)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Mu'minun: idfa' billati hiya ahsanus sayyi'ah, nahnu a'lam. Fushshilat: … idfa' billati hiya ahsan, fa idzal ladzi bainaka.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Mu'minun",
+          "surah_no": 23,
+          "ayat_no": 96,
+          "ref": "23:96"
+        },
+        {
+          "label": "B",
+          "surah": "Fussilat",
+          "surah_no": 41,
+          "ayat_no": 34,
+          "ref": "41:34"
+        }
+      ]
+    },
+    {
+      "id": "18.15",
+      "halaman": 6,
+      "judul": "Wa laula fadhlullahi 'alaikum wa rahmatuhu wa annallaha tawwabun hakim / ra'ufun rahim",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 10 (hukum li'an, hikmah syariat): tawwabun hakim. Ayat 20 (sesudah ancaman ayat 19): ra'ufun rahim.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nur",
+          "surah_no": 24,
+          "ayat_no": 10,
+          "ref": "24:10"
+        },
+        {
+          "label": "B",
+          "surah": "An-Nur",
+          "surah_no": 24,
+          "ayat_no": 20,
+          "ref": "24:20"
+        }
+      ]
+    },
+    {
+      "id": "18.16",
+      "halaman": 7,
+      "judul": "La tadkhulu buyutan ghaira b u y u t i k u m / b u y u t a n n a b iyyi",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "An-Nur: buyutan ghaira buyutikum hatta tasta'nisu. Al-Ahzab: buyutan nabiyyi illa an yu'dzana lakum.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nur",
+          "surah_no": 24,
+          "ayat_no": 27,
+          "ref": "24:27"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Ahzab",
+          "surah_no": 33,
+          "ayat_no": 53,
+          "ref": "33:53"
+        }
+      ]
+    },
+    {
+      "id": "18.17",
+      "halaman": 7,
+      "judul": "Wa laqad anzalna ilaikum / L a q ad anzalna a y a t in mubayyinat",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 34 (sambungan hukum-hukum): wa laqad anzalna ilaikum. Ayat 46 (kalimat baru): laqad anzalna.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nur",
+          "surah_no": 24,
+          "ayat_no": 34,
+          "ref": "24:34"
+        },
+        {
+          "label": "B",
+          "surah": "An-Nur",
+          "surah_no": 24,
+          "ayat_no": 46,
+          "ref": "24:46"
+        }
+      ]
+    },
+    {
+      "id": "18.18",
+      "halaman": 7,
+      "judul": "Kadzalika yubayyinullahu lakumul ayat / ayatihi",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 58 dan 61: lakumul ayat. Ayat 59 (anak baligh): lakum ayatihi. Penutup 61 sendirian la'allakum ta'qilun.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nur",
+          "surah_no": 24,
+          "ayat_no": 58,
+          "ref": "24:58"
+        },
+        {
+          "label": "B",
+          "surah": "An-Nur",
+          "surah_no": 24,
+          "ayat_no": 59,
+          "ref": "24:59"
+        },
+        {
+          "label": "C",
+          "surah": "An-Nur",
+          "surah_no": 24,
+          "ayat_no": 61,
+          "ref": "24:61"
+        }
+      ]
+    },
+    {
+      "id": "18.19",
+      "halaman": 8,
+      "judul": "Laisa 'alal a'ma harajun wa la 'alal a'raji harajun wa la 'alal maridhi haraj",
+      "jumlah_ayat": 2,
+      "catatan": "Potongan yang ditampilkan sama persis. Bedanya ada di bagian yang dipotong (…), lihat kunci.",
+      "kunci_ingatan": "An-Nur: … wa la 'ala anfusikum an ta'kulu. Al-Fath: … wa man yuthi'illaha wa rasulahu.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nur",
+          "surah_no": 24,
+          "ayat_no": 61,
+          "ref": "24:61"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Fath",
+          "surah_no": 48,
+          "ayat_no": 17,
+          "ref": "48:17"
+        }
+      ]
+    },
+    {
+      "id": "18.20",
+      "halaman": 8,
+      "judul": "Tabarakal ladzi nazzalal furqan / in sya'a ja'ala / ja'ala fis sama'i buruja",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Al-Furqan: tabarakal ladzi nazzalal furqan (Al-Qur'an), … in sya'a ja'ala laka (Nabi), … ja'ala fis sama'i buruja (langit).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Furqan",
+          "surah_no": 25,
+          "ayat_no": 1,
+          "ref": "25:1"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Furqan",
+          "surah_no": 25,
+          "ayat_no": 10,
+          "ref": "25:10"
+        },
+        {
+          "label": "C",
+          "surah": "Al-Furqan",
+          "surah_no": 25,
+          "ayat_no": 61,
+          "ref": "25:61"
+        }
+      ]
+    },
+    {
+      "id": "18.21",
+      "halaman": 8,
+      "judul": "Ya'kuluth tha'ama wa yamsyi / ya'kulunath tha'ama wa yamsyuna fil aswaq",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 7 (ejekan, tunggal): ya'kuluth tha'ama wa yamsyi. Ayat 20 (jawaban, jamak): innahum laya'kulunath tha'ama wa yamsyuna.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Furqan",
+          "surah_no": 25,
+          "ayat_no": 7,
+          "ref": "25:7"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Furqan",
+          "surah_no": 25,
+          "ayat_no": 20,
+          "ref": "25:20"
+        }
+      ]
+    }
+  ]
+}

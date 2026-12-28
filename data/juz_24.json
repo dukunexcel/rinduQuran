@@ -1,0 +1,407 @@
+{
+  "juz": 24,
+  "judul": "Peta Ayat Mirip Juz 24",
+  "sumber": "Ibnul Fadani · Ensiklopedia Ayat Mutasyabihat",
+  "sumber_teks_arab": "Mushaf Utsmani riwayat Hafsh 'an 'Ashim (diambil otomatis via referensi surah:ayat)",
+  "total_kelompok": 16,
+  "kelompok": [
+    {
+      "id": "24.01",
+      "halaman": 2,
+      "judul": "Lahu maqalidus samawati wal ardh …",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Az-Zumar: lahu maqalid … walladzina kafaru … humul khasirun. Asy-Syura: lahu maqalid … yabsuthur rizqa.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Az-Zumar",
+          "surah_no": 39,
+          "ayat_no": 63,
+          "ref": "39:63"
+        },
+        {
+          "label": "B",
+          "surah": "Ash-Shuraa",
+          "surah_no": 42,
+          "ayat_no": 12,
+          "ref": "42:12"
+        }
+      ]
+    },
+    {
+      "id": "24.02",
+      "halaman": 2,
+      "judul": "Hatta idza ja'uha (futihat / wa futihat) abwabuha",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Neraka: futihat abwabuha (baru dibuka saat mereka tiba). Surga: wa futihat abwabuha (sudah terbuka).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Az-Zumar",
+          "surah_no": 39,
+          "ayat_no": 71,
+          "ref": "39:71"
+        },
+        {
+          "label": "B",
+          "surah": "Az-Zumar",
+          "surah_no": 39,
+          "ayat_no": 73,
+          "ref": "39:73"
+        }
+      ]
+    },
+    {
+      "id": "24.03",
+      "halaman": 2,
+      "judul": "Wa yastaghfiruna (lilladzina amanu / liman fil ardh)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ghafir: alladzina yahmilunal 'arsy … wa yastaghfiruna lilladzina amanu. Asy-Syura: wal mala'ikatu … wa yastaghfiruna liman fil ardh.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ghafir",
+          "surah_no": 40,
+          "ayat_no": 7,
+          "ref": "40:7"
+        },
+        {
+          "label": "B",
+          "surah": "Ash-Shuraa",
+          "surah_no": 42,
+          "ayat_no": 5,
+          "ref": "42:5"
+        }
+      ]
+    },
+    {
+      "id": "24.04",
+      "halaman": 2,
+      "judul": "(Al-yauma / wa li) tujza kullu nafsin bima kasabat",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ghafir: al-yauma tujza … la zhulmal yaum. Al-Jatsiyah: wa litujza … wa hum la yuzhlamun. Ibrahim: liyajziyallahu kulla nafsin ma kasabat.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ghafir",
+          "surah_no": 40,
+          "ayat_no": 17,
+          "ref": "40:17"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Jathiyah",
+          "surah_no": 45,
+          "ayat_no": 22,
+          "ref": "45:22"
+        }
+      ]
+    },
+    {
+      "id": "24.05",
+      "halaman": 3,
+      "judul": "Dzalika bi- annahum / bi- annahu kanat ta'tihim rusuluhum bil bayyinat",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ghafir: bi-annahum (merujuk kaum yang disebut sebelumnya) … fakafaru. At-Taghabun: bi-annahu (dhamir sya'n) … fa qalu a basyarun.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ghafir",
+          "surah_no": 40,
+          "ayat_no": 22,
+          "ref": "40:22"
+        },
+        {
+          "label": "B",
+          "surah": "At-Taghabun",
+          "surah_no": 64,
+          "ayat_no": 6,
+          "ref": "64:6"
+        }
+      ]
+    },
+    {
+      "id": "24.06",
+      "halaman": 3,
+      "judul": "(Alladzina / Innalladzina) y u ja d i l u n a fi a ya t il l a h i bighairi sulthanin atahum",
+      "jumlah_ayat": 2,
+      "catatan": "Potongan yang ditampilkan sama persis. Bedanya ada di bagian yang dipotong (…), lihat kunci.",
+      "kunci_ingatan": "Ayat 35: alladzina yujadilun … kabura maqtan. Ayat 56: innalladzina yujadilun … in fi shudurihim illa kibr … fasta'idz billah.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ghafir",
+          "surah_no": 40,
+          "ayat_no": 35,
+          "ref": "40:35"
+        },
+        {
+          "label": "B",
+          "surah": "Ghafir",
+          "surah_no": 40,
+          "ayat_no": 56,
+          "ref": "40:56"
+        }
+      ]
+    },
+    {
+      "id": "24.07",
+      "halaman": 3,
+      "judul": "Wa lakinna aktsaran nasi la (ya'lamun / yu'minun / yasykurun)",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Langit dan bumi (57): la ya'lamun. Kiamat (59): la yu'minun. Malam dan siang (61): la yasykurun. Urutannya: tahu → iman → syukur.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ghafir",
+          "surah_no": 40,
+          "ayat_no": 57,
+          "ref": "40:57"
+        },
+        {
+          "label": "B",
+          "surah": "Ghafir",
+          "surah_no": 40,
+          "ayat_no": 59,
+          "ref": "40:59"
+        },
+        {
+          "label": "C",
+          "surah": "Ghafir",
+          "surah_no": 40,
+          "ayat_no": 61,
+          "ref": "40:61"
+        }
+      ]
+    },
+    {
+      "id": "24.08",
+      "halaman": 4,
+      "judul": "Wa shawwarakum fa ahsana shuwarakum",
+      "jumlah_ayat": 2,
+      "catatan": "Potongan yang ditampilkan sama persis. Bedanya ada di bagian yang dipotong (…), lihat kunci.",
+      "kunci_ingatan": "Ghafir: … wa shawwarakum fa ahsana shuwarakum wa razaqakum minath thayyibat … rabbul 'alamin. At-Taghabun: … wa shawwarakum fa ahsana shuwarakum, wa ilaihil mashir.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ghafir",
+          "surah_no": 40,
+          "ayat_no": 64,
+          "ref": "40:64"
+        },
+        {
+          "label": "B",
+          "surah": "At-Taghabun",
+          "surah_no": 64,
+          "ayat_no": 3,
+          "ref": "64:3"
+        }
+      ]
+    },
+    {
+      "id": "24.09",
+      "halaman": 4,
+      "judul": "Wa khasira hunalikal (mubthilun / kafirun)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 78: qudhiya bil haqqi wa khasira hunalikal mubthilun (haqq ↔ bathil). Ayat 85: imanuhum … wa khasira hunalikal kafirun (iman ↔ kufur).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ghafir",
+          "surah_no": 40,
+          "ayat_no": 78,
+          "ref": "40:78"
+        },
+        {
+          "label": "B",
+          "surah": "Ghafir",
+          "surah_no": 40,
+          "ayat_no": 85,
+          "ref": "40:85"
+        }
+      ]
+    },
+    {
+      "id": "24.10",
+      "halaman": 4,
+      "judul": "(Inna / Illa) lladzina amanu w a ' a m il u s h sh a l i h at i ( l a / fa- la)hum ajrun ghairu mamnun",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Fushshilat: innalladzina … lahum ajrun ghairu mamnun. Al-Insyiqaq: illalladzina … lahum. At-Tin: illalladzina … falahum.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Fussilat",
+          "surah_no": 41,
+          "ayat_no": 8,
+          "ref": "41:8"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Inshiqaq",
+          "surah_no": 84,
+          "ayat_no": 25,
+          "ref": "84:25"
+        },
+        {
+          "label": "C",
+          "surah": "At-Tin",
+          "surah_no": 95,
+          "ayat_no": 6,
+          "ref": "95:6"
+        }
+      ]
+    },
+    {
+      "id": "24.11",
+      "halaman": 5,
+      "judul": "(Wa zayyanna / Wa laqad z a yy a n n a ) a s - sa m a ' a d d u n y a bi mashabih (wa hifzha / wa ja'alnaha rujuma)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Fushshilat: wa zayyanna … bi mashabiha wa hifzha. Al-Mulk: wa laqad zayyanna … bi mashabiha wa ja'alnaha rujuman lisy syayathin.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Fussilat",
+          "surah_no": 41,
+          "ayat_no": 12,
+          "ref": "41:12"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Mulk",
+          "surah_no": 67,
+          "ayat_no": 5,
+          "ref": "67:5"
+        }
+      ]
+    },
+    {
+      "id": "24.12",
+      "halaman": 5,
+      "judul": "(Fa arsalna / Inna arsalna) 'alaihim rihan sharsharan fi (ayyamin nahisat / yaumi nahsin mustamirr)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Fushshilat: fa arsalna … fi ayyamin nahisat. Al-Qamar: inna arsalna … fi yaumi nahsin mustamirr.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Fussilat",
+          "surah_no": 41,
+          "ayat_no": 16,
+          "ref": "41:16"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Qamar",
+          "surah_no": 54,
+          "ayat_no": 19,
+          "ref": "54:19"
+        }
+      ]
+    },
+    {
+      "id": "24.13",
+      "halaman": 5,
+      "judul": "Hatta idza (ma) ja'uha / ja'ana",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Fushshilat (kesaksian anggota tubuh, panjang): hatta idza ma ja'uha. Az-Zukhruf: hatta idza ja'ana.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Fussilat",
+          "surah_no": 41,
+          "ayat_no": 20,
+          "ref": "41:20"
+        },
+        {
+          "label": "B",
+          "surah": "Az-Zukhruf",
+          "surah_no": 43,
+          "ayat_no": 38,
+          "ref": "43:38"
+        }
+      ]
+    },
+    {
+      "id": "24.14",
+      "halaman": 6,
+      "judul": "(Wa haqqa / Haqqa) 'alaihimul qaulu fi umamin qad khalat min qablihim minal jinni wal ins, innahum kanu khasirin",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Fushshilat: wa qayyadhna lahum qurana'a … wa haqqa 'alaihimul qaul. Al-Ahqaf: ula'ikal ladzina haqqa 'alaihimul qaul.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Fussilat",
+          "surah_no": 41,
+          "ayat_no": 25,
+          "ref": "41:25"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Ahqaf",
+          "surah_no": 46,
+          "ayat_no": 18,
+          "ref": "46:18"
+        }
+      ]
+    },
+    {
+      "id": "24.15",
+      "halaman": 6,
+      "judul": "Innal ladzina qalu r a b bu n a l l a h u ts u m m a s t a q a mu (tatanazzalu / fala khaufun)",
+      "jumlah_ayat": 2,
+      "catatan": "Potongan yang ditampilkan sama persis. Bedanya ada di bagian yang dipotong (…), lihat kunci.",
+      "kunci_ingatan": "Fushshilat: … tatanazzalu 'alaihimul mala'ikatu alla takhafu. Al-Ahqaf: … fala khaufun 'alaihim.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Fussilat",
+          "surah_no": 41,
+          "ayat_no": 30,
+          "ref": "41:30"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Ahqaf",
+          "surah_no": 46,
+          "ayat_no": 13,
+          "ref": "46:13"
+        }
+      ]
+    },
+    {
+      "id": "24.16",
+      "halaman": 6,
+      "judul": "Man 'amila shalihan f al i n a f s ih , wa m a n a s a 'a fa'alaiha (wa ma rabbuka / tsumma ila rabbikum)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Fushshilat: … fa'alaiha, wa ma rabbuka bizhallamin lil 'abid. Al-Jatsiyah: … fa'alaiha, tsumma ila rabbikum turja'un.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Fussilat",
+          "surah_no": 41,
+          "ayat_no": 46,
+          "ref": "41:46"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Jathiyah",
+          "surah_no": 45,
+          "ayat_no": 15,
+          "ref": "45:15"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1026 @@
+{
+  "juz": 14,
+  "judul": "Peta Ayat Mirip Juz 14",
+  "sumber": "Ibnul Fadani · Ensiklopedia Ayat Mutasyabihat",
+  "sumber_teks_arab": "Mushaf Utsmani riwayat Hafsh 'an 'Ashim (diambil otomatis via referensi surah:ayat)",
+  "total_kelompok": 38,
+  "kelompok": [
+    {
+      "id": "14.01",
+      "halaman": 2,
+      "judul": "Tilka ayatul kitabi wa q u r 'a n i n m u bin / T il k a a y a tu l qur'ani wa kitabin mubin",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Hijr: kitab → qur'an. An-Naml: qur'an → kitab. Urutan kata di ayat pertama mengikuti urutan isi surahnya. An-Naml langsung menyambung dengan wa innaka latulaqqal qur'an (ayat 6), kata qur'an lagi.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Hijr",
+          "surah_no": 15,
+          "ayat_no": 1,
+          "ref": "15:1"
+        },
+        {
+          "label": "B",
+          "surah": "An-Naml",
+          "surah_no": 27,
+          "ayat_no": 1,
+          "ref": "27:1"
+        }
+      ]
+    },
+    {
+      "id": "14.02",
+      "halaman": 2,
+      "judul": "Wa ma ahlakna min qaryatin illa (wa) laha …",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Hijr: illa wa laha kitabun ma'lum (pakai wawu, ajalnya tertulis). Asy-Syu'ara': illa laha mundzirun (tanpa wawu). Pengamatan: kata mundzirun pas dengan Asy-Syu'ara' yang berisi rangkaian kisah para rasul memberi peringatan; ayat Al-Hijr langsung disusul ma tasbiqu min ummatin ajalaha, masih soal ajal.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Hijr",
+          "surah_no": 15,
+          "ayat_no": 4,
+          "ref": "15:4"
+        },
+        {
+          "label": "B",
+          "surah": "Ash-Shu'ara",
+          "surah_no": 26,
+          "ayat_no": 208,
+          "ref": "26:208"
+        }
+      ]
+    },
+    {
+      "id": "14.03",
+      "halaman": 2,
+      "judul": "Ma tasbiqu min ummatin ajalaha wa ma yasta'khirun",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Dua ayat kembar: ma tasbiqu min ummatin ajalaha wa ma yasta'khirun, pendek, tanpa sa'ah. Di Al-Hijr didahului kitabun ma'lum; di Al-Mu'minun didahului qurunan akharin.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Hijr",
+          "surah_no": 15,
+          "ayat_no": 5,
+          "ref": "15:5"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Mu'minun",
+          "surah_no": 23,
+          "ayat_no": 43,
+          "ref": "23:43"
+        }
+      ]
+    },
+    {
+      "id": "14.04",
+      "halaman": 3,
+      "judul": "Wa ma ya'tihim min rasulin / min n a bi y y i n illa ka n u b i h i yastahzi'un",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Az-Zukhruf: wa kam arsalna min nabiyyin … min nabiyyin (nabi dua kali). Al-Hijr: wa laqad arsalna min qablika … min rasulin. Kam (banyak) berpasangan dengan nabi (cakupan luas).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Hijr",
+          "surah_no": 15,
+          "ayat_no": 11,
+          "ref": "15:11"
+        },
+        {
+          "label": "B",
+          "surah": "Az-Zukhruf",
+          "surah_no": 43,
+          "ayat_no": 7,
+          "ref": "43:7"
+        }
+      ]
+    },
+    {
+      "id": "14.05",
+      "halaman": 3,
+      "judul": "Kadzalika naslukuhu / salaknahu fi qulubil mujrimin",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Hijr: naslukuhu (sedang dan terus, kaum Quraisy). Asy-Syu'ara': salaknahu (sudah lewat, setelah kisah umat-umat). Asy-Syu'ara' surah kisah masa lalu, maka kata kerjanya lampau.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Hijr",
+          "surah_no": 15,
+          "ayat_no": 12,
+          "ref": "15:12"
+        },
+        {
+          "label": "B",
+          "surah": "Ash-Shu'ara",
+          "surah_no": 26,
+          "ayat_no": 200,
+          "ref": "26:200"
+        }
+      ]
+    },
+    {
+      "id": "14.06",
+      "halaman": 3,
+      "judul": "Wal ardha madadnaha wa alqaina fiha rawasiya wa anbatna fiha min kulli (syai'in mauzun / zaujin bahij)",
+      "jumlah_ayat": 2,
+      "catatan": "Potongan yang ditampilkan sama persis. Bedanya ada di bagian yang dipotong (…), lihat kunci.",
+      "kunci_ingatan": "Al-Hijr: … min kulli syai'in mauzun. Qaf: … min kulli zaujin bahij.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Hijr",
+          "surah_no": 15,
+          "ayat_no": 19,
+          "ref": "15:19"
+        },
+        {
+          "label": "B",
+          "surah": "Qaf",
+          "surah_no": 50,
+          "ayat_no": 7,
+          "ref": "50:7"
+        }
+      ]
+    },
+    {
+      "id": "14.07",
+      "halaman": 4,
+      "judul": "(Wa inna lanahnu / Inna nahnu) nuhyi wa numit (wa nahnul waritsun / wa ilainal mashir)",
+      "jumlah_ayat": 2,
+      "catatan": "Potongan yang ditampilkan sama persis. Bedanya ada di bagian yang dipotong (…), lihat kunci.",
+      "kunci_ingatan": "Al-Hijr: wa inna lanahnu … wa nahnul waritsun. Qaf: inna nahnu … wa ilainal mashir.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Hijr",
+          "surah_no": 15,
+          "ayat_no": 23,
+          "ref": "15:23"
+        },
+        {
+          "label": "B",
+          "surah": "Qaf",
+          "surah_no": 50,
+          "ayat_no": 43,
+          "ref": "50:43"
+        }
+      ]
+    },
+    {
+      "id": "14.08",
+      "halaman": 4,
+      "judul": "Fa idza sawwaituhu … fasajadal mala'ikatu kulluhum ajma'un",
+      "jumlah_ayat": 2,
+      "catatan": "Lafaznya identik. Bedakan dari ayat sebelum atau sesudahnya, lihat kunci.",
+      "kunci_ingatan": "Kulluhum ajma'un hanya di surah yang punya faqa'u lahu sajidin: Al-Hijr dan Shad. Surah lain: fasajadu illa iblis.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Hijr",
+          "surah_no": 15,
+          "ayat_no": 29,
+          "ref": "15:29"
+        },
+        {
+          "label": "B",
+          "surah": "Sad",
+          "surah_no": 38,
+          "ayat_no": 72,
+          "ref": "38:72"
+        }
+      ]
+    },
+    {
+      "id": "14.09",
+      "halaman": 4,
+      "judul": "Wa inna 'alaikal la'nata / la'nati ila yaumid din",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Shad: biyadayya (ayat 75) → la'nati (ayat 78). Al-Hijr: al-insan, al-jaann → al-la'nah. Yang di Shad serba \"milik-Ku\": tangan-Ku, laknat-Ku.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Hijr",
+          "surah_no": 15,
+          "ayat_no": 35,
+          "ref": "15:35"
+        },
+        {
+          "label": "B",
+          "surah": "Sad",
+          "surah_no": 38,
+          "ayat_no": 78,
+          "ref": "38:78"
+        }
+      ]
+    },
+    {
+      "id": "14.10",
+      "halaman": 5,
+      "judul": "Innal muttaqina fi (jannatin wa 'uyun / jannatin wa na'im / zhilalin wa 'uyun)",
+      "jumlah_ayat": 4,
+      "catatan": null,
+      "kunci_ingatan": "Al-Hijr dan Adz-Dzariyat: jannatin wa 'uyun (Al-Hijr → udkhuluha, Adz-Dzariyat → akhidzina). Ath-Thur: jannatin wa na'im → fakihina. Al-Mursalat: zhilalin wa 'uyun.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Hijr",
+          "surah_no": 15,
+          "ayat_no": 45,
+          "ref": "15:45"
+        },
+        {
+          "label": "B",
+          "surah": "Adh- Dhariyat",
+          "surah_no": 51,
+          "ayat_no": 15,
+          "ref": "51:15"
+        },
+        {
+          "label": "C",
+          "surah": "At-Tur",
+          "surah_no": 52,
+          "ayat_no": 17,
+          "ref": "52:17"
+        },
+        {
+          "label": "D",
+          "surah": "Al-Mursalat",
+          "surah_no": 77,
+          "ayat_no": 41,
+          "ref": "77:41"
+        }
+      ]
+    },
+    {
+      "id": "14.11",
+      "halaman": 5,
+      "judul": "Idz dakhalu 'alaihi faqalu salaman, qala …",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Hijr: qala inna minkum wajilun (langsung ke rasa takut). Adz-Dzariyat: qala salamun qaumun munkarun (balas salam dulu). Kata wajilun berlanjut di ayat berikutnya: qalu la taujal.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Hijr",
+          "surah_no": 15,
+          "ayat_no": 52,
+          "ref": "15:52"
+        },
+        {
+          "label": "B",
+          "surah": "Adh- Dhariyat",
+          "surah_no": 51,
+          "ayat_no": 25,
+          "ref": "51:25"
+        }
+      ]
+    },
+    {
+      "id": "14.12",
+      "halaman": 5,
+      "judul": "Nubasysyiruka / wa basysyaruhu / fabasysyarnahu bighulamin 'alim / halim",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Ash-Shaffat: ghulamin halim, karena setelahnya kisah penyembelihan. Al-Hijr dan Adz-Dzariyat: ghulamin 'alim. Al-Hijr la taujal (sambung dari wajilun), Adz-Dzariyat la takhaf.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Hijr",
+          "surah_no": 15,
+          "ayat_no": 53,
+          "ref": "15:53"
+        },
+        {
+          "label": "B",
+          "surah": "Adh- Dhariyat",
+          "surah_no": 51,
+          "ayat_no": 28,
+          "ref": "51:28"
+        },
+        {
+          "label": "C",
+          "surah": "As-Saffat",
+          "surah_no": 37,
+          "ayat_no": 101,
+          "ref": "37:101"
+        }
+      ]
+    },
+    {
+      "id": "14.13",
+      "halaman": 6,
+      "judul": "Inna fi dzalika la-ayatin lil mutawassimin / la-ayatan lil mu'minin",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "75: ayatin (jamak) lil mutawassimin, untuk seluruh rangkaian kisah. 77: ayatan (tunggal) lil mu'minin, untuk satu negeri yang masih bisa dilihat bekasnya. Ayat 76 penghubungnya: wa innaha (dia, satu negeri).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Hijr",
+          "surah_no": 15,
+          "ayat_no": 75,
+          "ref": "15:75"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Hijr",
+          "surah_no": 15,
+          "ayat_no": 77,
+          "ref": "15:77"
+        }
+      ]
+    },
+    {
+      "id": "14.14",
+      "halaman": 6,
+      "judul": "(Wa) la tamuddanna ' ai n a ik a i l a m a m a t ta 'n a b i h i azwajan minhum",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Hijr: la tamuddanna (tanpa wawu), setelah sab'an minal matsani. Thaha: wa la tamuddanna, setelah fashbir … wa sabbih. Thaha menutup dengan wa rizqu rabbika khairun wa abqa; Al-Hijr dengan wakhfidh janahaka lil mu'minin.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Hijr",
+          "surah_no": 15,
+          "ayat_no": 88,
+          "ref": "15:88"
+        },
+        {
+          "label": "B",
+          "surah": "Taha",
+          "surah_no": 20,
+          "ayat_no": 131,
+          "ref": "20:131"
+        }
+      ]
+    },
+    {
+      "id": "14.15",
+      "halaman": 6,
+      "judul": "Wakhfidh janahaka (liman ittaba'aka minal) mu'minin",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Asy-Syu'ara': ada 'asyiratakal aqrabin sebelumnya → liman ittaba'aka minal mu'minin. Al-Hijr: lil mu'minin saja. Al-Hijr didahului wa la tahzan 'alaihim.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Hijr",
+          "surah_no": 15,
+          "ayat_no": 88,
+          "ref": "15:88"
+        },
+        {
+          "label": "B",
+          "surah": "Ash-Shu'ara",
+          "surah_no": 26,
+          "ayat_no": 215,
+          "ref": "26:215"
+        }
+      ]
+    },
+    {
+      "id": "14.16",
+      "halaman": 7,
+      "judul": "Yunazzilul mala'ikata bir- ruhi / Yulqir- ruha min amrihi 'ala man yasya'u min 'ibadih",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "An-Nahl: yunazzilul mala'ikata bir-ruh … an andziru (isi peringatannya tauhid). Ghafir: yulqir-ruh … liyundzira yaumat talaq (isi peringatannya hari pertemuan). Ghafir didahului rafi'ud darajati dzul 'arsy.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nahl",
+          "surah_no": 16,
+          "ayat_no": 2,
+          "ref": "16:2"
+        },
+        {
+          "label": "B",
+          "surah": "Ghafir",
+          "surah_no": 40,
+          "ayat_no": 15,
+          "ref": "40:15"
+        }
+      ]
+    },
+    {
+      "id": "14.17",
+      "halaman": 7,
+      "judul": "(Khalaqal insana / anna khalaqnahu) min nuthfatin fa idza huwa khashimun mubin",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "An-Nahl: khalaqal insana min nuthfah (kabar). Yasin: awalam yaral insanu anna khalaqnahu min nuthfah (teguran). Yasin berlanjut ke debat tulang yang hancur.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nahl",
+          "surah_no": 16,
+          "ayat_no": 4,
+          "ref": "16:4"
+        },
+        {
+          "label": "B",
+          "surah": "Ya-Sin",
+          "surah_no": 36,
+          "ayat_no": 77,
+          "ref": "36:77"
+        }
+      ]
+    },
+    {
+      "id": "14.18",
+      "halaman": 8,
+      "judul": "Inna fi dzalika la-ayatan / la- ayatin liqaumin …",
+      "jumlah_ayat": 6,
+      "catatan": null,
+      "kunci_ingatan": "Jamak hanya yang ada musakhkharat: ayat 12 (bintang-bintang) dan 79 (burung). Sisanya la-ayatan. Penutup: 11 yatafakkarun, 12 ya'qilun, 13 yadzdzakkarun | 65 yasma'un, 67 ya'qilun, 69 yatafakkarun | 79 yu'minun. Trio pertama dibuka dan trio kedua ditutup dengan yatafakkarun; ya'qilun selalu di tengah.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nahl",
+          "surah_no": 16,
+          "ayat_no": 11,
+          "ref": "16:11"
+        },
+        {
+          "label": "B",
+          "surah": "An-Nahl",
+          "surah_no": 16,
+          "ayat_no": 12,
+          "ref": "16:12"
+        },
+        {
+          "label": "C",
+          "surah": "An-Nahl",
+          "surah_no": 16,
+          "ayat_no": 13,
+          "ref": "16:13"
+        },
+        {
+          "label": "D",
+          "surah": "An-Nahl",
+          "surah_no": 16,
+          "ayat_no": 67,
+          "ref": "16:67"
+        },
+        {
+          "label": "E",
+          "surah": "An-Nahl",
+          "surah_no": 16,
+          "ayat_no": 69,
+          "ref": "16:69"
+        },
+        {
+          "label": "F",
+          "surah": "An-Nahl",
+          "surah_no": 16,
+          "ayat_no": 79,
+          "ref": "16:79"
+        }
+      ]
+    },
+    {
+      "id": "14.19",
+      "halaman": 8,
+      "judul": "Lita'kulu minhu … mawakhira fihi wa litabtaghu / Min kullin ta'kuluna … fihi mawakhira litabtaghu",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "An-Nahl serba \"kata kerja dulu\": ta'kulu minhu, tastakhriju minhu, mawakhira fihi, wa litabtaghu. Fathir serba \"keterangan dulu\": min kullin ta'kuluna, fihi mawakhira, litabtaghu. An-Nahl dibuka wa huwal ladzi sakhkharal bahra; Fathir dibuka wa ma yastawil bahrani.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nahl",
+          "surah_no": 16,
+          "ayat_no": 14,
+          "ref": "16:14"
+        },
+        {
+          "label": "B",
+          "surah": "Fatir",
+          "surah_no": 35,
+          "ayat_no": 12,
+          "ref": "35:12"
+        }
+      ]
+    },
+    {
+      "id": "14.20",
+      "halaman": 9,
+      "judul": "Wa alqa / Wa ja'alna fil ardhi rawasiya an tamida bikum / bihim",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "An-Nahl dan Luqman: wa alqa … bikum. Al-Anbiya': wa ja'alna … bihim. Yang memakai subulan dan yahtadun: An-Nahl (wa subulan la'allakum tahtadun) dan Al-Anbiya' (fijajan subulan la'allahum yahtadun). Luqman berbeda sendiri: wa batstsa fiha min kulli dabbah.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nahl",
+          "surah_no": 16,
+          "ayat_no": 15,
+          "ref": "16:15"
+        },
+        {
+          "label": "B",
+          "surah": "Luqman",
+          "surah_no": 31,
+          "ayat_no": 10,
+          "ref": "31:10"
+        },
+        {
+          "label": "C",
+          "surah": "Al-Anbya",
+          "surah_no": 21,
+          "ayat_no": 31,
+          "ref": "21:31"
+        }
+      ]
+    },
+    {
+      "id": "14.21",
+      "halaman": 9,
+      "judul": "Madza anzala rabbukum? Qalu asathirul awwalin / Qalu khairan",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Kafir: qalu asathirul awwalin (rafa', tidak mengakui ada yang diturunkan). Takwa: qalu khairan (nashab, berarti anzala khairan). Pertanyaan untuk orang kafir dibuka wa idza qila lahum; untuk orang bertakwa wa qila lilladzinattaqau. Lilladzina ahsanu fi hadzihid dunya hasanah juga ada di Az-Zumar 10, lalu wa ardhullahi wasi'ah.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nahl",
+          "surah_no": 16,
+          "ayat_no": 24,
+          "ref": "16:24"
+        },
+        {
+          "label": "B",
+          "surah": "An-Nahl",
+          "surah_no": 16,
+          "ayat_no": 30,
+          "ref": "16:30"
+        }
+      ]
+    },
+    {
+      "id": "14.22",
+      "halaman": 9,
+      "judul": "(Fa)dkhulu abwaba jahannama khalidina fiha fa(la)bi'sa matswal mutakabbirin",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Falabi'sa (pakai lam) hanya An-Nahl, berpasangan dengan wa lani'ma darul muttaqin satu ayat setelahnya. Pembukanya: An-Nahl fadkhulu, Az-Zumar qiladkhulu, Ghafir udkhulu.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nahl",
+          "surah_no": 16,
+          "ayat_no": 29,
+          "ref": "16:29"
+        },
+        {
+          "label": "B",
+          "surah": "Az-Zumar",
+          "surah_no": 39,
+          "ayat_no": 72,
+          "ref": "39:72"
+        },
+        {
+          "label": "C",
+          "surah": "Ghafir",
+          "surah_no": 40,
+          "ayat_no": 76,
+          "ref": "40:76"
+        }
+      ]
+    },
+    {
+      "id": "14.23",
+      "halaman": 10,
+      "judul": "Sayyi'atu ma 'amilu / ma kasabu",
+      "jumlah_ayat": 4,
+      "catatan": null,
+      "kunci_ingatan": "'Amilu: An-Nahl dan Al-Jatsiyah. Kasabu: Az-Zumar. An-Nahl punya ma kunna na'malu min su' (ayat 28), kata 'amal sudah dipakai mereka sendiri.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nahl",
+          "surah_no": 16,
+          "ayat_no": 34,
+          "ref": "16:34"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Jathiyah",
+          "surah_no": 45,
+          "ayat_no": 33,
+          "ref": "45:33"
+        },
+        {
+          "label": "C",
+          "surah": "Az-Zumar",
+          "surah_no": 39,
+          "ayat_no": 48,
+          "ref": "39:48"
+        },
+        {
+          "label": "D",
+          "surah": "Az-Zumar",
+          "surah_no": 39,
+          "ayat_no": 51,
+          "ref": "39:51"
+        }
+      ]
+    },
+    {
+      "id": "14.24",
+      "halaman": 10,
+      "judul": "Alladzina shabaru wa 'ala rabbihim yatawakkalun",
+      "jumlah_ayat": 2,
+      "catatan": "Lafaznya identik. Bedakan dari ayat sebelum atau sesudahnya, lihat kunci.",
+      "kunci_ingatan": "Ayat kembar. An-Nahl: didahului hajaru … fid dunya hasanah … wa la-ajrul akhirati akbar. Al-'Ankabut: didahului amanu wa 'amilush shalihat … minal jannati ghurafa … ni'ma ajrul 'amilin.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nahl",
+          "surah_no": 16,
+          "ayat_no": 42,
+          "ref": "16:42"
+        },
+        {
+          "label": "B",
+          "surah": "Al-'Ankabut",
+          "surah_no": 29,
+          "ayat_no": 59,
+          "ref": "29:59"
+        }
+      ]
+    },
+    {
+      "id": "14.25",
+      "halaman": 10,
+      "judul": "Liyakfuru bima ataynahum f a t a m a t t a ' u f a sa u fa t a ' l amun / wa liyatamatta'u fasaufa ya'lamun",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Al-'Ankabut: idza hum yusyrikun (semua) → wa liyatamatta'u fasaufa ya'lamun. An-Nahl dan Ar-Rum: idza fariqun (sebagian) → fatamatta'u fasaufa ta'lamun. An-Nahl minkum, Ar-Rum minhum.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nahl",
+          "surah_no": 16,
+          "ayat_no": 55,
+          "ref": "16:55"
+        },
+        {
+          "label": "B",
+          "surah": "Ar-Rum",
+          "surah_no": 30,
+          "ayat_no": 34,
+          "ref": "30:34"
+        },
+        {
+          "label": "C",
+          "surah": "Al-'Ankabut",
+          "surah_no": 29,
+          "ayat_no": 66,
+          "ref": "29:66"
+        }
+      ]
+    },
+    {
+      "id": "14.26",
+      "halaman": 11,
+      "judul": "Wa idza busysyira ahaduhum bil untsa / bima dharaba lir- rahmani matsalan",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "An-Nahl: bil untsa (lugas). Az-Zukhruf: bima dharaba lir-rahmani matsalan (menunjuk klaim di ayat sebelumnya). Az-Zukhruf memakai nama Ar-Rahman, yang memang sering muncul di surah itu.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nahl",
+          "surah_no": 16,
+          "ayat_no": 58,
+          "ref": "16:58"
+        },
+        {
+          "label": "B",
+          "surah": "Az-Zukhruf",
+          "surah_no": 43,
+          "ayat_no": 17,
+          "ref": "43:17"
+        }
+      ]
+    },
+    {
+      "id": "14.27",
+      "halaman": 11,
+      "judul": "Wa lillahil / Wa lahul matsalul a'la (fis samawati wal ardh) wa huwal 'azizul hakim",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "An-Nahl: matsalus sau' ↔ wa lillahil matsalul a'la (kontras). Ar-Rum: wa lahu man fis samawati wal ardh (ayat 26) → wa lahul matsalul a'la fis samawati wal ardh.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nahl",
+          "surah_no": 16,
+          "ayat_no": 60,
+          "ref": "16:60"
+        },
+        {
+          "label": "B",
+          "surah": "Ar-Rum",
+          "surah_no": 30,
+          "ayat_no": 27,
+          "ref": "30:27"
+        }
+      ]
+    },
+    {
+      "id": "14.28",
+      "halaman": 11,
+      "judul": "Walau yu'akhidzullahun nasa bizhulmihim / bima kasabu ma taraka 'alaiha / 'ala zhahriha min dabbah",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "An-Nahl pendek-pendek: bizhulmihim … 'alaiha. Fathir panjang-panjang: bima kasabu … 'ala zhahriha. An-Nahl didahului kisah anak perempuan yang dikubur, zhulm yang paling nyata.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nahl",
+          "surah_no": 16,
+          "ayat_no": 61,
+          "ref": "16:61"
+        },
+        {
+          "label": "B",
+          "surah": "Fatir",
+          "surah_no": 35,
+          "ayat_no": 45,
+          "ref": "35:45"
+        }
+      ]
+    },
+    {
+      "id": "14.29",
+      "halaman": 12,
+      "judul": "Nusqikum mimma fi b u t h u n i h i / b u t h u n i h a",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "An-Nahl: buthunihi → labanan khalishan (fokus susu). Al-Mu'minun: buthuniha → fiha … minha … 'alaiha (semua kata gantinya -ha).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nahl",
+          "surah_no": 16,
+          "ayat_no": 66,
+          "ref": "16:66"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Mu'minun",
+          "surah_no": 23,
+          "ayat_no": 21,
+          "ref": "23:21"
+        }
+      ]
+    },
+    {
+      "id": "14.30",
+      "halaman": 12,
+      "judul": "Wa minkum man yuraddu ila ardzalil 'umuri likai la ya'lama (min) ba'di 'ilmin syai'a",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Hajj, ayat yang penuh min (min turab, min nuthfah, min 'alaqah, min mudhghah) → min ba'di 'ilm. An-Nahl → ba'da 'ilm. Al-Hajj juga menambah wa minkum man yutawaffa sebelumnya.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nahl",
+          "surah_no": 16,
+          "ayat_no": 70,
+          "ref": "16:70"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Hajj",
+          "surah_no": 22,
+          "ayat_no": 5,
+          "ref": "22:5"
+        }
+      ]
+    },
+    {
+      "id": "14.31",
+      "halaman": 12,
+      "judul": "Afabil bathili yu'minuna wa bini'matillahi (hum) yakfurun",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "An-Nahl: lakum … lakum … razaqakum (sapaan) → perlu hum yakfurun. Al-'Ankabut: awalam yarau (orang ketiga sejak awal) → yakfurun saja.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nahl",
+          "surah_no": 16,
+          "ayat_no": 72,
+          "ref": "16:72"
+        },
+        {
+          "label": "B",
+          "surah": "Al-'Ankabut",
+          "surah_no": 29,
+          "ayat_no": 67,
+          "ref": "29:67"
+        }
+      ]
+    },
+    {
+      "id": "14.32",
+      "halaman": 13,
+      "judul": "(Wa ja'ala / ansya'a) lakumus sam'a wal abshara wal af'idata la'allakum tasykurun / qalilan ma tasykurun",
+      "jumlah_ayat": 4,
+      "catatan": null,
+      "kunci_ingatan": "Satu-satunya la'allakum tasykurun: An-Nahl, karena dibuka dengan bayi yang baru lahir (la ta'lamuna syai'a). Tiga lainnya qalilan ma tasykurun. Ansya'a lakum hanya di Al-Mu'minun.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nahl",
+          "surah_no": 16,
+          "ayat_no": 78,
+          "ref": "16:78"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Mu'minun",
+          "surah_no": 23,
+          "ayat_no": 78,
+          "ref": "23:78"
+        },
+        {
+          "label": "C",
+          "surah": "As-Sajdah",
+          "surah_no": 32,
+          "ayat_no": 9,
+          "ref": "32:9"
+        },
+        {
+          "label": "D",
+          "surah": "Al-Mulk",
+          "surah_no": 67,
+          "ayat_no": 23,
+          "ref": "67:23"
+        }
+      ]
+    },
+    {
+      "id": "14.33",
+      "halaman": 13,
+      "judul": "A(wa)lam yarau ilath thairi … ma yumsikuhunna illallah / illar rahman",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Mulk: shaffatin wa yaqbidhna (burung yang beristirahat) → illar rahman. An-Nahl: musakhkharatin fi jawwis sama' → illallah. An-Nahl alam (tanpa wawu), Al-Mulk awalam.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nahl",
+          "surah_no": 16,
+          "ayat_no": 79,
+          "ref": "16:79"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Mulk",
+          "surah_no": 67,
+          "ayat_no": 19,
+          "ref": "67:19"
+        }
+      ]
+    },
+    {
+      "id": "14.34",
+      "halaman": 14,
+      "judul": "Wa yauma nab'atsu min / fi kulli ummatin syahidan …",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 84: min kulli ummah → tsumma la yu'dzanu (nasib orang kafir). Ayat 89: fi kulli ummah → wa ji'na bika (kemuliaan Nabi), lalu wa nazzalna 'alaikal kitab.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nahl",
+          "surah_no": 16,
+          "ayat_no": 84,
+          "ref": "16:84"
+        },
+        {
+          "label": "B",
+          "surah": "An-Nahl",
+          "surah_no": 16,
+          "ayat_no": 89,
+          "ref": "16:89"
+        }
+      ]
+    },
+    {
+      "id": "14.35",
+      "halaman": 14,
+      "judul": "Wa hudan (wa rahmatan) wa busyra lil muslimin",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 89 (suasana anugerah): hudan wa rahmatan wa busyra. Ayat 102 (suasana bantahan, dibuka qul nazzalahu ruhul qudus): hudan wa busyra.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nahl",
+          "surah_no": 16,
+          "ayat_no": 89,
+          "ref": "16:89"
+        },
+        {
+          "label": "B",
+          "surah": "An-Nahl",
+          "surah_no": 16,
+          "ayat_no": 102,
+          "ref": "16:102"
+        }
+      ]
+    },
+    {
+      "id": "14.36",
+      "halaman": 14,
+      "judul": "Ajrahum bi ahsani ma / alladzi kanu ya'malun",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Az-Zumar: alladzi dua kali (aswa'al ladzi 'amilu … bi ahsanil ladzi kanu ya'malun), karena didahului walladzi ja'a bish shidq. An-Nahl: ma (ma 'indakum … bi ahsani ma kanu ya'malun). Al-'Ankabut 7: lanukaffiranna 'anhum sayyi'atihim wa lanajziyannahum ahsanal ladzi kanu ya'malun, tanpa ajrahum bi.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nahl",
+          "surah_no": 16,
+          "ayat_no": 96,
+          "ref": "16:96"
+        },
+        {
+          "label": "B",
+          "surah": "An-Nahl",
+          "surah_no": 16,
+          "ayat_no": 97,
+          "ref": "16:97"
+        },
+        {
+          "label": "C",
+          "surah": "Az-Zumar",
+          "surah_no": 39,
+          "ayat_no": 35,
+          "ref": "39:35"
+        }
+      ]
+    },
+    {
+      "id": "14.37",
+      "halaman": 15,
+      "judul": "Tsumma inna rabbaka lilladzina … inna rabbaka min ba'diha laghafurun rahim",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "110: hajaru … futinu … jahadu wa shabaru (empat kata kerja, kisah hijrah). 119: 'amilus su'a bijahalah … tabu … wa ashlahu (kisah taubat). Ayat 110 min ba'di ma futinu, ayat 119 min ba'di dzalika.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nahl",
+          "surah_no": 16,
+          "ayat_no": 110,
+          "ref": "16:110"
+        },
+        {
+          "label": "B",
+          "surah": "An-Nahl",
+          "surah_no": 16,
+          "ayat_no": 119,
+          "ref": "16:119"
+        }
+      ]
+    },
+    {
+      "id": "14.38",
+      "halaman": 15,
+      "judul": "Wa la tahzan 'alaihim wa la taku / takun fi dhaiqin mimma yamkurun",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "An-Nahl: wa la taku (huruf dibuang), satu surah dengan lam yaku minal musyrikin (ayat 120). An-Naml: wa la takun (lengkap). An-Nahl dibuka washbir wa ma shabruka illa billah.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nahl",
+          "surah_no": 16,
+          "ayat_no": 127,
+          "ref": "16:127"
+        },
+        {
+          "label": "B",
+          "surah": "An-Naml",
+          "surah_no": 27,
+          "ayat_no": 70,
+          "ref": "27:70"
+        }
+      ]
+    }
+  ]
+}

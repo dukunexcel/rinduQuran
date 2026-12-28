@@ -1,0 +1,1677 @@
+{
+  "juz": 8,
+  "judul": "Peta Ayat Mirip Juz 8",
+  "sumber": "Ibnul Fadani · Ensiklopedia Ayat Mutasyabihat",
+  "sumber_teks_arab": "Mushaf Utsmani riwayat Hafsh 'an 'Ashim (diambil otomatis via referensi surah:ayat)",
+  "total_kelompok": 59,
+  "kelompok": [
+    {
+      "id": "8.01",
+      "halaman": 3,
+      "judul": "Wa kadzalika ja'alna li kulli nabiyyin 'aduwwan …",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-An'am merinci siapa musuhnya (syayathinal insi wal jinn) dan apa kerjanya (saling membisikkan kata-kata indah). Al-Furqan cukup minal mujrimin, lalu menghibur Nabi: wa kafa bi rabbika hadiyan wa nashira.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-An'am",
+          "surah_no": 6,
+          "ayat_no": 112,
+          "ref": "6:112"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Furqan",
+          "surah_no": 25,
+          "ayat_no": 31,
+          "ref": "25:31"
+        }
+      ]
+    },
+    {
+      "id": "8.02",
+      "halaman": 3,
+      "judul": "Wa lau sya'a (rabbuka / A l l a h u ) m a fa ' a l u h u fa dzarhum wa ma yaftarun",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 112 (musuh para nabi) = rabbuka. Ayat 137 (berhala dan sesaji, ja'alu lillah) = Allah. Ikuti nama yang paling dekat di atasnya.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-An'am",
+          "surah_no": 6,
+          "ayat_no": 112,
+          "ref": "6:112"
+        },
+        {
+          "label": "B",
+          "surah": "Al-An'am",
+          "surah_no": 6,
+          "ayat_no": 137,
+          "ref": "6:137"
+        }
+      ]
+    },
+    {
+      "id": "8.03",
+      "halaman": 3,
+      "judul": "In yattabi'una illazh-zhanna wa in hum illa yakhrushun",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Al-An'am 116 dan Yunus 66 kembar: \"mereka\" (yattabi'una … hum … yakhrushun). Al-An'am 148 ada qul-nya, maka berubah jadi \"kalian\": tattabi'una … antum … takhrushun.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-An'am",
+          "surah_no": 6,
+          "ayat_no": 116,
+          "ref": "6:116"
+        },
+        {
+          "label": "B",
+          "surah": "Yunus",
+          "surah_no": 10,
+          "ayat_no": 66,
+          "ref": "10:66"
+        },
+        {
+          "label": "C",
+          "surah": "Al-An'am",
+          "surah_no": 6,
+          "ayat_no": 148,
+          "ref": "6:148"
+        }
+      ]
+    },
+    {
+      "id": "8.04",
+      "halaman": 4,
+      "judul": "Inna rabbaka huwa a'lamu (man yadhillu / bi man dhalla) 'an sabilih",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Al-An'am sendirian tanpa ba': a'lamu man yadhillu. Di Al-Qalam dan An-Najm: a'lamu bi man dhalla. Tambahan untuk An-Najm: ujungnya bi manihtada.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-An'am",
+          "surah_no": 6,
+          "ayat_no": 117,
+          "ref": "6:117"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Qalam",
+          "surah_no": 68,
+          "ayat_no": 7,
+          "ref": "68:7"
+        },
+        {
+          "label": "C",
+          "surah": "An-Najm",
+          "surah_no": 53,
+          "ayat_no": 30,
+          "ref": "53:30"
+        }
+      ]
+    },
+    {
+      "id": "8.05",
+      "halaman": 4,
+      "judul": "Kadzalika zuyyina lil- (kafirina / musrifina) ma kanu ya'malun",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Gelap-terang (iman lawan kafir) = lil-kafirin. Lupa setelah ditolong = lil-musrifin.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-An'am",
+          "surah_no": 6,
+          "ayat_no": 122,
+          "ref": "6:122"
+        },
+        {
+          "label": "B",
+          "surah": "Yunus",
+          "surah_no": 10,
+          "ayat_no": 12,
+          "ref": "10:12"
+        }
+      ]
+    },
+    {
+      "id": "8.06",
+      "halaman": 4,
+      "judul": "Alam ya'tikum rusulun minkum (yaqushshuna / yatluna) 'alaikum ayati …",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-An'am: yaqushshuna 'alaikum ayati. Az-Zumar: yatluna 'alaikum ayati rabbikum. Al-A'raf: imma ya'tiyannakum … yaqushshuna 'alaikum ayati tanpa yundzirunakum.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-An'am",
+          "surah_no": 6,
+          "ayat_no": 130,
+          "ref": "6:130"
+        },
+        {
+          "label": "B",
+          "surah": "Az-Zumar",
+          "surah_no": 39,
+          "ayat_no": 71,
+          "ref": "39:71"
+        }
+      ]
+    },
+    {
+      "id": "8.07",
+      "halaman": 5,
+      "judul": "(Lam yakun rabbuka muhlika / Ma kana rabbuka li yuhlika) al-qura bi zhulmin wa ahluha (ghafilun / mushlihun)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-An'am = belum diberi peringatan, wa ahluha ghafilun. Hud = orang-orangnya baik, wa ahluha mushlihun.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-An'am",
+          "surah_no": 6,
+          "ayat_no": 131,
+          "ref": "6:131"
+        },
+        {
+          "label": "B",
+          "surah": "Hud",
+          "surah_no": 11,
+          "ayat_no": 117,
+          "ref": "11:117"
+        }
+      ]
+    },
+    {
+      "id": "8.08",
+      "halaman": 5,
+      "judul": "Wa li kullin darajatun mimma 'amilu …",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-An'am: Allah tidak lalai (wa ma rabbuka bi ghafilin). Al-Ahqaf: amal dibayar penuh (wa liyuwaffiyahum a'malahum).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-An'am",
+          "surah_no": 6,
+          "ayat_no": 132,
+          "ref": "6:132"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Ahqaf",
+          "surah_no": 46,
+          "ayat_no": 19,
+          "ref": "46:19"
+        }
+      ]
+    },
+    {
+      "id": "8.09",
+      "halaman": 5,
+      "judul": "(Qul) ya qaumi'malu 'ala makanatikum inni 'amil, (fa)saufa ta'lamun",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Ada qul, ada fa: fasaufa ta'lamun (Al-An'am, Az-Zumar). Hud (Syu'aib bicara sendiri, tanpa qul): saufa ta'lamun.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-An'am",
+          "surah_no": 6,
+          "ayat_no": 135,
+          "ref": "6:135"
+        },
+        {
+          "label": "B",
+          "surah": "Az-Zumar",
+          "surah_no": 39,
+          "ayat_no": 39,
+          "ref": "39:39"
+        },
+        {
+          "label": "C",
+          "surah": "Hud",
+          "surah_no": 11,
+          "ayat_no": 93,
+          "ref": "11:93"
+        }
+      ]
+    },
+    {
+      "id": "8.10",
+      "halaman": 6,
+      "judul": "Wa la yuraddu ba'(suhu / suna) 'anil qaumil mujrimin",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-An'am = \"dia\" (ba'suhu), karena didahului rabbukum. Yusuf = \"Kami\" (ba'suna), karena didahului nashruna.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-An'am",
+          "surah_no": 6,
+          "ayat_no": 147,
+          "ref": "6:147"
+        },
+        {
+          "label": "B",
+          "surah": "Yusuf",
+          "surah_no": 12,
+          "ayat_no": 110,
+          "ref": "12:110"
+        }
+      ]
+    },
+    {
+      "id": "8.11",
+      "halaman": 6,
+      "judul": "(Sayaqulu / Wa qala) alladzina asyraku lau s y a 'a ll a h u ma ( a sy ra k n a / 'abadna min dunihi …)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-An'am: ma asyrakna, sudah jelas syirik, tidak perlu min dunihi, dan penutupnya kadzalika kadzdzaba. An-Nahl: ma 'abadna min dunihi min syai'in nahnu, lalu kadzalika fa'ala.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-An'am",
+          "surah_no": 6,
+          "ayat_no": 148,
+          "ref": "6:148"
+        },
+        {
+          "label": "B",
+          "surah": "An-Nahl",
+          "surah_no": 16,
+          "ayat_no": 35,
+          "ref": "16:35"
+        }
+      ]
+    },
+    {
+      "id": "8.12",
+      "halaman": 6,
+      "judul": "Wa la taqtulu aulada(kum) (min imlaq / khasy-yata imlaq) nahnu narzuqu(kum wa iyyahum / hum wa iyyakum)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Sudah miskin (min imlaq) → kalian dulu: narzuqukum wa iyyahum. Takut miskin (khasy-yata imlaq) → mereka dulu: narzuquhum wa iyyakum.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-An'am",
+          "surah_no": 6,
+          "ayat_no": 151,
+          "ref": "6:151"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Isra",
+          "surah_no": 17,
+          "ayat_no": 31,
+          "ref": "17:31"
+        }
+      ]
+    },
+    {
+      "id": "8.13",
+      "halaman": 7,
+      "judul": "Dzalikum washshakum bihi la'allakum (ta'qilun / tadzakkarun / tattaqun)",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Urutannya: akal, ingat, takwa. Ta'qilun (151), tadzakkarun (152), tattaqun (153). Paham dulu (akal), lalu ingat-ingat (dzikir), lalu jalankan (takwa).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-An'am",
+          "surah_no": 6,
+          "ayat_no": 151,
+          "ref": "6:151"
+        },
+        {
+          "label": "B",
+          "surah": "Al-An'am",
+          "surah_no": 6,
+          "ayat_no": 152,
+          "ref": "6:152"
+        },
+        {
+          "label": "C",
+          "surah": "Al-An'am",
+          "surah_no": 6,
+          "ayat_no": 153,
+          "ref": "6:153"
+        }
+      ]
+    },
+    {
+      "id": "8.14",
+      "halaman": 7,
+      "judul": "Wa la taqrabu malal yatimi … hatta yablugha asyuddahu, wa aufu (al-kaila … / bil-'ahd)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Sesudah asyuddahu: Al-An'am masuk ke takaran (wa aufu al-kaila wal-mizana bil-qisth); Al-Isra' masuk ke janji (wa aufu bil-'ahd).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-An'am",
+          "surah_no": 6,
+          "ayat_no": 152,
+          "ref": "6:152"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Isra",
+          "surah_no": 17,
+          "ayat_no": 34,
+          "ref": "17:34"
+        }
+      ]
+    },
+    {
+      "id": "8.15",
+      "halaman": 7,
+      "judul": "Hal yanzhuruna illa an ta'tiyahumul mala'ikatu au ya'tiya (rabbuka … / amru rabbik)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-An'am panjang: malaikat, rabbuka, ba'dhu ayati rabbik, lalu yauma ya'ti ba'dhu ayati rabbik. An-Nahl pendek: malaikat, amru rabbik.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-An'am",
+          "surah_no": 6,
+          "ayat_no": 158,
+          "ref": "6:158"
+        },
+        {
+          "label": "B",
+          "surah": "An-Nahl",
+          "surah_no": 16,
+          "ayat_no": 33,
+          "ref": "16:33"
+        }
+      ]
+    },
+    {
+      "id": "8.16",
+      "halaman": 8,
+      "judul": "(Innal / Minal) ladzina farraqu dinahum wa kanu syiya'a",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-An'am: innal ladzina, lalu lasta minhum fi syai'. Ar-Rum: minal ladzina (menyambung minal musyrikin di ayat sebelumnya), lalu kullu hizbin bima ladaihim farihun. Al-Mu'minun 53 berekor sama: fataqaththa'u amrahum bainahum zubura, kullu hizbin …",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-An'am",
+          "surah_no": 6,
+          "ayat_no": 159,
+          "ref": "6:159"
+        },
+        {
+          "label": "B",
+          "surah": "Ar-Rum",
+          "surah_no": 30,
+          "ayat_no": 32,
+          "ref": "30:32"
+        }
+      ]
+    },
+    {
+      "id": "8.17",
+      "halaman": 8,
+      "judul": "Man ja'a bil- hasanati falahu ('asyru amtsaliha / khairun minha)",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Hanya Al-An'am menyebut angka: 'asyru amtsaliha. An-Naml dan Al-Qashash: khairun minha. Lalu An-Naml lanjut ke rasa aman (min faza'in yauma'idzin aminun), Al-Qashash lanjut ke balasan keburukan.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-An'am",
+          "surah_no": 6,
+          "ayat_no": 160,
+          "ref": "6:160"
+        },
+        {
+          "label": "B",
+          "surah": "An-Naml",
+          "surah_no": 27,
+          "ayat_no": 89,
+          "ref": "27:89"
+        },
+        {
+          "label": "C",
+          "surah": "Al-Qasas",
+          "surah_no": 28,
+          "ayat_no": 84,
+          "ref": "28:84"
+        }
+      ]
+    },
+    {
+      "id": "8.18",
+      "halaman": 8,
+      "judul": "Wa la taziru waziratun wizra ukhra, tsumma ila rabbikum marji'ukum …",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-An'am: bima kuntum fihi takhtalifun (berselisih). Az-Zumar: bima kuntum ta'malun (beramal), lalu innahu 'alimun bidzatish shudur.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-An'am",
+          "surah_no": 6,
+          "ayat_no": 164,
+          "ref": "6:164"
+        },
+        {
+          "label": "B",
+          "surah": "Az-Zumar",
+          "surah_no": 39,
+          "ayat_no": 7,
+          "ref": "39:7"
+        }
+      ]
+    },
+    {
+      "id": "8.19",
+      "halaman": 9,
+      "judul": "Ja'alakum khala'ifa(l ardh / fil ardh)",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Al-An'am satu-satunya di kelompok ini yang tanpa fi: khala'ifal ardh. Fathir dan Yunus: khala'ifa fil ardh.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-An'am",
+          "surah_no": 6,
+          "ayat_no": 165,
+          "ref": "6:165"
+        },
+        {
+          "label": "B",
+          "surah": "Fatir",
+          "surah_no": 35,
+          "ayat_no": 39,
+          "ref": "35:39"
+        },
+        {
+          "label": "C",
+          "surah": "Yunus",
+          "surah_no": 10,
+          "ayat_no": 14,
+          "ref": "10:14"
+        }
+      ]
+    },
+    {
+      "id": "8.20",
+      "halaman": 9,
+      "judul": "Inna rabbaka (la)sari'ul 'iqab, w a in n a h u la g h a fu r u n rahim",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-An'am (sesudah pahala sepuluh kali lipat) = sari' polos, lam hanya di laghafur. Al-A'raf (sesudah kisah kera) = dua-duanya pakai lam: lasari' dan laghafur.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-An'am",
+          "surah_no": 6,
+          "ayat_no": 165,
+          "ref": "6:165"
+        },
+        {
+          "label": "B",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 167,
+          "ref": "7:167"
+        }
+      ]
+    },
+    {
+      "id": "8.21",
+      "halaman": 9,
+      "judul": "Wa man khaffat mawazinuhu fa ula'ikal ladzina khasiru anfusahum …",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-A'raf: sebabnya (bima kanu bi ayatina yazhlimun). Al-Mu'minun: tempat kembalinya (fi jahannama khalidun).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 9,
+          "ref": "7:9"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Mu'minun",
+          "surah_no": 23,
+          "ayat_no": 103,
+          "ref": "23:103"
+        }
+      ]
+    },
+    {
+      "id": "8.22",
+      "halaman": 10,
+      "judul": "Wa ja'alna lakum fiha ma'ayisy …",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-A'raf diawali wa laqad makkannakum fil ardh dan ditutup teguran qalilan ma tasykurun. Al-Hijr langsung wa ja'alna dan ditutup wa man lastum lahu biraziqin.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 10,
+          "ref": "7:10"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Hijr",
+          "surah_no": 15,
+          "ayat_no": 20,
+          "ref": "15:20"
+        }
+      ]
+    },
+    {
+      "id": "8.23",
+      "halaman": 10,
+      "judul": "Qala (ya Iblisu) ma mana'aka (alla / an) tasjud / ma laka alla takun",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Al-A'raf: tanpa nama, tapi ada la (alla tasjuda idz amartuk). Shad: ya Iblisu ma mana'aka an tasjuda lima khalaqtu biyadayy. Al-Hijr: ya Iblisu ma laka alla takuna ma'as sajidin.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 12,
+          "ref": "7:12"
+        },
+        {
+          "label": "B",
+          "surah": "Sad",
+          "surah_no": 38,
+          "ayat_no": 75,
+          "ref": "38:75"
+        },
+        {
+          "label": "C",
+          "surah": "Al-Hijr",
+          "surah_no": 15,
+          "ayat_no": 32,
+          "ref": "15:32"
+        }
+      ]
+    },
+    {
+      "id": "8.24",
+      "halaman": 10,
+      "judul": "Qala (fahbith / fakhruj) minha …",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Al-A'raf: fahbith minha … fakhruj innaka minash shaghirin. Al-Hijr dan Shad: fakhruj minha fa innaka rajim. Di Al-A'raf, Iblis diusir dua kali (ihbith, lalu ukhruj).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 13,
+          "ref": "7:13"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Hijr",
+          "surah_no": 15,
+          "ayat_no": 34,
+          "ref": "15:34"
+        },
+        {
+          "label": "C",
+          "surah": "Sad",
+          "surah_no": 38,
+          "ayat_no": 77,
+          "ref": "38:77"
+        }
+      ]
+    },
+    {
+      "id": "8.25",
+      "halaman": 11,
+      "judul": "Qala (rabbi fa)anzhirni ila yaumi yub'atsun — qala (fa)innaka minal munzharin",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Al-A'raf serba tanpa: tanpa rabbi, tanpa fa, di permintaan maupun jawaban (anzhirni … innaka). Al-Hijr dan Shad serba lengkap: rabbi fa-anzhirni … fa-innaka.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 14,
+          "ref": "7:14"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Hijr",
+          "surah_no": 15,
+          "ayat_no": 36,
+          "ref": "15:36"
+        },
+        {
+          "label": "C",
+          "surah": "Sad",
+          "surah_no": 38,
+          "ayat_no": 79,
+          "ref": "38:79"
+        }
+      ]
+    },
+    {
+      "id": "8.26",
+      "halaman": 11,
+      "judul": "Qala (fa bima / rabbi bima) aghwaitani … / fa bi 'izzatika",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Al-A'raf: fa bima aghwaitani la-aq'udanna lahum shirathakal mustaqim. Al-Hijr: rabbi bima aghwaitani la-uzayyinanna. Shad: fa bi 'izzatika la-ughwiyannahum. Ikuti pola ayat 14 di surahnya masing-masing: kalau di sana ada rabbi, di sini juga.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 16,
+          "ref": "7:16"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Hijr",
+          "surah_no": 15,
+          "ayat_no": 39,
+          "ref": "15:39"
+        },
+        {
+          "label": "C",
+          "surah": "Sad",
+          "surah_no": 38,
+          "ayat_no": 82,
+          "ref": "38:82"
+        }
+      ]
+    },
+    {
+      "id": "8.27",
+      "halaman": 11,
+      "judul": "La-amla'anna jahannama (minkum / minka wa mimman tabi'aka minhum / minal jinnati wan nas) ajma'in",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Al-A'raf: la man tabi'aka minhum la-amla'anna jahannama minkum ajma'in. Shad: minka wa mimman tabi'aka minhum ajma'in. Hud: minal jinnati wan nasi ajma'in.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 18,
+          "ref": "7:18"
+        },
+        {
+          "label": "B",
+          "surah": "Sad",
+          "surah_no": 38,
+          "ayat_no": 85,
+          "ref": "38:85"
+        },
+        {
+          "label": "C",
+          "surah": "Hud",
+          "surah_no": 11,
+          "ayat_no": 119,
+          "ref": "11:119"
+        }
+      ]
+    },
+    {
+      "id": "8.28",
+      "halaman": 12,
+      "judul": "Li kulli ummatin ajal, (fa)idza ja'a ajaluhum (fa)la yasta'khiruna sa'atan wa la yastaqdimun",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Yunus sendirian: idza tanpa fa di depan, tapi fala di belakang (idza ja'a ajaluhum fala yasta'khirun). Al-A'raf dan An-Nahl: fa idza … la yasta'khirun. Saba' 30: la tasta'khiruna 'anhu sa'atan wa la tastaqdimun (orang kedua, dengan 'anhu).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 34,
+          "ref": "7:34"
+        },
+        {
+          "label": "B",
+          "surah": "Yunus",
+          "surah_no": 10,
+          "ayat_no": 49,
+          "ref": "10:49"
+        },
+        {
+          "label": "C",
+          "surah": "An-Nahl",
+          "surah_no": 16,
+          "ayat_no": 61,
+          "ref": "16:61"
+        }
+      ]
+    },
+    {
+      "id": "8.29",
+      "halaman": 12,
+      "judul": "('Atihim / Fazidhu) 'adzaban dhi'fan (minan nar / fin nar)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-A'raf: fa atihim 'adzaban dhi'fan minan nar. Shad: fazidhu 'adzaban dhi'fan fin nar.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 38,
+          "ref": "7:38"
+        },
+        {
+          "label": "B",
+          "surah": "Sad",
+          "surah_no": 38,
+          "ayat_no": 61,
+          "ref": "38:61"
+        }
+      ]
+    },
+    {
+      "id": "8.30",
+      "halaman": 12,
+      "judul": "Fadzuqul 'adzaba bima kuntum (taksibun / takfurun)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-A'raf 39 (saling menyalahkan, azab dibagi sesuai dosa) = taksibun. Al-Anfal 35 (shalat siulan dan tepukan) = takfurun, sama dengan Ali 'Imran 106, Al-An'am 30, Al-Ahqaf 34.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 39,
+          "ref": "7:39"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Anfal",
+          "surah_no": 8,
+          "ayat_no": 35,
+          "ref": "8:35"
+        }
+      ]
+    },
+    {
+      "id": "8.31",
+      "halaman": 13,
+      "judul": "Wa naza'na ma fi shudurihim min ghillin (ikhwanan)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Hijr: min ghillin ikhwanan 'ala sururin mutaqabilin (persaudaraan). Al-A'raf: min ghillin tajri min tahtihimul anhar (sungai). Kata ikhwan hanya di Al-Hijr.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 43,
+          "ref": "7:43"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Hijr",
+          "surah_no": 15,
+          "ayat_no": 47,
+          "ref": "15:47"
+        }
+      ]
+    },
+    {
+      "id": "8.32",
+      "halaman": 13,
+      "judul": "(An tilkumul / Wa tilkal) jannatu (allati) uritstumuha bima kuntum ta'malun",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-A'raf: wa nudu an tilkumul jannatu uritstumuha (ada seruan, ada -kum). Az-Zukhruf: wa tilkal jannatullati uritstumuha (ada allati).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 43,
+          "ref": "7:43"
+        },
+        {
+          "label": "B",
+          "surah": "Az-Zukhruf",
+          "surah_no": 43,
+          "ayat_no": 72,
+          "ref": "43:72"
+        }
+      ]
+    },
+    {
+      "id": "8.33",
+      "halaman": 13,
+      "judul": "Wa nada ashhabul (jannati ashhaban nar / nari ashhabal jannah)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 44: surga dulu, mereka bertanya fahal wajadtum. Ayat 50: neraka dulu, mereka meminta afidhu 'alaina minal ma'. Yang di neraka minta air, yang di surga bertanya.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 44,
+          "ref": "7:44"
+        },
+        {
+          "label": "B",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 50,
+          "ref": "7:50"
+        }
+      ]
+    },
+    {
+      "id": "8.34",
+      "halaman": 14,
+      "judul": "Wa hum bil- akhirati (hum) kafirun",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Hud ada hum dua kali: wa hum bil-akhirati hum kafirun. Al-A'raf sekali saja.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 45,
+          "ref": "7:45"
+        },
+        {
+          "label": "B",
+          "surah": "Hud",
+          "surah_no": 11,
+          "ayat_no": 19,
+          "ref": "11:19"
+        }
+      ]
+    },
+    {
+      "id": "8.35",
+      "halaman": 14,
+      "judul": "Khalaqas samawati wal ardha (wa ma bainahuma) fi sittati ayyamin tsummastawa 'alal 'arsy",
+      "jumlah_ayat": 5,
+      "catatan": null,
+      "kunci_ingatan": "Al-A'raf dan Yunus kembar sampai 'alal 'arsy. Sesudahnya Al-A'raf: yughsyil lailan nahar; Yunus: yudabbirul amr. Yang memakai wa ma bainahuma: As-Sajdah dan Al-Furqan.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 54,
+          "ref": "7:54"
+        },
+        {
+          "label": "B",
+          "surah": "Yunus",
+          "surah_no": 10,
+          "ayat_no": 3,
+          "ref": "10:3"
+        },
+        {
+          "label": "C",
+          "surah": "As-Sajdah",
+          "surah_no": 32,
+          "ayat_no": 4,
+          "ref": "32:4"
+        },
+        {
+          "label": "D",
+          "surah": "Al-Furqan",
+          "surah_no": 25,
+          "ayat_no": 59,
+          "ref": "25:59"
+        },
+        {
+          "label": "E",
+          "surah": "Al-Hadid",
+          "surah_no": 57,
+          "ayat_no": 4,
+          "ref": "57:4"
+        }
+      ]
+    },
+    {
+      "id": "8.36",
+      "halaman": 15,
+      "judul": "Tadharru'an wa (khufyah / khifah)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Awal surah, doa: ud'u rabbakum tadharru'an wa khufyah. Akhir surah, dzikir: wadzkur rabbaka fi nafsika tadharru'an wa khifah. Hurufnya hanya beda fa bertukar tempat dengan ya, jadi hati-hati.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 55,
+          "ref": "7:55"
+        },
+        {
+          "label": "B",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 205,
+          "ref": "7:205"
+        }
+      ]
+    },
+    {
+      "id": "8.37",
+      "halaman": 15,
+      "judul": "Wa huwalladzi (yursilu / arsala) ar-riyah …",
+      "jumlah_ayat": 4,
+      "catatan": null,
+      "kunci_ingatan": "Bentuk sekarang (yursilu): Al-A'raf dan Ar-Rum. Bentuk lampau (arsala): Al-Furqan dan Fathir.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 57,
+          "ref": "7:57"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Furqan",
+          "surah_no": 25,
+          "ayat_no": 48,
+          "ref": "25:48"
+        },
+        {
+          "label": "C",
+          "surah": "Ar-Rum",
+          "surah_no": 30,
+          "ayat_no": 48,
+          "ref": "30:48"
+        },
+        {
+          "label": "D",
+          "surah": "Fatir",
+          "surah_no": 35,
+          "ayat_no": 9,
+          "ref": "35:9"
+        }
+      ]
+    },
+    {
+      "id": "8.38",
+      "halaman": 15,
+      "judul": "(Wa)laqad arsalna Nuhan ila qaumihi (fa qala / inni lakum)",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Al-A'raf: laqad tanpa wa, dan ditutup inni akhafu 'alaikum 'adzaba yaumin 'azhim. Al-Mu'minun: wa laqad, ditutup afala tattaqun. Hud: wa laqad … inni lakum nadzirun mubin.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 59,
+          "ref": "7:59"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Mu'minun",
+          "surah_no": 23,
+          "ayat_no": 23,
+          "ref": "23:23"
+        },
+        {
+          "label": "C",
+          "surah": "Hud",
+          "surah_no": 11,
+          "ayat_no": 25,
+          "ref": "11:25"
+        }
+      ]
+    },
+    {
+      "id": "8.39",
+      "halaman": 16,
+      "judul": "(Fa)qalal mala'u (alladzina kafaru) min qaumihi …",
+      "jumlah_ayat": 4,
+      "catatan": null,
+      "kunci_ingatan": "Al-A'raf: qala tanpa fa. Hud dan Al-Mu'minun: fa qala. Di Al-A'raf sendiri, kaum Nuh cukup al- mala'u min qaumihi; kaum Hud ditambah alladzina kafaru.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 60,
+          "ref": "7:60"
+        },
+        {
+          "label": "B",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 66,
+          "ref": "7:66"
+        },
+        {
+          "label": "C",
+          "surah": "Hud",
+          "surah_no": 11,
+          "ayat_no": 27,
+          "ref": "11:27"
+        },
+        {
+          "label": "D",
+          "surah": "Al-Mu'minun",
+          "surah_no": 23,
+          "ayat_no": 24,
+          "ref": "23:24"
+        }
+      ]
+    },
+    {
+      "id": "8.40",
+      "halaman": 16,
+      "judul": "Ya qaumi laisa bi (dhalalatun / safahatun) wa lakinni rasulun min rabbil 'alamin",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Jawaban mengikuti tuduhan: Nuh dituduh dhalal, jawabnya dhalalah. Hud dituduh safahah, jawabnya safahah.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 61,
+          "ref": "7:61"
+        },
+        {
+          "label": "B",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 67,
+          "ref": "7:67"
+        }
+      ]
+    },
+    {
+      "id": "8.41",
+      "halaman": 16,
+      "judul": "(Uballighukum / Laqad ablaghtukum) risalat(i) rabbi wa (anshahu / ana … nashih / nashahtu)",
+      "jumlah_ayat": 4,
+      "catatan": null,
+      "kunci_ingatan": "Awal dakwah (Nuh, Hud) = uballighukum. Ujung dakwah, sesudah fa tawalla 'anhum (Shalih, Syu'aib) = laqad ablaghtukum. Satu-satunya risalah tunggal: Shalih. Satu-satunya nashih kata benda: Hud.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 62,
+          "ref": "7:62"
+        },
+        {
+          "label": "B",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 68,
+          "ref": "7:68"
+        },
+        {
+          "label": "C",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 79,
+          "ref": "7:79"
+        },
+        {
+          "label": "D",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 93,
+          "ref": "7:93"
+        }
+      ]
+    },
+    {
+      "id": "8.42",
+      "halaman": 17,
+      "judul": "Fa kadzdzabuhu fa (anjainahu walladzina / najjainahu wa man) ma'ahu fil fulk",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Pasangannya tetap: anjainahu + walladzina (Al-A'raf); najjainahu + wa man (Yunus). Yunus juga punya tambahan wa ja'alnahum khala'if. Asy-Syu'ara' 119: fa anjainahu wa man ma'ahu fil fulkil masyhun. Al-'Ankabut 15: fa anjainahu wa ashhabas safinah.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 64,
+          "ref": "7:64"
+        },
+        {
+          "label": "B",
+          "surah": "Yunus",
+          "surah_no": 10,
+          "ayat_no": 73,
+          "ref": "10:73"
+        }
+      ]
+    },
+    {
+      "id": "8.43",
+      "halaman": 17,
+      "judul": "Wa ila 'Adin akhahum Huda … ma lakum min ilahin ghairuh, (afala tattaqun / in antum illa muftarun)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-A'raf: afala tattaqun. Hud: in antum illa muftarun.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 65,
+          "ref": "7:65"
+        },
+        {
+          "label": "B",
+          "surah": "Hud",
+          "surah_no": 11,
+          "ayat_no": 50,
+          "ref": "11:50"
+        }
+      ]
+    },
+    {
+      "id": "8.44",
+      "halaman": 17,
+      "judul": "Wadzkuru idz ja'alakum k h u l a f a 'a m i n ba ' d i ( q a u m i Nuh / 'Ad)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "'Ad diingatkan min ba'di qaumi Nuh dan ditutup la'allakum tuflihun. Tsamud diingatkan min ba'di 'Ad dan ditutup wa la ta'tsau fil ardhi mufsidin.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 69,
+          "ref": "7:69"
+        },
+        {
+          "label": "B",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 74,
+          "ref": "7:74"
+        }
+      ]
+    },
+    {
+      "id": "8.45",
+      "halaman": 18,
+      "judul": "Fa'tina bima ta'iduna in kunta minash shadiqin",
+      "jumlah_ayat": 3,
+      "catatan": "Potongan yang ditampilkan sama persis. Bedanya ada di bagian yang dipotong (…), lihat kunci.",
+      "kunci_ingatan": "Al-A'raf: a ji'tana lina'budallaha wahdah. Al-Ahqaf: a ji'tana lita'fikana 'an alihatina. Hud: ya Nuhu qad jadaltana. Dua yang diawali a ji'tana sama-sama kaum Hud.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 70,
+          "ref": "7:70"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Ahqaf",
+          "surah_no": 46,
+          "ayat_no": 22,
+          "ref": "46:22"
+        },
+        {
+          "label": "C",
+          "surah": "Hud",
+          "surah_no": 11,
+          "ayat_no": 32,
+          "ref": "11:32"
+        }
+      ]
+    },
+    {
+      "id": "8.46",
+      "halaman": 18,
+      "judul": "Asma'un sammaitumuha antum wa aba'ukum ma (nazzala / anzala)llahu biha min sulthan",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Al-A'raf, yang pertama dalam urutan mushaf, satu-satunya di kelompok ini yang nazzala. Yusuf dan An-Najm: anzala.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 71,
+          "ref": "7:71"
+        },
+        {
+          "label": "B",
+          "surah": "Yusuf",
+          "surah_no": 12,
+          "ayat_no": 40,
+          "ref": "12:40"
+        },
+        {
+          "label": "C",
+          "surah": "An-Najm",
+          "surah_no": 53,
+          "ayat_no": 23,
+          "ref": "53:23"
+        }
+      ]
+    },
+    {
+      "id": "8.47",
+      "halaman": 18,
+      "judul": "Fantazhiru inni ma'akum minal muntazhirin",
+      "jumlah_ayat": 3,
+      "catatan": "Potongan yang ditampilkan sama persis. Bedanya ada di bagian yang dipotong (…), lihat kunci.",
+      "kunci_ingatan": "Ketiganya kembar. Yang membedakan adalah kalimat sebelumnya: min sulthan (Al-A'raf), innamal ghaibu lillah (Yunus 20), qul (Yunus 102).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 71,
+          "ref": "7:71"
+        },
+        {
+          "label": "B",
+          "surah": "Yunus",
+          "surah_no": 10,
+          "ayat_no": 20,
+          "ref": "10:20"
+        },
+        {
+          "label": "C",
+          "surah": "Yunus",
+          "surah_no": 10,
+          "ayat_no": 102,
+          "ref": "10:102"
+        }
+      ]
+    },
+    {
+      "id": "8.48",
+      "halaman": 19,
+      "judul": "Wa la tamassuha bi su'in fa ya'khudzakum 'adzabun (alim / qarib / yaumin 'azhim)",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Al-A'raf: alim. Hud: qarib (tiga hari lagi). Asy-Syu'ara': yaumin 'azhim (karena ada jatah minum per hari).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 73,
+          "ref": "7:73"
+        },
+        {
+          "label": "B",
+          "surah": "Hud",
+          "surah_no": 11,
+          "ayat_no": 64,
+          "ref": "11:64"
+        },
+        {
+          "label": "C",
+          "surah": "Ash-Shu'ara",
+          "surah_no": 26,
+          "ayat_no": 156,
+          "ref": "26:156"
+        }
+      ]
+    },
+    {
+      "id": "8.49",
+      "halaman": 19,
+      "judul": "(Wa) tanhituna (minal) jibala buyutan",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Al-A'raf: wa tanhitunal jibala buyuta, tanpa min, karena min sudah dipakai di min suhuliha. Asy-Syu'ara' dan Al-Hijr: minal jibal.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 74,
+          "ref": "7:74"
+        },
+        {
+          "label": "B",
+          "surah": "Ash-Shu'ara",
+          "surah_no": 26,
+          "ayat_no": 149,
+          "ref": "26:149"
+        },
+        {
+          "label": "C",
+          "surah": "Al-Hijr",
+          "surah_no": 15,
+          "ayat_no": 82,
+          "ref": "15:82"
+        }
+      ]
+    },
+    {
+      "id": "8.50",
+      "halaman": 19,
+      "judul": "(Wa)qalal mala'ulladzina (istakbaru / kafaru) min qaumihi",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Menghadapi orang beriman (75, 88): qala … alladzinastakbaru. Ayat 90 (membujuk sesama kafir): wa qala … alladzina kafaru, dengan wa.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 75,
+          "ref": "7:75"
+        },
+        {
+          "label": "B",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 88,
+          "ref": "7:88"
+        },
+        {
+          "label": "C",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 90,
+          "ref": "7:90"
+        }
+      ]
+    },
+    {
+      "id": "8.51",
+      "halaman": 20,
+      "judul": "Fa akhadzat- humur rajfatu fa ashbahu fi darihim / wa akhadza(t) … ash-shaihatu … fi diyarihim jatsimin",
+      "jumlah_ayat": 4,
+      "catatan": null,
+      "kunci_ingatan": "Gempa = rumah tunggal: ar-rajfah … fi darihim (Al-A'raf). Pekikan = rumah jamak: ash-shaihah … fi diyarihim (Hud). Di Hud: Tsamud akhadza, Madyan akhadzat.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 78,
+          "ref": "7:78"
+        },
+        {
+          "label": "B",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 91,
+          "ref": "7:91"
+        },
+        {
+          "label": "C",
+          "surah": "Hud",
+          "surah_no": 11,
+          "ayat_no": 67,
+          "ref": "11:67"
+        },
+        {
+          "label": "D",
+          "surah": "Hud",
+          "surah_no": 11,
+          "ayat_no": 94,
+          "ref": "11:94"
+        }
+      ]
+    },
+    {
+      "id": "8.52",
+      "halaman": 20,
+      "judul": "Wa Luthan idz qala li qaumihi ( a ta ' t u na / in n a k u m lata'tuna) al- fahisyah …",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Al-A'raf dan An-Naml mulai dengan pertanyaan a ta'tunal fahisyah. Al-'Ankabut mulai dengan pernyataan innakum lata'tunal fahisyah. Lanjutannya: Al-A'raf dan Al-'Ankabut ma sabaqakum biha min ahadin minal 'alamin; An-Naml wa antum tubshirun.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 80,
+          "ref": "7:80"
+        },
+        {
+          "label": "B",
+          "surah": "An-Naml",
+          "surah_no": 27,
+          "ayat_no": 54,
+          "ref": "27:54"
+        },
+        {
+          "label": "C",
+          "surah": "Al-'Ankabut",
+          "surah_no": 29,
+          "ayat_no": 28,
+          "ref": "29:28"
+        }
+      ]
+    },
+    {
+      "id": "8.53",
+      "halaman": 21,
+      "judul": "(Innakum / A innakum) lata'tunar rijala syahwatan min dunin nisa', bal antum qaumun (musrifun / tajhalun)",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Al-A'raf: innakum (tanpa hamzah tanya, riwayat Hafs) … qaumun musrifun (kata benda). An-Naml: a innakum … qaumun tajhalun (kata kerja). Al-'Ankabut: a innakum lata'tunar rijala wa taqtha'unas sabil.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 81,
+          "ref": "7:81"
+        },
+        {
+          "label": "B",
+          "surah": "An-Naml",
+          "surah_no": 27,
+          "ayat_no": 55,
+          "ref": "27:55"
+        },
+        {
+          "label": "C",
+          "surah": "Al-'Ankabut",
+          "surah_no": 29,
+          "ayat_no": 29,
+          "ref": "29:29"
+        }
+      ]
+    },
+    {
+      "id": "8.54",
+      "halaman": 21,
+      "judul": "(Wa / Fa) ma kana jawaba qaumihi illa an qalu (akhrijuhum / akhriju ala Luth / i'tina bi 'adzabillah)",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Ikuti kata sebelumnya: musrifun (kata benda) → wa ma kana; tajhalun dan ta'tuna (kata kerja) → fa ma kana. Al-A'raf akhrijuhum, An-Naml akhriju ala Luth, Al-'Ankabut menantang i'tina bi 'adzabillah.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 82,
+          "ref": "7:82"
+        },
+        {
+          "label": "B",
+          "surah": "An-Naml",
+          "surah_no": 27,
+          "ayat_no": 56,
+          "ref": "27:56"
+        },
+        {
+          "label": "C",
+          "surah": "Al-'Ankabut",
+          "surah_no": 29,
+          "ayat_no": 29,
+          "ref": "29:29"
+        }
+      ]
+    },
+    {
+      "id": "8.55",
+      "halaman": 22,
+      "judul": "Fa anjainahu wa ahlahu illamra'atahu (kanat / qaddarnaha) minal ghabirin",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-A'raf: kanat minal ghabirin. An-Naml: qaddarnaha minal ghabirin.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 83,
+          "ref": "7:83"
+        },
+        {
+          "label": "B",
+          "surah": "An-Naml",
+          "surah_no": 27,
+          "ayat_no": 57,
+          "ref": "27:57"
+        }
+      ]
+    },
+    {
+      "id": "8.56",
+      "halaman": 22,
+      "judul": "Wa amtharna 'alaihim matharan, (fanzhur kaifa kana 'aqibatul mujrimin / fa sa'a matharul mundzarin)",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Al-A'raf: fanzhur kaifa kana 'aqibatul mujrimin. An-Naml dan Asy-Syu'ara': fa sa'a matharul mundzarin.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 84,
+          "ref": "7:84"
+        },
+        {
+          "label": "B",
+          "surah": "An-Naml",
+          "surah_no": 27,
+          "ayat_no": 58,
+          "ref": "27:58"
+        },
+        {
+          "label": "C",
+          "surah": "Ash-Shu'ara",
+          "surah_no": 26,
+          "ayat_no": 173,
+          "ref": "26:173"
+        }
+      ]
+    },
+    {
+      "id": "8.57",
+      "halaman": 22,
+      "judul": "Wa ila Madyana akhahum S y u ' a ib a n (f a ) q a la ya qaumi'budullah …",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Al-A'raf: qad ja'atkum bayyinah, lalu fa aufu al-kaila wal-mizan. Hud: langsung wa la tanqushul mikyala wal-mizan. Al-'Ankabut: fa qala dengan fa, tanpa ma lakum min ilahin ghairuh, lalu warjul yaumal akhir.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 85,
+          "ref": "7:85"
+        },
+        {
+          "label": "B",
+          "surah": "Hud",
+          "surah_no": 11,
+          "ayat_no": 84,
+          "ref": "11:84"
+        },
+        {
+          "label": "C",
+          "surah": "Al-'Ankabut",
+          "surah_no": 29,
+          "ayat_no": 36,
+          "ref": "29:36"
+        }
+      ]
+    },
+    {
+      "id": "8.58",
+      "halaman": 23,
+      "judul": "Wa la tabkhasun nasa asy-ya'ahum wa la (tufsidu fil ardhi ba'da ishlahiha / ta'tsau fil ardhi mufsidin)",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Al-A'raf: fa aufu al-kaila wal-mizan … wa la tufsidu fil ardhi ba'da ishlahiha. Hud: aufu al-mikyala wal-mizana bil-qisth … wa la ta'tsau fil ardhi mufsidin. Asy-Syu'ara' sama dengan ujung Hud.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 85,
+          "ref": "7:85"
+        },
+        {
+          "label": "B",
+          "surah": "Hud",
+          "surah_no": 11,
+          "ayat_no": 85,
+          "ref": "11:85"
+        },
+        {
+          "label": "C",
+          "surah": "Ash-Shu'ara",
+          "surah_no": 26,
+          "ayat_no": 183,
+          "ref": "26:183"
+        }
+      ]
+    },
+    {
+      "id": "8.59",
+      "halaman": 23,
+      "judul": "(Fashbiru / Washbir) hatta y a h k u m a ll a h u (b a i n a na ) , w a huwa khairul hakimin",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-A'raf: fashbiru hatta yahkumallahu bainana. Yunus: washbir hatta yahkumallah, tanpa bainana, dan itu ayat terakhir surah Yunus.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 87,
+          "ref": "7:87"
+        },
+        {
+          "label": "B",
+          "surah": "Yunus",
+          "surah_no": 10,
+          "ayat_no": 109,
+          "ref": "10:109"
+        }
+      ]
+    }
+  ]
+}

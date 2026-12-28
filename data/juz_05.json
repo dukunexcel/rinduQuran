@@ -1,0 +1,641 @@
+{
+  "juz": 5,
+  "judul": "Peta Ayat Mirip Juz 5",
+  "sumber": "Ibnul Fadani · Ensiklopedia Ayat Mutasyabihat",
+  "sumber_teks_arab": "Mushaf Utsmani riwayat Hafsh 'an 'Ashim (diambil otomatis via referensi surah:ayat)",
+  "total_kelompok": 24,
+  "kelompok": [
+    {
+      "id": "5.01",
+      "halaman": 2,
+      "judul": "Muhshinina ghaira musafihin (wa la muttakhidzi akhdan)",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 24 pendek: muhshinina ghaira musafihin. Ayat 25 versi perempuan: muhshanatin ghaira musafihatin wa la muttakhidzati akhdan. Al-Ma'idah 5 versi laki-laki tapi lengkap: … wa la muttakhidzi akhdan.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nisa",
+          "surah_no": 4,
+          "ayat_no": 24,
+          "ref": "4:24"
+        },
+        {
+          "label": "B",
+          "surah": "An-Nisa",
+          "surah_no": 4,
+          "ayat_no": 25,
+          "ref": "4:25"
+        },
+        {
+          "label": "C",
+          "surah": "Al-Ma'idah",
+          "surah_no": 5,
+          "ayat_no": 5,
+          "ref": "5:5"
+        }
+      ]
+    },
+    {
+      "id": "5.02",
+      "halaman": 2,
+      "judul": "Alladzina yabkhaluna wa ya'murunan nasa bil-bukhl",
+      "jumlah_ayat": 2,
+      "catatan": "Potongan yang ditampilkan sama persis. Bedanya ada di bagian yang dipotong (…), lihat kunci. ⟶",
+      "kunci_ingatan": "An-Nisa': kikir + menyembunyikan karunia azab yang menghinakan. Al-Hadid: kikir + berpaling ⟶ Allah Mahakaya lagi Maha Terpuji (tidak butuh mereka).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nisa",
+          "surah_no": 4,
+          "ayat_no": 37,
+          "ref": "4:37"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Hadid",
+          "surah_no": 57,
+          "ayat_no": 24,
+          "ref": "57:24"
+        }
+      ]
+    },
+    {
+      "id": "5.03",
+      "halaman": 2,
+      "judul": "Ayat tayamum: fa-msahu biwujuhikum wa aidikum (minhu)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Ma'idah = ayat wudhu yang lengkap, maka tayamumnya juga lengkap: minhu. An-Nisa' = ayat mabuk dan junub, ringkas, ditutup 'afuwwan ghafura.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nisa",
+          "surah_no": 4,
+          "ayat_no": 43,
+          "ref": "4:43"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Ma'idah",
+          "surah_no": 5,
+          "ayat_no": 6,
+          "ref": "5:6"
+        }
+      ]
+    },
+    {
+      "id": "5.04",
+      "halaman": 3,
+      "judul": "Yuharrifunal kalima 'an mawadhi'ih / min ba'di mawadhi'ih",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Min ba'di hanya di Al-Ma'idah 41, ayat tentang orang-orang yang datang kepada Nabi (lam ya'tuka), yaitu Yahudi sezaman. An-Nisa' 46 dan Al-Ma'idah 13: 'an mawadhi'ih.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nisa",
+          "surah_no": 4,
+          "ayat_no": 46,
+          "ref": "4:46"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Ma'idah",
+          "surah_no": 5,
+          "ayat_no": 13,
+          "ref": "5:13"
+        },
+        {
+          "label": "C",
+          "surah": "Al-Ma'idah",
+          "surah_no": 5,
+          "ayat_no": 41,
+          "ref": "5:41"
+        }
+      ]
+    },
+    {
+      "id": "5.05",
+      "halaman": 3,
+      "judul": "Wa man yusyrik billahi faqadiftara itsman 'azhima / faqad dhalla dhalalan ba'ida",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 48 datang sesudah kisah Yahudi yang mengubah firman, maka iftara (mengada-ada). Ayat 116 datang sesudah kisah munafik, maka dhalla dhalalan ba'ida. Urutan mushaf: iftara dulu, dhalla kemudian.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nisa",
+          "surah_no": 4,
+          "ayat_no": 48,
+          "ref": "4:48"
+        },
+        {
+          "label": "B",
+          "surah": "An-Nisa",
+          "surah_no": 4,
+          "ayat_no": 116,
+          "ref": "4:116"
+        },
+        {
+          "label": "C",
+          "surah": "An-Nisa",
+          "surah_no": 4,
+          "ayat_no": 136,
+          "ref": "4:136"
+        }
+      ]
+    },
+    {
+      "id": "5.06",
+      "halaman": 3,
+      "judul": "Ula'ikal ladzina la'anahumullah ( w a m a n y al 'a ni l lahu / fa ashammahum)",
+      "jumlah_ayat": 2,
+      "catatan": "Potongan yang ditampilkan sama persis. Bedanya ada di bagian yang dipotong (…), lihat kunci.",
+      "kunci_ingatan": "An-Nisa': … wa man yal'anillahu falan tajida lahu nashira. Muhammad: … fa ashammahum wa a'ma abshorahum.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nisa",
+          "surah_no": 4,
+          "ayat_no": 52,
+          "ref": "4:52"
+        },
+        {
+          "label": "B",
+          "surah": "Muhammad",
+          "surah_no": 47,
+          "ayat_no": 23,
+          "ref": "47:23"
+        }
+      ]
+    },
+    {
+      "id": "5.07",
+      "halaman": 4,
+      "judul": "Walladzina amanu wa 'amilush shalihati sanudkhiluhum jannatin … abada",
+      "jumlah_ayat": 2,
+      "catatan": "Potongan yang ditampilkan sama persis. Bedanya ada di bagian yang dipotong (…), lihat kunci.",
+      "kunci_ingatan": "Ayat 57 (sesudah azab orang kafir yang kulitnya diganti) berlanjut ke nikmat: pasangan yang suci dan naungan. Ayat 122 berlanjut ke janji: wa'dallahi haqqa, wa man ashdaqu minallahi qila.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nisa",
+          "surah_no": 4,
+          "ayat_no": 57,
+          "ref": "4:57"
+        },
+        {
+          "label": "B",
+          "surah": "An-Nisa",
+          "surah_no": 4,
+          "ayat_no": 122,
+          "ref": "4:122"
+        }
+      ]
+    },
+    {
+      "id": "5.08",
+      "halaman": 4,
+      "judul": "Wa ma arsalna min rasulin illa …",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "An-Nisa' (tentang orang yang enggan berhukum kepada Rasul): illa liyutha'a, untuk ditaati. Ibrahim (surah tentang dakwah para rasul): illa bilisani qaumih, dengan bahasa kaumnya.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nisa",
+          "surah_no": 4,
+          "ayat_no": 64,
+          "ref": "4:64"
+        },
+        {
+          "label": "B",
+          "surah": "Ibrahim",
+          "surah_no": 14,
+          "ayat_no": 4,
+          "ref": "14:4"
+        }
+      ]
+    },
+    {
+      "id": "5.09",
+      "halaman": 4,
+      "judul": "… alladzina an'amallahu ' a la i h im minan n a b i yy in",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "An-Nisa': fa-ula'ika ma'alladzina (bersama mereka), lalu empat golongan: nabi, shiddiqin, syuhada', shalihin. Maryam: ula'ikalladzina (merekalah), lalu keturunan Adam, Nuh, Ibrahim, Israil.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nisa",
+          "surah_no": 4,
+          "ayat_no": 69,
+          "ref": "4:69"
+        },
+        {
+          "label": "B",
+          "surah": "Maryam",
+          "surah_no": 19,
+          "ayat_no": 58,
+          "ref": "19:58"
+        }
+      ]
+    },
+    {
+      "id": "5.10",
+      "halaman": 5,
+      "judul": "Fa-saufa nu'tihi / wa saufa yu'tillahu … ajran 'azhima",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 74 dan 114 sama persis: fa-saufa nu'tihi, karena keduanya dibuka wa man (syarat). Ayat 146 berbeda: wa saufa yu'tillahul mu'minina, karena sebelumnya fa-ula'ika ma'al mu'minin.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nisa",
+          "surah_no": 4,
+          "ayat_no": 74,
+          "ref": "4:74"
+        },
+        {
+          "label": "B",
+          "surah": "An-Nisa",
+          "surah_no": 4,
+          "ayat_no": 114,
+          "ref": "4:114"
+        },
+        {
+          "label": "C",
+          "surah": "An-Nisa",
+          "surah_no": 4,
+          "ayat_no": 146,
+          "ref": "4:146"
+        }
+      ]
+    },
+    {
+      "id": "5.11",
+      "halaman": 5,
+      "judul": "Al-mustadh'afina minar rijali wan nisa'i wal wildan",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 75 = ajakan berperang demi mereka, lalu doa rabbana akhrijna. Ayat 98 = pengecualian dari ancaman bagi yang tidak berhijrah, lalu la yastathi'una hilah.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nisa",
+          "surah_no": 4,
+          "ayat_no": 75,
+          "ref": "4:75"
+        },
+        {
+          "label": "B",
+          "surah": "An-Nisa",
+          "surah_no": 4,
+          "ayat_no": 98,
+          "ref": "4:98"
+        }
+      ]
+    },
+    {
+      "id": "5.12",
+      "halaman": 5,
+      "judul": "Wa man ashdaqu minallahi hadits a / qila",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 87 = berita kiamat (layajma'annakum), maka hadits a (pembicaraan/berita). Ayat 122 = janji (wa'dallahi haqqa), maka qila, setimbang dengan wa'dan dan haqqan.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nisa",
+          "surah_no": 4,
+          "ayat_no": 87,
+          "ref": "4:87"
+        },
+        {
+          "label": "B",
+          "surah": "An-Nisa",
+          "surah_no": 4,
+          "ayat_no": 122,
+          "ref": "4:122"
+        }
+      ]
+    },
+    {
+      "id": "5.13",
+      "halaman": 6,
+      "judul": "Fa-khudzuhum waqtuluhum haitsu wajadtumuhum / tsaqiftumuhum",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 89 = orang yang tidak mau berhijrah, \"di mana pun kalian menemukan mereka\" (wajadtumuhum). Ayat 91 = orang yang tidak menahan tangan, \"di mana pun kalian menjumpai/menguasai mereka\" (tsaqiftumuhum), lalu wa ula'ikum ja'alna lakum 'alaihim sulthanan mubina.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nisa",
+          "surah_no": 4,
+          "ayat_no": 89,
+          "ref": "4:89"
+        },
+        {
+          "label": "B",
+          "surah": "An-Nisa",
+          "surah_no": 4,
+          "ayat_no": 91,
+          "ref": "4:91"
+        }
+      ]
+    },
+    {
+      "id": "5.14",
+      "halaman": 6,
+      "judul": "Fadhdhalallahul mujahidina … darajatan / ajran 'azhima",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Yang pertama lengkap (bi-amwalihim wa anfusihim) dan dapat darajatan. Yang kedua ringkas dan dapat ajran 'azhima, lalu dirinci: darajatin minhu wa maghfiratan wa rahmah.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nisa",
+          "surah_no": 4,
+          "ayat_no": 95,
+          "ref": "4:95"
+        },
+        {
+          "label": "B",
+          "surah": "An-Nisa",
+          "surah_no": 4,
+          "ayat_no": 95,
+          "ref": "4:95"
+        }
+      ]
+    },
+    {
+      "id": "5.15",
+      "halaman": 6,
+      "judul": "Alladzina tawaffahum / tatawaffahumul mala'ikatu …",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "An-Nisa' dibuka inna dan memakai tawaffahum (satu ta'), lalu dialog \"fima kuntum?\". An-Nahl dua kali tatawaffahum: yang zalim (28) dan yang baik (32).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nisa",
+          "surah_no": 4,
+          "ayat_no": 97,
+          "ref": "4:97"
+        },
+        {
+          "label": "B",
+          "surah": "An-Nahl",
+          "surah_no": 16,
+          "ayat_no": 28,
+          "ref": "16:28"
+        },
+        {
+          "label": "C",
+          "surah": "An-Nahl",
+          "surah_no": 16,
+          "ayat_no": 32,
+          "ref": "16:32"
+        }
+      ]
+    },
+    {
+      "id": "5.16",
+      "halaman": 7,
+      "judul": "Inna anzalna ilaika / 'alaikal kitaba bil-haqq",
+      "jumlah_ayat": 4,
+      "catatan": null,
+      "kunci_ingatan": "Az-Zumar 41 = 'alaika … lin-nasi bil-haqq … wa ma anta 'alaihim biwakil (keringanan). Tiga lainnya ilaika dengan tugas: memutuskan perkara (An-Nisa'), membenarkan kitab sebelumnya (Al-Ma'idah), beribadah dengan ikhlas (Az-Zumar 2).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nisa",
+          "surah_no": 4,
+          "ayat_no": 105,
+          "ref": "4:105"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Ma'idah",
+          "surah_no": 5,
+          "ayat_no": 48,
+          "ref": "5:48"
+        },
+        {
+          "label": "C",
+          "surah": "Az-Zumar",
+          "surah_no": 39,
+          "ayat_no": 2,
+          "ref": "39:2"
+        },
+        {
+          "label": "D",
+          "surah": "Az-Zumar",
+          "surah_no": 39,
+          "ayat_no": 41,
+          "ref": "39:41"
+        }
+      ]
+    },
+    {
+      "id": "5.17",
+      "halaman": 7,
+      "judul": "Faqadihtamala buhtanan wa itsman mubina",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "An-Nisa' = satu orang yang melempar kesalahannya kepada orang tak bersalah (man yaksib), maka ihtamala. Al-Ahzab = orang-orang yang menyakiti mukminin dan mukminat (alladzina), maka ihtamalu.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nisa",
+          "surah_no": 4,
+          "ayat_no": 112,
+          "ref": "4:112"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Ahzab",
+          "surah_no": 33,
+          "ayat_no": 58,
+          "ref": "33:58"
+        }
+      ]
+    },
+    {
+      "id": "5.18",
+      "halaman": 7,
+      "judul": "Wa man yusyaqiq / yusyaqq …",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Idgham (yusyaqq) hanya di Al-Hasyr, di mana yang disebut hanya Allah. Bila ada ar-rasul (An-Nisa') atau wa rasulah (Al-Anfal), qafnya dua: yusyaqiq.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nisa",
+          "surah_no": 4,
+          "ayat_no": 115,
+          "ref": "4:115"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Anfal",
+          "surah_no": 8,
+          "ayat_no": 13,
+          "ref": "8:13"
+        },
+        {
+          "label": "C",
+          "surah": "Al-Hashr",
+          "surah_no": 59,
+          "ayat_no": 4,
+          "ref": "59:4"
+        }
+      ]
+    },
+    {
+      "id": "5.19",
+      "halaman": 8,
+      "judul": "Wa man ahsanu dinan / qaulan mimman …",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "An-Nisa': dinan menyerahkan wajah kepada Allah millah Ibrahim. Fushshilat: qaulan ⟶ berdakwah kepada Allah innani minal muslimin. Perkataan (qaulan) pasangannya dakwah.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nisa",
+          "surah_no": 4,
+          "ayat_no": 125,
+          "ref": "4:125"
+        },
+        {
+          "label": "B",
+          "surah": "Fussilat",
+          "surah_no": 41,
+          "ayat_no": 33,
+          "ref": "41:33"
+        }
+      ]
+    },
+    {
+      "id": "5.20",
+      "halaman": 8,
+      "judul": "Wa yastaftunaka fin nisa' / y a s t a f t u naka, q u l i ll a h u yuftikum",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 127: wa yastaftunaka fin nisa' (dengan wawu, objek pertanyaan disebut). Ayat 176: yastaftunaka (tanpa wawu), objeknya baru muncul di jawaban: qulillahu yuftikum fil kalalah.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nisa",
+          "surah_no": 4,
+          "ayat_no": 127,
+          "ref": "4:127"
+        },
+        {
+          "label": "B",
+          "surah": "An-Nisa",
+          "surah_no": 4,
+          "ayat_no": 176,
+          "ref": "4:176"
+        }
+      ]
+    },
+    {
+      "id": "5.21",
+      "halaman": 8,
+      "judul": "Wa in takfuru fa- inna lillahi ma fis-samawati (wa ma fil) ardh",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Di An-Nisa', wa ma fil ardh (lengkap) di mana-mana kecuali ayat 170, ayat yang menyeru ya ayyuhan nas. Penutup berurutan: 126 muhitha, 131 ghaniyyan hamida, 132 wakila, 170 'aliman hakima.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nisa",
+          "surah_no": 4,
+          "ayat_no": 131,
+          "ref": "4:131"
+        },
+        {
+          "label": "B",
+          "surah": "An-Nisa",
+          "surah_no": 4,
+          "ayat_no": 170,
+          "ref": "4:170"
+        }
+      ]
+    },
+    {
+      "id": "5.22",
+      "halaman": 9,
+      "judul": "Kunu qawwamina bil- q i s t h i s y u h a d a'a li l l a h / l il la h i syuhada'a bil- qisth",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "An-Nisa' = saksi di pengadilan, walau atas diri sendiri: syuhada'a lillah berdampingan. Al-Ma'idah = pemimpin yang tidak boleh zalim karena benci: qawwamina lillah, lalu syuhada'a bil-qisth.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nisa",
+          "surah_no": 4,
+          "ayat_no": 135,
+          "ref": "4:135"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Ma'idah",
+          "surah_no": 5,
+          "ayat_no": 8,
+          "ref": "5:8"
+        }
+      ]
+    },
+    {
+      "id": "5.23",
+      "halaman": 9,
+      "judul": "Lam yakunillahu liyaghfira lahum w a l a liy a h diyahum sabila / thariqa",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 168 dilanjutkan illa thariqa jahannam, maka yang dinafikan juga thariqa. Ayat 137 (iman-kafir- iman-kafir): sabila.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nisa",
+          "surah_no": 4,
+          "ayat_no": 137,
+          "ref": "4:137"
+        },
+        {
+          "label": "B",
+          "surah": "An-Nisa",
+          "surah_no": 4,
+          "ayat_no": 168,
+          "ref": "4:168"
+        }
+      ]
+    },
+    {
+      "id": "5.24",
+      "halaman": 9,
+      "judul": "Yattakhidzunal kafirina auliya'a min dunil mu'minin",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 139 = berita (alladzina yattakhidzuna) \"apakah mereka mencari kemuliaan?\". Ayat 144 = ⟶ larangan (la tattakhidzu) \"apakah kalian ingin memberi Allah alasan untuk menghukum kalian?\".",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nisa",
+          "surah_no": 4,
+          "ayat_no": 139,
+          "ref": "4:139"
+        },
+        {
+          "label": "B",
+          "surah": "An-Nisa",
+          "surah_no": 4,
+          "ayat_no": 144,
+          "ref": "4:144"
+        }
+      ]
+    }
+  ]
+}

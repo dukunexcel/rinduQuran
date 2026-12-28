@@ -1,0 +1,311 @@
+{
+  "juz": 25,
+  "judul": "Peta Ayat Mirip Juz 25",
+  "sumber": "Ibnul Fadani · Ensiklopedia Ayat Mutasyabihat",
+  "sumber_teks_arab": "Mushaf Utsmani riwayat Hafsh 'an 'Ashim (diambil otomatis via referensi surah:ayat)",
+  "total_kelompok": 12,
+  "kelompok": [
+    {
+      "id": "25.01",
+      "halaman": 2,
+      "judul": "Qul ara'aitum in kana min ' i n d ill ah i ( t su m m a / wa) kafartum bih …",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Fushshilat: tsumma kafartum bihi man adhallu. Al-Ahqaf: wa kafartum bihi wa syahida syahidun min bani isra'il.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Fussilat",
+          "surah_no": 41,
+          "ayat_no": 52,
+          "ref": "41:52"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Ahqaf",
+          "surah_no": 46,
+          "ayat_no": 10,
+          "ref": "46:10"
+        }
+      ]
+    },
+    {
+      "id": "25.02",
+      "halaman": 2,
+      "judul": "Wa kadzalika auhaina ilaika (qur'anan 'arabiyya / ruhan min amrina)",
+      "jumlah_ayat": 2,
+      "catatan": "Potongan yang ditampilkan sama persis. Bedanya ada di bagian yang dipotong (…), lihat kunci.",
+      "kunci_ingatan": "Ayat 7: … qur'anan 'arabiyyan litundzir. Ayat 52: … ruhan min amrina, ma kunta tadri.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ash-Shuraa",
+          "surah_no": 42,
+          "ayat_no": 7,
+          "ref": "42:7"
+        },
+        {
+          "label": "B",
+          "surah": "Ash-Shuraa",
+          "surah_no": 42,
+          "ayat_no": 52,
+          "ref": "42:52"
+        }
+      ]
+    },
+    {
+      "id": "25.03",
+      "halaman": 2,
+      "judul": "(Walladzina / Alladzina) yajtanibuna kaba'iral itsmi wal fawahisya (wa idza ma ghadhibu / illal lamam)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Asy-Syura: walladzina yajtanibuna … wa idza ma ghadhibu hum yaghfirun. An-Najm: alladzina yajtanibuna … illal lamam.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ash-Shuraa",
+          "surah_no": 42,
+          "ayat_no": 37,
+          "ref": "42:37"
+        },
+        {
+          "label": "B",
+          "surah": "An-Najm",
+          "surah_no": 53,
+          "ayat_no": 32,
+          "ref": "53:32"
+        }
+      ]
+    },
+    {
+      "id": "25.04",
+      "halaman": 3,
+      "judul": "Wa man yudhlilillahu fama lahu min (waliyyin min ba'dih / sabil)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 44: fama lahu min waliyyin min ba'dih (penolong). Ayat 46: fama lahu min sabil (jalan).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ash-Shuraa",
+          "surah_no": 42,
+          "ayat_no": 44,
+          "ref": "42:44"
+        },
+        {
+          "label": "B",
+          "surah": "Ash-Shuraa",
+          "surah_no": 42,
+          "ayat_no": 46,
+          "ref": "42:46"
+        }
+      ]
+    },
+    {
+      "id": "25.05",
+      "halaman": 3,
+      "judul": "Innahu ('alimun qadir / 'aliyyun hakim)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Anak dan kemandulan (50): innahu 'alimun qadir. Cara Allah berbicara (51): innahu 'aliyyun hakim.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ash-Shuraa",
+          "surah_no": 42,
+          "ayat_no": 50,
+          "ref": "42:50"
+        },
+        {
+          "label": "B",
+          "surah": "Ash-Shuraa",
+          "surah_no": 42,
+          "ayat_no": 51,
+          "ref": "42:51"
+        }
+      ]
+    },
+    {
+      "id": "25.06",
+      "halaman": 3,
+      "judul": "Ma lahum bidzalika min 'ilmin in hum illa (yakhrushun / yazhunnun)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Az-Zukhruf (berhujah dengan kehendak Allah): in hum illa yakhrushun. Al-Jatsiyah (wa ma yuhlikuna illad dahr): in hum illa yazhunnun.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Az-Zukhruf",
+          "surah_no": 43,
+          "ayat_no": 20,
+          "ref": "43:20"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Jathiyah",
+          "surah_no": 45,
+          "ayat_no": 24,
+          "ref": "45:24"
+        }
+      ]
+    },
+    {
+      "id": "25.07",
+      "halaman": 4,
+      "judul": "Inna wajadna aba'ana 'ala ummatin wa inna 'ala atsarihim (muhtadun / muqtadun)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 22 (Quraisy, mengaku dapat petunjuk): muhtadun. Ayat 23 (umat terdahulu, sekadar ikut): muqtadun.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Az-Zukhruf",
+          "surah_no": 43,
+          "ayat_no": 22,
+          "ref": "43:22"
+        },
+        {
+          "label": "B",
+          "surah": "Az-Zukhruf",
+          "surah_no": 43,
+          "ayat_no": 23,
+          "ref": "43:23"
+        }
+      ]
+    },
+    {
+      "id": "25.08",
+      "halaman": 4,
+      "judul": "Fadzarhum (yakhudhu wa yal'abu) hatta yulaqu yaumahumul ladzi (yu'adun / fihi yush'aqun)",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Az-Zukhruf = Al-Ma'arij: yakhudhu wa yal'abu … yu'adun. Ath-Thur: fadzarhum hatta yulaqu … fihi yush'aqun.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Az-Zukhruf",
+          "surah_no": 43,
+          "ayat_no": 83,
+          "ref": "43:83"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Ma'arij",
+          "surah_no": 70,
+          "ayat_no": 42,
+          "ref": "70:42"
+        },
+        {
+          "label": "C",
+          "surah": "At-Tur",
+          "surah_no": 52,
+          "ayat_no": 45,
+          "ref": "52:45"
+        }
+      ]
+    },
+    {
+      "id": "25.09",
+      "halaman": 4,
+      "judul": "Wa laqadikh tarnahum 'ala 'ilmin 'alal 'alamin / wa fadhdhalnahum 'alal 'alamin",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ad-Dukhan: ikhtarnahum 'ala 'ilmin 'alal 'alamin. Al-Jatsiyah: fadhdhalnahum 'alal 'alamin.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ad-Dukhan",
+          "surah_no": 44,
+          "ayat_no": 32,
+          "ref": "44:32"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Jathiyah",
+          "surah_no": 45,
+          "ayat_no": 16,
+          "ref": "45:16"
+        }
+      ]
+    },
+    {
+      "id": "25.10",
+      "halaman": 5,
+      "judul": "Yauma la yughni (maulan 'an maulan / 'anhum kaiduhum) syai'an wa la hum yunsharun",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ad-Dukhan: la yughni maulan 'an maulan. Ath-Thur: la yughni 'anhum kaiduhum.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ad-Dukhan",
+          "surah_no": 44,
+          "ayat_no": 41,
+          "ref": "44:41"
+        },
+        {
+          "label": "B",
+          "surah": "At-Tur",
+          "surah_no": 52,
+          "ayat_no": 46,
+          "ref": "52:46"
+        }
+      ]
+    },
+    {
+      "id": "25.11",
+      "halaman": 5,
+      "judul": "(Kadzalika / muttaki'ina …) wa zawwajnahum bihurin 'in",
+      "jumlah_ayat": 2,
+      "catatan": "Potongan yang ditampilkan sama persis. Bedanya ada di bagian yang dipotong (…), lihat kunci.",
+      "kunci_ingatan": "Ad-Dukhan: kadzalika wa zawwajnahum. Ath-Thur: muttaki'ina 'ala sururin mashfufatin wa zawwajnahum.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ad-Dukhan",
+          "surah_no": 44,
+          "ayat_no": 54,
+          "ref": "44:54"
+        },
+        {
+          "label": "B",
+          "surah": "At-Tur",
+          "surah_no": 52,
+          "ayat_no": 20,
+          "ref": "52:20"
+        }
+      ]
+    },
+    {
+      "id": "25.12",
+      "halaman": 5,
+      "judul": "Ayatun (lil mu'minin / liqaumin yuqinun / liqaumin ya'qilun)",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Langit dan bumi: lil mu'minin. Manusia dan hewan: liqaumin yuqinun. Malam, siang, hujan, angin: liqaumin ya'qilun. Iman → yakin → akal.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Jathiyah",
+          "surah_no": 45,
+          "ayat_no": 3,
+          "ref": "45:3"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Jathiyah",
+          "surah_no": 45,
+          "ayat_no": 4,
+          "ref": "45:4"
+        },
+        {
+          "label": "C",
+          "surah": "Al-Jathiyah",
+          "surah_no": 45,
+          "ayat_no": 5,
+          "ref": "45:5"
+        }
+      ]
+    }
+  ]
+}

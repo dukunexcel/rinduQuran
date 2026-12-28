@@ -1,0 +1,189 @@
+{
+  "judul": "Peta Ayat Mirip (Juz 1–30)",
+  "sumber": "Ibnul Fadani · Ensiklopedia Ayat Mutasyabihat",
+  "total_juz": 30,
+  "total_kelompok": 837,
+  "total_ayat_unik": 1888,
+  "daftar_juz": [
+    {
+      "juz": 1,
+      "file": "data/juz_01.json",
+      "judul": "Peta Ayat Mirip Juz 1",
+      "total_kelompok": 44
+    },
+    {
+      "juz": 2,
+      "file": "data/juz_02.json",
+      "judul": "Peta Ayat Mirip Juz 2",
+      "total_kelompok": 39
+    },
+    {
+      "juz": 3,
+      "file": "data/juz_03.json",
+      "judul": "Peta Ayat Mirip Juz 3",
+      "total_kelompok": 30
+    },
+    {
+      "juz": 4,
+      "file": "data/juz_04.json",
+      "judul": "Peta Ayat Mirip Juz 4",
+      "total_kelompok": 25
+    },
+    {
+      "juz": 5,
+      "file": "data/juz_05.json",
+      "judul": "Peta Ayat Mirip Juz 5",
+      "total_kelompok": 24
+    },
+    {
+      "juz": 6,
+      "file": "data/juz_06.json",
+      "judul": "Peta Ayat Mirip Juz 6",
+      "total_kelompok": 24
+    },
+    {
+      "juz": 7,
+      "file": "data/juz_07.json",
+      "judul": "Peta Ayat Mirip Juz 7",
+      "total_kelompok": 59
+    },
+    {
+      "juz": 8,
+      "file": "data/juz_08.json",
+      "judul": "Peta Ayat Mirip Juz 8",
+      "total_kelompok": 59
+    },
+    {
+      "juz": 9,
+      "file": "data/juz_09.json",
+      "judul": "Peta Ayat Mirip Juz 9",
+      "total_kelompok": 35
+    },
+    {
+      "juz": 10,
+      "file": "data/juz_10.json",
+      "judul": "Peta Ayat Mirip Juz 10",
+      "total_kelompok": 27
+    },
+    {
+      "juz": 11,
+      "file": "data/juz_11.json",
+      "judul": "Peta Ayat Mirip Juz 11",
+      "total_kelompok": 33
+    },
+    {
+      "juz": 12,
+      "file": "data/juz_12.json",
+      "judul": "Peta Ayat Mirip Juz 12",
+      "total_kelompok": 31
+    },
+    {
+      "juz": 13,
+      "file": "data/juz_13.json",
+      "judul": "Peta Ayat Mirip Juz 13",
+      "total_kelompok": 22
+    },
+    {
+      "juz": 14,
+      "file": "data/juz_14.json",
+      "judul": "Peta Ayat Mirip Juz 14",
+      "total_kelompok": 38
+    },
+    {
+      "juz": 15,
+      "file": "data/juz_15.json",
+      "judul": "Peta Ayat Mirip Juz 15",
+      "total_kelompok": 25
+    },
+    {
+      "juz": 16,
+      "file": "data/juz_16.json",
+      "judul": "Peta Ayat Mirip Juz 16",
+      "total_kelompok": 35
+    },
+    {
+      "juz": 17,
+      "file": "data/juz_17.json",
+      "judul": "Peta Ayat Mirip Juz 17",
+      "total_kelompok": 32
+    },
+    {
+      "juz": 18,
+      "file": "data/juz_18.json",
+      "judul": "Peta Ayat Mirip Juz 18",
+      "total_kelompok": 21
+    },
+    {
+      "juz": 19,
+      "file": "data/juz_19.json",
+      "judul": "Peta Ayat Mirip Juz 19",
+      "total_kelompok": 28
+    },
+    {
+      "juz": 20,
+      "file": "data/juz_20.json",
+      "judul": "Peta Ayat Mirip Juz 20",
+      "total_kelompok": 24
+    },
+    {
+      "juz": 21,
+      "file": "data/juz_21.json",
+      "judul": "Peta Ayat Mirip Juz 21",
+      "total_kelompok": 23
+    },
+    {
+      "juz": 22,
+      "file": "data/juz_22.json",
+      "judul": "Peta Ayat Mirip Juz 22",
+      "total_kelompok": 12
+    },
+    {
+      "juz": 23,
+      "file": "data/juz_23.json",
+      "judul": "Peta Ayat Mirip Juz 23",
+      "total_kelompok": 23
+    },
+    {
+      "juz": 24,
+      "file": "data/juz_24.json",
+      "judul": "Peta Ayat Mirip Juz 24",
+      "total_kelompok": 16
+    },
+    {
+      "juz": 25,
+      "file": "data/juz_25.json",
+      "judul": "Peta Ayat Mirip Juz 25",
+      "total_kelompok": 12
+    },
+    {
+      "juz": 26,
+      "file": "data/juz_26.json",
+      "judul": "Peta Ayat Mirip Juz 26",
+      "total_kelompok": 13
+    },
+    {
+      "juz": 27,
+      "file": "data/juz_27.json",
+      "judul": "Peta Ayat Mirip Juz 27",
+      "total_kelompok": 22
+    },
+    {
+      "juz": 28,
+      "file": "data/juz_28.json",
+      "judul": "Peta Ayat Mirip Juz 28",
+      "total_kelompok": 13
+    },
+    {
+      "juz": 29,
+      "file": "data/juz_29.json",
+      "judul": "Peta Ayat Mirip Juz 29",
+      "total_kelompok": 23
+    },
+    {
+      "juz": 30,
+      "file": "data/juz_30.json",
+      "judul": "Peta Ayat Mirip Juz 30",
+      "total_kelompok": 25
+    }
+  ]
+}

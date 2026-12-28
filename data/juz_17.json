@@ -1,0 +1,847 @@
+{
+  "juz": 17,
+  "judul": "Peta Ayat Mirip Juz 17",
+  "sumber": "Ibnul Fadani · Ensiklopedia Ayat Mutasyabihat",
+  "sumber_teks_arab": "Mushaf Utsmani riwayat Hafsh 'an 'Ashim (diambil otomatis via referensi surah:ayat)",
+  "total_kelompok": 32,
+  "kelompok": [
+    {
+      "id": "17.01",
+      "halaman": 2,
+      "judul": "(Wa) ma ya'tihim min dzikrin min rabbihim / minar rahmani muhdatsin",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Anbiya' (surah ancaman, \"manusia makin dekat hisabnya\"): ma ya'tihim … min rabbihim … wa hum yal'abun. Asy-Syu'ara' (surah penghiburan, al-'azizur rahim): wa ma ya'tihim … minar rahman … mu'ridhin.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Anbya",
+          "surah_no": 21,
+          "ayat_no": 2,
+          "ref": "21:2"
+        },
+        {
+          "label": "B",
+          "surah": "Ash-Shu'ara",
+          "surah_no": 26,
+          "ayat_no": 5,
+          "ref": "26:5"
+        }
+      ]
+    },
+    {
+      "id": "17.02",
+      "halaman": 2,
+      "judul": "Wa ma khalaqnas sama'a / samawati wal ardha wa ma bainahuma la'ibin / bathila",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Al-Anbiya': as-sama'a … la'ibin. Ad-Dukhan: as-samawati … la'ibin. Shad: as-sama'a … bathila. Satu- satunya yang jamak adalah Ad-Dukhan.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Anbya",
+          "surah_no": 21,
+          "ayat_no": 16,
+          "ref": "21:16"
+        },
+        {
+          "label": "B",
+          "surah": "Ad-Dukhan",
+          "surah_no": 44,
+          "ayat_no": 38,
+          "ref": "44:38"
+        },
+        {
+          "label": "C",
+          "surah": "Sad",
+          "surah_no": 38,
+          "ayat_no": 27,
+          "ref": "38:27"
+        }
+      ]
+    },
+    {
+      "id": "17.03",
+      "halaman": 2,
+      "judul": "Wa hum min khasy-yatihi / Alladzina hum min khasy-yati rabbihim musyfiqun",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Malaikat (Al-Anbiya'): min khasy-yatihi. Orang beriman (Al-Mu'minun): min khasy-yati rabbihim.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Anbya",
+          "surah_no": 21,
+          "ayat_no": 28,
+          "ref": "21:28"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Mu'minun",
+          "surah_no": 23,
+          "ayat_no": 57,
+          "ref": "23:57"
+        }
+      ]
+    },
+    {
+      "id": "17.04",
+      "halaman": 3,
+      "judul": "Wa idza ra'akal ladzina kafaru / Wa idza ra'auka in yattakhidzunaka illa huzuwa",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Anbiya' (kafir disebut terang, topik \"tuhan-tuhan\"): ra'akal ladzina kafaru … yadzkuru alihatakum. Al-Furqan (kata ganti, topik \"rasul\"): ra'auka … ba'atsallahu rasula.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Anbya",
+          "surah_no": 21,
+          "ayat_no": 36,
+          "ref": "21:36"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Furqan",
+          "surah_no": 25,
+          "ayat_no": 41,
+          "ref": "25:41"
+        }
+      ]
+    },
+    {
+      "id": "17.05",
+      "halaman": 3,
+      "judul": "Bal matta'na / matta'tu ha'ula'i w a a ba'ahum ha t t a",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Anbiya': matta'na … hatta thala 'alaihimul 'umur. Az-Zukhruf: matta'tu … hatta ja'ahumul haqq.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Anbya",
+          "surah_no": 21,
+          "ayat_no": 44,
+          "ref": "21:44"
+        },
+        {
+          "label": "B",
+          "surah": "Az-Zukhruf",
+          "surah_no": 43,
+          "ayat_no": 29,
+          "ref": "43:29"
+        }
+      ]
+    },
+    {
+      "id": "17.06",
+      "halaman": 3,
+      "judul": "Wa in kana / Innaha in taku mitsqala habbatin min khardal",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Anbiya' (Allah berbicara): wa in kana … atainaa biha. Luqman (ayah bicara): innaha in taku … ya'ti bihallah.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Anbya",
+          "surah_no": 21,
+          "ayat_no": 47,
+          "ref": "21:47"
+        },
+        {
+          "label": "B",
+          "surah": "Luqman",
+          "surah_no": 31,
+          "ayat_no": 16,
+          "ref": "31:16"
+        }
+      ]
+    },
+    {
+      "id": "17.07",
+      "halaman": 4,
+      "judul": "Qalu wajadna aba'ana laha ' a b i d in / Q a lu b a l w a j a d n a ab a 'a n a kadzalika yaf'alun",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Anbiya' (ditanya \"patung apa ini?\"): wajadna … laha 'abidin. Asy-Syu'ara' (ditanya \"bisakah mereka mendengar atau memberi manfaat?\"): bal wajadna … kadzalika yaf'alun.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Anbya",
+          "surah_no": 21,
+          "ayat_no": 53,
+          "ref": "21:53"
+        },
+        {
+          "label": "B",
+          "surah": "Ash-Shu'ara",
+          "surah_no": 26,
+          "ayat_no": 74,
+          "ref": "26:74"
+        }
+      ]
+    },
+    {
+      "id": "17.08",
+      "halaman": 4,
+      "judul": "Wa / Fa aradu bihi kaidan faja'alnahumul akhsarin / asfalin",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Anbiya' (adu tipu daya, mereka kalah): wa aradu … al-akhsarin. Ash-Shaffat (membangun tinggi lalu melempar): fa aradu … al-asfalin.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Anbya",
+          "surah_no": 21,
+          "ayat_no": 70,
+          "ref": "21:70"
+        },
+        {
+          "label": "B",
+          "surah": "As-Saffat",
+          "surah_no": 37,
+          "ayat_no": 98,
+          "ref": "37:98"
+        }
+      ]
+    },
+    {
+      "id": "17.09",
+      "halaman": 4,
+      "judul": "Ilal ardhil lati barakna fiha (lil 'alamin)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 71 (Ibrahim, Luth): … barakna fiha lil 'alamin. Ayat 81 (Sulaiman): … barakna fiha, wa kunna bikulli syai'in 'alimin.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Anbya",
+          "surah_no": 21,
+          "ayat_no": 71,
+          "ref": "21:71"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Anbya",
+          "surah_no": 21,
+          "ayat_no": 81,
+          "ref": "21:81"
+        }
+      ]
+    },
+    {
+      "id": "17.10",
+      "halaman": 5,
+      "judul": "Wa ja'alnahum / Wa ja'alna minhum a'immatan yahduna / yad'una",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Al-Anbiya': ja'alnahum … yahduna … wa auhaina. As-Sajdah: ja'alna minhum … yahduna … lamma shabaru. Al-Qashash: ja'alnahum … yad'una ilan nar.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Anbya",
+          "surah_no": 21,
+          "ayat_no": 73,
+          "ref": "21:73"
+        },
+        {
+          "label": "B",
+          "surah": "As-Sajdah",
+          "surah_no": 32,
+          "ayat_no": 24,
+          "ref": "32:24"
+        },
+        {
+          "label": "C",
+          "surah": "Al-Qasas",
+          "surah_no": 28,
+          "ayat_no": 41,
+          "ref": "28:41"
+        }
+      ]
+    },
+    {
+      "id": "17.11",
+      "halaman": 5,
+      "judul": "Wa adkhalnahu / adkhalnahum fi rahmatina innahu / innahum minash shalihin",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Luth seorang (ayat 75): -hu. Tiga nabi (ayat 86): -hum.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Anbya",
+          "surah_no": 21,
+          "ayat_no": 75,
+          "ref": "21:75"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Anbya",
+          "surah_no": 21,
+          "ayat_no": 86,
+          "ref": "21:86"
+        }
+      ]
+    },
+    {
+      "id": "17.12",
+      "halaman": 5,
+      "judul": "Fanajjainahu / Wa najjainahu wa ahlahu / Wa najjainahuma wa qaumahuma minal karbil 'azhim",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Nuh di Al-Anbiya': fanajjainahu wa ahlahu (sesudah fastajabna). Nuh di Ash-Shaffat: wa najjainahu wa ahlahu. Musa–Harun: wa najjainahuma wa qaumahuma.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Anbya",
+          "surah_no": 21,
+          "ayat_no": 76,
+          "ref": "21:76"
+        },
+        {
+          "label": "B",
+          "surah": "As-Saffat",
+          "surah_no": 37,
+          "ayat_no": 76,
+          "ref": "37:76"
+        },
+        {
+          "label": "C",
+          "surah": "As-Saffat",
+          "surah_no": 37,
+          "ayat_no": 115,
+          "ref": "37:115"
+        }
+      ]
+    },
+    {
+      "id": "17.13",
+      "halaman": 6,
+      "judul": "Anni massaniyadh dhurru / massaniyasy syaithanu binushbin wa 'adzab",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Anbiya': wa ayyuba … massaniyadh dhurru wa anta arhamur rahimin. Shad: wadzkur 'abdana ayyuba … massaniyasy syaithanu. Menyebut setan (sebab) dijawab dengan sebab (urkudh birijlik).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Anbya",
+          "surah_no": 21,
+          "ayat_no": 83,
+          "ref": "21:83"
+        },
+        {
+          "label": "B",
+          "surah": "Sad",
+          "surah_no": 38,
+          "ayat_no": 41,
+          "ref": "38:41"
+        }
+      ]
+    },
+    {
+      "id": "17.14",
+      "halaman": 6,
+      "judul": "Wa ataynahu / Wa wahabna lahu ahlahu … rahmatan min 'indina / minna, wa dzikra lil 'abidin / li-ulil albab",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Anbiya': ataynahu … min 'indina … lil 'abidin. Shad: wahabna lahu … minna … li-ulil albab. 'Indina menjawab rintihan arhamur rahimin.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Anbya",
+          "surah_no": 21,
+          "ayat_no": 84,
+          "ref": "21:84"
+        },
+        {
+          "label": "B",
+          "surah": "Sad",
+          "surah_no": 38,
+          "ayat_no": 43,
+          "ref": "38:43"
+        }
+      ]
+    },
+    {
+      "id": "17.15",
+      "halaman": 6,
+      "judul": "Wallati ahshanat farjaha fanafakhna fiha / fihi min ruhina",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Anbiya' (Maryam dan putranya, wabnaha): fiha. At-Tahrim (Maryam saja, bintu 'imran): fihi.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Anbya",
+          "surah_no": 21,
+          "ayat_no": 91,
+          "ref": "21:91"
+        },
+        {
+          "label": "B",
+          "surah": "At-Tahrim",
+          "surah_no": 66,
+          "ayat_no": 12,
+          "ref": "66:12"
+        }
+      ]
+    },
+    {
+      "id": "17.16",
+      "halaman": 7,
+      "judul": "(Wa) inna hadzihi u m m a tu k um … fa 'b ud u n / fattaqun; wa / fa taqaththa'u",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Anbiya': inna … fa'budun / wa taqaththa'u … kullun ilaina raji'un. Al-Mu'minun: wa inna … fattaqun / fa taqaththa'u … zubura … farihun. Al-Anbiya' tak punya kata takwa sama sekali.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Anbya",
+          "surah_no": 21,
+          "ayat_no": 92,
+          "ref": "21:92"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Mu'minun",
+          "surah_no": 23,
+          "ayat_no": 52,
+          "ref": "23:52"
+        }
+      ]
+    },
+    {
+      "id": "17.17",
+      "halaman": 7,
+      "judul": "Wa in adri aqaribun am ba'idun ma tu'adun / In adri aqaribun ma tu'aduna am yaj'alu lahu rabbi amada",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Anbiya': aqaribun am ba'idun ma tu'adun. Al-Jinn: aqaribun ma tu'aduna am yaj'alu lahu rabbi amada.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Anbya",
+          "surah_no": 21,
+          "ayat_no": 109,
+          "ref": "21:109"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Jinn",
+          "surah_no": 72,
+          "ayat_no": 25,
+          "ref": "72:25"
+        }
+      ]
+    },
+    {
+      "id": "17.18",
+      "halaman": 7,
+      "judul": "Wa minan nasi m a n y u j a d i l u fil la h i b i g h a i ri 'ilmin (wa yattabi'u / wa la hudan wa la kitabin munir)",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Al-Hajj 3: … bighairi 'ilmin wa yattabi'u kulla syaithanin marid. Al-Hajj 8 dan Luqman 20: … wa la hudan wa la kitabin munir. Al-Hajj punya dua-duanya, yang setan lebih dulu.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Hajj",
+          "surah_no": 22,
+          "ayat_no": 3,
+          "ref": "22:3"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Hajj",
+          "surah_no": 22,
+          "ayat_no": 8,
+          "ref": "22:8"
+        },
+        {
+          "label": "C",
+          "surah": "Luqman",
+          "surah_no": 31,
+          "ayat_no": 20,
+          "ref": "31:20"
+        }
+      ]
+    },
+    {
+      "id": "17.19",
+      "halaman": 8,
+      "judul": "Khalaqnakum / Khalaqakum min turabin tsumma min nuthfatin tsumma …",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Al-Hajj (bukti kebangkitan): khalaqnakum … 'alaqah … mudhghah … nuqirru fil arham. Ghafir: khalaqakum … 'alaqah … yukhrijukum thifla. Fathir: khalaqakum … nuthfah … ja'alakum azwaja. Potongan wa ma tahmilu min untsa … illa bi'ilmih ada di Fathir 11 dan Fushshilat 47.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Hajj",
+          "surah_no": 22,
+          "ayat_no": 5,
+          "ref": "22:5"
+        },
+        {
+          "label": "B",
+          "surah": "Ghafir",
+          "surah_no": 40,
+          "ayat_no": 67,
+          "ref": "40:67"
+        },
+        {
+          "label": "C",
+          "surah": "Fatir",
+          "surah_no": 35,
+          "ayat_no": 11,
+          "ref": "35:11"
+        }
+      ]
+    },
+    {
+      "id": "17.20",
+      "halaman": 8,
+      "judul": "Innallaha yudkhilul ladzina amanu … tajri min tahtihal anhar (innallaha yaf'alu ma yurid / yuhallauna)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 14: … tajri min tahtihal anhar, innallaha yaf'alu ma yurid. Ayat 23 (pasangan hadzani khashman): … tajri min tahtihal anharu yuhallauna fiha.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Hajj",
+          "surah_no": 22,
+          "ayat_no": 14,
+          "ref": "22:14"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Hajj",
+          "surah_no": 22,
+          "ayat_no": 23,
+          "ref": "22:23"
+        }
+      ]
+    },
+    {
+      "id": "17.21",
+      "halaman": 9,
+      "judul": "Kullama aradu an yakhruju minha (min ghammin) u'idu fiha (wa qila lahum) dzuqu",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Hajj (rinci): min ghammin … wa dzuqu 'adzabal hariq. As-Sajdah (ringkas): u'idu fiha wa qila lahum dzuqu 'adzaban nar … tukadzdzibun.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Hajj",
+          "surah_no": 22,
+          "ayat_no": 22,
+          "ref": "22:22"
+        },
+        {
+          "label": "B",
+          "surah": "As-Sajdah",
+          "surah_no": 32,
+          "ayat_no": 20,
+          "ref": "32:20"
+        }
+      ]
+    },
+    {
+      "id": "17.22",
+      "halaman": 9,
+      "judul": "Wa li kulli / Li kulli ummatin ja'alna mansakan",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 34 (kurban): wa likulli … liyadzkurusmallah. Ayat 67 (syariat): likulli … hum nasikuhu.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Hajj",
+          "surah_no": 22,
+          "ayat_no": 34,
+          "ref": "22:34"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Hajj",
+          "surah_no": 22,
+          "ayat_no": 67,
+          "ref": "22:67"
+        }
+      ]
+    },
+    {
+      "id": "17.23",
+      "halaman": 9,
+      "judul": "Kadzdzabat qablahum qaumu nuhin …",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Al-Hajj: … qaumu ibrahima wa qaumu luth, wa ashhabu madyan, wa kudzdziba musa … nakir. Shad: … fir'aunu dzul autad … ashhabul aikah … 'iqab. Qaf: … ashhabur rass … ikhwanu luth … qaumu tubba' … wa'id.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Hajj",
+          "surah_no": 22,
+          "ayat_no": 42,
+          "ref": "22:42"
+        },
+        {
+          "label": "B",
+          "surah": "Sad",
+          "surah_no": 38,
+          "ayat_no": 12,
+          "ref": "38:12"
+        },
+        {
+          "label": "C",
+          "surah": "Qaf",
+          "surah_no": 50,
+          "ayat_no": 12,
+          "ref": "50:12"
+        }
+      ]
+    },
+    {
+      "id": "17.24",
+      "halaman": 10,
+      "judul": "Fa ka'ayyin min qaryatin ahlaknaha / Wa ka'ayyin min qaryatin amlaitu laha wa hiya zhalimah",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 45 (sesudah daftar umat yang dibinasakan): fa ka'ayyin … ahlaknaha. Ayat 48 (sesudah yasta'jilunaka): wa ka'ayyin … amlaitu laha … tsumma akhadztuha.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Hajj",
+          "surah_no": 22,
+          "ayat_no": 45,
+          "ref": "22:45"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Hajj",
+          "surah_no": 22,
+          "ayat_no": 48,
+          "ref": "22:48"
+        }
+      ]
+    },
+    {
+      "id": "17.25",
+      "halaman": 10,
+      "judul": "Ka alfi sanatin / Kana miqdaruhu alfa sanatin mimma ta'uddun",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Hajj (menjawab yang minta azab disegerakan): ka alfi sanatin mimma ta'uddun. As-Sajdah (urusan naik turun dari langit): kana miqdaruhu alfa sanatin mimma ta'uddun. Al-Ma'arij 4: khamsina alfa sanah (kiamat).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Hajj",
+          "surah_no": 22,
+          "ayat_no": 47,
+          "ref": "22:47"
+        },
+        {
+          "label": "B",
+          "surah": "As-Sajdah",
+          "surah_no": 32,
+          "ayat_no": 5,
+          "ref": "32:5"
+        }
+      ]
+    },
+    {
+      "id": "17.26",
+      "halaman": 10,
+      "judul": "Falladzina amanu wa 'amilush shalihati lahum maghfiratun wa rizqun karim / fi jannatin na'im",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 50 (janji saat diseru): lahum maghfiratun wa rizqun karim. Ayat 56 (hasil akhir, al-mulku yauma'idzin lillah): fi jannatin na'im.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Hajj",
+          "surah_no": 22,
+          "ayat_no": 50,
+          "ref": "22:50"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Hajj",
+          "surah_no": 22,
+          "ayat_no": 56,
+          "ref": "22:56"
+        }
+      ]
+    },
+    {
+      "id": "17.27",
+      "halaman": 11,
+      "judul": "Walladzina sa'au / sa'au / yas'auna fi ayatina mu'ajizin",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Al-Hajj: sa'au … ashhabul jahim. Saba' 5: sa'au … 'adzabun min rijzin alim. Saba' 38: yas'auna … fil 'adzabi muhdharun.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Hajj",
+          "surah_no": 22,
+          "ayat_no": 51,
+          "ref": "22:51"
+        },
+        {
+          "label": "B",
+          "surah": "Saba",
+          "surah_no": 34,
+          "ayat_no": 5,
+          "ref": "34:5"
+        },
+        {
+          "label": "C",
+          "surah": "Saba",
+          "surah_no": 34,
+          "ayat_no": 38,
+          "ref": "34:38"
+        }
+      ]
+    },
+    {
+      "id": "17.28",
+      "halaman": 11,
+      "judul": "Yulijul laila fin nahari wa yulijun nahara fil lail",
+      "jumlah_ayat": 4,
+      "catatan": null,
+      "kunci_ingatan": "Al-Hajj: dzalika bi annallaha yuliju … sami'un bashir. Luqman: alam tara … yuliju … wa sakhkhara. Fathir: yuliju … wa sakhkhara. Al-Hadid: yuliju … 'alimun bidzatish shudur.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Hajj",
+          "surah_no": 22,
+          "ayat_no": 61,
+          "ref": "22:61"
+        },
+        {
+          "label": "B",
+          "surah": "Luqman",
+          "surah_no": 31,
+          "ayat_no": 29,
+          "ref": "31:29"
+        },
+        {
+          "label": "C",
+          "surah": "Fatir",
+          "surah_no": 35,
+          "ayat_no": 13,
+          "ref": "35:13"
+        },
+        {
+          "label": "D",
+          "surah": "Al-Hadid",
+          "surah_no": 57,
+          "ayat_no": 6,
+          "ref": "57:6"
+        }
+      ]
+    },
+    {
+      "id": "17.29",
+      "halaman": 11,
+      "judul": "Wa anna ma yad'una min dunihi (huwa) al- bathil",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Hajj (surah penuh penegasan): huwal bathil. Luqman: al-bathil.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Hajj",
+          "surah_no": 22,
+          "ayat_no": 62,
+          "ref": "22:62"
+        },
+        {
+          "label": "B",
+          "surah": "Luqman",
+          "surah_no": 31,
+          "ayat_no": 30,
+          "ref": "31:30"
+        }
+      ]
+    },
+    {
+      "id": "17.30",
+      "halaman": 12,
+      "judul": "Alam tara annallaha anzala minas sama'i ma'an fa …",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Al-Hajj: fatushbihul ardhu mukhdharrah. Fathir: fa akhrajna bihi tsamarat. Az-Zumar: fasalakahu yanabi'.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Hajj",
+          "surah_no": 22,
+          "ayat_no": 63,
+          "ref": "22:63"
+        },
+        {
+          "label": "B",
+          "surah": "Fatir",
+          "surah_no": 35,
+          "ayat_no": 27,
+          "ref": "35:27"
+        },
+        {
+          "label": "C",
+          "surah": "Az-Zumar",
+          "surah_no": 39,
+          "ayat_no": 21,
+          "ref": "39:21"
+        }
+      ]
+    },
+    {
+      "id": "17.31",
+      "halaman": 12,
+      "judul": "Lahu / Lillahi ma fis samawati (wa ma) fil ardh … (la)huwal ghaniyyul hamid",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Hajj (penegasan ganda): lahu … wa ma fil ardh … lahuwal ghaniyy. Luqman: lillahi … wal ardh … huwal ghaniyy.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Hajj",
+          "surah_no": 22,
+          "ayat_no": 64,
+          "ref": "22:64"
+        },
+        {
+          "label": "B",
+          "surah": "Luqman",
+          "surah_no": 31,
+          "ayat_no": 26,
+          "ref": "31:26"
+        }
+      ]
+    },
+    {
+      "id": "17.32",
+      "halaman": 12,
+      "judul": "Alam tara / taraw annallaha s ak h k h a r a l a k u m m a fi l a r d h / m a fis samawati wa ma fil ardh",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Hajj: alam tara … ma fil ardhi wal fulk. Luqman: alam taraw … ma fis samawati wa ma fil ardhi wa asbagha.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Hajj",
+          "surah_no": 22,
+          "ayat_no": 65,
+          "ref": "22:65"
+        },
+        {
+          "label": "B",
+          "surah": "Luqman",
+          "surah_no": 31,
+          "ayat_no": 20,
+          "ref": "31:20"
+        }
+      ]
+    }
+  ]
+}

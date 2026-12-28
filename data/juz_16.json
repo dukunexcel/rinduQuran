@@ -1,0 +1,926 @@
+{
+  "juz": 16,
+  "judul": "Peta Ayat Mirip Juz 16",
+  "sumber": "Ibnul Fadani · Ensiklopedia Ayat Mutasyabihat",
+  "sumber_teks_arab": "Mushaf Utsmani riwayat Hafsh 'an 'Ashim (diambil otomatis via referensi surah:ayat)",
+  "total_kelompok": 35,
+  "kelompok": [
+    {
+      "id": "16.01",
+      "halaman": 2,
+      "judul": "Ma lam tastathi' / tasthi' 'alaihi shabra",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Sebelum penjelasan: tastathi' (lengkap). Sesudah penjelasan: tasthi' (ringan, beban Musa sudah terangkat). Ayat 97: isthaa'u untuk memanjat (ringan), istatha'u untuk melubangi (berat).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Kahf",
+          "surah_no": 18,
+          "ayat_no": 78,
+          "ref": "18:78"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Kahf",
+          "surah_no": 18,
+          "ayat_no": 82,
+          "ref": "18:82"
+        }
+      ]
+    },
+    {
+      "id": "16.02",
+      "halaman": 2,
+      "judul": "Fa aradtu / Fa aradna / Fa arada rabbuka",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Perahu (tampak merusak): aradtu. Anak (merusak sekaligus nikmat): aradna. Dinding (nikmat murni): arada rabbuka. Dari \"aku\" ke \"kami\" ke \"Tuhanmu\", makin lama makin naik.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Kahf",
+          "surah_no": 18,
+          "ayat_no": 79,
+          "ref": "18:79"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Kahf",
+          "surah_no": 18,
+          "ayat_no": 81,
+          "ref": "18:81"
+        },
+        {
+          "label": "C",
+          "surah": "Al-Kahf",
+          "surah_no": 18,
+          "ayat_no": 82,
+          "ref": "18:82"
+        }
+      ]
+    },
+    {
+      "id": "16.03",
+      "halaman": 2,
+      "judul": "Qul innama (ana basyarun mitslukum) yuha ilayya annama ilahukum ilahun wahid",
+      "jumlah_ayat": 3,
+      "catatan": "Potongan yang ditampilkan sama persis. Bedanya ada di bagian yang dipotong (…), lihat kunci.",
+      "kunci_ingatan": "Al-Anbiya' 108: qul innama yuha ilayya (tanpa basyar, karena surahnya sudah penuh dengan itu) → fa hal antum muslimun. Al-Kahf 110 dan Fushshilat 6: ana basyarun mitslukum.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Kahf",
+          "surah_no": 18,
+          "ayat_no": 110,
+          "ref": "18:110"
+        },
+        {
+          "label": "B",
+          "surah": "Fussilat",
+          "surah_no": 41,
+          "ayat_no": 6,
+          "ref": "41:6"
+        },
+        {
+          "label": "C",
+          "surah": "Al-Anbya",
+          "surah_no": 21,
+          "ayat_no": 108,
+          "ref": "21:108"
+        }
+      ]
+    },
+    {
+      "id": "16.04",
+      "halaman": 3,
+      "judul": "Wa lam akun bidu'a'ika rabbi syaqiyya / 'asa alla akuna bidu'a'i rabbi syaqiyya",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Zakariya, menyapa Allah: bidu'a'ika rabbi (doa-Mu, wahai Tuhanku). Ibrahim, berbicara kepada kaumnya: bidu'a'i rabbi (doaku kepada Tuhanku), didahului wa ad'u rabbi.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Maryam",
+          "surah_no": 19,
+          "ayat_no": 4,
+          "ref": "19:4"
+        },
+        {
+          "label": "B",
+          "surah": "Maryam",
+          "surah_no": 19,
+          "ayat_no": 48,
+          "ref": "19:48"
+        }
+      ]
+    },
+    {
+      "id": "16.05",
+      "halaman": 3,
+      "judul": "Qala kadzaliki qala rabbuki / kadzalika qala rabbuka huwa 'alayya hayyin",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Zakariya: rabbuka → khalaqtuka min qablu. Maryam: rabbuki → wa linaj'alahu ayatan linnas. Harakat kafnya mengikuti siapa yang diajak bicara.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Maryam",
+          "surah_no": 19,
+          "ayat_no": 9,
+          "ref": "19:9"
+        },
+        {
+          "label": "B",
+          "surah": "Maryam",
+          "surah_no": 19,
+          "ayat_no": 21,
+          "ref": "19:21"
+        }
+      ]
+    },
+    {
+      "id": "16.06",
+      "halaman": 3,
+      "judul": "Wa barran biwalidaihi / biwalidati wa lam yakun / yaj'alni jabbaran 'ashiyya / syaqiyya",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Yahya: walidaihi … 'ashiyya (didahului taqiyya). Isa: walidati … syaqiyya (hanya ibu). 'Ashiyya lawan taqiyya.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Maryam",
+          "surah_no": 19,
+          "ayat_no": 14,
+          "ref": "19:14"
+        },
+        {
+          "label": "B",
+          "surah": "Maryam",
+          "surah_no": 19,
+          "ayat_no": 32,
+          "ref": "19:32"
+        }
+      ]
+    },
+    {
+      "id": "16.07",
+      "halaman": 4,
+      "judul": "Wa salamun 'alaihi / Was- salamu 'alayya yauma wulid(tu) …",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Yahya (dari Allah): wa salamun 'alaihi … wulida … yamutu … yub'atsu. Isa (dari dirinya): was-salamu 'alayya … wulidtu … amutu … ub'atsu. Salam pertama nakirah, yang kedua ma'rifah, seperti kata yang diulang.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Maryam",
+          "surah_no": 19,
+          "ayat_no": 15,
+          "ref": "19:15"
+        },
+        {
+          "label": "B",
+          "surah": "Maryam",
+          "surah_no": 19,
+          "ayat_no": 33,
+          "ref": "19:33"
+        }
+      ]
+    },
+    {
+      "id": "16.08",
+      "halaman": 4,
+      "judul": "Fakhtalafal ahzabu min bainihim fa wailun lilladzina kafaru / zhalamu …",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Maryam (kisah Isa panjang, ada klaim anak Allah): kafaru … masyhadi yaumin 'azhim. Az-Zukhruf: zhalamu … 'adzabi yaumin alim. Urutan mushaf mengikuti urutan kejadian: hadir dulu, lalu azab.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Maryam",
+          "surah_no": 19,
+          "ayat_no": 37,
+          "ref": "19:37"
+        },
+        {
+          "label": "B",
+          "surah": "Az-Zukhruf",
+          "surah_no": 43,
+          "ayat_no": 65,
+          "ref": "43:65"
+        }
+      ]
+    },
+    {
+      "id": "16.09",
+      "halaman": 4,
+      "judul": "Wa andzirhum yaumal hasrati / yaumal azifati idz …",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Maryam: yaumal hasrah, idz qudhiyal amr (penyesalan saat semua sudah diputuskan). Ghafir: yaumal azifah, idzil qulubu ladal hanajir (hari yang mendekat, hati sampai di tenggorokan).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Maryam",
+          "surah_no": 19,
+          "ayat_no": 39,
+          "ref": "19:39"
+        },
+        {
+          "label": "B",
+          "surah": "Ghafir",
+          "surah_no": 40,
+          "ayat_no": 18,
+          "ref": "40:18"
+        }
+      ]
+    },
+    {
+      "id": "16.10",
+      "halaman": 5,
+      "judul": "Akhahu haruna nabiyya / wazira",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Maryam (surah keistimewaan para nabi): haruna nabiyya. Al-Furqan (jawaban atas doa di Thaha 29): haruna wazira.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Maryam",
+          "surah_no": 19,
+          "ayat_no": 53,
+          "ref": "19:53"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Furqan",
+          "surah_no": 25,
+          "ayat_no": 35,
+          "ref": "25:35"
+        }
+      ]
+    },
+    {
+      "id": "16.11",
+      "halaman": 5,
+      "judul": "Illa man taba wa amana wa 'amila ('amalan) shalihan …",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "'Amalan shalihan (panjang) hanya di Al-Furqan, yang dosanya dirinci dan balasannya yubaddilullahu sayyi'atihim hasanat. Maryam: yadkhulunal jannah. Al-Qashash: fa 'asa an yakuna minal muflihin.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Maryam",
+          "surah_no": 19,
+          "ayat_no": 60,
+          "ref": "19:60"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Furqan",
+          "surah_no": 25,
+          "ayat_no": 70,
+          "ref": "25:70"
+        },
+        {
+          "label": "C",
+          "surah": "Al-Qasas",
+          "surah_no": 28,
+          "ayat_no": 67,
+          "ref": "28:67"
+        }
+      ]
+    },
+    {
+      "id": "16.12",
+      "halaman": 5,
+      "judul": "La yasma'una fiha laghwan illa salama / wa la ta'tsima / wa la kidzdzaba",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Maryam: laghwan illa salama. Al-Waqi'ah: laghwan wa la ta'tsima (lalu salaman salama di ayat 26). An-Naba': laghwan wa la kidzdzaba.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Maryam",
+          "surah_no": 19,
+          "ayat_no": 62,
+          "ref": "19:62"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Waqi'ah",
+          "surah_no": 56,
+          "ayat_no": 25,
+          "ref": "56:25"
+        },
+        {
+          "label": "C",
+          "surah": "An-Naba",
+          "surah_no": 78,
+          "ayat_no": 35,
+          "ref": "78:35"
+        }
+      ]
+    },
+    {
+      "id": "16.13",
+      "halaman": 6,
+      "judul": "(Wa) qalal ladzina kafaru lilladzina amanu …",
+      "jumlah_ayat": 4,
+      "catatan": null,
+      "kunci_ingatan": "Dengan wa idza: Maryam (ayat dibacakan → ayyul fariqain) dan Yasin (disuruh infak → anuth'imu). Dengan wa qala: Al-'Ankabut (ittabi'u sabilana) dan Al-Ahqaf (lau kana khairan).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Maryam",
+          "surah_no": 19,
+          "ayat_no": 73,
+          "ref": "19:73"
+        },
+        {
+          "label": "B",
+          "surah": "Al-'Ankabut",
+          "surah_no": 29,
+          "ayat_no": 12,
+          "ref": "29:12"
+        },
+        {
+          "label": "C",
+          "surah": "Ya-Sin",
+          "surah_no": 36,
+          "ayat_no": 47,
+          "ref": "36:47"
+        },
+        {
+          "label": "D",
+          "surah": "Al-Ahqaf",
+          "surah_no": 46,
+          "ayat_no": 11,
+          "ref": "46:11"
+        }
+      ]
+    },
+    {
+      "id": "16.14",
+      "halaman": 6,
+      "judul": "Hatta idza ra'au ma yu'aduna … fasaya'lamuna man huwa syarrun makanan / man adh'afu nashiran",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Maryam: syarrun makanan wa adh'afu junda (menjawab khairun maqaman). Al-Jinn: adh'afu nashiran wa aqallu 'adada.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Maryam",
+          "surah_no": 19,
+          "ayat_no": 75,
+          "ref": "19:75"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Jinn",
+          "surah_no": 72,
+          "ayat_no": 24,
+          "ref": "72:24"
+        }
+      ]
+    },
+    {
+      "id": "16.15",
+      "halaman": 6,
+      "judul": "Wattakhadzu min dunillahi / min dunihi alihatan",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Al-Furqan (delapan kata ganti sebelumnya): min dunihi alihatan la yakhluqun. Maryam: min dunillahi … liyakunu lahum 'izza. Yasin: min dunillahi … la'allahum yunsharun.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Maryam",
+          "surah_no": 19,
+          "ayat_no": 81,
+          "ref": "19:81"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Furqan",
+          "surah_no": 25,
+          "ayat_no": 3,
+          "ref": "25:3"
+        },
+        {
+          "label": "C",
+          "surah": "Ya-Sin",
+          "surah_no": 36,
+          "ayat_no": 74,
+          "ref": "36:74"
+        }
+      ]
+    },
+    {
+      "id": "16.16",
+      "halaman": 7,
+      "judul": "Takadus samawatu yatafaththarna minhu / min fauqihinna",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Maryam: minhu (karena klaim anak bagi Ar-Rahman) → bumi terbelah, gunung runtuh. Asy-Syura: min fauqihinna → malaikat bertasbih.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Maryam",
+          "surah_no": 19,
+          "ayat_no": 90,
+          "ref": "19:90"
+        },
+        {
+          "label": "B",
+          "surah": "Ash-Shuraa",
+          "surah_no": 42,
+          "ayat_no": 5,
+          "ref": "42:5"
+        }
+      ]
+    },
+    {
+      "id": "16.17",
+      "halaman": 7,
+      "judul": "Fa innama yassarnahu bilisanika litubasysyira … / la'allahum yatadzakkarun",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Maryam: litubasysyira … wa tundzira … qauman ludda (kabar gembira dan peringatan). Ad-Dukhan: la'allahum yatadzakkarun (pendek, penutup surah).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Maryam",
+          "surah_no": 19,
+          "ayat_no": 97,
+          "ref": "19:97"
+        },
+        {
+          "label": "B",
+          "surah": "Ad-Dukhan",
+          "surah_no": 44,
+          "ayat_no": 58,
+          "ref": "44:58"
+        }
+      ]
+    },
+    {
+      "id": "16.18",
+      "halaman": 7,
+      "judul": "(Wa) hal ataka haditsu musa",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Thaha: wa hal ataka → idz ra'a naran (api dulu). An-Nazi'at: hal ataka → idz nadahu rabbuhu (langsung panggilan).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Taha",
+          "surah_no": 20,
+          "ayat_no": 9,
+          "ref": "20:9"
+        },
+        {
+          "label": "B",
+          "surah": "An-Nazi'at",
+          "surah_no": 79,
+          "ayat_no": 15,
+          "ref": "79:15"
+        }
+      ]
+    },
+    {
+      "id": "16.19",
+      "halaman": 8,
+      "judul": "Inni anastu naran la'alli atikum minha biqabasin / bikhabarin …",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Thaha: qabas dulu, lalu huda (fashilah -a). An-Naml dan Al-Qashash: khabar dulu, lalu api, lalu la'allakum tashthalun. An-Naml satu-satunya tanpa imkutsu dan dengan sa-atikum; Al-Qashash satu-satunya dengan jadzwah.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Taha",
+          "surah_no": 20,
+          "ayat_no": 10,
+          "ref": "20:10"
+        },
+        {
+          "label": "B",
+          "surah": "An-Naml",
+          "surah_no": 27,
+          "ayat_no": 7,
+          "ref": "27:7"
+        },
+        {
+          "label": "C",
+          "surah": "Al-Qasas",
+          "surah_no": 28,
+          "ayat_no": 29,
+          "ref": "28:29"
+        }
+      ]
+    },
+    {
+      "id": "16.20",
+      "halaman": 8,
+      "judul": "Fa lamma ataha / ja'aha nudiya …",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "An-Naml: ja'aha (surah ja'a). Thaha dan Al-Qashash: ataha. Seruan: Thaha inni ana rabbuka, Al-Qashash inni anallahu rabbul 'alamin, An-Naml an burika.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Taha",
+          "surah_no": 20,
+          "ayat_no": 11,
+          "ref": "20:11"
+        },
+        {
+          "label": "B",
+          "surah": "An-Naml",
+          "surah_no": 27,
+          "ayat_no": 8,
+          "ref": "27:8"
+        },
+        {
+          "label": "C",
+          "surah": "Al-Qasas",
+          "surah_no": 28,
+          "ayat_no": 30,
+          "ref": "28:30"
+        }
+      ]
+    },
+    {
+      "id": "16.21",
+      "halaman": 8,
+      "judul": "(Innaka / Idz nadahu rabbuhu) bil wadil muqaddasi thuwa",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Thaha (seruan langsung): … fakhla' na'laika innaka bil wadil muqaddasi thuwa. An-Nazi'at (cerita): idz nadahu rabbuhu bil wadil muqaddasi thuwa.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Taha",
+          "surah_no": 20,
+          "ayat_no": 12,
+          "ref": "20:12"
+        },
+        {
+          "label": "B",
+          "surah": "An-Nazi'at",
+          "surah_no": 79,
+          "ayat_no": 16,
+          "ref": "79:16"
+        }
+      ]
+    },
+    {
+      "id": "16.22",
+      "halaman": 9,
+      "judul": "Innas sa'ata atiyatun akadu ukhfiha / la- atiyatun la raiba fiha",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Thaha (kepada Nabi): atiyatun akadu ukhfiha. Ghafir (kepada pembantah): la-atiyatun la raiba fiha … wa lakinna aktsaran nasi la yu'minun.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Taha",
+          "surah_no": 20,
+          "ayat_no": 15,
+          "ref": "20:15"
+        },
+        {
+          "label": "B",
+          "surah": "Ghafir",
+          "surah_no": 40,
+          "ayat_no": 59,
+          "ref": "40:59"
+        }
+      ]
+    },
+    {
+      "id": "16.23",
+      "halaman": 9,
+      "judul": "Fa la yashuddannaka ' a n h a / W a l a y a sh u d d un n a ka 'an ayatillah",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Thaha: fa la yashuddannaka 'anha (dari kiamat, oleh satu man). Al-Qashash: wa la yashuddunnaka 'an ayatillah (dari ayat-ayat, oleh banyak orang).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Taha",
+          "surah_no": 20,
+          "ayat_no": 16,
+          "ref": "20:16"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Qasas",
+          "surah_no": 28,
+          "ayat_no": 87,
+          "ref": "28:87"
+        }
+      ]
+    },
+    {
+      "id": "16.24",
+      "halaman": 9,
+      "judul": "Wadhmum yadaka ila janahika / Wa adkhil / Usluk yadaka fi jaibika takhruj baidha'a min ghairi su'",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Thaha: wadhmum … ila janahika (yang dikepit tangan) → ayatan ukhra. An-Naml: wa adkhil … fi jaibika → fi tis'i ayat. Al-Qashash: usluk … fi jaibika, lalu wadhmum ilaika janahaka (yang dikepit sayap). An-Naml ila fir'auna wa qaumih, Al-Qashash ila fir'auna wa mala'ih.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Taha",
+          "surah_no": 20,
+          "ayat_no": 22,
+          "ref": "20:22"
+        },
+        {
+          "label": "B",
+          "surah": "An-Naml",
+          "surah_no": 27,
+          "ayat_no": 12,
+          "ref": "27:12"
+        },
+        {
+          "label": "C",
+          "surah": "Al-Qasas",
+          "surah_no": 28,
+          "ayat_no": 32,
+          "ref": "28:32"
+        }
+      ]
+    },
+    {
+      "id": "16.25",
+      "halaman": 10,
+      "judul": "Idzhab(a) ila fir'auna innahu thagha",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Thaha 24 dan An-Nazi'at 17: idzhab. Thaha 43: idzhaba (berdua, setelah doa Harun dikabulkan). Asy-Syu'ara': qaumazh zhalimin; Al-Qashash: fir'auna wa mala'ih.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Taha",
+          "surah_no": 20,
+          "ayat_no": 24,
+          "ref": "20:24"
+        },
+        {
+          "label": "B",
+          "surah": "Taha",
+          "surah_no": 20,
+          "ayat_no": 43,
+          "ref": "20:43"
+        },
+        {
+          "label": "C",
+          "surah": "An-Nazi'at",
+          "surah_no": 79,
+          "ayat_no": 17,
+          "ref": "79:17"
+        }
+      ]
+    },
+    {
+      "id": "16.26",
+      "halaman": 10,
+      "judul": "Faraja'naka / Faradadnahu ila ummika / ummihi kai taqarra 'ainuha wa la tahzan",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Qashash: janji inna radduhu ilaiki (ayat 7) → ditepati faradadnahu (ayat 13). Thaha: faraja'naka (lebih lembut, Allah menyapa Musa langsung).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Taha",
+          "surah_no": 20,
+          "ayat_no": 40,
+          "ref": "20:40"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Qasas",
+          "surah_no": 28,
+          "ayat_no": 13,
+          "ref": "28:13"
+        }
+      ]
+    },
+    {
+      "id": "16.27",
+      "halaman": 10,
+      "judul": "Fa'tiyahu faqula inna rasula rabbika / Fa'tiya fir'auna faqula inna rasulu rabbil 'alamin",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Thaha (lembut, qaulan layyina): fa'tiyahu … rasula rabbika. Asy-Syu'ara' (keras): fa'tiya fir'auna … rasulu rabbil 'alamin.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Taha",
+          "surah_no": 20,
+          "ayat_no": 47,
+          "ref": "20:47"
+        },
+        {
+          "label": "B",
+          "surah": "Ash-Shu'ara",
+          "surah_no": 26,
+          "ayat_no": 16,
+          "ref": "26:16"
+        }
+      ]
+    },
+    {
+      "id": "16.28",
+      "halaman": 11,
+      "judul": "Alladzi ja'ala lakumul ardha mahdan wa salaka / wa ja'ala lakum fiha subula",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Thaha: wa salaka (salaka + subul, pasangan alami). Az-Zukhruf: wa ja'ala, dikepung ja'alnahu (ayat 3) dan ja'ala lakum minal fulk (ayat 12).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Taha",
+          "surah_no": 20,
+          "ayat_no": 53,
+          "ref": "20:53"
+        },
+        {
+          "label": "B",
+          "surah": "Az-Zukhruf",
+          "surah_no": 43,
+          "ayat_no": 10,
+          "ref": "43:10"
+        }
+      ]
+    },
+    {
+      "id": "16.29",
+      "halaman": 11,
+      "judul": "Inna fi dzalika la-ayatin li-ulin nuha",
+      "jumlah_ayat": 2,
+      "catatan": "Potongan yang ditampilkan sama persis. Bedanya ada di bagian yang dipotong (…), lihat kunci.",
+      "kunci_ingatan": "Li-ulin nuha hanya di Thaha, dua kali: ayat 54 (nikmat) dan ayat 128 (kebinasaan).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Taha",
+          "surah_no": 20,
+          "ayat_no": 54,
+          "ref": "20:54"
+        },
+        {
+          "label": "B",
+          "surah": "Taha",
+          "surah_no": 20,
+          "ayat_no": 128,
+          "ref": "20:128"
+        }
+      ]
+    },
+    {
+      "id": "16.30",
+      "halaman": 11,
+      "judul": "Wa laqad auhaina / Wa auhaina ila musa an asri bi'ibadi …",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Thaha: wa laqad auhaina … fadhrib lahum thariqan fil bahri yabasa. Asy-Syu'ara': wa auhaina … innakum muttaba'un. Kata fadhrib di Asy-Syu'ara' baru muncul di ayat 63 (anidhrib bi'ashakal bahr).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Taha",
+          "surah_no": 20,
+          "ayat_no": 77,
+          "ref": "20:77"
+        },
+        {
+          "label": "B",
+          "surah": "Ash-Shu'ara",
+          "surah_no": 26,
+          "ayat_no": 52,
+          "ref": "26:52"
+        }
+      ]
+    },
+    {
+      "id": "16.31",
+      "halaman": 12,
+      "judul": "La tanfa'usy syafa'atu illa man adzina lahur rahman / 'indahu illa liman adzina lah",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Thaha: yauma'idzin … illa man adzina lahur rahman, wa radhiya lahu qaula. Saba': 'indahu illa liman adzina lah, lalu hatta idza fuzzi'a 'an qulubihim.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Taha",
+          "surah_no": 20,
+          "ayat_no": 109,
+          "ref": "20:109"
+        },
+        {
+          "label": "B",
+          "surah": "Saba",
+          "surah_no": 34,
+          "ayat_no": 23,
+          "ref": "34:23"
+        }
+      ]
+    },
+    {
+      "id": "16.32",
+      "halaman": 12,
+      "judul": "Wa / Fa man ya'mal minash shalihati wa huwa mu'minun fa la yakhafu zhulman / fa la kufrana lisa'yih",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Thaha: wa man (pasangan khaba man hamala zhulma) → la yakhafu zhulman. Al-Anbiya': fa man (merinci setelah taqaththa'u) → la kufrana lisa'yih. Zhulm di ayat 111 dijawab dengan zhulm di ayat 112.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Taha",
+          "surah_no": 20,
+          "ayat_no": 112,
+          "ref": "20:112"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Anbya",
+          "surah_no": 21,
+          "ayat_no": 94,
+          "ref": "21:94"
+        }
+      ]
+    },
+    {
+      "id": "16.33",
+      "halaman": 12,
+      "judul": "Fa ta'alallahul malikul haqq",
+      "jumlah_ayat": 2,
+      "catatan": "Potongan yang ditampilkan sama persis. Bedanya ada di bagian yang dipotong (…), lihat kunci.",
+      "kunci_ingatan": "Thaha: fa ta'alallahul malikul haqq → wa la ta'jal bil qur'an (adab menerima wahyu). Al-Mu'minun: → la ilaha illa huwa rabbul 'arsyil karim.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Taha",
+          "surah_no": 20,
+          "ayat_no": 114,
+          "ref": "20:114"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Mu'minun",
+          "surah_no": 23,
+          "ayat_no": 116,
+          "ref": "23:116"
+        }
+      ]
+    },
+    {
+      "id": "16.34",
+      "halaman": 13,
+      "judul": "Fashbir 'ala ma yaquluna wa sabbih bihamdi rabbika qabla thulu'isy syamsi wa qabla ghurubiha / qablal ghurub",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Thaha: ghurubiha (dengan ha, matahari) → la'allaka tardha. Qaf: al-ghurub → adbaras sujud. Shad 17: ishbir 'ala ma yaquluna wadzkur 'abdana dawud (tanpa fa).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Taha",
+          "surah_no": 20,
+          "ayat_no": 130,
+          "ref": "20:130"
+        },
+        {
+          "label": "B",
+          "surah": "Qaf",
+          "surah_no": 50,
+          "ayat_no": 39,
+          "ref": "50:39"
+        }
+      ]
+    },
+    {
+      "id": "16.35",
+      "halaman": 13,
+      "judul": "Rabbana laula arsalta ilaina rasulan fanattabi'a ayatika …",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Thaha: laqalu … min qabli an nadzilla wa nakhza (sebelum hina dan nista). Al-Qashash: fayaqulu … wa nakuna minal mu'minin.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Taha",
+          "surah_no": 20,
+          "ayat_no": 134,
+          "ref": "20:134"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Qasas",
+          "surah_no": 28,
+          "ayat_no": 47,
+          "ref": "28:47"
+        }
+      ]
+    }
+  ]
+}

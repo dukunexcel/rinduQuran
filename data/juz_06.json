@@ -1,0 +1,662 @@
+{
+  "juz": 6,
+  "judul": "Peta Ayat Mirip Juz 6",
+  "sumber": "Ibnul Fadani · Ensiklopedia Ayat Mutasyabihat",
+  "sumber_teks_arab": "Mushaf Utsmani riwayat Hafsh 'an 'Ashim (diambil otomatis via referensi surah:ayat)",
+  "total_kelompok": 24,
+  "kelompok": [
+    {
+      "id": "6.01",
+      "halaman": 2,
+      "judul": "In tubdu khairan / syai'an au tukhfuh",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "An-Nisa' 148 bicara as-su' (keburukan), maka ayat 149 menjawab dengan khairan, lalu au ta'fu 'an su'. Al-Ahzab memakai syai'an, dan penutupnya juga syai': bikulli syai'in 'alima.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nisa",
+          "surah_no": 4,
+          "ayat_no": 149,
+          "ref": "4:149"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Ahzab",
+          "surah_no": 33,
+          "ayat_no": 54,
+          "ref": "33:54"
+        }
+      ]
+    },
+    {
+      "id": "6.02",
+      "halaman": 2,
+      "judul": "Fabima naqdhihim mitsaqahum …",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Ma'idah langsung menjatuhkan vonis: la'annahum (Kami laknat mereka). An-Nisa' masih menghitung dosa: wa kufrihim bi-ayatillah…",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nisa",
+          "surah_no": 4,
+          "ayat_no": 155,
+          "ref": "4:155"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Ma'idah",
+          "surah_no": 5,
+          "ayat_no": 13,
+          "ref": "5:13"
+        }
+      ]
+    },
+    {
+      "id": "6.03",
+      "halaman": 2,
+      "judul": "Ya ahlal kitabi la taghlu fi dinikum",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "An-Nisa': la taghlu … wa la taqulu 'alallahi illal haqq. Al-Ma'idah: qul di depan, dan ghairal haqq langsung menempel pada dinikum.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nisa",
+          "surah_no": 4,
+          "ayat_no": 171,
+          "ref": "4:171"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Ma'idah",
+          "surah_no": 5,
+          "ayat_no": 77,
+          "ref": "5:77"
+        }
+      ]
+    },
+    {
+      "id": "6.04",
+      "halaman": 2,
+      "judul": "(Fa)yuwaffihim ujurahum wa y a z id u hum min fa d h li h",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ali 'Imran 57: fayuwaffihim ujurahum saja, lalu wallahu la yuhibbuzh zhalimin. An-Nisa' 173: ditambah wa yaziduhum min fadhlih. Fathir 30 memakai li-: liyuwaffiyahum.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Nisa",
+          "surah_no": 4,
+          "ayat_no": 173,
+          "ref": "4:173"
+        },
+        {
+          "label": "B",
+          "surah": "Fatir",
+          "surah_no": 35,
+          "ayat_no": 30,
+          "ref": "35:30"
+        }
+      ]
+    },
+    {
+      "id": "6.05",
+      "halaman": 3,
+      "judul": "Wa la yajrimannakum syana'anu qaumin an … / 'ala alla ta'dilu",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 2: kebencian karena dihalangi dari Masjidil Haram jangan ta'tadu (melampaui batas) ⟶ ⟶ syadidul 'iqab. Ayat 8: tanpa sebab jangan alla ta'dilu i'dilu, huwa aqrabu lit-taqwa.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Ma'idah",
+          "surah_no": 5,
+          "ayat_no": 2,
+          "ref": "5:2"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Ma'idah",
+          "surah_no": 5,
+          "ayat_no": 8,
+          "ref": "5:8"
+        }
+      ]
+    },
+    {
+      "id": "6.06",
+      "halaman": 3,
+      "judul": "Wattaqullah, innallaha ' a l im u m b i d za ti sh shudur / khabirum bima ta'malun",
+      "jumlah_ayat": 2,
+      "catatan": "⟶",
+      "kunci_ingatan": "Ayat 7 = janji \"kami dengar dan kami taat\", urusan hati bidzatish shudur. Ayat 8 = berlaku adil, ⟶ urusan perbuatan bima ta'malun.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Ma'idah",
+          "surah_no": 5,
+          "ayat_no": 7,
+          "ref": "5:7"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Ma'idah",
+          "surah_no": 5,
+          "ayat_no": 8,
+          "ref": "5:8"
+        }
+      ]
+    },
+    {
+      "id": "6.07",
+      "halaman": 3,
+      "judul": "Wa'adallahulladzina amanu wa 'amilush shalihati lahum / minhum maghfirah",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Ma'idah: lahum maghfiratun wa ajrun 'azhim (ujung -im). Al-Fath: minhum maghfiratan wa ajran 'azhima (ujung -a, seperti fashilah surah Al-Fath).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Ma'idah",
+          "surah_no": 5,
+          "ayat_no": 9,
+          "ref": "5:9"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Fath",
+          "surah_no": 48,
+          "ayat_no": 29,
+          "ref": "48:29"
+        }
+      ]
+    },
+    {
+      "id": "6.08",
+      "halaman": 4,
+      "judul": "Walladzina kafaru wa kadzdzabu bi- ayatina ula'ika ash-habul jahim (dua ayat identik)",
+      "jumlah_ayat": 2,
+      "catatan": "Lafaznya identik. Bedakan dari ayat sebelum atau sesudahnya, lihat kunci.",
+      "kunci_ingatan": "Keduanya pasangan ayat janji surga: ayat 9 (maghfiratun wa ajrun 'azhim) dan ayat 85 (jannatin tajri … wa dzalika jaza'ul muhsinin). Hafalkan pasangannya, bukan ayatnya.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Ma'idah",
+          "surah_no": 5,
+          "ayat_no": 10,
+          "ref": "5:10"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Ma'idah",
+          "surah_no": 5,
+          "ayat_no": 86,
+          "ref": "5:86"
+        }
+      ]
+    },
+    {
+      "id": "6.09",
+      "halaman": 4,
+      "judul": "Wa nasu / fanasu hazhzhan mimma dzukkiru bih",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Yahudi: wa nasu (dosa ketiga dari daftar). Nasrani: fa nasu (begitu janji diambil, langsung lupa).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Ma'idah",
+          "surah_no": 5,
+          "ayat_no": 13,
+          "ref": "5:13"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Ma'idah",
+          "surah_no": 5,
+          "ayat_no": 14,
+          "ref": "5:14"
+        }
+      ]
+    },
+    {
+      "id": "6.10",
+      "halaman": 4,
+      "judul": "Fa-aghraina / wa alqaina bainahumul 'adawata wal baghdha'a ila yaumil qiyamah",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Nasrani: fa-aghraina (ayat 14, sesudah fanasu). Yahudi: wa alqaina (ayat 64, sesudah \"tangan Allah terbelenggu\"). Urutan mushaf: aghraina dulu, alqaina kemudian.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Ma'idah",
+          "surah_no": 5,
+          "ayat_no": 14,
+          "ref": "5:14"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Ma'idah",
+          "surah_no": 5,
+          "ayat_no": 64,
+          "ref": "5:64"
+        }
+      ]
+    },
+    {
+      "id": "6.11",
+      "halaman": 5,
+      "judul": "Ya ahlal kitabi qad ja'akum rasuluna yubayyinu lakum …",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 15: yubayyinu lakum katsiran mimma kuntum tukhfun (yang kalian sembunyikan). Ayat 19: yubayyinu lakum 'ala fatratin minar rusul (jeda para rasul).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Ma'idah",
+          "surah_no": 5,
+          "ayat_no": 15,
+          "ref": "5:15"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Ma'idah",
+          "surah_no": 5,
+          "ayat_no": 19,
+          "ref": "5:19"
+        }
+      ]
+    },
+    {
+      "id": "6.12",
+      "halaman": 5,
+      "judul": "Laqad kafaralladzina q a l u i n na l l a h a h u w a l m a s i h u ibnu maryam / tsalitsu tsalatsah",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 17: lalu qul faman yamliku (siapa yang kuasa menghalangi Allah). Ayat 72: lalu wa qalal masih (Al-Masih sendiri membantah). Ayat 73: tsalitsu tsalatsah.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Ma'idah",
+          "surah_no": 5,
+          "ayat_no": 17,
+          "ref": "5:17"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Ma'idah",
+          "surah_no": 5,
+          "ayat_no": 72,
+          "ref": "5:72"
+        },
+        {
+          "label": "C",
+          "surah": "Al-Ma'idah",
+          "surah_no": 5,
+          "ayat_no": 73,
+          "ref": "5:73"
+        }
+      ]
+    },
+    {
+      "id": "6.13",
+      "halaman": 5,
+      "judul": "Qul fa man yamliku (–/lakum) minallahi syai'an in arada (an yuhlika / bikum)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Ma'idah (umum, semua yang di bumi): fa man yamliku minallahi syai'an. Al-Fath (khusus orang yang tertinggal): fa man yamliku lakum.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Ma'idah",
+          "surah_no": 5,
+          "ayat_no": 17,
+          "ref": "5:17"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Fath",
+          "surah_no": 48,
+          "ayat_no": 11,
+          "ref": "48:11"
+        }
+      ]
+    },
+    {
+      "id": "6.14",
+      "halaman": 6,
+      "judul": "Wa lillahi mulkus samawati wal ardhi wa ma bainahuma yakhluqu ma yasya' / wa ilaihil mashir",
+      "jumlah_ayat": 2,
+      "catatan": "⟶",
+      "kunci_ingatan": "Ayat 17 (Isa dianggap Tuhan) yakhluqu ma yasya': Isa juga makhluk. Ayat 18 (\"kami anak-anak ⟶ Allah\") wa ilaihil mashir: kalian akan kembali dan diadili.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Ma'idah",
+          "surah_no": 5,
+          "ayat_no": 17,
+          "ref": "5:17"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Ma'idah",
+          "surah_no": 5,
+          "ayat_no": 18,
+          "ref": "5:18"
+        }
+      ]
+    },
+    {
+      "id": "6.15",
+      "halaman": 6,
+      "judul": "Lau anna lahum ma fil ardhi jami'an wa mitslahu ma'ahu liyaftadu / laftadau bih",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Al-Ma'idah: li-yaftadu (supaya menebus), karena jawabnya ma tuqubbila minhum. Ar-Ra'd dan Az-Zumar: la-ftadau (niscaya menebus). Az-Zumar dibuka wa lau anna lilladzina zhalamu.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Ma'idah",
+          "surah_no": 5,
+          "ayat_no": 36,
+          "ref": "5:36"
+        },
+        {
+          "label": "B",
+          "surah": "Ar-Ra'd",
+          "surah_no": 13,
+          "ayat_no": 18,
+          "ref": "13:18"
+        },
+        {
+          "label": "C",
+          "surah": "Az-Zumar",
+          "surah_no": 39,
+          "ayat_no": 47,
+          "ref": "39:47"
+        }
+      ]
+    },
+    {
+      "id": "6.16",
+      "halaman": 7,
+      "judul": "Wa man lam yahkum bima anzalallahu fa- ula'ika humul kafirun / azh- zhalimun / al- fasiqun",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Urutan K–Zh–F: Kafirun, Zhalimun, Fasiqun. Ayat 45 berisi qishash (jiwa, mata, hidung, telinga, gigi, luka), dan mengurangi hak qishash orang lain itu kezaliman: zhalimun. Ayat 47 tentang ahli Injil: fasiqun.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Ma'idah",
+          "surah_no": 5,
+          "ayat_no": 44,
+          "ref": "5:44"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Ma'idah",
+          "surah_no": 5,
+          "ayat_no": 45,
+          "ref": "5:45"
+        },
+        {
+          "label": "C",
+          "surah": "Al-Ma'idah",
+          "surah_no": 5,
+          "ayat_no": 47,
+          "ref": "5:47"
+        }
+      ]
+    },
+    {
+      "id": "6.17",
+      "halaman": 7,
+      "judul": "Wa qaffaina 'ala atsarihim bi'isabni maryam",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Ma'idah: satu tahap, wa qaffaina 'ala atsarihim bi-'isa. Al-Hadid: dua tahap, tsumma qaffaina … bi-rusulina, wa qaffaina bi-'isa.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Ma'idah",
+          "surah_no": 5,
+          "ayat_no": 46,
+          "ref": "5:46"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Hadid",
+          "surah_no": 57,
+          "ayat_no": 27,
+          "ref": "57:27"
+        }
+      ]
+    },
+    {
+      "id": "6.18",
+      "halaman": 7,
+      "judul": "Walau sya'allahu laja'alakum / laja'alahum ummatan wahidah",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Lihat sesudah walakin: Al-Ma'idah = liyabluwakum (menguji). An-Nahl = yudhillu … wa yahdi (sesat ⟶ dan petunjuk). Asy-Syura = laja'alahum (orang ketiga) yudkhilu man yasya'u fi rahmatih.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Ma'idah",
+          "surah_no": 5,
+          "ayat_no": 48,
+          "ref": "5:48"
+        },
+        {
+          "label": "B",
+          "surah": "An-Nahl",
+          "surah_no": 16,
+          "ayat_no": 93,
+          "ref": "16:93"
+        },
+        {
+          "label": "C",
+          "surah": "Ash-Shuraa",
+          "surah_no": 42,
+          "ayat_no": 8,
+          "ref": "42:8"
+        }
+      ]
+    },
+    {
+      "id": "6.19",
+      "halaman": 8,
+      "judul": "Aqsamu billahi jahda aimanihim",
+      "jumlah_ayat": 5,
+      "catatan": null,
+      "kunci_ingatan": "Ingat isi sumpahnya: An'am = ayat (mukjizat), Nahl = kebangkitan, Nur = keluar berperang, Fathir = nadzir. Hanya Al-Ma'idah yang didahului a-ha'ula'illadzina.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Ma'idah",
+          "surah_no": 5,
+          "ayat_no": 53,
+          "ref": "5:53"
+        },
+        {
+          "label": "B",
+          "surah": "Al-An'am",
+          "surah_no": 6,
+          "ayat_no": 109,
+          "ref": "6:109"
+        },
+        {
+          "label": "C",
+          "surah": "An-Nahl",
+          "surah_no": 16,
+          "ayat_no": 38,
+          "ref": "16:38"
+        },
+        {
+          "label": "D",
+          "surah": "An-Nur",
+          "surah_no": 24,
+          "ayat_no": 53,
+          "ref": "24:53"
+        },
+        {
+          "label": "E",
+          "surah": "Fatir",
+          "surah_no": 35,
+          "ayat_no": 42,
+          "ref": "35:42"
+        }
+      ]
+    },
+    {
+      "id": "6.20",
+      "halaman": 8,
+      "judul": "Dzalika f a d h lu l la h i y u 't ih i m a n yasya', wallahu wasi'un 'alim / dzul fadhlil 'azhim",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Al-Ma'idah 54 (kaum yang dicintai Allah, berjihad, tak takut celaan) ditutup wasi'un 'alim. Al-Hadid 21 dan Al-Jumu'ah 4 ditutup dzul fadhlil 'azhim. Al-Hadid 21 = Al-Jumu'ah 4 pada potongan ini, kata demi kata.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Ma'idah",
+          "surah_no": 5,
+          "ayat_no": 54,
+          "ref": "5:54"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Hadid",
+          "surah_no": 57,
+          "ayat_no": 21,
+          "ref": "57:21"
+        },
+        {
+          "label": "C",
+          "surah": "Al-Jumu'ah",
+          "surah_no": 62,
+          "ayat_no": 4,
+          "ref": "62:4"
+        }
+      ]
+    },
+    {
+      "id": "6.21",
+      "halaman": 8,
+      "judul": "Labi'sa ma kanu ya'malun / yashna'un",
+      "jumlah_ayat": 2,
+      "catatan": "⟶ ⟶",
+      "kunci_ingatan": "Ayat 62 = pelaku dosa ya'malun. Ayat 63 = ulama yang diam yashna'un. Pelakunya dulu, baru yang mendiamkannya.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Ma'idah",
+          "surah_no": 5,
+          "ayat_no": 62,
+          "ref": "5:62"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Ma'idah",
+          "surah_no": 5,
+          "ayat_no": 63,
+          "ref": "5:63"
+        }
+      ]
+    },
+    {
+      "id": "6.22",
+      "halaman": 9,
+      "judul": "Wa layazidanna katsiran minhum ma unzila ilaika min rabbika thughyanan wa kufra",
+      "jumlah_ayat": 2,
+      "catatan": "Potongan yang ditampilkan sama persis. Bedanya ada di bagian yang dipotong (…), lihat kunci.",
+      "kunci_ingatan": "Sesudah kalimat yang sama: ayat 64 wa alqaina bainahumul 'adawah. Ayat 68 fala ta'sa 'alal qaumil kafirin (jangan bersedih).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Ma'idah",
+          "surah_no": 5,
+          "ayat_no": 64,
+          "ref": "5:64"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Ma'idah",
+          "surah_no": 5,
+          "ayat_no": 68,
+          "ref": "5:68"
+        }
+      ]
+    },
+    {
+      "id": "6.23",
+      "halaman": 9,
+      "judul": "Walau anna ahlal kitabi / ahlal qura amanu wattaqau",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ahli Kitab lakaffarna (dosa dihapus, masuk surga). Penduduk negeri lafatahna (keberkahan langit dan bumi dibuka).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Ma'idah",
+          "surah_no": 5,
+          "ayat_no": 65,
+          "ref": "5:65"
+        },
+        {
+          "label": "B",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 96,
+          "ref": "7:96"
+        }
+      ]
+    },
+    {
+      "id": "6.24",
+      "halaman": 9,
+      "judul": "Dharran wa la naf'an / naf'an wa la dharran",
+      "jumlah_ayat": 5,
+      "catatan": null,
+      "kunci_ingatan": "Hukum asal: dharr dulu. Pengecualian kata benda cuma tiga: A'raf 188, Ra'd 16, Saba' 42 (naf'an wa la dharran). Al-A'raf 188 dan Yunus 49 kalimatnya sama (qul la amliku linafsi), dan urutannya terbalik.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Ma'idah",
+          "surah_no": 5,
+          "ayat_no": 76,
+          "ref": "5:76"
+        },
+        {
+          "label": "B",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 188,
+          "ref": "7:188"
+        },
+        {
+          "label": "C",
+          "surah": "Yunus",
+          "surah_no": 10,
+          "ayat_no": 49,
+          "ref": "10:49"
+        },
+        {
+          "label": "D",
+          "surah": "Ar-Ra'd",
+          "surah_no": 13,
+          "ayat_no": 16,
+          "ref": "13:16"
+        },
+        {
+          "label": "E",
+          "surah": "Saba",
+          "surah_no": 34,
+          "ayat_no": 42,
+          "ref": "34:42"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,620 @@
+{
+  "juz": 20,
+  "judul": "Peta Ayat Mirip Juz 20",
+  "sumber": "Ibnul Fadani · Ensiklopedia Ayat Mutasyabihat",
+  "sumber_teks_arab": "Mushaf Utsmani riwayat Hafsh 'an 'Ashim (diambil otomatis via referensi surah:ayat)",
+  "total_kelompok": 24,
+  "kelompok": [
+    {
+      "id": "20.01",
+      "halaman": 2,
+      "judul": "A-ilahun ma'allah: lima ayat, lima penutup",
+      "jumlah_ayat": 5,
+      "catatan": null,
+      "kunci_ingatan": "Urutan penutup: ya'dilun → la ya'lamun → tadzakkarun → yusyrikun → shadiqin. Jembatan dari Al-Karmani: berpaling karena tidak tahu, tidak tahu karena tidak merenung, lalu menyekutukan tanpa bukti, maka ditantang membawa bukti.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Naml",
+          "surah_no": 27,
+          "ayat_no": 60,
+          "ref": "27:60"
+        },
+        {
+          "label": "B",
+          "surah": "An-Naml",
+          "surah_no": 27,
+          "ayat_no": 61,
+          "ref": "27:61"
+        },
+        {
+          "label": "C",
+          "surah": "An-Naml",
+          "surah_no": 27,
+          "ayat_no": 62,
+          "ref": "27:62"
+        },
+        {
+          "label": "D",
+          "surah": "An-Naml",
+          "surah_no": 27,
+          "ayat_no": 63,
+          "ref": "27:63"
+        },
+        {
+          "label": "E",
+          "surah": "An-Naml",
+          "surah_no": 27,
+          "ayat_no": 64,
+          "ref": "27:64"
+        }
+      ]
+    },
+    {
+      "id": "20.02",
+      "halaman": 2,
+      "judul": "Wa inna rabbaka laya'lamu / Wa rabbuka ya'lamu ma tukinnu shuduruhum",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "An-Naml 73–74: wa inna rabbaka … wa inna rabbaka laya'lamu. Al-Qashash 68–69: wa rabbuka yakhluqu … wa rabbuka ya'lamu.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Naml",
+          "surah_no": 27,
+          "ayat_no": 74,
+          "ref": "27:74"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Qasas",
+          "surah_no": 28,
+          "ayat_no": 69,
+          "ref": "28:69"
+        }
+      ]
+    },
+    {
+      "id": "20.03",
+      "halaman": 2,
+      "judul": "(Fa)innaka la tusmi'ul mauta wa la tusmi'ush shummad du'a'",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "An-Naml: innaka. Ar-Rum: fa innaka. Al-Anbiya' 45: wa la yasma'ush shummud du'a'a idza ma yundzarun.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Naml",
+          "surah_no": 27,
+          "ayat_no": 80,
+          "ref": "27:80"
+        },
+        {
+          "label": "B",
+          "surah": "Ar-Rum",
+          "surah_no": 30,
+          "ayat_no": 52,
+          "ref": "30:52"
+        }
+      ]
+    },
+    {
+      "id": "20.04",
+      "halaman": 3,
+      "judul": "Wa ma anta bihadil 'umyi 'an dhalalatihim",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Lafaznya sama. Tulisan: An-Naml bihadi dengan ya, Ar-Rum tanpa ya.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Naml",
+          "surah_no": 27,
+          "ayat_no": 81,
+          "ref": "27:81"
+        },
+        {
+          "label": "B",
+          "surah": "Ar-Rum",
+          "surah_no": 30,
+          "ayat_no": 53,
+          "ref": "30:53"
+        }
+      ]
+    },
+    {
+      "id": "20.05",
+      "halaman": 3,
+      "judul": "Fafazi'a / Fasha'iqa man fis samawati wa man fil ardh",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "An-Naml: fafazi'a ↔ min faza'in yauma'idzin aminun (ayat 89). Az-Zumar: fasha'iqa ↔ innahum mayyitun (ayat 30), lalu tsumma nufikha fihi ukhra. Yasin 51: wa nufikha fis shuri fa idza hum minal ajdats.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Naml",
+          "surah_no": 27,
+          "ayat_no": 87,
+          "ref": "27:87"
+        },
+        {
+          "label": "B",
+          "surah": "Az-Zumar",
+          "surah_no": 39,
+          "ayat_no": 68,
+          "ref": "39:68"
+        }
+      ]
+    },
+    {
+      "id": "20.06",
+      "halaman": 3,
+      "judul": "Wa man ja'a bis sayyi'ati (fakubbat wujuhuhum / fala yujzal ladzina 'amilus sayyi'at)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "An-Naml: fakubbat wujuhuhum fin nar, hal tujzauna … kuntum. Al-Qashash: fala yujzal ladzina 'amilus sayyi'at … kanu.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Naml",
+          "surah_no": 27,
+          "ayat_no": 90,
+          "ref": "27:90"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Qasas",
+          "surah_no": 28,
+          "ayat_no": 84,
+          "ref": "28:84"
+        }
+      ]
+    },
+    {
+      "id": "20.07",
+      "halaman": 4,
+      "judul": "(Fa ashbaha fil madinati / Fakharaja minha) kha'ifan yataraqqab",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 18: fa ashbaha fil madinati kha'ifan yataraqqab (masih di kota). Ayat 21: fakharaja minha kha'ifan yataraqqab, qala rabbi najjini (keluar kota, berdoa).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Qasas",
+          "surah_no": 28,
+          "ayat_no": 18,
+          "ref": "28:18"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Qasas",
+          "surah_no": 28,
+          "ayat_no": 21,
+          "ref": "28:21"
+        }
+      ]
+    },
+    {
+      "id": "20.08",
+      "halaman": 4,
+      "judul": "Wa ja'a rajulun min aqshal m a d in a h / W a ja' a m i n a q sha l madinati rajul",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Qashash (kisah Musa, ya musa innal mala'a): rajulun dulu. Yasin (kisah penduduk negeri, ya qaumittabi'ul mursalin): min aqshal madinah dulu, karena \"jauhnya\" yang ditonjolkan.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Qasas",
+          "surah_no": 28,
+          "ayat_no": 20,
+          "ref": "28:20"
+        },
+        {
+          "label": "B",
+          "surah": "Ya-Sin",
+          "surah_no": 36,
+          "ayat_no": 20,
+          "ref": "36:20"
+        }
+      ]
+    },
+    {
+      "id": "20.09",
+      "halaman": 4,
+      "judul": "Satajiduni in sya'allahu m i n a s h s h a l i h i n / m i n a s h s h a b i r i n",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Akad kerja dan nikah (Al-Qashash): minash shalihin. Siap disembelih (Ash-Shaffat): minash shabirin.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Qasas",
+          "surah_no": 28,
+          "ayat_no": 27,
+          "ref": "28:27"
+        },
+        {
+          "label": "B",
+          "surah": "As-Saffat",
+          "surah_no": 37,
+          "ayat_no": 102,
+          "ref": "37:102"
+        }
+      ]
+    },
+    {
+      "id": "20.10",
+      "halaman": 4,
+      "judul": "Ma hadza illa sihrun muftara / ifkun muftara",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Qashash: sihrun muftara, wa ma sami'na bihadza. Saba': rajulun yuridu … ifkun muftara … sihrun mubin.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Qasas",
+          "surah_no": 28,
+          "ayat_no": 36,
+          "ref": "28:36"
+        },
+        {
+          "label": "B",
+          "surah": "Saba",
+          "surah_no": 34,
+          "ayat_no": 43,
+          "ref": "34:43"
+        }
+      ]
+    },
+    {
+      "id": "20.11",
+      "halaman": 5,
+      "judul": "Rabbi a'lamu biman / man ja'a bil huda",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Yang pertama (Musa, ayat 37): biman. Yang kedua (ayat 85): man. Asal dulu, ringkasan kemudian.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Qasas",
+          "surah_no": 28,
+          "ayat_no": 37,
+          "ref": "28:37"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Qasas",
+          "surah_no": 28,
+          "ayat_no": 85,
+          "ref": "28:85"
+        }
+      ]
+    },
+    {
+      "id": "20.12",
+      "halaman": 5,
+      "judul": "La'alli aththali'u / ablughul asbab … wa inni la- azhunnuhu (minal kadzibin / kadziba)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Qashash: faj'al li sharhan la'alli aththali'u … minal kadzibin. Ghafir: ibni li sharhan la'alli ablughul asbab, asbabas samawati fa aththali'a … kadziba.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Qasas",
+          "surah_no": 28,
+          "ayat_no": 38,
+          "ref": "28:38"
+        },
+        {
+          "label": "B",
+          "surah": "Ghafir",
+          "surah_no": 40,
+          "ayat_no": 37,
+          "ref": "40:37"
+        }
+      ]
+    },
+    {
+      "id": "20.13",
+      "halaman": 5,
+      "judul": "Fa akhadznahu wa junudahu fanabadznahum fil yammi …",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Qashash: fanzhur kaifa kana 'aqibatuzh zhalimin. Adz-Dzariyat: wa huwa mulim.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Qasas",
+          "surah_no": 28,
+          "ayat_no": 40,
+          "ref": "28:40"
+        },
+        {
+          "label": "B",
+          "surah": "Adh- Dhariyat",
+          "surah_no": 51,
+          "ayat_no": 40,
+          "ref": "51:40"
+        }
+      ]
+    },
+    {
+      "id": "20.14",
+      "halaman": 5,
+      "judul": "Wa ma kunta bijanibil gharbiyyi / bijanibith thur",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Urutan: bijanibil gharbiyyi … qadhaina (44) → tsawiyan fi ahli madyan (45) → bijanibith thuri … nadaina (46).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Qasas",
+          "surah_no": 28,
+          "ayat_no": 44,
+          "ref": "28:44"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Qasas",
+          "surah_no": 28,
+          "ayat_no": 46,
+          "ref": "28:46"
+        }
+      ]
+    },
+    {
+      "id": "20.15",
+      "halaman": 6,
+      "judul": "Litundzira qauman ma atahum min nadzirin min qablika la'allahum (yatadzakkarun / yahtadun)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Qashash: rahmatan min rabbika … yatadzakkarun. As-Sajdah: bal huwal haqqu min rabbika … yahtadun.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Qasas",
+          "surah_no": 28,
+          "ayat_no": 46,
+          "ref": "28:46"
+        },
+        {
+          "label": "B",
+          "surah": "As-Sajdah",
+          "surah_no": 32,
+          "ayat_no": 3,
+          "ref": "32:3"
+        }
+      ]
+    },
+    {
+      "id": "20.16",
+      "halaman": 6,
+      "judul": "(Wa / Fa) ma utitum min syai'in fa mata'ul h a ya t i d d u n ya (w a z i n a tu h a )",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Qashash (surah Qarun): wa ma … wa zinatuha … afala ta'qilun. Asy-Syura: fa ma … (tanpa zinah) … lilladzina amanu wa 'ala rabbihim yatawakkalun.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Qasas",
+          "surah_no": 28,
+          "ayat_no": 60,
+          "ref": "28:60"
+        },
+        {
+          "label": "B",
+          "surah": "Ash-Shuraa",
+          "surah_no": 42,
+          "ayat_no": 36,
+          "ref": "42:36"
+        }
+      ]
+    },
+    {
+      "id": "20.17",
+      "halaman": 6,
+      "judul": "In ja'alallahu 'alaikumul laila / an nahara sarmadan … afala tasma'un / tubshirun",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Malam → tasma'un (gelap, hanya terdengar). Siang → tubshirun (terang, terlihat). Malam selalu lebih dulu.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Qasas",
+          "surah_no": 28,
+          "ayat_no": 71,
+          "ref": "28:71"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Qasas",
+          "surah_no": 28,
+          "ayat_no": 72,
+          "ref": "28:72"
+        }
+      ]
+    },
+    {
+      "id": "20.18",
+      "halaman": 7,
+      "judul": "Wa qalal ladzina utul 'ilma (wailakum / wal imana)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Qashash (dunia, kisah Qarun): utul 'ilma wailakum. Ar-Rum (akhirat): utul 'ilma wal imana laqad labitstum.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Qasas",
+          "surah_no": 28,
+          "ayat_no": 80,
+          "ref": "28:80"
+        },
+        {
+          "label": "B",
+          "surah": "Ar-Rum",
+          "surah_no": 30,
+          "ayat_no": 56,
+          "ref": "30:56"
+        }
+      ]
+    },
+    {
+      "id": "20.19",
+      "halaman": 7,
+      "judul": "Am hasibal ladzina …",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Al-'Ankabut: ya'malunas sayyi'ati an yasbiquna. Al-Jatsiyah: ijtarahus sayyi'ati an naj'alahum kalladzina amanu. Keduanya sa'a ma yahkumun. Muhammad: fi qulubihim maradhun an lan yukhrijallahu adhghanahum.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-'Ankabut",
+          "surah_no": 29,
+          "ayat_no": 4,
+          "ref": "29:4"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Jathiyah",
+          "surah_no": 45,
+          "ayat_no": 21,
+          "ref": "45:21"
+        },
+        {
+          "label": "C",
+          "surah": "Muhammad",
+          "surah_no": 47,
+          "ayat_no": 29,
+          "ref": "47:29"
+        }
+      ]
+    },
+    {
+      "id": "20.20",
+      "halaman": 7,
+      "judul": "Wa washshainal insana biwalidaihi (husnan / – / ihsanan)",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Al-'Ankabut (ringkas, kisah Sa'd): husnan. Luqman: tanpa husnan, diganti anisykur li wa liwalidaik. Al-Ahqaf (panjang, anak beriman): ihsanan.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-'Ankabut",
+          "surah_no": 29,
+          "ayat_no": 8,
+          "ref": "29:8"
+        },
+        {
+          "label": "B",
+          "surah": "Luqman",
+          "surah_no": 31,
+          "ayat_no": 14,
+          "ref": "31:14"
+        },
+        {
+          "label": "C",
+          "surah": "Al-Ahqaf",
+          "surah_no": 46,
+          "ayat_no": 15,
+          "ref": "46:15"
+        }
+      ]
+    },
+    {
+      "id": "20.21",
+      "halaman": 8,
+      "judul": "Wa in jahadaka litusyrika / 'ala an tusyrika bi",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-'Ankabut (ringkas): litusyrika … fala tuthi'huma, ilayya marji'ukum. Luqman (panjang): 'ala an tusyrika … wa shahibhuma … tsumma ilayya marji'ukum.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-'Ankabut",
+          "surah_no": 29,
+          "ayat_no": 8,
+          "ref": "29:8"
+        },
+        {
+          "label": "B",
+          "surah": "Luqman",
+          "surah_no": 31,
+          "ayat_no": 15,
+          "ref": "31:15"
+        }
+      ]
+    },
+    {
+      "id": "20.22",
+      "halaman": 8,
+      "judul": "Wa ma antum bimu'jizina fil ardhi (wa la fis sama')",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-'Ankabut (ada an yasbiquna di ayat 4): fil ardhi wa la fis sama'. Asy-Syura: fil ardh saja.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-'Ankabut",
+          "surah_no": 29,
+          "ayat_no": 22,
+          "ref": "29:22"
+        },
+        {
+          "label": "B",
+          "surah": "Ash-Shuraa",
+          "surah_no": 42,
+          "ayat_no": 31,
+          "ref": "42:31"
+        }
+      ]
+    },
+    {
+      "id": "20.23",
+      "halaman": 8,
+      "judul": "Inna fi dzalika la-ayatin liqaumin yu'minun / la- ayatan lil mu'minin",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 24 (banyak kisah): la-ayatin liqaumin yu'minun. Ayat 44 (satu: penciptaan): la-ayatan lil mu'minin.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-'Ankabut",
+          "surah_no": 29,
+          "ayat_no": 24,
+          "ref": "29:24"
+        },
+        {
+          "label": "B",
+          "surah": "Al-'Ankabut",
+          "surah_no": 29,
+          "ayat_no": 44,
+          "ref": "29:44"
+        }
+      ]
+    },
+    {
+      "id": "20.24",
+      "halaman": 8,
+      "judul": "Wa ja'alna fi dzurriyyatihi / dzurriyyatihiman nubuwwata wal kitab",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-'Ankabut (Ibrahim saja): dzurriyyatihi … laminash shalihin. Al-Hadid (Nuh dan Ibrahim): dzurriyyatihima … faminhum muhtadin.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-'Ankabut",
+          "surah_no": 29,
+          "ayat_no": 27,
+          "ref": "29:27"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Hadid",
+          "surah_no": 57,
+          "ayat_no": 26,
+          "ref": "57:26"
+        }
+      ]
+    }
+  ]
+}

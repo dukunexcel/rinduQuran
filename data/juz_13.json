@@ -1,0 +1,649 @@
+{
+  "juz": 13,
+  "judul": "Peta Ayat Mirip Juz 13",
+  "sumber": "Ibnul Fadani · Ensiklopedia Ayat Mutasyabihat",
+  "sumber_teks_arab": "Mushaf Utsmani riwayat Hafsh 'an 'Ashim (diambil otomatis via referensi surah:ayat)",
+  "total_kelompok": 22,
+  "kelompok": [
+    {
+      "id": "13.01",
+      "halaman": 2,
+      "judul": "La'alli … la'allahum (ya'lamun) / La'allahum ya'rifunaha … la'allahum yarji'un",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 46: la'alli arji'u … la'allahum ya'lamun. Ayat 62: la'allahum ya'rifunaha … la'allahum yarji'un. Kata raja'a muncul di keduanya: di ayat 46 di depan (arji'u), di ayat 62 di belakang (yarji'un).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Yusuf",
+          "surah_no": 12,
+          "ayat_no": 46,
+          "ref": "12:46"
+        },
+        {
+          "label": "B",
+          "surah": "Yusuf",
+          "surah_no": 12,
+          "ayat_no": 62,
+          "ref": "12:62"
+        }
+      ]
+    },
+    {
+      "id": "13.02",
+      "halaman": 2,
+      "judul": "Qalu tallahi …",
+      "jumlah_ayat": 4,
+      "catatan": "Potongan yang ditampilkan sama persis. Bedanya ada di bagian yang dipotong (…), lihat kunci.",
+      "kunci_ingatan": "73: laqad 'alimtum ma ji'na linufsida (bukan pencuri). 85: tafta'u tadzkuru yusufa (kepada ayah). 91: laqad atsarakallahu 'alaina (kepada Yusuf). 95: innaka lafi dhalalikal qadim (kepada ayah lagi). Urutan lawan bicaranya: petugas Mesir, ayah, Yusuf, ayah.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Yusuf",
+          "surah_no": 12,
+          "ayat_no": 73,
+          "ref": "12:73"
+        },
+        {
+          "label": "B",
+          "surah": "Yusuf",
+          "surah_no": 12,
+          "ayat_no": 85,
+          "ref": "12:85"
+        },
+        {
+          "label": "C",
+          "surah": "Yusuf",
+          "surah_no": 12,
+          "ayat_no": 91,
+          "ref": "12:91"
+        },
+        {
+          "label": "D",
+          "surah": "Yusuf",
+          "surah_no": 12,
+          "ayat_no": 95,
+          "ref": "12:95"
+        }
+      ]
+    },
+    {
+      "id": "13.03",
+      "halaman": 2,
+      "judul": "Qalu ya ayyuhal 'aziz …",
+      "jumlah_ayat": 2,
+      "catatan": "Potongan yang ditampilkan sama persis. Bedanya ada di bagian yang dipotong (…), lihat kunci.",
+      "kunci_ingatan": "Ayat 78 (menawar Bunyamin): inna lahu aban syaikhan kabira. Ayat 88 (didahului fa lamma dakhalu 'alaih): massana wa ahlanadh dhurr. Panggilan kedua ini yang berujung pada Yusuf membuka jati dirinya.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Yusuf",
+          "surah_no": 12,
+          "ayat_no": 78,
+          "ref": "12:78"
+        },
+        {
+          "label": "B",
+          "surah": "Yusuf",
+          "surah_no": 12,
+          "ayat_no": 88,
+          "ref": "12:88"
+        }
+      ]
+    },
+    {
+      "id": "13.04",
+      "halaman": 3,
+      "judul": "Wa ma arsalna (min) qablika illa rijalan nuhi ilaihim …",
+      "jumlah_ayat": 4,
+      "catatan": null,
+      "kunci_ingatan": "Tanpa min: Al-Anbiya' 7 (ikut ayat 6 qablahum) dan Al-Furqan 20. Selebihnya min qablika. Yusuf ditutup min ahlil qura; An-Nahl dan Al-Anbiya' 7 ditutup fas'alu ahladz dzikr.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Yusuf",
+          "surah_no": 12,
+          "ayat_no": 109,
+          "ref": "12:109"
+        },
+        {
+          "label": "B",
+          "surah": "An-Nahl",
+          "surah_no": 16,
+          "ayat_no": 43,
+          "ref": "16:43"
+        },
+        {
+          "label": "C",
+          "surah": "Al-Anbya",
+          "surah_no": 21,
+          "ayat_no": 7,
+          "ref": "21:7"
+        },
+        {
+          "label": "D",
+          "surah": "Al-Anbya",
+          "surah_no": 21,
+          "ayat_no": 25,
+          "ref": "21:25"
+        }
+      ]
+    },
+    {
+      "id": "13.05",
+      "halaman": 4,
+      "judul": "(A fa / A wa) lam yasiru fil ardhi fa yanzhuru kaifa kana 'aqibatulladzina (kanu) min qablihim",
+      "jumlah_ayat": 6,
+      "catatan": null,
+      "kunci_ingatan": "Yusuf: afalam (lanjutan langsung dari ahlil qura). Ghafir punya dua-duanya: ayat 21 awalam … kanu min qablihim, ayat 82 afalam. Ar-Rum dan Fathir: awalam. Muhammad: afalam.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Yusuf",
+          "surah_no": 12,
+          "ayat_no": 109,
+          "ref": "12:109"
+        },
+        {
+          "label": "B",
+          "surah": "Ar-Rum",
+          "surah_no": 30,
+          "ayat_no": 9,
+          "ref": "30:9"
+        },
+        {
+          "label": "C",
+          "surah": "Fatir",
+          "surah_no": 35,
+          "ayat_no": 44,
+          "ref": "35:44"
+        },
+        {
+          "label": "D",
+          "surah": "Ghafir",
+          "surah_no": 40,
+          "ayat_no": 21,
+          "ref": "40:21"
+        },
+        {
+          "label": "E",
+          "surah": "Ghafir",
+          "surah_no": 40,
+          "ayat_no": 82,
+          "ref": "40:82"
+        },
+        {
+          "label": "F",
+          "surah": "Muhammad",
+          "surah_no": 47,
+          "ayat_no": 10,
+          "ref": "47:10"
+        }
+      ]
+    },
+    {
+      "id": "13.06",
+      "halaman": 5,
+      "judul": "Kullun yajri (li- ajalin / ila ajalin) musamma",
+      "jumlah_ayat": 4,
+      "catatan": null,
+      "kunci_ingatan": "Satu-satunya ila ajalin musamma: Luqman 29 (ingat Luqman 22 yuslim wajhahu ilallah). Ar-Ra'd, Fathir, Az-Zumar: li-ajalin musamma.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ar-Ra'd",
+          "surah_no": 13,
+          "ayat_no": 2,
+          "ref": "13:2"
+        },
+        {
+          "label": "B",
+          "surah": "Fatir",
+          "surah_no": 35,
+          "ayat_no": 13,
+          "ref": "35:13"
+        },
+        {
+          "label": "C",
+          "surah": "Az-Zumar",
+          "surah_no": 39,
+          "ayat_no": 5,
+          "ref": "39:5"
+        },
+        {
+          "label": "D",
+          "surah": "Luqman",
+          "surah_no": 31,
+          "ayat_no": 29,
+          "ref": "31:29"
+        }
+      ]
+    },
+    {
+      "id": "13.07",
+      "halaman": 5,
+      "judul": "Inna fi dzalika la-ayatin liqaumin (yatafakkarun / ya'qilun)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 3: yatafakkarun (berpikir dulu). Ayat 4 (yusqa bi ma'in wahid): ya'qilun (lalu paham).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ar-Ra'd",
+          "surah_no": 13,
+          "ayat_no": 3,
+          "ref": "13:3"
+        },
+        {
+          "label": "B",
+          "surah": "Ar-Ra'd",
+          "surah_no": 13,
+          "ayat_no": 4,
+          "ref": "13:4"
+        }
+      ]
+    },
+    {
+      "id": "13.08",
+      "halaman": 5,
+      "judul": "Wa yaqulul ladzina kafaru l a u l a u n z i l a 'a l a i h i a y a t u n min rabbih",
+      "jumlah_ayat": 2,
+      "catatan": "Potongan yang ditampilkan sama persis. Bedanya ada di bagian yang dipotong (…), lihat kunci.",
+      "kunci_ingatan": "Ayat 7: innama anta mundzir. Ayat 27: qul innallaha yudhillu man yasya'. Yunus 20: wa yaquluna (tanpa alladzina kafaru), fa qul innamal ghaibu lillah.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ar-Ra'd",
+          "surah_no": 13,
+          "ayat_no": 7,
+          "ref": "13:7"
+        },
+        {
+          "label": "B",
+          "surah": "Ar-Ra'd",
+          "surah_no": 13,
+          "ayat_no": 27,
+          "ref": "13:27"
+        }
+      ]
+    },
+    {
+      "id": "13.09",
+      "halaman": 6,
+      "judul": "Wa lillahi yasjudu (man / m a ) fi s sa m a w ati (w a l a r d h / w a ma fil ardh / wa man fil ardh)",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Ar-Ra'd: man … wal ardh, thau'an wa karha. An-Nahl: ma … wa ma fil ardh min dabbah. Al-Hajj: man … wa man fil ardh, wasy syamsu wal qamar.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ar-Ra'd",
+          "surah_no": 13,
+          "ayat_no": 15,
+          "ref": "13:15"
+        },
+        {
+          "label": "B",
+          "surah": "An-Nahl",
+          "surah_no": 16,
+          "ayat_no": 49,
+          "ref": "16:49"
+        },
+        {
+          "label": "C",
+          "surah": "Al-Hajj",
+          "surah_no": 22,
+          "ayat_no": 18,
+          "ref": "22:18"
+        }
+      ]
+    },
+    {
+      "id": "13.10",
+      "halaman": 6,
+      "judul": "(Wa aqamush shalata / Yuqimush shalata) wa anfaqu (yunfiqu) mimma razaqnahum sirran wa 'alaniyah",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Ar-Ra'd: orang sabar, lalu wa yadra'una bil hasanatis sayyi'ah. Ibrahim: perintah yuqimu … yunfiqu, sebelum yaumun la bai'un fihi. Fathir: pembaca Kitab, lalu yarjuna tijaratan lan tabur.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ar-Ra'd",
+          "surah_no": 13,
+          "ayat_no": 22,
+          "ref": "13:22"
+        },
+        {
+          "label": "B",
+          "surah": "Ibrahim",
+          "surah_no": 14,
+          "ayat_no": 31,
+          "ref": "14:31"
+        },
+        {
+          "label": "C",
+          "surah": "Fatir",
+          "surah_no": 35,
+          "ayat_no": 29,
+          "ref": "35:29"
+        }
+      ]
+    },
+    {
+      "id": "13.11",
+      "halaman": 6,
+      "judul": "Wa man shalaha min aba'ihim wa a z w a j i h i m w a d z ur r i y y a ti hi m",
+      "jumlah_ayat": 2,
+      "catatan": "Potongan yang ditampilkan sama persis. Bedanya ada di bagian yang dipotong (…), lihat kunci.",
+      "kunci_ingatan": "Ar-Ra'd: kabar (yadkhulunaha), lalu malaikat masuk dari setiap pintu. Ghafir: doa (wa adkhilhum), lalu innaka antal 'azizul hakim.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ar-Ra'd",
+          "surah_no": 13,
+          "ayat_no": 23,
+          "ref": "13:23"
+        },
+        {
+          "label": "B",
+          "surah": "Ghafir",
+          "surah_no": 40,
+          "ayat_no": 8,
+          "ref": "40:8"
+        }
+      ]
+    },
+    {
+      "id": "13.12",
+      "halaman": 7,
+      "judul": "(Allahu / Wa ka- annallaha) yabsuthur rizqa liman yasya'u (min 'ibadihi) wa yaqdir (lah)",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Ar-Ra'd: pendek, tanpa min 'ibadihi. Al-'Ankabut: min 'ibadihi wa yaqdiru lah. Al-Qashash: dibuka wa ka-annallah. Lahu di Al-'Ankabut: orang yang sama, kadang lapang kadang sempit.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ar-Ra'd",
+          "surah_no": 13,
+          "ayat_no": 26,
+          "ref": "13:26"
+        },
+        {
+          "label": "B",
+          "surah": "Al-'Ankabut",
+          "surah_no": 29,
+          "ayat_no": 62,
+          "ref": "29:62"
+        },
+        {
+          "label": "C",
+          "surah": "Al-Qasas",
+          "surah_no": 28,
+          "ayat_no": 82,
+          "ref": "28:82"
+        }
+      ]
+    },
+    {
+      "id": "13.13",
+      "halaman": 7,
+      "judul": "Fa amlaitu lil(ladzina kafaru / kafirina) tsumma akhadztuhum fa kaifa kana ('iqab / nakir)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ar-Ra'd (didahului olok-olok, istuhzi'a): 'iqab. Al-Hajj: nakir.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ar-Ra'd",
+          "surah_no": 13,
+          "ayat_no": 32,
+          "ref": "13:32"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Hajj",
+          "surah_no": 22,
+          "ayat_no": 44,
+          "ref": "22:44"
+        }
+      ]
+    },
+    {
+      "id": "13.14",
+      "halaman": 7,
+      "judul": "Wa man yudhlilillahu fa ma lahu min had",
+      "jumlah_ayat": 4,
+      "catatan": null,
+      "kunci_ingatan": "Identik. Hafalkan pengantarnya: Ar-Ra'd wa shuddu 'anis sabil; Az-Zumar 23 yahdi bihi man yasya'; Az-Zumar 36 wa yukhawwifunaka; Ghafir min 'ashim.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ar-Ra'd",
+          "surah_no": 13,
+          "ayat_no": 33,
+          "ref": "13:33"
+        },
+        {
+          "label": "B",
+          "surah": "Az-Zumar",
+          "surah_no": 39,
+          "ayat_no": 23,
+          "ref": "39:23"
+        },
+        {
+          "label": "C",
+          "surah": "Az-Zumar",
+          "surah_no": 39,
+          "ayat_no": 36,
+          "ref": "39:36"
+        },
+        {
+          "label": "D",
+          "surah": "Ghafir",
+          "surah_no": 40,
+          "ayat_no": 33,
+          "ref": "40:33"
+        }
+      ]
+    },
+    {
+      "id": "13.15",
+      "halaman": 8,
+      "judul": "Wa kadzalika anzalnahu ( h u k m a n / q u r 'a n a n ) 'arabiyya",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ar-Ra'd (surah hukum dan ketetapan): hukman 'arabiyya. Thaha (surah kisah): qur'anan 'arabiyya.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ar-Ra'd",
+          "surah_no": 13,
+          "ayat_no": 37,
+          "ref": "13:37"
+        },
+        {
+          "label": "B",
+          "surah": "Taha",
+          "surah_no": 20,
+          "ayat_no": 113,
+          "ref": "20:113"
+        }
+      ]
+    },
+    {
+      "id": "13.16",
+      "halaman": 8,
+      "judul": "Wa laqad arsalna (rusulan min qablika / min qablika rusulan) …",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Ar-Ra'd: rusulan min qablika wa ja'alna lahum azwajan wa dzurriyyah. Ghafir: rusulan min qablika minhum man qashashna. Ar-Rum: min qablika rusulan ila qaumihim.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ar-Ra'd",
+          "surah_no": 13,
+          "ayat_no": 38,
+          "ref": "13:38"
+        },
+        {
+          "label": "B",
+          "surah": "Ghafir",
+          "surah_no": 40,
+          "ayat_no": 78,
+          "ref": "40:78"
+        },
+        {
+          "label": "C",
+          "surah": "Ar-Rum",
+          "surah_no": 30,
+          "ayat_no": 47,
+          "ref": "30:47"
+        }
+      ]
+    },
+    {
+      "id": "13.17",
+      "halaman": 8,
+      "judul": "Ila shirathil ('azizil) hamid",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ibrahim (Nabi mengeluarkan manusia, tetapi dengan izin Allah): al-'azizil hamid. Al-Hajj (penghuni surga diberi petunjuk): al-hamid.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ibrahim",
+          "surah_no": 14,
+          "ayat_no": 1,
+          "ref": "14:1"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Hajj",
+          "surah_no": 22,
+          "ayat_no": 24,
+          "ref": "22:24"
+        }
+      ]
+    },
+    {
+      "id": "13.18",
+      "halaman": 8,
+      "judul": "Wa 'alallahi fal yatawakkalil (mu'minun / mutawakkilun)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 11: fal yatawakkalil mu'minun. Ayat 12: fal yatawakkalil mutawakkilun. Beriman dulu, baru bertawakal.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ibrahim",
+          "surah_no": 14,
+          "ayat_no": 11,
+          "ref": "14:11"
+        },
+        {
+          "label": "B",
+          "surah": "Ibrahim",
+          "surah_no": 14,
+          "ayat_no": 12,
+          "ref": "14:12"
+        }
+      ]
+    },
+    {
+      "id": "13.19",
+      "halaman": 9,
+      "judul": "(Fa qala / Fa yaqulu) adh- dhu'afa'u lilladzinastakbaru inna kunna lakum taba'an fa hal antum mughnuna 'anna …",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ibrahim (di padang mahsyar, barazu): fa qala … min 'adzabillahi min syai'. Ghafir (sudah di neraka, yatahajjuna fin nar): fa yaqulu … nashiban minan nar.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ibrahim",
+          "surah_no": 14,
+          "ayat_no": 21,
+          "ref": "14:21"
+        },
+        {
+          "label": "B",
+          "surah": "Ghafir",
+          "surah_no": 40,
+          "ayat_no": 47,
+          "ref": "40:47"
+        }
+      ]
+    },
+    {
+      "id": "13.20",
+      "halaman": 9,
+      "judul": "(Allahulladzi / Amman) khalaqas samawati wal ardha wa anzala (lakum) minas sama'i ma'a",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ibrahim: wa anzala minas sama'i ma'an … rizqan lakum (lakum di akhir). An-Naml: wa anzala lakum minas sama'i ma'an (lakum di depan).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ibrahim",
+          "surah_no": 14,
+          "ayat_no": 32,
+          "ref": "14:32"
+        },
+        {
+          "label": "B",
+          "surah": "An-Naml",
+          "surah_no": 27,
+          "ayat_no": 60,
+          "ref": "27:60"
+        }
+      ]
+    },
+    {
+      "id": "13.21",
+      "halaman": 9,
+      "judul": "Wa in ta'uddu ni'matallahi la tuhshuha, inna (al-insana lazhalumun kaffar / Allaha laghafurun rahim)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ibrahim (konteks baddalu ni'matallahi kufra): innal insana lazhalumun kaffar. An-Nahl: innallaha laghafurun rahim.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ibrahim",
+          "surah_no": 14,
+          "ayat_no": 34,
+          "ref": "14:34"
+        },
+        {
+          "label": "B",
+          "surah": "An-Nahl",
+          "surah_no": 16,
+          "ayat_no": 18,
+          "ref": "16:18"
+        }
+      ]
+    },
+    {
+      "id": "13.22",
+      "halaman": 10,
+      "judul": "… wa li(yadzdzakkara / yatadzakkara) ulul albab",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ibrahim (ayat terakhir surah): wa liyadzdzakkara ulul albab. Shad: liyaddabbaru ayatihi wa liyatadzakkara ulul albab.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ibrahim",
+          "surah_no": 14,
+          "ayat_no": 52,
+          "ref": "14:52"
+        },
+        {
+          "label": "B",
+          "surah": "Sad",
+          "surah_no": 38,
+          "ayat_no": 29,
+          "ref": "38:29"
+        }
+      ]
+    }
+  ]
+}

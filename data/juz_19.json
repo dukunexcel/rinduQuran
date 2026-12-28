@@ -1,0 +1,730 @@
+{
+  "juz": 19,
+  "judul": "Peta Ayat Mirip Juz 19",
+  "sumber": "Ibnul Fadani · Ensiklopedia Ayat Mutasyabihat",
+  "sumber_teks_arab": "Mushaf Utsmani riwayat Hafsh 'an 'Ashim (diambil otomatis via referensi surah:ayat)",
+  "total_kelompok": 28,
+  "kelompok": [
+    {
+      "id": "19.01",
+      "halaman": 2,
+      "judul": "Wa 'adan wa tsamuda wa ashhabar rass / wa qad tabayyana lakum",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Furqan: wa 'adan wa tsamuda wa ashhabar rass. Al-'Ankabut: wa 'adan wa tsamuda wa qad tabayyana lakum … wa kanu mustabshirin. An-Naml 24: … fashaddahum 'anis sabili fahum la yahtadun.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Furqan",
+          "surah_no": 25,
+          "ayat_no": 38,
+          "ref": "25:38"
+        },
+        {
+          "label": "B",
+          "surah": "Al-'Ankabut",
+          "surah_no": 29,
+          "ayat_no": 38,
+          "ref": "29:38"
+        }
+      ]
+    },
+    {
+      "id": "19.02",
+      "halaman": 2,
+      "judul": "Ara'aita / Afara'aita m a n i tt a k h a d z a ila h a h u h a w a h u",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Furqan: ara'aita … afa anta takunu 'alaihi wakila. Al-Jatsiyah: afara'aita … wa adhallahullahu 'ala 'ilm.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Furqan",
+          "surah_no": 25,
+          "ayat_no": 43,
+          "ref": "25:43"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Jathiyah",
+          "surah_no": 45,
+          "ayat_no": 23,
+          "ref": "45:23"
+        }
+      ]
+    },
+    {
+      "id": "19.03",
+      "halaman": 2,
+      "judul": "Fala / Wa la tuthi'il kafirina (wa jahidhum / wal munafiqin)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Furqan: fala tuthi'il kafirina wa jahidhum bihi. Al-Ahzab: wa la tuthi'il kafirina wal munafiqina wa da' adzahum.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Furqan",
+          "surah_no": 25,
+          "ayat_no": 52,
+          "ref": "25:52"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Ahzab",
+          "surah_no": 33,
+          "ayat_no": 48,
+          "ref": "33:48"
+        }
+      ]
+    },
+    {
+      "id": "19.04",
+      "halaman": 3,
+      "judul": "(Qul / Wa) ma as'alukum 'alaihi min ajr …",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Al-Furqan: qul … illa man sya'a. Shad: qul … wa ma ana minal mutakallifin. Asy-Syu'ara' ×5: wa ma as'alukum … in ajriya illa 'ala rabbil 'alamin.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Furqan",
+          "surah_no": 25,
+          "ayat_no": 57,
+          "ref": "25:57"
+        },
+        {
+          "label": "B",
+          "surah": "Sad",
+          "surah_no": 38,
+          "ayat_no": 86,
+          "ref": "38:86"
+        },
+        {
+          "label": "C",
+          "surah": "Ash-Shu'ara",
+          "surah_no": 26,
+          "ayat_no": 109,
+          "ref": "26:109"
+        }
+      ]
+    },
+    {
+      "id": "19.05",
+      "halaman": 3,
+      "judul": "Qala kalla, fadzhaba / inna ma'iya rabbi",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 15 (Allah kepada Musa–Harun): kalla fadzhaba … inna ma'akum mustami'un. Ayat 62 (Musa di tepi laut): kalla inna ma'iya rabbi sayahdin.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ash-Shu'ara",
+          "surah_no": 26,
+          "ayat_no": 15,
+          "ref": "26:15"
+        },
+        {
+          "label": "B",
+          "surah": "Ash-Shu'ara",
+          "surah_no": 26,
+          "ayat_no": 62,
+          "ref": "26:62"
+        }
+      ]
+    },
+    {
+      "id": "19.06",
+      "halaman": 3,
+      "judul": "(Qala) rabbus samawati wal ardhi wa ma bainahuma in kuntum muqinin",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Asy-Syu'ara' (Musa menjawab Fir'aun): qala rabbus samawati … in kuntum muqinin. Ad-Dukhan: rabbis samawati … in kuntum muqinin.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ash-Shu'ara",
+          "surah_no": 26,
+          "ayat_no": 24,
+          "ref": "26:24"
+        },
+        {
+          "label": "B",
+          "surah": "Ad-Dukhan",
+          "surah_no": 44,
+          "ayat_no": 7,
+          "ref": "44:7"
+        }
+      ]
+    },
+    {
+      "id": "19.07",
+      "halaman": 4,
+      "judul": "Rabbukum wa rabbu aba'ikumul awwalin",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Asy-Syu'ara': qala rabbukum. Ash-Shaffat: allaha rabbakum wa rabba (fathah). Ad-Dukhan: yuhyi wa yumit, rabbukum.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ash-Shu'ara",
+          "surah_no": 26,
+          "ayat_no": 26,
+          "ref": "26:26"
+        },
+        {
+          "label": "B",
+          "surah": "As-Saffat",
+          "surah_no": 37,
+          "ayat_no": 126,
+          "ref": "37:126"
+        },
+        {
+          "label": "C",
+          "surah": "Ad-Dukhan",
+          "surah_no": 44,
+          "ayat_no": 8,
+          "ref": "44:8"
+        }
+      ]
+    },
+    {
+      "id": "19.08",
+      "halaman": 4,
+      "judul": "Kadzalika wa auratsnaha bani i s ra ' il / qauman a k h a r i n",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Asy-Syu'ara': … bani isra'il. Ad-Dukhan: … qauman akharin.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ash-Shu'ara",
+          "surah_no": 26,
+          "ayat_no": 59,
+          "ref": "26:59"
+        },
+        {
+          "label": "B",
+          "surah": "Ad-Dukhan",
+          "surah_no": 44,
+          "ayat_no": 28,
+          "ref": "44:28"
+        }
+      ]
+    },
+    {
+      "id": "19.09",
+      "halaman": 4,
+      "judul": "Inna fi dzalika la-ayah, wa ma kana aktsaruhum mu'minin. Wa inna rabbaka lahuwal 'azizur rahim",
+      "jumlah_ayat": 2,
+      "catatan": "Lafaznya identik. Bedakan dari ayat sebelum atau sesudahnya, lihat kunci.",
+      "kunci_ingatan": "Delapan kali, tanpa beda lafaz: pembuka, Musa, Ibrahim, Nuh, Hud, Shalih, Luth, Syu'aib.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ash-Shu'ara",
+          "surah_no": 26,
+          "ayat_no": 8,
+          "ref": "26:8"
+        },
+        {
+          "label": "B",
+          "surah": "Ash-Shu'ara",
+          "surah_no": 26,
+          "ayat_no": 67,
+          "ref": "26:67"
+        }
+      ]
+    },
+    {
+      "id": "19.10",
+      "halaman": 5,
+      "judul": "Idz qala lahum akhuhum … ala tattaqun",
+      "jumlah_ayat": 5,
+      "catatan": null,
+      "kunci_ingatan": "Nuh, Hud, Shalih, Luth: idz qala lahum akhuhum … ala tattaqun. Syu'aib (Ashhabul Aikah): idz qala lahum syu'aibun tanpa akhuhum. Fattaqullaha wa athi'un dobel di Nuh, Hud, Shalih.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ash-Shu'ara",
+          "surah_no": 26,
+          "ayat_no": 106,
+          "ref": "26:106"
+        },
+        {
+          "label": "B",
+          "surah": "Ash-Shu'ara",
+          "surah_no": 26,
+          "ayat_no": 124,
+          "ref": "26:124"
+        },
+        {
+          "label": "C",
+          "surah": "Ash-Shu'ara",
+          "surah_no": 26,
+          "ayat_no": 142,
+          "ref": "26:142"
+        },
+        {
+          "label": "D",
+          "surah": "Ash-Shu'ara",
+          "surah_no": 26,
+          "ayat_no": 161,
+          "ref": "26:161"
+        },
+        {
+          "label": "E",
+          "surah": "Ash-Shu'ara",
+          "surah_no": 26,
+          "ayat_no": 177,
+          "ref": "26:177"
+        }
+      ]
+    },
+    {
+      "id": "19.11",
+      "halaman": 5,
+      "judul": "Idz qala li abihi wa qaumihi ma / madza ta'budun",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Asy-Syu'ara' (dijawab na'budu ashnama): ma ta'budun. Ash-Shaffat (celaan, mereka bungkam): madza ta'budun.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ash-Shu'ara",
+          "surah_no": 26,
+          "ayat_no": 70,
+          "ref": "26:70"
+        },
+        {
+          "label": "B",
+          "surah": "As-Saffat",
+          "surah_no": 37,
+          "ayat_no": 85,
+          "ref": "37:85"
+        }
+      ]
+    },
+    {
+      "id": "19.12",
+      "halaman": 5,
+      "judul": "Fahuwa yahdin / Walladzi huwa yuth'imuni / fahuwa yasyfin / Walladzi yumituni",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Makan, minum, sembuh: pakai huwa. Mati dan hidup: tanpa huwa. Yang mungkin diklaim manusia, ditegaskan.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ash-Shu'ara",
+          "surah_no": 26,
+          "ayat_no": 79,
+          "ref": "26:79"
+        },
+        {
+          "label": "B",
+          "surah": "Ash-Shu'ara",
+          "surah_no": 26,
+          "ayat_no": 81,
+          "ref": "26:81"
+        }
+      ]
+    },
+    {
+      "id": "19.13",
+      "halaman": 6,
+      "judul": "Rabbi hab li hukman wa alhiqni bish shalihin / minash shalihin",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Asy-Syu'ara': hab li hukman wa alhiqni bish shalihin. Ash-Shaffat (minta anak): hab li minash shalihin.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ash-Shu'ara",
+          "surah_no": 26,
+          "ayat_no": 83,
+          "ref": "26:83"
+        },
+        {
+          "label": "B",
+          "surah": "As-Saffat",
+          "surah_no": 37,
+          "ayat_no": 100,
+          "ref": "37:100"
+        }
+      ]
+    },
+    {
+      "id": "19.14",
+      "halaman": 6,
+      "judul": "Wa uzlifatil jannatu lil muttaqin (ghaira ba'id)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Asy-Syu'ara': … lil muttaqin, wa burrizatil jahim. Qaf: … lil muttaqina ghaira ba'id.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ash-Shu'ara",
+          "surah_no": 26,
+          "ayat_no": 90,
+          "ref": "26:90"
+        },
+        {
+          "label": "B",
+          "surah": "Qaf",
+          "surah_no": 50,
+          "ayat_no": 31,
+          "ref": "50:31"
+        }
+      ]
+    },
+    {
+      "id": "19.15",
+      "halaman": 6,
+      "judul": "(Wa / Tsumma) qila lahum aina ma kuntum (ta'budun / tusyrikun), min dunillah …",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Asy-Syu'ara': wa qila … ta'budun … hal yanshurunakum. Ghafir: tsumma qila … tusyrikun … qalu dhallu 'anna.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ash-Shu'ara",
+          "surah_no": 26,
+          "ayat_no": 92,
+          "ref": "26:92"
+        },
+        {
+          "label": "B",
+          "surah": "Ghafir",
+          "surah_no": 40,
+          "ayat_no": 73,
+          "ref": "40:73"
+        }
+      ]
+    },
+    {
+      "id": "19.16",
+      "halaman": 7,
+      "judul": "La-in lam tantahi ya nuhu / ya luthu latakunanna minal marjumin / mukhrajin",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Nuh: marjumin. Luth: mukhrajin.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ash-Shu'ara",
+          "surah_no": 26,
+          "ayat_no": 116,
+          "ref": "26:116"
+        },
+        {
+          "label": "B",
+          "surah": "Ash-Shu'ara",
+          "surah_no": 26,
+          "ayat_no": 167,
+          "ref": "26:167"
+        }
+      ]
+    },
+    {
+      "id": "19.17",
+      "halaman": 7,
+      "judul": "(Fi) jannatin wa 'uyun (wa zuru')",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "'Ad: an'am, banin, jannat, 'uyun. Tsamud: fi jannat … zuru' wa nakhl. Fir'aun: kam taraku … zuru' wa maqamin karim.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ash-Shu'ara",
+          "surah_no": 26,
+          "ayat_no": 134,
+          "ref": "26:134"
+        },
+        {
+          "label": "B",
+          "surah": "Ash-Shu'ara",
+          "surah_no": 26,
+          "ayat_no": 147,
+          "ref": "26:147"
+        },
+        {
+          "label": "C",
+          "surah": "Ad-Dukhan",
+          "surah_no": 44,
+          "ayat_no": 25,
+          "ref": "44:25"
+        }
+      ]
+    },
+    {
+      "id": "19.18",
+      "halaman": 7,
+      "judul": "Yufsiduna fil ardhi wa la yushlihun",
+      "jumlah_ayat": 2,
+      "catatan": "Potongan yang ditampilkan sama persis. Bedanya ada di bagian yang dipotong (…), lihat kunci.",
+      "kunci_ingatan": "Asy-Syu'ara': alladzina yufsiduna …. An-Naml: tis'atu rahthin yufsiduna ….",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ash-Shu'ara",
+          "surah_no": 26,
+          "ayat_no": 152,
+          "ref": "26:152"
+        },
+        {
+          "label": "B",
+          "surah": "An-Naml",
+          "surah_no": 27,
+          "ayat_no": 48,
+          "ref": "27:48"
+        }
+      ]
+    },
+    {
+      "id": "19.19",
+      "halaman": 7,
+      "judul": "Ma anta / Wa ma anta illa basyarun mitsluna",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Shalih: ma anta … fa'ti bi ayah. Syu'aib (lima perintah bersambung wa): wa ma anta … wa in nazhunnuka.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ash-Shu'ara",
+          "surah_no": 26,
+          "ayat_no": 154,
+          "ref": "26:154"
+        },
+        {
+          "label": "B",
+          "surah": "Ash-Shu'ara",
+          "surah_no": 26,
+          "ayat_no": 186,
+          "ref": "26:186"
+        }
+      ]
+    },
+    {
+      "id": "19.20",
+      "halaman": 8,
+      "judul": "Fanajjainahu / Idz najjainahu wa ahlahu ajma'in, illa 'ajuzan fil ghabirin",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Asy-Syu'ara' (sesudah doa): fanajjainahu. Ash-Shaffat (sesudah \"Luth termasuk rasul\"): idz najjainahu.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ash-Shu'ara",
+          "surah_no": 26,
+          "ayat_no": 170,
+          "ref": "26:170"
+        },
+        {
+          "label": "B",
+          "surah": "As-Saffat",
+          "surah_no": 37,
+          "ayat_no": 134,
+          "ref": "37:134"
+        }
+      ]
+    },
+    {
+      "id": "19.21",
+      "halaman": 8,
+      "judul": "Faya'tiyahum / an ta'tiyahum baghtatan wa hum la yasy'urun",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Asy-Syu'ara' (azab): faya'tiyahum. Az-Zukhruf (as-sa'ah): an ta'tiyahum.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ash-Shu'ara",
+          "surah_no": 26,
+          "ayat_no": 202,
+          "ref": "26:202"
+        },
+        {
+          "label": "B",
+          "surah": "Az-Zukhruf",
+          "surah_no": 43,
+          "ayat_no": 66,
+          "ref": "43:66"
+        }
+      ]
+    },
+    {
+      "id": "19.22",
+      "halaman": 8,
+      "judul": "Afabi 'adzabina yasta'jilun",
+      "jumlah_ayat": 2,
+      "catatan": "Lafaznya identik. Bedakan dari ayat sebelum atau sesudahnya, lihat kunci.",
+      "kunci_ingatan": "Sesudahnya: Asy-Syu'ara' afara'aita in matta'nahum sinin; Ash-Shaffat fa idza nazala bisahatihim.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ash-Shu'ara",
+          "surah_no": 26,
+          "ayat_no": 204,
+          "ref": "26:204"
+        },
+        {
+          "label": "B",
+          "surah": "As-Saffat",
+          "surah_no": 37,
+          "ayat_no": 176,
+          "ref": "37:176"
+        }
+      ]
+    },
+    {
+      "id": "19.23",
+      "halaman": 9,
+      "judul": "Wa alqi / Wa an alqi 'ashak … la takhaf / aqbil wa la takhaf",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "An-Naml: wa alqi … la takhaf, inni la yakhafu ladayyal mursalun. Al-Qashash: wa an alqi … aqbil wa la takhaf, innaka minal aminin.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Naml",
+          "surah_no": 27,
+          "ayat_no": 10,
+          "ref": "27:10"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Qasas",
+          "surah_no": 28,
+          "ayat_no": 31,
+          "ref": "28:31"
+        }
+      ]
+    },
+    {
+      "id": "19.24",
+      "halaman": 9,
+      "judul": "Wa laqad ataina dawuda (wa s u lai m a n a 'i lm a n / m inna fadhla)",
+      "jumlah_ayat": 2,
+      "catatan": "Potongan yang ditampilkan sama persis. Bedanya ada di bagian yang dipotong (…), lihat kunci.",
+      "kunci_ingatan": "An-Naml: dawuda wa sulaimana 'ilma. Saba': dawuda minna fadhla.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Naml",
+          "surah_no": 27,
+          "ayat_no": 15,
+          "ref": "27:15"
+        },
+        {
+          "label": "B",
+          "surah": "Saba",
+          "surah_no": 34,
+          "ayat_no": 10,
+          "ref": "34:10"
+        }
+      ]
+    },
+    {
+      "id": "19.25",
+      "halaman": 9,
+      "judul": "… fahum yuza'un",
+      "jumlah_ayat": 3,
+      "catatan": "Potongan yang ditampilkan sama persis. Bedanya ada di bagian yang dipotong (…), lihat kunci.",
+      "kunci_ingatan": "Sulaiman: wa husyira. An-Naml 83: wa yauma nahsyuru (Kami). Fushshilat: wa yauma yuhsyaru a'da'ullah.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Naml",
+          "surah_no": 27,
+          "ayat_no": 17,
+          "ref": "27:17"
+        },
+        {
+          "label": "B",
+          "surah": "An-Naml",
+          "surah_no": 27,
+          "ayat_no": 83,
+          "ref": "27:83"
+        },
+        {
+          "label": "C",
+          "surah": "Fussilat",
+          "surah_no": 41,
+          "ayat_no": 19,
+          "ref": "41:19"
+        }
+      ]
+    },
+    {
+      "id": "19.26",
+      "halaman": 10,
+      "judul": "Rabbi auzi'ni an asykura ni'matakal lati an'amta 'alayya wa 'ala walidayya wa an a'mala shalihan tardhahu",
+      "jumlah_ayat": 2,
+      "catatan": "Potongan yang ditampilkan sama persis. Bedanya ada di bagian yang dipotong (…), lihat kunci.",
+      "kunci_ingatan": "Sulaiman: … tardhahu wa adkhilni birahmatika. Al-Ahqaf: … tardhahu wa ashlih li fi dzurriyyati.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Naml",
+          "surah_no": 27,
+          "ayat_no": 19,
+          "ref": "27:19"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Ahqaf",
+          "surah_no": 46,
+          "ayat_no": 15,
+          "ref": "46:15"
+        }
+      ]
+    },
+    {
+      "id": "19.27",
+      "halaman": 10,
+      "judul": "Wa man syakara / yasykur fa innama yasykuru linafsih",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "An-Naml: syakara … rabbi ghaniyyun karim. Luqman: yasykur … allaha ghaniyyun hamid.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Naml",
+          "surah_no": 27,
+          "ayat_no": 40,
+          "ref": "27:40"
+        },
+        {
+          "label": "B",
+          "surah": "Luqman",
+          "surah_no": 31,
+          "ayat_no": 12,
+          "ref": "31:12"
+        }
+      ]
+    },
+    {
+      "id": "19.28",
+      "halaman": 10,
+      "judul": "Wa anjainal / Wa najjainal ladzina amanu wa kanu yattaqun",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "An-Naml (pola af'ala: anjaina, amtharna, anbatna): wa anjaina. Fushshilat (pola fa''ala: zayyanna, qayyadhna): wa najjaina.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "An-Naml",
+          "surah_no": 27,
+          "ayat_no": 53,
+          "ref": "27:53"
+        },
+        {
+          "label": "B",
+          "surah": "Fussilat",
+          "surah_no": 41,
+          "ayat_no": 18,
+          "ref": "41:18"
+        }
+      ]
+    }
+  ]
+}

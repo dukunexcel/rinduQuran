@@ -1,0 +1,624 @@
+{
+  "juz": 21,
+  "judul": "Peta Ayat Mirip Juz 21",
+  "sumber": "Ibnul Fadani · Ensiklopedia Ayat Mutasyabihat",
+  "sumber_teks_arab": "Mushaf Utsmani riwayat Hafsh 'an 'Ashim (diambil otomatis via referensi surah:ayat)",
+  "total_kelompok": 23,
+  "kelompok": [
+    {
+      "id": "21.01",
+      "halaman": 2,
+      "judul": "Wa ma yajhadu bi ayatina illal kafirun / illazh zhalimun",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 47: illal kafirun. Ayat 49: illazh zhalimun. Kafir dulu, zalim sesudahnya sebagai tambahan.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-'Ankabut",
+          "surah_no": 29,
+          "ayat_no": 47,
+          "ref": "29:47"
+        },
+        {
+          "label": "B",
+          "surah": "Al-'Ankabut",
+          "surah_no": 29,
+          "ayat_no": 49,
+          "ref": "29:49"
+        }
+      ]
+    },
+    {
+      "id": "21.02",
+      "halaman": 2,
+      "judul": "Wa la'in sa'altahum man khalaqas samawati wal ardha layaqulunnallah …",
+      "jumlah_ayat": 5,
+      "catatan": null,
+      "kunci_ingatan": "Al-'Ankabut 61 (wa sakhkharasy syamsa wal qamar) dan Az-Zukhruf 87 (man khalaqahum): fa anna yu'fakun. Luqman 25: qulil hamdu lillah … la ya'lamun. Al-'Ankabut 63 (hujan): … la ya'qilun. Az-Zukhruf 9: khalaqahunnal 'azizul 'alim. Az-Zumar 38: qul afara'aitum.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-'Ankabut",
+          "surah_no": 29,
+          "ayat_no": 61,
+          "ref": "29:61"
+        },
+        {
+          "label": "B",
+          "surah": "Luqman",
+          "surah_no": 31,
+          "ayat_no": 25,
+          "ref": "31:25"
+        },
+        {
+          "label": "C",
+          "surah": "Az-Zumar",
+          "surah_no": 39,
+          "ayat_no": 38,
+          "ref": "39:38"
+        },
+        {
+          "label": "D",
+          "surah": "Az-Zukhruf",
+          "surah_no": 43,
+          "ayat_no": 9,
+          "ref": "43:9"
+        },
+        {
+          "label": "E",
+          "surah": "Az-Zukhruf",
+          "surah_no": 43,
+          "ayat_no": 87,
+          "ref": "43:87"
+        }
+      ]
+    },
+    {
+      "id": "21.03",
+      "halaman": 2,
+      "judul": "(Wa / Fa) man azhlamu mimman(i) (iftara 'alallahi kadziban au / kadzaba 'alallahi wa) kadzdzaba bil haqqi / bish shidqi …",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-'Ankabut: iftara … au kadzdzaba bil haqqi lamma ja'ah. Az-Zumar: kadzaba … wa kadzdzaba bish shidqi idz ja'ah. Keduanya: alaisa fi jahannama matswan lil kafirin.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-'Ankabut",
+          "surah_no": 29,
+          "ayat_no": 68,
+          "ref": "29:68"
+        },
+        {
+          "label": "B",
+          "surah": "Az-Zumar",
+          "surah_no": 39,
+          "ayat_no": 32,
+          "ref": "39:32"
+        }
+      ]
+    },
+    {
+      "id": "21.04",
+      "halaman": 3,
+      "judul": "Wa yauma taqumus sa'atu …",
+      "jumlah_ayat": 4,
+      "catatan": null,
+      "kunci_ingatan": "Tanpa yauma'idzin: Ar-Rum 12 yublisul mujrimun, Ar-Rum 55 yuqsimul mujrimun. Dengan yauma'idzin: Ar-Rum 14 yatafarraqun, Al-Jatsiyah 27 yakhsarul mubthilun.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ar-Rum",
+          "surah_no": 30,
+          "ayat_no": 12,
+          "ref": "30:12"
+        },
+        {
+          "label": "B",
+          "surah": "Ar-Rum",
+          "surah_no": 30,
+          "ayat_no": 14,
+          "ref": "30:14"
+        },
+        {
+          "label": "C",
+          "surah": "Ar-Rum",
+          "surah_no": 30,
+          "ayat_no": 55,
+          "ref": "30:55"
+        },
+        {
+          "label": "D",
+          "surah": "Al-Jathiyah",
+          "surah_no": 45,
+          "ayat_no": 27,
+          "ref": "45:27"
+        }
+      ]
+    },
+    {
+      "id": "21.05",
+      "halaman": 3,
+      "judul": "Wa min ayatihi …: yatafakkarun, lil 'alimin, y a s m a ' un, y a 'q il u n",
+      "jumlah_ayat": 4,
+      "catatan": null,
+      "kunci_ingatan": "Urutan: yatafakkarun (pasangan) → lil 'alimin (langit, bahasa, warna) → yasma'un (tidur) → ya'qilun (kilat dan hujan). Ayat 24 juga yang terpanjang.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ar-Rum",
+          "surah_no": 30,
+          "ayat_no": 21,
+          "ref": "30:21"
+        },
+        {
+          "label": "B",
+          "surah": "Ar-Rum",
+          "surah_no": 30,
+          "ayat_no": 22,
+          "ref": "30:22"
+        },
+        {
+          "label": "C",
+          "surah": "Ar-Rum",
+          "surah_no": 30,
+          "ayat_no": 23,
+          "ref": "30:23"
+        },
+        {
+          "label": "D",
+          "surah": "Ar-Rum",
+          "surah_no": 30,
+          "ayat_no": 24,
+          "ref": "30:24"
+        }
+      ]
+    },
+    {
+      "id": "21.06",
+      "halaman": 3,
+      "judul": "Wa min ayatihi khalqus samawati wal ardhi (wakhtilafu alsinatikum / wa ma battsa fihima)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ar-Rum: wakhtilafu alsinatikum wa alwanikum … lil 'alimin. Asy-Syura: wa ma battsa fihima min dabbah … 'ala jam'ihim … qadir.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ar-Rum",
+          "surah_no": 30,
+          "ayat_no": 22,
+          "ref": "30:22"
+        },
+        {
+          "label": "B",
+          "surah": "Ash-Shuraa",
+          "surah_no": 42,
+          "ayat_no": 29,
+          "ref": "42:29"
+        }
+      ]
+    },
+    {
+      "id": "21.07",
+      "halaman": 4,
+      "judul": "Awalam yarau / Awalam ya'lamu annallaha yabsuthur rizqa",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ar-Rum (surah yang mengajak berpikir dan berjalan): awalam yarau. Az-Zumar ('ala 'ilm, la ya'lamun): awalam ya'lamu.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ar-Rum",
+          "surah_no": 30,
+          "ayat_no": 37,
+          "ref": "30:37"
+        },
+        {
+          "label": "B",
+          "surah": "Az-Zumar",
+          "surah_no": 39,
+          "ayat_no": 52,
+          "ref": "39:52"
+        }
+      ]
+    },
+    {
+      "id": "21.08",
+      "halaman": 4,
+      "judul": "Min qabli an ya'tiya yaumun la maradda lahu minallah (yauma'idzin yashsha''un / ma lakum min malja')",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ar-Rum: fa aqim wajhaka … yauma'idzin yashsha''un (lalu dua golongan di ayat 44). Asy-Syura: istajibu lirabbikum … ma lakum min malja'in … wa ma lakum min nakir.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ar-Rum",
+          "surah_no": 30,
+          "ayat_no": 43,
+          "ref": "30:43"
+        },
+        {
+          "label": "B",
+          "surah": "Ash-Shuraa",
+          "surah_no": 42,
+          "ayat_no": 47,
+          "ref": "42:47"
+        }
+      ]
+    },
+    {
+      "id": "21.09",
+      "halaman": 4,
+      "judul": "Walitajriyal fulku (fihi) bi amrihi",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Jatsiyah (sakhkhara lakumul bahra): fihi. Ar-Rum (angin, laut tak disebut): tanpa fihi.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ar-Rum",
+          "surah_no": 30,
+          "ayat_no": 46,
+          "ref": "30:46"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Jathiyah",
+          "surah_no": 45,
+          "ayat_no": 12,
+          "ref": "45:12"
+        }
+      ]
+    },
+    {
+      "id": "21.10",
+      "halaman": 5,
+      "judul": "(Fa yauma'idzin / Yauma) la yanfa'u (alladzina zhalamu / azh- zhalimina) ma'dziratuhum",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ar-Rum: alladzina zhalamu … wa la hum yusta'tabun. Ghafir: azh-zhalimina … wa lahumul la'natu wa lahum su'ud dar.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ar-Rum",
+          "surah_no": 30,
+          "ayat_no": 57,
+          "ref": "30:57"
+        },
+        {
+          "label": "B",
+          "surah": "Ghafir",
+          "surah_no": 40,
+          "ayat_no": 52,
+          "ref": "40:52"
+        }
+      ]
+    },
+    {
+      "id": "21.11",
+      "halaman": 5,
+      "judul": "Fashbir inna wa'dallahi haqq …",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Ar-Rum: wa la yastakhiffannak. Ghafir 55: wastaghfir … wa sabbih. Ghafir 77: fa imma nuriyannak.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ar-Rum",
+          "surah_no": 30,
+          "ayat_no": 60,
+          "ref": "30:60"
+        },
+        {
+          "label": "B",
+          "surah": "Ghafir",
+          "surah_no": 40,
+          "ayat_no": 55,
+          "ref": "40:55"
+        },
+        {
+          "label": "C",
+          "surah": "Ghafir",
+          "surah_no": 40,
+          "ayat_no": 77,
+          "ref": "40:77"
+        }
+      ]
+    },
+    {
+      "id": "21.12",
+      "halaman": 5,
+      "judul": "(Wa yattakhidzaha / Ittakhadzaha) huzuwa, ula'ika lahum 'adzabun muhin",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Luqman 6: yasytari lahwal hadits … wa yattakhidzaha huzuwa. Al-Jatsiyah 9: wa idza 'alima min ayatina syai'an ittakhadzaha huzuwa.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Luqman",
+          "surah_no": 31,
+          "ayat_no": 6,
+          "ref": "31:6"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Jathiyah",
+          "surah_no": 45,
+          "ayat_no": 9,
+          "ref": "45:9"
+        }
+      ]
+    },
+    {
+      "id": "21.13",
+      "halaman": 6,
+      "judul": "Ka-an lam yasma'ha (ka- anna fi udzunaihi waqra) fabasysyirhu bi 'adzabin alim",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Luqman (walla mustakbiran, tak disebut mendengar): ka-an lam yasma'ha ka-anna fi udzunaihi waqra. Al-Jatsiyah (yasma'u ayatillah … tsumma yushirru): ka-an lam yasma'ha saja.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Luqman",
+          "surah_no": 31,
+          "ayat_no": 7,
+          "ref": "31:7"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Jathiyah",
+          "surah_no": 45,
+          "ayat_no": 8,
+          "ref": "45:8"
+        }
+      ]
+    },
+    {
+      "id": "21.14",
+      "halaman": 6,
+      "judul": "Ya ayyuhan nasu (ittaqu rabbakum … ) inna wa'dallahi haqq, fala taghurrannakumul hayatud dunya",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Luqman: sisipan ittaqu rabbakum … walidun 'an waladihi … mauludun … 'an walidihi. Fathir: langsung inna wa'dallahi haqq.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Luqman",
+          "surah_no": 31,
+          "ayat_no": 33,
+          "ref": "31:33"
+        },
+        {
+          "label": "B",
+          "surah": "Fatir",
+          "surah_no": 35,
+          "ayat_no": 5,
+          "ref": "35:5"
+        }
+      ]
+    },
+    {
+      "id": "21.15",
+      "halaman": 6,
+      "judul": "('Alimul ghaibi wasy syahadah) al-'azizur rahim / al-'azizul hakim",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "As-Sajdah: dzalika 'alimul ghaibi … al-'azizur rahim. At-Taghabun (ayat terakhir surah): 'alimul ghaibi … al-'azizul hakim.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "As-Sajdah",
+          "surah_no": 32,
+          "ayat_no": 6,
+          "ref": "32:6"
+        },
+        {
+          "label": "B",
+          "surah": "At-Taghabun",
+          "surah_no": 64,
+          "ayat_no": 18,
+          "ref": "64:18"
+        }
+      ]
+    },
+    {
+      "id": "21.16",
+      "halaman": 7,
+      "judul": "Dzuqu 'adzaban naril ladzi kuntum bihi / allati kuntum biha tukadzdzibun",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "As-Sajdah (ayat 21 menyebut al-'adzabil adna … al-'adzabil akbar): alladzi kuntum bihi. Saba': allati kuntum biha.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "As-Sajdah",
+          "surah_no": 32,
+          "ayat_no": 20,
+          "ref": "32:20"
+        },
+        {
+          "label": "B",
+          "surah": "Saba",
+          "surah_no": 34,
+          "ayat_no": 42,
+          "ref": "34:42"
+        }
+      ]
+    },
+    {
+      "id": "21.17",
+      "halaman": 7,
+      "judul": "Liyas'alash shadiqina 'an s h i d q ih im / L i y a jz iy all ahush shadiqina bishidqihim",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 8: liyas'ala … 'an shidqihim … lil kafirin. Ayat 24: liyajziyallahu … bishidqihim … al-munafiqin.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Ahzab",
+          "surah_no": 33,
+          "ayat_no": 8,
+          "ref": "33:8"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Ahzab",
+          "surah_no": 33,
+          "ayat_no": 24,
+          "ref": "33:24"
+        }
+      ]
+    },
+    {
+      "id": "21.18",
+      "halaman": 7,
+      "judul": "Ya ayyuhal ladzina a m an u d z k u ru n i'm a ta l la h i 'alaikum / udzkurullaha dzikran katsira",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Sesudah 'adzaban alima: udzkuru ni'matallah. Sebelum huwal ladzi yushalli 'alaikum: udzkurullaha dzikran katsira.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Ahzab",
+          "surah_no": 33,
+          "ayat_no": 9,
+          "ref": "33:9"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Ahzab",
+          "surah_no": 33,
+          "ayat_no": 41,
+          "ref": "33:41"
+        }
+      ]
+    },
+    {
+      "id": "21.19",
+      "halaman": 8,
+      "judul": "Ma wa'adanallahu w a r a s u l u h u i ll a gh u r u r a / H a d z a ma wa'adanallahu wa rasuluh",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Munafik (ayat 12): ma … illa ghurura. Mukmin (ayat 22): hadza ma … wa shadaqallahu wa rasuluh.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Ahzab",
+          "surah_no": 33,
+          "ayat_no": 12,
+          "ref": "33:12"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Ahzab",
+          "surah_no": 33,
+          "ayat_no": 22,
+          "ref": "33:22"
+        }
+      ]
+    },
+    {
+      "id": "21.20",
+      "halaman": 8,
+      "judul": "Laqad kana / Qad kanat lakum uswatun hasanah …",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Al-Ahzab: laqad kana … fi rasulillah … wa dzakarallaha katsira. Al-Mumtahanah 4: qad kanat … fi ibrahim. Al-Mumtahanah 6: laqad kana … fihim … wal yaumal akhir (tanpa dzakarallah).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Ahzab",
+          "surah_no": 33,
+          "ayat_no": 21,
+          "ref": "33:21"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Mumtahanah",
+          "surah_no": 60,
+          "ayat_no": 4,
+          "ref": "60:4"
+        },
+        {
+          "label": "C",
+          "surah": "Al-Mumtahanah",
+          "surah_no": 60,
+          "ayat_no": 6,
+          "ref": "60:6"
+        }
+      ]
+    },
+    {
+      "id": "21.21",
+      "halaman": 8,
+      "judul": "Wa qadzafa fi qulubihimur ru'b …",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Ahzab: … ar-ru'ba fariqan taqtulun. Al-Hasyr: … ar-ru'ba yukhribuna buyutahum.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Ahzab",
+          "surah_no": 33,
+          "ayat_no": 26,
+          "ref": "33:26"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Hashr",
+          "surah_no": 59,
+          "ayat_no": 2,
+          "ref": "59:2"
+        }
+      ]
+    },
+    {
+      "id": "21.22",
+      "halaman": 9,
+      "judul": "Ya ayyuhan nabiyyu qul li azwajika (in kuntunna / wa banatika)",
+      "jumlah_ayat": 2,
+      "catatan": "Potongan yang ditampilkan sama persis. Bedanya ada di bagian yang dipotong (…), lihat kunci.",
+      "kunci_ingatan": "Ayat 28 (pilihan): li azwajika in kuntunna turidnal hayatad dunya. Ayat 59 (hijab): li azwajika wa banatika wa nisa'il mu'minina yudnina.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Ahzab",
+          "surah_no": 33,
+          "ayat_no": 28,
+          "ref": "33:28"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Ahzab",
+          "surah_no": 33,
+          "ayat_no": 59,
+          "ref": "33:59"
+        }
+      ]
+    },
+    {
+      "id": "21.23",
+      "halaman": 9,
+      "judul": "Ya nisa'an nabiyyi (man y a ' t i m i n k u n na / la s t u n n a k a - ahadin)",
+      "jumlah_ayat": 2,
+      "catatan": "Potongan yang ditampilkan sama persis. Bedanya ada di bagian yang dipotong (…), lihat kunci.",
+      "kunci_ingatan": "Seruan pertama (30): man ya'ti minkunna bifahisyah. Seruan kedua (32): lastunna ka-ahadin minan nisa'. Urutannya: ancaman, janji (ayat 31 tanpa seruan), lalu kedudukan.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Ahzab",
+          "surah_no": 33,
+          "ayat_no": 30,
+          "ref": "33:30"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Ahzab",
+          "surah_no": 33,
+          "ayat_no": 32,
+          "ref": "33:32"
+        }
+      ]
+    }
+  ]
+}

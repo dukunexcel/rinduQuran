@@ -1,0 +1,328 @@
+{
+  "juz": 28,
+  "judul": "Peta Ayat Mirip Juz 28",
+  "sumber": "Ibnul Fadani · Ensiklopedia Ayat Mutasyabihat",
+  "sumber_teks_arab": "Mushaf Utsmani riwayat Hafsh 'an 'Ashim (diambil otomatis via referensi surah:ayat)",
+  "total_kelompok": 13,
+  "kelompok": [
+    {
+      "id": "28.01",
+      "halaman": 2,
+      "judul": "(Alladzina yuzhahiruna minkum / Walladzina yuzhahiruna) min nisa'ihim",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 2 (celaan, orang Arab): alladzina yuzhahiruna minkum … munkaran minal qauli wa zura. Ayat 3 (hukum umum): walladzina yuzhahiruna … tsumma ya'uduna lima qalu.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Mujadila",
+          "surah_no": 58,
+          "ayat_no": 2,
+          "ref": "58:2"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Mujadila",
+          "surah_no": 58,
+          "ayat_no": 3,
+          "ref": "58:3"
+        }
+      ]
+    },
+    {
+      "id": "28.02",
+      "halaman": 2,
+      "judul": "Wa lil kafirina 'adzabun (alim / muhin)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 4 (sesudah tilka hududullah): 'adzabun alim. Ayat 5 (sesudah kubitu): 'adzabun muhin. Ayat 16 juga fa lahum 'adzabun muhin.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Mujadila",
+          "surah_no": 58,
+          "ayat_no": 4,
+          "ref": "58:4"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Mujadila",
+          "surah_no": 58,
+          "ayat_no": 5,
+          "ref": "58:5"
+        }
+      ]
+    },
+    {
+      "id": "28.03",
+      "halaman": 2,
+      "judul": "Innalladzina yuhadduna llaha w a ra s u l a h u (k u b it u / u l a'ika fil adzallin)",
+      "jumlah_ayat": 2,
+      "catatan": "Potongan yang ditampilkan sama persis. Bedanya ada di bagian yang dipotong (…), lihat kunci.",
+      "kunci_ingatan": "Ayat 5: … kubitu kama kubitalladzina min qablihim. Ayat 20: … ula'ika fil adzallin.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Mujadila",
+          "surah_no": 58,
+          "ayat_no": 5,
+          "ref": "58:5"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Mujadila",
+          "surah_no": 58,
+          "ayat_no": 20,
+          "ref": "58:20"
+        }
+      ]
+    },
+    {
+      "id": "28.04",
+      "halaman": 3,
+      "judul": "Yauma yab'atsuhumullahu jami'an (fa yunabbi'uhum / fa yahlifuna lahu)",
+      "jumlah_ayat": 2,
+      "catatan": "Potongan yang ditampilkan sama persis. Bedanya ada di bagian yang dipotong (…), lihat kunci.",
+      "kunci_ingatan": "Ayat 6: … fa yunabbi'uhum bima 'amilu. Ayat 18 (munafik): … fa yahlifuna lahu kama yahlifuna lakum.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Mujadila",
+          "surah_no": 58,
+          "ayat_no": 6,
+          "ref": "58:6"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Mujadila",
+          "surah_no": 58,
+          "ayat_no": 18,
+          "ref": "58:18"
+        }
+      ]
+    },
+    {
+      "id": "28.05",
+      "halaman": 3,
+      "judul": "(Alladzina tawallau / La t a t a wa l lau) q a u m a n ghadhiballahu 'alaihim",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Mujadilah (berita): alam tara ilalladzina tawallau … ma hum minkum. Al-Mumtahanah (larangan): la tatawallau … qad ya'isu minal akhirah.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Mujadila",
+          "surah_no": 58,
+          "ayat_no": 14,
+          "ref": "58:14"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Mumtahanah",
+          "surah_no": 60,
+          "ayat_no": 13,
+          "ref": "60:13"
+        }
+      ]
+    },
+    {
+      "id": "28.06",
+      "halaman": 3,
+      "judul": "A'addallahu lahum 'adzaban s y a d id a ( in n a h um sa'a ma kanu ya'malun / fattaqullaha ya ulil albab)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Mujadilah: … innahum sa'a ma kanu ya'malun. Ath-Thalaq: … fattaqullaha ya ulil albab.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Mujadila",
+          "surah_no": 58,
+          "ayat_no": 15,
+          "ref": "58:15"
+        },
+        {
+          "label": "B",
+          "surah": "At-Talaq",
+          "surah_no": 65,
+          "ayat_no": 10,
+          "ref": "65:10"
+        }
+      ]
+    },
+    {
+      "id": "28.07",
+      "halaman": 4,
+      "judul": "Ittakhadzu aimanahum junnatan fa shaddu 'an sabilillah (fa lahum 'adzabun muhin / innahum sa'a ma kanu ya'malun)",
+      "jumlah_ayat": 2,
+      "catatan": "Potongan yang ditampilkan sama persis. Bedanya ada di bagian yang dipotong (…), lihat kunci.",
+      "kunci_ingatan": "Al-Mujadilah 16: ittakhadzu … fa lahum 'adzabun muhin (dan sa'a ma kanu ya'malun sudah di ayat 15). Al-Munafiqun 2: ittakhadzu … innahum sa'a ma kanu ya'malun.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Mujadila",
+          "surah_no": 58,
+          "ayat_no": 16,
+          "ref": "58:16"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Munafiqun",
+          "surah_no": 63,
+          "ayat_no": 2,
+          "ref": "63:2"
+        }
+      ]
+    },
+    {
+      "id": "28.08",
+      "halaman": 4,
+      "judul": "(Wa ma / Ma) afa'allahu 'ala rasulihi (minhum / min ahlil qura)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 6: wa ma afa'allahu … minhum fama aujaftum. Ayat 7: ma afa'allahu … min ahlil qura fa lillahi wa lir rasul.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Hashr",
+          "surah_no": 59,
+          "ayat_no": 6,
+          "ref": "59:6"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Hashr",
+          "surah_no": 59,
+          "ayat_no": 7,
+          "ref": "59:7"
+        }
+      ]
+    },
+    {
+      "id": "28.09",
+      "halaman": 4,
+      "judul": "Wa man yuqa syuhha nafsihi fa ula'ika humul muflihun",
+      "jumlah_ayat": 2,
+      "catatan": "Potongan yang ditampilkan sama persis. Bedanya ada di bagian yang dipotong (…), lihat kunci.",
+      "kunci_ingatan": "Kembar. Al-Hasyr: didahului wa lau kana bihim khashashah (Anshar). At-Taghabun: didahului wa anfiqu khairan li anfusikum.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Hashr",
+          "surah_no": 59,
+          "ayat_no": 9,
+          "ref": "59:9"
+        },
+        {
+          "label": "B",
+          "surah": "At-Taghabun",
+          "surah_no": 64,
+          "ayat_no": 16,
+          "ref": "64:16"
+        }
+      ]
+    },
+    {
+      "id": "28.10",
+      "halaman": 5,
+      "judul": "Dzalika bi annahum qaumun la (yafqahun / ya'qilun)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 13 (lebih takut kepada kalian daripada kepada Allah): la yafqahun. Ayat 14 (qulubuhum syatta, hati tercerai-berai): la ya'qilun.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Hashr",
+          "surah_no": 59,
+          "ayat_no": 13,
+          "ref": "59:13"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Hashr",
+          "surah_no": 59,
+          "ayat_no": 14,
+          "ref": "59:14"
+        }
+      ]
+    },
+    {
+      "id": "28.11",
+      "halaman": 5,
+      "judul": "Wa lakinnal munafiqina la (yafqahun / ya'lamun)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 7 (khaza'inus samawati wal ardh, rezeki): la yafqahun. Ayat 8 (wa lillahil 'izzah): la ya'lamun.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Munafiqun",
+          "surah_no": 63,
+          "ayat_no": 7,
+          "ref": "63:7"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Munafiqun",
+          "surah_no": 63,
+          "ayat_no": 8,
+          "ref": "63:8"
+        }
+      ]
+    },
+    {
+      "id": "28.12",
+      "halaman": 5,
+      "judul": "Wa man yu'min billahi wa ya'mal shalihan (yukaffir 'anhu sayyi'atihi wa) yudkhilhu jannatin …",
+      "jumlah_ayat": 2,
+      "catatan": "Potongan yang ditampilkan sama persis. Bedanya ada di bagian yang dipotong (…), lihat kunci.",
+      "kunci_ingatan": "At-Taghabun: … yukaffir 'anhu sayyi'atihi wa yudkhilhu … dzalikal fauzul 'azhim. Ath-Thalaq: … yudkhilhu … qad ahsanallahu lahu rizqa.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "At-Taghabun",
+          "surah_no": 64,
+          "ayat_no": 9,
+          "ref": "64:9"
+        },
+        {
+          "label": "B",
+          "surah": "At-Talaq",
+          "surah_no": 65,
+          "ayat_no": 11,
+          "ref": "65:11"
+        }
+      ]
+    },
+    {
+      "id": "28.13",
+      "halaman": 6,
+      "judul": "Wa man yattaqillaha (yaj'al lahu makhraja / yaj'al lahu min amrihi yusra / yukaffir 'anhu sayyi'atih)",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 2: makhraja (+ yarzuqhu). Ayat 4 (idah hamil): min amrihi yusra. Ayat 5: yukaffir 'anhu sayyi'atihi wa yu'zhim lahu ajra.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "At-Talaq",
+          "surah_no": 65,
+          "ayat_no": 2,
+          "ref": "65:2"
+        },
+        {
+          "label": "B",
+          "surah": "At-Talaq",
+          "surah_no": 65,
+          "ayat_no": 4,
+          "ref": "65:4"
+        },
+        {
+          "label": "C",
+          "surah": "At-Talaq",
+          "surah_no": 65,
+          "ayat_no": 5,
+          "ref": "65:5"
+        }
+      ]
+    }
+  ]
+}

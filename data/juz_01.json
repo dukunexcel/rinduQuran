@@ -1,0 +1,1240 @@
+{
+  "juz": 1,
+  "judul": "Peta Ayat Mirip Juz 1",
+  "sumber": "Ibnul Fadani · Ensiklopedia Ayat Mutasyabihat",
+  "sumber_teks_arab": "Mushaf Utsmani riwayat Hafsh 'an 'Ashim (diambil otomatis via referensi surah:ayat)",
+  "total_kelompok": 44,
+  "kelompok": [
+    {
+      "id": "1.01",
+      "halaman": 2,
+      "judul": "Sifat orang bertakwa: alladzina yuqimunash shalah",
+      "jumlah_ayat": 4,
+      "catatan": null,
+      "kunci_ingatan": "Pasangan \"infak\" dan pasangan \"zakat\". Al-Baqarah dan Al-Anfal berpasangan (ditutup yunfiqun); An-Naml dan Luqman berpasangan (ditutup yuqinun). Al-Baqarah satu-satunya yang punya \"iman kepada yang gaib\" di depan, karena ia gerbang mushaf.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 3,
+          "ref": "2:3"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Anfal",
+          "surah_no": 8,
+          "ayat_no": 3,
+          "ref": "8:3"
+        },
+        {
+          "label": "C",
+          "surah": "An-Naml",
+          "surah_no": 27,
+          "ayat_no": 3,
+          "ref": "27:3"
+        },
+        {
+          "label": "D",
+          "surah": "Luqman",
+          "surah_no": 31,
+          "ayat_no": 4,
+          "ref": "31:4"
+        }
+      ]
+    },
+    {
+      "id": "1.02",
+      "halaman": 2,
+      "judul": "Ula'ika 'ala hudan min rabbihim",
+      "jumlah_ayat": 2,
+      "catatan": "Identik huruf demi huruf. Rawannya ada di ayat sesudahnya.",
+      "kunci_ingatan": "Kembar, jadi yang diingat adalah pintunya. Al-Baqarah keluar ke \"orang kafir\", Luqman keluar ke \"pembeli omong kosong\" (lahwal hadits).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 5,
+          "ref": "2:5"
+        },
+        {
+          "label": "B",
+          "surah": "Luqman",
+          "surah_no": 31,
+          "ayat_no": 5,
+          "ref": "31:5"
+        }
+      ]
+    },
+    {
+      "id": "1.03",
+      "halaman": 2,
+      "judul": "Sawa'un 'alaihim a'andzartahum am lam tundzirhum",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Yasin pakai \"wa\" karena menyambung. Yasin 10 adalah lanjutan dari ayat-ayat sebelumnya, jadi ia dimulai dengan wa sawa'un. Al-Baqarah berdiri sendiri dengan inna.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 6,
+          "ref": "2:6"
+        },
+        {
+          "label": "B",
+          "surah": "Ya-Sin",
+          "surah_no": 36,
+          "ayat_no": 10,
+          "ref": "36:10"
+        }
+      ]
+    },
+    {
+      "id": "1.04",
+      "halaman": 3,
+      "judul": "Ula'ikal ladzinasy taraudh dhalalata bil huda",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 16 = pasar, ayat 175 = neraka. Yang pertama bicara laba (rabihat tijaratuhum); yang kedua, yang lebih jauh di belakang surah, menambah \"azab ditukar ampunan\" lalu \"betapa sabarnya mereka di atas api\".",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 16,
+          "ref": "2:16"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 175,
+          "ref": "2:175"
+        }
+      ]
+    },
+    {
+      "id": "1.05",
+      "halaman": 3,
+      "judul": "Tantangan mendatangkan surah yang semisal",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Al-Baqarah paling panjang lafaznya: \"min mitslihi\" dan \"syuhada'akum\". Yunus dan Hud memakai \"manistatha'tum\". Hud sendirian dengan \"sepuluh\" ('asyri suwar). Sebagai kait hafalan saja: Hud surah ke-11, tepat sesudah Yunus, dan dialah yang menyebut angka sepuluh.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 23,
+          "ref": "2:23"
+        },
+        {
+          "label": "B",
+          "surah": "Yunus",
+          "surah_no": 10,
+          "ayat_no": 38,
+          "ref": "10:38"
+        },
+        {
+          "label": "C",
+          "surah": "Hud",
+          "surah_no": 11,
+          "ayat_no": 13,
+          "ref": "11:13"
+        }
+      ]
+    },
+    {
+      "id": "1.06",
+      "halaman": 4,
+      "judul": "Fa in lam taf'alu",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 24 menyebut \"wa lan taf'alu\" (kalian takkan sanggup). Hanya tantangan Al-Qur'an yang langsung memastikan ketidaksanggupan itu. Ayat 279 (riba) ancamannya langsung ke \"perang dari Allah\".",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 24,
+          "ref": "2:24"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 279,
+          "ref": "2:279"
+        }
+      ]
+    },
+    {
+      "id": "1.07",
+      "halaman": 4,
+      "judul": "Yanqudhuna 'ahdallahi min ba'di mitsaqihi",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Baqarah = rugi, Ar-Ra'd = laknat dan rumah buruk. Penutup Ar-Ra'd lebih berat dan lebih panjang. Ar-Ra'd juga punya pasangan kebalikannya di ayat 20–22, yaitu orang yang menepati janji dan mendapat 'uqbad dar; maka ayat 25 ditutup dengan lawannya: su'ud dar.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 27,
+          "ref": "2:27"
+        },
+        {
+          "label": "B",
+          "surah": "Ar-Ra'd",
+          "surah_no": 13,
+          "ayat_no": 25,
+          "ref": "13:25"
+        }
+      ]
+    },
+    {
+      "id": "1.08",
+      "halaman": 5,
+      "judul": "(Wa) idz qala rabbuka lil mala'ikati inni ja'ilun / khaliqun …",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Ja'ilun berpasangan dengan khalifah (Al-Baqarah). Khaliqun berpasangan dengan basyar (Al-Hijr, Shad). Bahan penciptaan: Al-Hijr shalshal min hama' masnun, Shad thin.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 30,
+          "ref": "2:30"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Hijr",
+          "surah_no": 15,
+          "ayat_no": 28,
+          "ref": "15:28"
+        },
+        {
+          "label": "C",
+          "surah": "Sad",
+          "surah_no": 38,
+          "ayat_no": 71,
+          "ref": "38:71"
+        }
+      ]
+    },
+    {
+      "id": "1.09",
+      "halaman": 5,
+      "judul": "Malaikat bersujud kepada Adam, kecuali Iblis",
+      "jumlah_ayat": 7,
+      "catatan": null,
+      "kunci_ingatan": "Al-Baqarah = paket lengkap (enggan + sombong + kafir). Surah lain mengambil potongannya: Thaha hanya \"enggan\", Shad \"sombong + kafir\", Al-Hijr \"enggan bersama yang sujud\", Al-A'raf \"tidak termasuk yang sujud\". Al-Isra' satu- satunya yang memuat ucapan Iblis, Al-Kahf satu-satunya yang menyebut asal-usulnya dari jin.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 34,
+          "ref": "2:34"
+        },
+        {
+          "label": "B",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 11,
+          "ref": "7:11"
+        },
+        {
+          "label": "C",
+          "surah": "Al-Hijr",
+          "surah_no": 15,
+          "ayat_no": 31,
+          "ref": "15:31"
+        },
+        {
+          "label": "D",
+          "surah": "Al-Isra",
+          "surah_no": 17,
+          "ayat_no": 61,
+          "ref": "17:61"
+        },
+        {
+          "label": "E",
+          "surah": "Al-Kahf",
+          "surah_no": 18,
+          "ayat_no": 50,
+          "ref": "18:50"
+        },
+        {
+          "label": "F",
+          "surah": "Taha",
+          "surah_no": 20,
+          "ayat_no": 116,
+          "ref": "20:116"
+        },
+        {
+          "label": "G",
+          "surah": "Sad",
+          "surah_no": 38,
+          "ayat_no": 74,
+          "ref": "38:74"
+        }
+      ]
+    },
+    {
+      "id": "1.10",
+      "halaman": 6,
+      "judul": "Adam diperintah tinggal di surga",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Baqarah selalu \"lebih\": ada qulna, ada minha, ada raghadan. Pola ini akan berulang di kisah Bani Israil (2:58 dan 7:161): Al-Baqarah memakai lafaz keagungan dan menyebut raghadan, Al-A'raf tidak.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 35,
+          "ref": "2:35"
+        },
+        {
+          "label": "B",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 19,
+          "ref": "7:19"
+        }
+      ]
+    },
+    {
+      "id": "1.11",
+      "halaman": 6,
+      "judul": "Perintah turun dari surga",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Baqarah \"tidak takut, tidak sedih\"; Thaha \"tidak sesat, tidak celaka\". Thaha surah yang berat dengan kata syaqa' (lihat ayat 2: ma anzalna 'alaikal qur'ana litasyqa), jadi ia ditutup dengan wa la yasyqa.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 38,
+          "ref": "2:38"
+        },
+        {
+          "label": "B",
+          "surah": "Taha",
+          "surah_no": 20,
+          "ayat_no": 123,
+          "ref": "20:123"
+        }
+      ]
+    },
+    {
+      "id": "1.12",
+      "halaman": 6,
+      "judul": "Talbisul haqqa bil-bathil wa taktumul haqq",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Baqarah: \"jangan\" (wa la talbisu … wa taktumu). Ali 'Imran: \"kenapa\" (lima talbisuna … wa taktumuna). Larangan memotong nun, pertanyaan membiarkannya.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 42,
+          "ref": "2:42"
+        },
+        {
+          "label": "B",
+          "surah": "Ali 'Imran",
+          "surah_no": 3,
+          "ayat_no": 71,
+          "ref": "3:71"
+        }
+      ]
+    },
+    {
+      "id": "1.13",
+      "halaman": 7,
+      "judul": "Wasta'inu bish shabri wash shalah",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 45 untuk Bani Israil = \"berat\" (lakabiratun). Ayat 153 untuk orang beriman = \"Allah bersama orang sabar\". Yang dibuka ya ayyuhalladzina amanu adalah yang ditutup dengan kabar gembira.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 45,
+          "ref": "2:45"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 153,
+          "ref": "2:153"
+        }
+      ]
+    },
+    {
+      "id": "1.14",
+      "halaman": 7,
+      "judul": "Ya bani isra'iladzkuru ni'matiya (diulang dua kali)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Yang pertama \"syafaat-tebusan\", yang kedua \"tebusan-syafaat\". Kata tanfa'uha hanya muncul di pengulangan kedua (ayat 123), dan di sana syafaat diletakkan di belakang.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 47,
+          "ref": "2:47–48"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 122,
+          "ref": "2:122–123"
+        }
+      ]
+    },
+    {
+      "id": "1.15",
+      "halaman": 8,
+      "judul": "Diselamatkan dari keluarga Fir'aun",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Ibrahim = Musa sedang berbicara, maka ada \"qala Musa\" dan ada wawu (daftar cobaan). Al-A'raf satu- satunya yang memakai yuqattiluna.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 49,
+          "ref": "2:49"
+        },
+        {
+          "label": "B",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 141,
+          "ref": "7:141"
+        },
+        {
+          "label": "C",
+          "surah": "Ibrahim",
+          "surah_no": 14,
+          "ayat_no": 6,
+          "ref": "14:6"
+        }
+      ]
+    },
+    {
+      "id": "1.16",
+      "halaman": 8,
+      "judul": "(Wa idz) wa'adna Musa (arba'ina / tsalatsina) lailah",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Baqarah langsung empat puluh (arba'ina lailatan), diawali wa idz. Al-A'raf merinci: tsalatsina lailatan wa atmamnaha bi 'asyr, tanpa idz.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 51,
+          "ref": "2:51"
+        },
+        {
+          "label": "B",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 142,
+          "ref": "7:142"
+        }
+      ]
+    },
+    {
+      "id": "1.17",
+      "halaman": 9,
+      "judul": "Wa idz qala musa liqaumihi ya qaumi",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Tiga pintu dari satu kalimat. Al-Baqarah: \"kalian telah menzalimi diri\" (anak sapi). Al-Ma'idah: \"ingatlah nikmat Allah\" (nabi dan raja). Ash-Shaff: \"mengapa kalian menyakitiku\". Ibrahim juga \"ingatlah nikmat\", tetapi tanpa ya qaumi.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 54,
+          "ref": "2:54"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Ma'idah",
+          "surah_no": 5,
+          "ayat_no": 20,
+          "ref": "5:20"
+        },
+        {
+          "label": "C",
+          "surah": "As-Saf",
+          "surah_no": 61,
+          "ayat_no": 5,
+          "ref": "61:5"
+        }
+      ]
+    },
+    {
+      "id": "1.18",
+      "halaman": 9,
+      "judul": "Naungan awan, manna dan salwa",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Baqarah berbicara kepada \"kalian\", Al-A'raf bercerita tentang \"mereka\". Polanya konsisten di kisah Bani Israil: Al-Baqarah memakai sapaan langsung, Al-A'raf memakai kisah orang ketiga.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 57,
+          "ref": "2:57"
+        },
+        {
+          "label": "B",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 160,
+          "ref": "7:160"
+        }
+      ]
+    },
+    {
+      "id": "1.19",
+      "halaman": 10,
+      "judul": "Masuk ke negeri (al-qaryah)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Dengan kisah Adam, wa dan fa-nya menyilang seperti huruf X. Yang tetap sama: Al-Baqarah = \"qulna\" + \"raghadan\", Al-A'raf = \"qila lahum\" tanpa \"raghadan\". Yang terbalik: di kisah Adam Al-Baqarah wa kula dan Al-A'raf fa kula; di sini Al-Baqarah fa kulu (sesudah \"udkhulu\") dan Al-A'raf wa kulu (sesudah \"uskunu\"). Patokannya sama di keempat ayat: tinggal lama → wawu, masuk atau baru menempati → fa'. Untuk urutan: di Al-Baqarah kaki dulu (masuk pintu), di Al-A'raf lisan dulu (hiththah).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 58,
+          "ref": "2:58"
+        },
+        {
+          "label": "B",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 161,
+          "ref": "7:161"
+        }
+      ]
+    },
+    {
+      "id": "1.20",
+      "halaman": 10,
+      "judul": "Mengganti perkataan, lalu turun azab",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Baqarah menyebut \"zalim\" dua kali di tengah, jadi penutupnya beralih ke \"fasik\". Al-A'raf hanya sekali menyebut zalim di tengah, maka ia ditutup dengan \"yazhlimun\". Satu lagi: Al-Baqarah anzalna (menurunkan), Al-A'raf arsalna (mengirim).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 59,
+          "ref": "2:59"
+        },
+        {
+          "label": "B",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 162,
+          "ref": "7:162"
+        }
+      ]
+    },
+    {
+      "id": "1.21",
+      "halaman": 11,
+      "judul": "Musa memukul batu, memancar dua belas mata air",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Baqarah = memancar deras (infajarat), Al-A'raf = merembes keluar (inbajasat). Al-Baqarah juga yang menyebut Musa sebagai peminta air (istasqa musa); di Al-A'raf kaumnya yang meminta (istasqahu qaumuhu).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 60,
+          "ref": "2:60"
+        },
+        {
+          "label": "B",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 160,
+          "ref": "7:160"
+        }
+      ]
+    },
+    {
+      "id": "1.22",
+      "halaman": 11,
+      "judul": "Ditimpakan kehinaan dan kemiskinan",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Baqarah ringkas dan ma'rifah (\"an-nabiyyin bighairil haqq\"); Ali 'Imran rinci dan nakirah (\"al- anbiya'a bighairi haqq\"). Ali 'Imran menyelipkan \"ainama tsuqifu illa bihablin\" dan memecah \"dzillah\" dari \"maskanah\".",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 61,
+          "ref": "2:61"
+        },
+        {
+          "label": "B",
+          "surah": "Ali 'Imran",
+          "surah_no": 3,
+          "ayat_no": 112,
+          "ref": "3:112"
+        }
+      ]
+    },
+    {
+      "id": "1.23",
+      "halaman": 12,
+      "judul": "Orang beriman, Yahudi, Nasrani, dan Shabi'in",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Al-Baqarah = urutan kedudukan (Nasrani dulu). Al-Hajj = urutan zaman (Shabi'in dulu). Al-Ma'idah ikut mendahulukan Shabi'in, tetapi Al-Karmani di halaman ini hanya menjelaskan Al-Baqarah dan Al-Hajj. Al-Ma'idah satu-satunya yang memakai ash-shabi'una (dengan wawu nun). Al-Baqarah satu-satunya yang memuat \"fa lahum ajruhum 'inda rabbihim\".",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 62,
+          "ref": "2:62"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Ma'idah",
+          "surah_no": 5,
+          "ayat_no": 69,
+          "ref": "5:69"
+        },
+        {
+          "label": "C",
+          "surah": "Al-Hajj",
+          "surah_no": 22,
+          "ayat_no": 17,
+          "ref": "22:17"
+        }
+      ]
+    },
+    {
+      "id": "1.24",
+      "halaman": 12,
+      "judul": "(Fa)qulna lahum kunu qiradatan khasi'in",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Baqarah: faqulna. Al-A'raf: falamma 'atau … qulna. Fa-nya sudah dipakai di falamma.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 65,
+          "ref": "2:65"
+        },
+        {
+          "label": "B",
+          "surah": "Al-A'raf",
+          "surah_no": 7,
+          "ayat_no": 166,
+          "ref": "7:166"
+        }
+      ]
+    },
+    {
+      "id": "1.25",
+      "halaman": 13,
+      "judul": "Ya'lamu ma yusirruna wa ma yu'linun",
+      "jumlah_ayat": 5,
+      "catatan": null,
+      "kunci_ingatan": "Ingat tiga \"pengecualian\": Yasin = na'lamu (Allah berbicara sebagai \"Kami\" menghibur Nabi: fa la yahzunka); At-Taghabun = tusirruna (kalian); An-Nahl = ditutup \"tidak menyukai orang sombong\". Hud dan At-Taghabun sama- sama ditutup 'alimun bidzatish shudur.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 77,
+          "ref": "2:77"
+        },
+        {
+          "label": "B",
+          "surah": "Hud",
+          "surah_no": 11,
+          "ayat_no": 5,
+          "ref": "11:5"
+        },
+        {
+          "label": "C",
+          "surah": "An-Nahl",
+          "surah_no": 16,
+          "ayat_no": 23,
+          "ref": "16:23"
+        },
+        {
+          "label": "D",
+          "surah": "Ya-Sin",
+          "surah_no": 36,
+          "ayat_no": 76,
+          "ref": "36:76"
+        },
+        {
+          "label": "E",
+          "surah": "At-Taghabun",
+          "surah_no": 64,
+          "ayat_no": 4,
+          "ref": "64:4"
+        }
+      ]
+    },
+    {
+      "id": "1.26",
+      "halaman": 13,
+      "judul": "Lan tamassanan naru illa ayyaman ma'dudah",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Surah pertama, bentuk pertama (asal): ma'dudah. Surah kedua, bentuk cabang: ma'dudat. Al-Baqarah lalu menyambung dengan \"qul attakhadztum\", Ali 'Imran dengan \"wa gharrahum\".",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 80,
+          "ref": "2:80"
+        },
+        {
+          "label": "B",
+          "surah": "Ali 'Imran",
+          "surah_no": 3,
+          "ayat_no": 24,
+          "ref": "3:24"
+        }
+      ]
+    },
+    {
+      "id": "1.27",
+      "halaman": 14,
+      "judul": "Berbuat baik kepada orang tua dan kerabat",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "An-Nisa' surah yang \"lebih banyak\": daftar lebih panjang, dan ba' ikut diulang (wa bidzil qurba). Al-Baqarah cukup wa dzil qurba.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 83,
+          "ref": "2:83"
+        },
+        {
+          "label": "B",
+          "surah": "An-Nisa",
+          "surah_no": 4,
+          "ayat_no": 36,
+          "ref": "4:36"
+        }
+      ]
+    },
+    {
+      "id": "1.28",
+      "halaman": 14,
+      "judul": "(A)fakullama ja'akum / ja'ahum rasulun bima la tahwa anfusukum / anfusuhum",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Baqarah berbicara langsung kepada \"kalian\" dengan nada menegur: a-fakullama … istakbartum, fafariqan kadzdzabtum wa fariqan taqtulun. Al-Ma'idah bercerita tentang \"mereka\": kullama … fariqan kadzdzabu wa fariqan yaqtulun. Pola yang sama dengan kelompok manna dan salwa (Al-Baqarah 57).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 87,
+          "ref": "2:87"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Ma'idah",
+          "surah_no": 5,
+          "ayat_no": 70,
+          "ref": "5:70"
+        }
+      ]
+    },
+    {
+      "id": "1.29",
+      "halaman": 14,
+      "judul": "Wa lamma ja'ahum … min 'indillahi mushaddiqun lima ma'ahum",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Kitab dulu (ayat 89), Rasul kemudian (ayat 101). Huruf K mendahului R, sama seperti 89 mendahului 101.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 89,
+          "ref": "2:89"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 101,
+          "ref": "2:101"
+        }
+      ]
+    },
+    {
+      "id": "1.30",
+      "halaman": 15,
+      "judul": "Tantangan mengharapkan kematian",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Klaim besar dijawab \"lan\", klaim kecil dijawab \"la\". Al-Baqarah: \"negeri akhirat khusus untuk kalian\" ⟶ wa lan yatamannauhu. Al-Jumu'ah: \"kalian mengira (za'amtum) wali Allah\" wa la yatamannaunahu.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 94,
+          "ref": "2:94–95"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Jumu'ah",
+          "surah_no": 62,
+          "ayat_no": 6,
+          "ref": "62:6–7"
+        }
+      ]
+    },
+    {
+      "id": "1.31",
+      "halaman": 15,
+      "judul": "Yakhtashshu birahmatihi man yasya'",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Baqarah punya dua \"wallahu\" berturut-turut di ekor ayat; Ali 'Imran hanya satu. Tarik ingatan dari ayat Ali 'Imran sebelumnya (3:73) yang sudah ditutup wallahu wasi'un 'alim, sehingga 3:74 tidak dimulai dengan wallahu lagi.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 105,
+          "ref": "2:105"
+        },
+        {
+          "label": "B",
+          "surah": "Ali 'Imran",
+          "surah_no": 3,
+          "ayat_no": 74,
+          "ref": "3:74"
+        }
+      ]
+    },
+    {
+      "id": "1.32",
+      "halaman": 15,
+      "judul": "Menyerahkan wajah kepada A l l a h s a m b il be r b u a t i hs a n",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Luqman satu-satunya yang memakai \"ilallah\" (dan fi'il mudhari' yuslim). Al-Baqarah = \"bala\" + pahala; An-Nisa' = \"siapa yang lebih baik agamanya\" + millah Ibrahim.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 112,
+          "ref": "2:112"
+        },
+        {
+          "label": "B",
+          "surah": "An-Nisa",
+          "surah_no": 4,
+          "ayat_no": 125,
+          "ref": "4:125"
+        },
+        {
+          "label": "C",
+          "surah": "Luqman",
+          "surah_no": 31,
+          "ayat_no": 22,
+          "ref": "31:22"
+        }
+      ]
+    },
+    {
+      "id": "1.33",
+      "halaman": 16,
+      "judul": "Allahu yahkumu bainakum yaumal qiyamah",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Baqarah bercerita tentang \"mereka\" (Yahudi–Nasrani), Al-Hajj menjawab \"kalian\" secara langsung. Ganti semua kata ganti sekaligus: bainahum … kanu … yakhtalifun versus bainakum … kuntum … takhtalifun.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 113,
+          "ref": "2:113"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Hajj",
+          "surah_no": 22,
+          "ayat_no": 69,
+          "ref": "22:69"
+        }
+      ]
+    },
+    {
+      "id": "1.34",
+      "halaman": 16,
+      "judul": "Wa man azhlamu mimman … di Al-Baqarah",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Di Al-Baqarah, \"orang paling zalim\" bukan pendusta. Ayat 114 = penghalang masjid, ayat 140 = penyembunyi kesaksian. Kata iftara (mengada-adakan) belum muncul di Al-Baqarah.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 114,
+          "ref": "2:114"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 140,
+          "ref": "2:140"
+        }
+      ]
+    },
+    {
+      "id": "1.35",
+      "halaman": 16,
+      "judul": "Kehinaan di dunia, azab besar di akhirat",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Al-Ma'idah 33 (sesudah daftar hukuman perampok): dzalika lahum khizyun fid dunya. Al-Baqarah 114 dan Al-Ma'idah 41: lahum fid dunya khizyun.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 114,
+          "ref": "2:114"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Ma'idah",
+          "surah_no": 5,
+          "ayat_no": 33,
+          "ref": "5:33"
+        },
+        {
+          "label": "C",
+          "surah": "Al-Ma'idah",
+          "surah_no": 5,
+          "ayat_no": 41,
+          "ref": "5:41"
+        }
+      ]
+    },
+    {
+      "id": "1.36",
+      "halaman": 17,
+      "judul": "Lillahil masyriqu wal maghrib",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 142 dimulai dengan \"sayaqulus sufaha'\", jadi jawabannya pun \"qul\". Ayat 115 berlanjut \"ke mana pun kalian menghadap\", ayat 142 berlanjut \"Dia memberi petunjuk kepada siapa yang Dia kehendaki\".",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 115,
+          "ref": "2:115"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 142,
+          "ref": "2:142"
+        }
+      ]
+    },
+    {
+      "id": "1.37",
+      "halaman": 17,
+      "judul": "(Wa) qalut takhadza(llahu / r-rahmanu) walada …",
+      "jumlah_ayat": 5,
+      "catatan": null,
+      "kunci_ingatan": "Yunus: qalut takhadzallahu tanpa wa, lalu huwal ghaniyy. Al-Baqarah: wa qalu … bal lahu. Al-Anbiya': wa qalut takhadzar rahmanu … bal 'ibadun mukramun. Maryam: wa qalut takhadzar rahmanu walada, lalu laqad ji'tum syai'an idda.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 116,
+          "ref": "2:116"
+        },
+        {
+          "label": "B",
+          "surah": "Yunus",
+          "surah_no": 10,
+          "ayat_no": 68,
+          "ref": "10:68"
+        },
+        {
+          "label": "C",
+          "surah": "Al-Anbya",
+          "surah_no": 21,
+          "ayat_no": 26,
+          "ref": "21:26"
+        },
+        {
+          "label": "D",
+          "surah": "Maryam",
+          "surah_no": 19,
+          "ayat_no": 88,
+          "ref": "19:88"
+        },
+        {
+          "label": "E",
+          "surah": "Al-Kahf",
+          "surah_no": 18,
+          "ayat_no": 4,
+          "ref": "18:4"
+        }
+      ]
+    },
+    {
+      "id": "1.38",
+      "halaman": 17,
+      "judul": "Inna hudallahi huwal huda",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Baqarah memakai \"huwa\" sebagai penegas: \"petunjuk Allah, itulah petunjuk\". Ali 'Imran membalik urutannya, dan tidak memakai huwa.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 120,
+          "ref": "2:120"
+        },
+        {
+          "label": "B",
+          "surah": "Ali 'Imran",
+          "surah_no": 3,
+          "ayat_no": 73,
+          "ref": "3:73"
+        }
+      ]
+    },
+    {
+      "id": "1.39",
+      "halaman": 18,
+      "judul": "Wa la'inittaba'ta ahwa'ahum ba'da …",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 120 satu-satunya yang memakai \"alladzi\". Ayat 145 memakai \"min ba'di ma\" dan ditutup \"innaka idzan laminazh zhalimin\". Ar-Ra'd memakai \"ba'da ma\" (tanpa min) dan ditutup \"wa la waq\", bukan \"wa la nashir\".",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 120,
+          "ref": "2:120"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 145,
+          "ref": "2:145"
+        },
+        {
+          "label": "C",
+          "surah": "Ar-Ra'd",
+          "surah_no": 13,
+          "ayat_no": 37,
+          "ref": "13:37"
+        }
+      ]
+    },
+    {
+      "id": "1.40",
+      "halaman": 18,
+      "judul": "Perintah menyucikan Baitullah",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Hajj sudah menyebut \"al-'akif\" di ayat 25, jadi ayat 26 memakai \"al-qa'imin\". Al-Baqarah = thahhira (berdua) + 'akifin. Al-Hajj = thahhir (sendiri) + qa'imin.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 125,
+          "ref": "2:125"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Hajj",
+          "surah_no": 22,
+          "ayat_no": 26,
+          "ref": "22:26"
+        }
+      ]
+    },
+    {
+      "id": "1.41",
+      "halaman": 18,
+      "judul": "Doa Ibrahim: Rabbij'al hadza baladan aminan",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Belum jadi kota nakirah (baladan); sudah jadi kota ma'rifah (al-balad). Al-Baqarah adalah doa sebelum Ka'bah, Ibrahim adalah doa sesudahnya.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 126,
+          "ref": "2:126"
+        },
+        {
+          "label": "B",
+          "surah": "Ibrahim",
+          "surah_no": 14,
+          "ayat_no": 35,
+          "ref": "14:35"
+        }
+      ]
+    },
+    {
+      "id": "1.42",
+      "halaman": 19,
+      "judul": "Rasul yang membacakan ayat, mengajarkan kitab, dan menyucikan",
+      "jumlah_ayat": 4,
+      "catatan": null,
+      "kunci_ingatan": "Ibrahim berdoa: ilmu dulu, tazkiyah belakangan. Begitu doa itu dikabulkan (2:151, 3:164, 62:2), urutannya menjadi tazkiyah dulu. Ali 'Imran satu-satunya yang memakai \"min anfusihim\".",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 129,
+          "ref": "2:129"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 151,
+          "ref": "2:151"
+        },
+        {
+          "label": "C",
+          "surah": "Ali 'Imran",
+          "surah_no": 3,
+          "ayat_no": 164,
+          "ref": "3:164"
+        },
+        {
+          "label": "D",
+          "surah": "Al-Jumu'ah",
+          "surah_no": 62,
+          "ayat_no": 2,
+          "ref": "62:2"
+        }
+      ]
+    },
+    {
+      "id": "1.43",
+      "halaman": 19,
+      "judul": "Tilka ummatun qad khalat … wa la tus'aluna 'amma kanu ya'malun",
+      "jumlah_ayat": 4,
+      "catatan": null,
+      "kunci_ingatan": "Al-Baqarah 134 dan 141 kembar persis: yang pertama sesudah wasiat Ya'qub, yang kedua sesudah a antum a'lamu amillah. Saba' 25: wa la nus'alu 'amma ta'malun (tanpa kuntum). An-Nahl 93: wa latus'alunna 'amma kuntum ta'malun.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 134,
+          "ref": "2:134"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 141,
+          "ref": "2:141"
+        },
+        {
+          "label": "C",
+          "surah": "Saba",
+          "surah_no": 34,
+          "ayat_no": 25,
+          "ref": "34:25"
+        },
+        {
+          "label": "D",
+          "surah": "An-Nahl",
+          "surah_no": 16,
+          "ayat_no": 93,
+          "ref": "16:93"
+        }
+      ]
+    },
+    {
+      "id": "1.44",
+      "halaman": 20,
+      "judul": "Amanna billahi wa ma unzila ilaina",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "\"Qulu–ila\" (umat, wahyu sampai kepada kita) dan \"Qul–'ala\" (Nabi, wahyu turun dari atas kepadanya). Al-Baqarah juga lebih panjang: wa ma utiyan nabiyyuna.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 136,
+          "ref": "2:136"
+        },
+        {
+          "label": "B",
+          "surah": "Ali 'Imran",
+          "surah_no": 3,
+          "ayat_no": 84,
+          "ref": "3:84"
+        }
+      ]
+    }
+  ]
+}

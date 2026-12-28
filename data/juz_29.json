@@ -1,0 +1,652 @@
+{
+  "juz": 29,
+  "judul": "Peta Ayat Mirip Juz 29",
+  "sumber": "Ibnul Fadani · Ensiklopedia Ayat Mutasyabihat",
+  "sumber_teks_arab": "Mushaf Utsmani riwayat Hafsh 'an 'Ashim (diambil otomatis via referensi surah:ayat)",
+  "total_kelompok": 23,
+  "kelompok": [
+    {
+      "id": "29.01",
+      "halaman": 2,
+      "judul": "(Farji'il bashara / Tsummarji'il bashara karratain)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 3: farji'il bashara hal tara min futhur. Ayat 4: tsummarji'il bashara karratain.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Mulk",
+          "surah_no": 67,
+          "ayat_no": 3,
+          "ref": "67:3"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Mulk",
+          "surah_no": 67,
+          "ayat_no": 4,
+          "ref": "67:4"
+        }
+      ]
+    },
+    {
+      "id": "29.02",
+      "halaman": 2,
+      "judul": "(A amintum / Am amintum) man fis sama'i an (yakhsifa bikumul ardh / yursila 'alaikum hashiba)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 16 (bumi dulu): a amintum … an yakhsifa bikumul ardh. Ayat 17 (langit): am amintum … an yursila 'alaikum hashiba.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Mulk",
+          "surah_no": 67,
+          "ayat_no": 16,
+          "ref": "67:16"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Mulk",
+          "surah_no": 67,
+          "ayat_no": 17,
+          "ref": "67:17"
+        }
+      ]
+    },
+    {
+      "id": "29.03",
+      "halaman": 2,
+      "judul": "Khasyi'atan absharuhum tarhaquhum dzillah (wa qad kanu yud'auna / dzalikal yaum)",
+      "jumlah_ayat": 2,
+      "catatan": "Potongan yang ditampilkan sama persis. Bedanya ada di bagian yang dipotong (…), lihat kunci.",
+      "kunci_ingatan": "Al-Qalam: … dzillah, wa qad kanu yud'auna ilas sujud. Al-Ma'arij (ayat terakhir surah): … dzillah, dzalikal yaumulladzi kanu yu'adun.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Qalam",
+          "surah_no": 68,
+          "ayat_no": 43,
+          "ref": "68:43"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Ma'arij",
+          "surah_no": 70,
+          "ayat_no": 44,
+          "ref": "70:44"
+        }
+      ]
+    },
+    {
+      "id": "29.04",
+      "halaman": 3,
+      "judul": "(Fa amma / Wa amma) man utiya kitabahu (bi yaminih / bi syimalih / wara'a zhahrih)",
+      "jumlah_ayat": 4,
+      "catatan": null,
+      "kunci_ingatan": "Golongan kanan: fa amma … bi yaminih (dua surah). Golongan kiri: wa amma …, Al-Haqqah bi syimalih, Al-Insyiqaq wara'a zhahrih.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Haqqah",
+          "surah_no": 69,
+          "ayat_no": 19,
+          "ref": "69:19"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Haqqah",
+          "surah_no": 69,
+          "ayat_no": 25,
+          "ref": "69:25"
+        },
+        {
+          "label": "C",
+          "surah": "Al-Inshiqaq",
+          "surah_no": 84,
+          "ayat_no": 7,
+          "ref": "84:7"
+        },
+        {
+          "label": "D",
+          "surah": "Al-Inshiqaq",
+          "surah_no": 84,
+          "ayat_no": 10,
+          "ref": "84:10"
+        }
+      ]
+    },
+    {
+      "id": "29.05",
+      "halaman": 3,
+      "judul": "Fa huwa fi 'isyatin radhiyah",
+      "jumlah_ayat": 2,
+      "catatan": "Lafaznya identik. Bedakan dari ayat sebelum atau sesudahnya, lihat kunci.",
+      "kunci_ingatan": "Sama persis. Al-Haqqah → fi jannatin 'aliyah. Al-Qari'ah → wa amma man khaffat mawazinuh.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Haqqah",
+          "surah_no": 69,
+          "ayat_no": 21,
+          "ref": "69:21"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Qari'ah",
+          "surah_no": 101,
+          "ayat_no": 7,
+          "ref": "101:7"
+        }
+      ]
+    },
+    {
+      "id": "29.06",
+      "halaman": 3,
+      "judul": "Fi jannatin 'aliyah (quthufuha daniyah / la tasma'u fiha laghiyah)",
+      "jumlah_ayat": 2,
+      "catatan": "Lafaznya identik. Bedakan dari ayat sebelum atau sesudahnya, lihat kunci.",
+      "kunci_ingatan": "Al-Haqqah: fi jannatin 'aliyah, quthufuha daniyah. Al-Ghasyiyah: fi jannatin 'aliyah, la tasma'u fiha laghiyah.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Haqqah",
+          "surah_no": 69,
+          "ayat_no": 22,
+          "ref": "69:22"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Ghashiyah",
+          "surah_no": 88,
+          "ayat_no": 10,
+          "ref": "88:10"
+        }
+      ]
+    },
+    {
+      "id": "29.07",
+      "halaman": 4,
+      "judul": "Wa la (yahudhdhu / tahadhdhuna) 'ala tha'amil miskin",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Al-Haqqah dan Al-Ma'un: wa la yahudhdhu. Al-Fajr: wa la tahadhdhuna (teguran langsung).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Haqqah",
+          "surah_no": 69,
+          "ayat_no": 34,
+          "ref": "69:34"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Ma'un",
+          "surah_no": 107,
+          "ayat_no": 3,
+          "ref": "107:3"
+        },
+        {
+          "label": "C",
+          "surah": "Al-Fajr",
+          "surah_no": 89,
+          "ayat_no": 18,
+          "ref": "89:18"
+        }
+      ]
+    },
+    {
+      "id": "29.08",
+      "halaman": 4,
+      "judul": "Innahu laqaulu rasulin karim (wa ma huwa / dzi quwwatin)",
+      "jumlah_ayat": 2,
+      "catatan": "Lafaznya identik. Bedakan dari ayat sebelum atau sesudahnya, lihat kunci.",
+      "kunci_ingatan": "Al-Haqqah → wa ma huwa bi qauli sya'ir. At-Takwir → dzi quwwatin 'inda dzil 'arsyi makin.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Haqqah",
+          "surah_no": 69,
+          "ayat_no": 40,
+          "ref": "69:40"
+        },
+        {
+          "label": "B",
+          "surah": "At-Takwir",
+          "surah_no": 81,
+          "ayat_no": 19,
+          "ref": "81:19"
+        }
+      ]
+    },
+    {
+      "id": "29.09",
+      "halaman": 4,
+      "judul": "(Wa ma huwa bi qauli sya'ir / Wa la bi qauli kahin) qalilan ma (tu'minun / tadzakkarun)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Syair → qalilan ma tu'minun (soal iman). Dukun → qalilan ma tadzakkarun (soal ingat).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Haqqah",
+          "surah_no": 69,
+          "ayat_no": 41,
+          "ref": "69:41"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Haqqah",
+          "surah_no": 69,
+          "ayat_no": 42,
+          "ref": "69:42"
+        }
+      ]
+    },
+    {
+      "id": "29.10",
+      "halaman": 4,
+      "judul": "Wa shahibatihi (wa akhih / wa banih)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Ma'arij: banih … wa shahibatihi wa akhih. 'Abasa: akhih … wa shahibatihi wa banih.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Ma'arij",
+          "surah_no": 70,
+          "ayat_no": 12,
+          "ref": "70:12"
+        },
+        {
+          "label": "B",
+          "surah": "'Abasa",
+          "surah_no": 80,
+          "ayat_no": 36,
+          "ref": "80:36"
+        }
+      ]
+    },
+    {
+      "id": "29.11",
+      "halaman": 5,
+      "judul": "(Qala / Wa qala) Nuhun rabbi",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 21 (pengaduan pertama): qala nuhun … innahum 'ashauni. Ayat 26 (doa lanjutan): wa qala nuhun … la tadzar.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Nuh",
+          "surah_no": 71,
+          "ayat_no": 21,
+          "ref": "71:21"
+        },
+        {
+          "label": "B",
+          "surah": "Nuh",
+          "surah_no": 71,
+          "ayat_no": 26,
+          "ref": "71:26"
+        }
+      ]
+    },
+    {
+      "id": "29.12",
+      "halaman": 5,
+      "judul": "Wa la tazidizh zhalimina illa (dhalala / tabara)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 24 (sesudah adhallu katsira): illa dhalala. Ayat 28 (sesudah la tadzar … dayyara): illa tabara.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Nuh",
+          "surah_no": 71,
+          "ayat_no": 24,
+          "ref": "71:24"
+        },
+        {
+          "label": "B",
+          "surah": "Nuh",
+          "surah_no": 71,
+          "ayat_no": 28,
+          "ref": "71:28"
+        }
+      ]
+    },
+    {
+      "id": "29.13",
+      "halaman": 5,
+      "judul": "Ya ayyuhal (muzzammil, qumil laila / muddatstsir, qum fa andzir)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Muzzammil (ibadah malam): qumil laila illa qalila. Al-Muddatstsir (dakwah): qum fa andzir.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Muzzammil",
+          "surah_no": 73,
+          "ayat_no": 1,
+          "ref": "73:1–2"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Muddaththir",
+          "surah_no": 74,
+          "ayat_no": 1,
+          "ref": "74:1–2"
+        }
+      ]
+    },
+    {
+      "id": "29.14",
+      "halaman": 5,
+      "judul": "Wadzkurisma rabbika (wa tabattal ilaihi tabtila / bukratan wa ashila)",
+      "jumlah_ayat": 2,
+      "catatan": "Potongan yang ditampilkan sama persis. Bedanya ada di bagian yang dipotong (…), lihat kunci.",
+      "kunci_ingatan": "Al-Muzzammil: wadzkurisma rabbika wa tabattal ilaihi tabtila. Al-Insan: wadzkurisma rabbika bukratan wa ashila.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Muzzammil",
+          "surah_no": 73,
+          "ayat_no": 8,
+          "ref": "73:8"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Insan",
+          "surah_no": 76,
+          "ayat_no": 25,
+          "ref": "76:25"
+        }
+      ]
+    },
+    {
+      "id": "29.15",
+      "halaman": 6,
+      "judul": "Inna hadzihi tadzkiratun fa man sya'a ittakhadza ila rabbihi sabila",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Sama persis di Al-Muzzammil dan Al-Insan. Al-Insan → wa ma tasya'una. Al-Muzzammil → inna rabbaka ya'lamu.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Muzzammil",
+          "surah_no": 73,
+          "ayat_no": 19,
+          "ref": "73:19"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Insan",
+          "surah_no": 76,
+          "ayat_no": 29,
+          "ref": "76:29"
+        }
+      ]
+    },
+    {
+      "id": "29.16",
+      "halaman": 6,
+      "judul": "Faqra'u ma tayassara (minal qur'an / minh)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Pertama (sebelum sebab keringanan): minal qur'an. Kedua (sesudahnya): minh.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Muzzammil",
+          "surah_no": 73,
+          "ayat_no": 20,
+          "ref": "73:20"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Muzzammil",
+          "surah_no": 73,
+          "ayat_no": 20,
+          "ref": "73:20"
+        }
+      ]
+    },
+    {
+      "id": "29.17",
+      "halaman": 6,
+      "judul": "(Fa qutila / Tsumma qutila) kaifa qaddar",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 19: fa qutila kaifa qaddar. Ayat 20: tsumma qutila kaifa qaddar (lebih kuat).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Muddaththir",
+          "surah_no": 74,
+          "ayat_no": 19,
+          "ref": "74:19"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Muddaththir",
+          "surah_no": 74,
+          "ayat_no": 20,
+          "ref": "74:20"
+        }
+      ]
+    },
+    {
+      "id": "29.18",
+      "halaman": 6,
+      "judul": "Kalla (innahu / innaha) tadzkirah, fa man sya'a dzakarah",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Muddatstsir: kalla innahu tadzkirah (Al-Qur'an). 'Abasa: kalla innaha tadzkirah (ayat-ayatnya). Lanjutan sama: fa man sya'a dzakarah.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Muddaththir",
+          "surah_no": 74,
+          "ayat_no": 54,
+          "ref": "74:54–55"
+        },
+        {
+          "label": "B",
+          "surah": "'Abasa",
+          "surah_no": 80,
+          "ayat_no": 11,
+          "ref": "80:11–12"
+        }
+      ]
+    },
+    {
+      "id": "29.19",
+      "halaman": 7,
+      "judul": "Wa ma (yadzkuruna / tasya'una) illa an yasya'allah (huwa ahlut taqwa / innallaha kana 'alima / rabbul 'alamin)",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Al-Muddatstsir: wa ma yadzkuruna … huwa ahlut taqwa. Al-Insan: wa ma tasya'una … innallaha kana 'aliman hakima. At-Takwir: wa ma tasya'una … rabbul 'alamin.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Muddaththir",
+          "surah_no": 74,
+          "ayat_no": 56,
+          "ref": "74:56"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Insan",
+          "surah_no": 76,
+          "ayat_no": 30,
+          "ref": "76:30"
+        },
+        {
+          "label": "C",
+          "surah": "At-Takwir",
+          "surah_no": 81,
+          "ayat_no": 29,
+          "ref": "81:29"
+        }
+      ]
+    },
+    {
+      "id": "29.20",
+      "halaman": 7,
+      "judul": "(Aula laka fa aula / Tsumma aula laka fa aula)",
+      "jumlah_ayat": 2,
+      "catatan": "Potongan yang ditampilkan sama persis. Bedanya ada di bagian yang dipotong (…), lihat kunci.",
+      "kunci_ingatan": "Ayat 34: aula laka fa aula. Ayat 35: tsumma aula laka fa aula.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Qiyamah",
+          "surah_no": 75,
+          "ayat_no": 34,
+          "ref": "75:34"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Qiyamah",
+          "surah_no": 75,
+          "ayat_no": 35,
+          "ref": "75:35"
+        }
+      ]
+    },
+    {
+      "id": "29.21",
+      "halaman": 7,
+      "judul": "Kana mizajuha (kafura / zanjabila)",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 5 (yasyrabuna): mizajuha kafura. Ayat 17 (yusqauna): mizajuha zanjabila, lalu salsabila.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Insan",
+          "surah_no": 76,
+          "ayat_no": 5,
+          "ref": "76:5"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Insan",
+          "surah_no": 76,
+          "ayat_no": 17,
+          "ref": "76:17"
+        }
+      ]
+    },
+    {
+      "id": "29.22",
+      "halaman": 7,
+      "judul": "(Wa yuthafu / Wa yathufu) 'alaihim",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 15 (yang disorot bejananya): wa yuthafu 'alaihim bi aniyah. Ayat 19 (yang disorot pelayannya): wa yathufu 'alaihim wildanun.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Insan",
+          "surah_no": 76,
+          "ayat_no": 15,
+          "ref": "76:15"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Insan",
+          "surah_no": 76,
+          "ayat_no": 19,
+          "ref": "76:19"
+        }
+      ]
+    },
+    {
+      "id": "29.23",
+      "halaman": 8,
+      "judul": "Wailun yauma'idzin lil mukadzdzibin",
+      "jumlah_ayat": 11,
+      "catatan": "Lafaznya identik. Bedakan dari ayat sebelum atau sesudahnya, lihat kunci.",
+      "kunci_ingatan": "Sepuluh kali di Al-Mursalat (15, 19, 24, 28, 34, 37, 40, 45, 47, 49); tidak ada di antara ayat 41–44 (orang bertakwa). Sekali di Al-Muthaffifin 10. Ath-Thur 11: fa wailun.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Mursalat",
+          "surah_no": 77,
+          "ayat_no": 15,
+          "ref": "77:15"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Mursalat",
+          "surah_no": 77,
+          "ayat_no": 19,
+          "ref": "77:19"
+        },
+        {
+          "label": "C",
+          "surah": "Al-Mursalat",
+          "surah_no": 77,
+          "ayat_no": 24,
+          "ref": "77:24"
+        },
+        {
+          "label": "D",
+          "surah": "Al-Mursalat",
+          "surah_no": 77,
+          "ayat_no": 28,
+          "ref": "77:28"
+        },
+        {
+          "label": "E",
+          "surah": "Al-Mursalat",
+          "surah_no": 77,
+          "ayat_no": 34,
+          "ref": "77:34"
+        },
+        {
+          "label": "F",
+          "surah": "Al-Mursalat",
+          "surah_no": 77,
+          "ayat_no": 37,
+          "ref": "77:37"
+        },
+        {
+          "label": "G",
+          "surah": "Al-Mursalat",
+          "surah_no": 77,
+          "ayat_no": 40,
+          "ref": "77:40"
+        },
+        {
+          "label": "H",
+          "surah": "Al-Mursalat",
+          "surah_no": 77,
+          "ayat_no": 45,
+          "ref": "77:45"
+        },
+        {
+          "label": "I",
+          "surah": "Al-Mursalat",
+          "surah_no": 77,
+          "ayat_no": 47,
+          "ref": "77:47"
+        },
+        {
+          "label": "J",
+          "surah": "Al-Mursalat",
+          "surah_no": 77,
+          "ayat_no": 49,
+          "ref": "77:49"
+        },
+        {
+          "label": "K",
+          "surah": "Al-Mutaffifin",
+          "surah_no": 83,
+          "ayat_no": 10,
+          "ref": "83:10"
+        }
+      ]
+    }
+  ]
+}

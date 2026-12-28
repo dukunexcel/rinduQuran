@@ -1,0 +1,876 @@
+{
+  "juz": 3,
+  "judul": "Peta Ayat Mirip Juz 3",
+  "sumber": "Ibnul Fadani · Ensiklopedia Ayat Mutasyabihat",
+  "sumber_teks_arab": "Mushaf Utsmani riwayat Hafsh 'an 'Ashim (diambil otomatis via referensi surah:ayat)",
+  "total_kelompok": 30,
+  "kelompok": [
+    {
+      "id": "3.01",
+      "halaman": 2,
+      "judul": "Walau sya'allahu maqtatala / maqtatalu dalam satu ayat",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Yang pertama punya pelaku (alladzina min ba'dihim), jadi kata kerjanya tunggal: iqtatala. Yang kedua tidak punya pelaku, jadi wawunya muncul: iqtatalu, lalu ayat ditutup walakinnallaha yaf'alu ma yurid.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 253,
+          "ref": "2:253"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 253,
+          "ref": "2:253"
+        }
+      ]
+    },
+    {
+      "id": "3.02",
+      "halaman": 2,
+      "judul": "Anfiqu mimma razaqnakum min qabli an ya'tiya …",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Baqarah 254: sebelum datang hari (yaumun la bai'un fih). Al-Munafiqun: sebelum datang maut (ahadakumul maut). Hati-hati juga dengan Al-Baqarah 267, yang pembukanya sama tapi berlanjut ْاوُِنأ, َٰ ََُۡۡ اَ ِ ِّيَ نِ tanpa \"min qabli\".",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 254,
+          "ref": "2:254"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Munafiqun",
+          "surah_no": 63,
+          "ayat_no": 10,
+          "ref": "63:10"
+        }
+      ]
+    },
+    {
+      "id": "3.03",
+      "halaman": 2,
+      "judul": "Allahu la ilaha illa huwal hayyul qayyum",
+      "jumlah_ayat": 2,
+      "catatan": "Potongan yang ditampilkan sama persis. Bedanya ada di bagian yang dipotong (…), lihat kunci.",
+      "kunci_ingatan": "Di Al-Baqarah, sesudah al-qayyum datang \"kantuk dan tidur\" (la ta'khudzuhu sinatun wala naum). Di Ali 'Imran, sesudahnya datang \"kitab\" (nazzala 'alaikal kitab), karena Ali 'Imran memang dibuka dengan kisah turunnya Taurat, Injil, dan Al-Qur'an.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 255,
+          "ref": "2:255"
+        },
+        {
+          "label": "B",
+          "surah": "Ali 'Imran",
+          "surah_no": 3,
+          "ayat_no": 2,
+          "ref": "3:2"
+        }
+      ]
+    },
+    {
+      "id": "3.04",
+      "halaman": 3,
+      "judul": "Alladzina yunfiquna amwalahum … (empat ayat infak)",
+      "jumlah_ayat": 4,
+      "catatan": null,
+      "kunci_ingatan": "Yang punya matsal (261, 265) berlanjut ke perumpamaan tumbuhan: biji, lalu kebun di dataran tinggi. Yang tanpa matsal (262, 274) berlanjut ke pahala. Ayat 265 satu-satunya yang menyebut niat (mardhatillah), ayat 274 satu-satunya yang menyebut waktu.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 261,
+          "ref": "2:261"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 262,
+          "ref": "2:262"
+        },
+        {
+          "label": "C",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 265,
+          "ref": "2:265"
+        },
+        {
+          "label": "D",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 274,
+          "ref": "2:274"
+        }
+      ]
+    },
+    {
+      "id": "3.05",
+      "halaman": 3,
+      "judul": "Lahum / falahum ajruhum 'inda rabbihim",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Dari tiga ayat ini, hanya ayat siang-malam (274) yang memakai fa. Ayat 262 (tanpa mann dan adza) dan 277 (iman, amal saleh, shalat, zakat) memakai lahum. Ini pegangan hafalan, bukan alasan tafsir.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 262,
+          "ref": "2:262"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 274,
+          "ref": "2:274"
+        },
+        {
+          "label": "C",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 277,
+          "ref": "2:277"
+        }
+      ]
+    },
+    {
+      "id": "3.06",
+      "halaman": 4,
+      "judul": "Orang yang berinfak karena riya'",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Baqarah 264 sedang membuat perumpamaan satu orang (kalladzi), jadi semuanya tunggal: yunfiqu malahu … yu'minu. An-Nisa' 38 jamak, dan lebih panjang: wa la bil-yaumil akhir.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 264,
+          "ref": "2:264"
+        },
+        {
+          "label": "B",
+          "surah": "An-Nisa",
+          "surah_no": 4,
+          "ayat_no": 38,
+          "ref": "4:38"
+        }
+      ]
+    },
+    {
+      "id": "3.07",
+      "halaman": 4,
+      "judul": "La yaqdiruna 'ala syai'in mimma kasabu dan kebalikannya",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ibrahim dibuka dengan a'maluhum, jadi \"hasil usaha\" (mimma kasabu) maju ke depan. Al-Baqarah memakai urutan biasa: 'ala syai'in dulu.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 264,
+          "ref": "2:264"
+        },
+        {
+          "label": "B",
+          "surah": "Ibrahim",
+          "surah_no": 14,
+          "ayat_no": 18,
+          "ref": "14:18"
+        }
+      ]
+    },
+    {
+      "id": "3.08",
+      "halaman": 4,
+      "judul": "Wa yukaffiru 'ankum (min) sayyi'atikum",
+      "jumlah_ayat": 4,
+      "catatan": null,
+      "kunci_ingatan": "Hanya Al-Baqarah 271 yang memakai min sayyi'atikum, karena ayat-ayat sesudahnya penuh dengan wa ma tunfiqu min khair. Di tempat lain langsung sayyi'atikum.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 271,
+          "ref": "2:271"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Anfal",
+          "surah_no": 8,
+          "ayat_no": 29,
+          "ref": "8:29"
+        },
+        {
+          "label": "C",
+          "surah": "At-Tahrim",
+          "surah_no": 66,
+          "ayat_no": 8,
+          "ref": "66:8"
+        },
+        {
+          "label": "D",
+          "surah": "Al-Fath",
+          "surah_no": 48,
+          "ayat_no": 5,
+          "ref": "48:5"
+        }
+      ]
+    },
+    {
+      "id": "3.09",
+      "halaman": 5,
+      "judul": "Tuwaffa / wuffiyat kullu nafsin ma kasabat / 'amilat",
+      "jumlah_ayat": 5,
+      "catatan": null,
+      "kunci_ingatan": "Dua surah Madaniyah yang panjang (Al-Baqarah dan Ali 'Imran) memakai kasabat; dua surah Makkiyah (An-Nahl, Az-Zumar) memakai 'amilat. Tsumma tuwaffa hanya di Al-Baqarah 281 dan Ali 'Imran 161. Az-Zumar satu-satunya yang ditutup wa huwa a'lamu. Ini pegangan hafalan, bukan alasan tafsir.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 281,
+          "ref": "2:281"
+        },
+        {
+          "label": "B",
+          "surah": "Ali 'Imran",
+          "surah_no": 3,
+          "ayat_no": 161,
+          "ref": "3:161"
+        },
+        {
+          "label": "C",
+          "surah": "Ali 'Imran",
+          "surah_no": 3,
+          "ayat_no": 25,
+          "ref": "3:25"
+        },
+        {
+          "label": "D",
+          "surah": "An-Nahl",
+          "surah_no": 16,
+          "ayat_no": 111,
+          "ref": "16:111"
+        },
+        {
+          "label": "E",
+          "surah": "Az-Zumar",
+          "surah_no": 39,
+          "ayat_no": 70,
+          "ref": "39:70"
+        }
+      ]
+    },
+    {
+      "id": "3.10",
+      "halaman": 5,
+      "judul": "Yaghfiru liman yasya' wa yu'adzdzibu man yasya'",
+      "jumlah_ayat": 5,
+      "catatan": null,
+      "kunci_ingatan": "Al-Ma'idah 40 datang tepat sesudah ayat potong tangan pencuri (5:38), maka azab lebih dulu: yu'adzdzibu … wa yaghfiru. Di tempat lain ampunan lebih dulu. Al-'Ankabut 21: yu'adzdzibu man yasya' wa yarhamu man yasya' (Ibrahim kepada Namrud). Al-Baqarah 284 punya fa karena didahului yuhasibkum bihillah.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Al-Baqarah",
+          "surah_no": 2,
+          "ayat_no": 284,
+          "ref": "2:284"
+        },
+        {
+          "label": "B",
+          "surah": "Ali 'Imran",
+          "surah_no": 3,
+          "ayat_no": 129,
+          "ref": "3:129"
+        },
+        {
+          "label": "C",
+          "surah": "Al-Ma'idah",
+          "surah_no": 5,
+          "ayat_no": 18,
+          "ref": "5:18"
+        },
+        {
+          "label": "D",
+          "surah": "Al-Ma'idah",
+          "surah_no": 5,
+          "ayat_no": 40,
+          "ref": "5:40"
+        },
+        {
+          "label": "E",
+          "surah": "Al-Fath",
+          "surah_no": 48,
+          "ayat_no": 14,
+          "ref": "48:14"
+        }
+      ]
+    },
+    {
+      "id": "3.11",
+      "halaman": 6,
+      "judul": "Innallaha la yukhliful mi'ad / innaka la tukhliful mi'ad",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 194 sudah menyebut ma wa'adtana (\"yang Engkau janjikan\"), jadi doanya tetap menyapa langsung: innaka. Ayat 9 berpindah: innallaha.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ali 'Imran",
+          "surah_no": 3,
+          "ayat_no": 9,
+          "ref": "3:9"
+        },
+        {
+          "label": "B",
+          "surah": "Ali 'Imran",
+          "surah_no": 3,
+          "ayat_no": 194,
+          "ref": "3:194"
+        }
+      ]
+    },
+    {
+      "id": "3.12",
+      "halaman": 6,
+      "judul": "Lan tughniya 'anhum amwaluhum wa la auladuhum …",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 10 = waqudun nar (bahan bakar neraka), lalu ayat 11 langsung \"seperti keadaan keluarga Fir'aun\". Ayat 116 dan Al-Mujadilah = ashabun nar, hum fiha khalidun. Al-Mujadilah yang paling ringkas: tidak ada innalladzina kafaru dan tidak ada wa.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ali 'Imran",
+          "surah_no": 3,
+          "ayat_no": 10,
+          "ref": "3:10"
+        },
+        {
+          "label": "B",
+          "surah": "Ali 'Imran",
+          "surah_no": 3,
+          "ayat_no": 116,
+          "ref": "3:116"
+        },
+        {
+          "label": "C",
+          "surah": "Al-Mujadila",
+          "surah_no": 58,
+          "ayat_no": 17,
+          "ref": "58:17"
+        }
+      ]
+    },
+    {
+      "id": "3.13",
+      "halaman": 7,
+      "judul": "Kada'bi ali fir'auna walladzina min qablihim …",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Ali 'Imran: kadzdzabu bi-ayatina … fa-akhadzahumullah … wallahu syadidul 'iqab. Anfal 52: kafaru bi-ayatillah … innallaha qawiyyun syadidul 'iqab. Anfal 54: kadzdzabu bi-ayati rabbihim fa-ahlaknahum … wa aghraqna ala fir'aun. Hanya Anfal 54 yang menyebut tenggelam.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ali 'Imran",
+          "surah_no": 3,
+          "ayat_no": 11,
+          "ref": "3:11"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Anfal",
+          "surah_no": 8,
+          "ayat_no": 52,
+          "ref": "8:52"
+        },
+        {
+          "label": "C",
+          "surah": "Al-Anfal",
+          "surah_no": 8,
+          "ayat_no": 54,
+          "ref": "8:54"
+        }
+      ]
+    },
+    {
+      "id": "3.14",
+      "halaman": 7,
+      "judul": "La ilaha illa huwa dua kali dalam satu ayat",
+      "jumlah_ayat": 2,
+      "catatan": "Potongan yang ditampilkan sama persis. Bedanya ada di bagian yang dipotong (…), lihat kunci.",
+      "kunci_ingatan": "Yang pertama \"disaksikan\" (Allah, malaikat, ahli ilmu), yang kedua \"diputuskan\" dan ditutup al-'azizul hakim.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ali 'Imran",
+          "surah_no": 3,
+          "ayat_no": 18,
+          "ref": "3:18"
+        },
+        {
+          "label": "B",
+          "surah": "Ali 'Imran",
+          "surah_no": 3,
+          "ayat_no": 18,
+          "ref": "3:18"
+        }
+      ]
+    },
+    {
+      "id": "3.15",
+      "halaman": 7,
+      "judul": "Alam tara ilalladzina utu nashiban minal kitab",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Urutannya makin jauh: diajak kepada kitab (Ali 'Imran) membeli kesesatan (An-Nisa' 44) beriman kepada jibt dan thaghut (An-Nisa' 51). Ini urutan mushaf, dan dipakai di sini sebagai pegangan hafalan.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ali 'Imran",
+          "surah_no": 3,
+          "ayat_no": 23,
+          "ref": "3:23"
+        },
+        {
+          "label": "B",
+          "surah": "An-Nisa",
+          "surah_no": 4,
+          "ayat_no": 44,
+          "ref": "4:44"
+        },
+        {
+          "label": "C",
+          "surah": "An-Nisa",
+          "surah_no": 4,
+          "ayat_no": 51,
+          "ref": "4:51"
+        }
+      ]
+    },
+    {
+      "id": "3.16",
+      "halaman": 8,
+      "judul": "Yukhrijul hayya minal mayyiti …",
+      "jumlah_ayat": 4,
+      "catatan": null,
+      "kunci_ingatan": "Al-An'am dikepung isim fa'il (faliq … faliq), maka bagian keduanya mukhrijul mayyit. Ali 'Imran adalah doa (qulillahumma malikal mulk), maka tukhriju. Yunus dan Ar-Rum: yukhriju … wa yukhriju.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ali 'Imran",
+          "surah_no": 3,
+          "ayat_no": 27,
+          "ref": "3:27"
+        },
+        {
+          "label": "B",
+          "surah": "Al-An'am",
+          "surah_no": 6,
+          "ayat_no": 95,
+          "ref": "6:95"
+        },
+        {
+          "label": "C",
+          "surah": "Yunus",
+          "surah_no": 10,
+          "ayat_no": 31,
+          "ref": "10:31"
+        },
+        {
+          "label": "D",
+          "surah": "Ar-Rum",
+          "surah_no": 30,
+          "ayat_no": 19,
+          "ref": "30:19"
+        }
+      ]
+    },
+    {
+      "id": "3.17",
+      "halaman": 8,
+      "judul": "Wa yuhadzdzirukumullahu nafsah dua kali",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 28 ditutup ancaman (wa ilallahil mashir), ayat 30 ditutup kasih sayang (wallahu ra'ufun bil- 'ibad).",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ali 'Imran",
+          "surah_no": 3,
+          "ayat_no": 28,
+          "ref": "3:28"
+        },
+        {
+          "label": "B",
+          "surah": "Ali 'Imran",
+          "surah_no": 3,
+          "ayat_no": 30,
+          "ref": "3:30"
+        }
+      ]
+    },
+    {
+      "id": "3.18",
+      "halaman": 8,
+      "judul": "Doa Zakariya: Anna yakunu li ghulam",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Maryam = surah berakhiran -iyya, maka 'itiyya harus di ujung, dan istri maju ke depan. Ali 'Imran memakai urutan sebaliknya.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ali 'Imran",
+          "surah_no": 3,
+          "ayat_no": 40,
+          "ref": "3:40"
+        },
+        {
+          "label": "B",
+          "surah": "Maryam",
+          "surah_no": 19,
+          "ayat_no": 8,
+          "ref": "19:8"
+        }
+      ]
+    },
+    {
+      "id": "3.19",
+      "halaman": 9,
+      "judul": "Ucapan Maryam: Anna yakunu li walad / ghulam",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ali 'Imran: malaikat baru menyebut \"Al-Masih\", maka Maryam menjawab walad. Surah Maryam: malaikat menyebut ghulaman zakiyya, maka Maryam menjawab ghulam. Untuk Maryam, jawabannya yakhluqu (penciptaan tanpa ayah); untuk Zakariya, yaf'alu.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ali 'Imran",
+          "surah_no": 3,
+          "ayat_no": 47,
+          "ref": "3:47"
+        },
+        {
+          "label": "B",
+          "surah": "Maryam",
+          "surah_no": 19,
+          "ayat_no": 20,
+          "ref": "19:20"
+        }
+      ]
+    },
+    {
+      "id": "3.20",
+      "halaman": 9,
+      "judul": "Tanda untuk Zakariya: tiga hari atau tiga malam",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Hari + isyarat (ayyamin illa ramza) di Ali 'Imran; malam + sehat (layalin sawiyya) di Maryam, surah yang berakhiran -iyya.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ali 'Imran",
+          "surah_no": 3,
+          "ayat_no": 41,
+          "ref": "3:41"
+        },
+        {
+          "label": "B",
+          "surah": "Maryam",
+          "surah_no": 19,
+          "ayat_no": 10,
+          "ref": "19:10"
+        }
+      ]
+    },
+    {
+      "id": "3.21",
+      "halaman": 10,
+      "judul": "Dzalika / tilka min anba'il ghaib nuhihi / nuhiha ilaik",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Hud = \"ha\" semua: tilka … nuhiha … ta'lamuha, dan tidak ada ladaihim. Ali 'Imran dan Yusuf = dzalika … nuhihi … ladaihim idz. Bedanya di ujung: Ali 'Imran yulquna aqlamahum, Yusuf ajma'u amrahum.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ali 'Imran",
+          "surah_no": 3,
+          "ayat_no": 44,
+          "ref": "3:44"
+        },
+        {
+          "label": "B",
+          "surah": "Hud",
+          "surah_no": 11,
+          "ayat_no": 49,
+          "ref": "11:49"
+        },
+        {
+          "label": "C",
+          "surah": "Yusuf",
+          "surah_no": 12,
+          "ayat_no": 102,
+          "ref": "12:102"
+        }
+      ]
+    },
+    {
+      "id": "3.22",
+      "halaman": 10,
+      "judul": "Mukjizat Isa: burung dari tanah, menyembuhkan, menghidupkan",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ali 'Imran = Isa yang bicara: \"aku\" (akhluqu, anfukhu, uhyi) dan bi-idznillah. Al-Ma'idah = Allah yang bicara: \"engkau\" (takhluqu, tanfukhu, tukhriju) dan bi-idzni empat kali. Menghidupkan orang mati: uhyil mauta di Ali 'Imran, tukhrijul mauta di Al-Ma'idah.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ali 'Imran",
+          "surah_no": 3,
+          "ayat_no": 49,
+          "ref": "3:49"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Ma'idah",
+          "surah_no": 5,
+          "ayat_no": 110,
+          "ref": "5:110"
+        }
+      ]
+    },
+    {
+      "id": "3.23",
+      "halaman": 11,
+      "judul": "Innallaha rabbi wa rabbukum fa'buduh",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Az-Zukhruf: innallaha huwa rabbi, penegasan karena kalimatnya pembuka. Maryam: wa innallaha, bersambung dengan ucapan Isa sebelumnya. Ali 'Imran: polos.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ali 'Imran",
+          "surah_no": 3,
+          "ayat_no": 51,
+          "ref": "3:51"
+        },
+        {
+          "label": "B",
+          "surah": "Maryam",
+          "surah_no": 19,
+          "ayat_no": 36,
+          "ref": "19:36"
+        },
+        {
+          "label": "C",
+          "surah": "Az-Zukhruf",
+          "surah_no": 43,
+          "ayat_no": 64,
+          "ref": "43:64"
+        }
+      ]
+    },
+    {
+      "id": "3.24",
+      "halaman": 11,
+      "judul": "Man anshari ilallah? Qalal hawariyyuna nahnu ansharullah",
+      "jumlah_ayat": 2,
+      "catatan": "Potongan yang ditampilkan sama persis. Bedanya ada di bagian yang dipotong (…), lihat kunci.",
+      "kunci_ingatan": "Ali 'Imran = cerita (falamma ahassa 'isa), lalu pengakuan amanna billah. Ash-Shaff = perintah kepada kita (kunu ansharallah kama qala 'isa), lalu fa-amanat tha'ifah.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ali 'Imran",
+          "surah_no": 3,
+          "ayat_no": 52,
+          "ref": "3:52"
+        },
+        {
+          "label": "B",
+          "surah": "As-Saf",
+          "surah_no": 61,
+          "ayat_no": 14,
+          "ref": "61:14"
+        }
+      ]
+    },
+    {
+      "id": "3.25",
+      "halaman": 11,
+      "judul": "Wasyhad bi- anna / bi-annana muslimun",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Al-Ma'idah menyebut \"beriman kepada-Ku dan kepada rasul-Ku\" (lengkap), maka nunnya juga lengkap: bi-annana. Ali 'Imran ringkas: bi-anna.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ali 'Imran",
+          "surah_no": 3,
+          "ayat_no": 52,
+          "ref": "3:52"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Ma'idah",
+          "surah_no": 5,
+          "ayat_no": 111,
+          "ref": "5:111"
+        }
+      ]
+    },
+    {
+      "id": "3.26",
+      "halaman": 12,
+      "judul": "… marji'ukum fa(-ahkumu / - yunabbi'ukum) … fihi takhtalifun",
+      "jumlah_ayat": 3,
+      "catatan": null,
+      "kunci_ingatan": "Ali 'Imran: Allah bicara kepada Isa dengan \"Aku\" dari awal sampai akhir (ilayya … fa-ahkumu). Al-Ma'idah: ilallahi … jami'an. Al-An'am: tsumma ila rabbikum.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ali 'Imran",
+          "surah_no": 3,
+          "ayat_no": 55,
+          "ref": "3:55"
+        },
+        {
+          "label": "B",
+          "surah": "Al-Ma'idah",
+          "surah_no": 5,
+          "ayat_no": 48,
+          "ref": "5:48"
+        },
+        {
+          "label": "C",
+          "surah": "Al-An'am",
+          "surah_no": 6,
+          "ayat_no": 164,
+          "ref": "6:164"
+        }
+      ]
+    },
+    {
+      "id": "3.27",
+      "halaman": 12,
+      "judul": "Wa ma min ilahin illallah",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ali 'Imran menutup kisah Isa (inna hadza lahuwal qashashul haqq), lalu al-'azizul hakim. Shad datang dalam peringatan (innama ana mundzir), lalu al-wahidul qahhar.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ali 'Imran",
+          "surah_no": 3,
+          "ayat_no": 62,
+          "ref": "3:62"
+        },
+        {
+          "label": "B",
+          "surah": "Sad",
+          "surah_no": 38,
+          "ayat_no": 65,
+          "ref": "38:65"
+        }
+      ]
+    },
+    {
+      "id": "3.28",
+      "halaman": 12,
+      "judul": "Ha antum ha'ula'i / ula'i",
+      "jumlah_ayat": 4,
+      "catatan": null,
+      "kunci_ingatan": "Satu-satunya ula'i adalah ayat \"kalian mencintai mereka padahal mereka tidak mencintai kalian\" (3:119). Hajajtum (Ali 'Imran, tentang Ibrahim) vs jadaltum (An-Nisa', membela pengkhianat). Muhammad 38: tud'auna litunfiqu.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ali 'Imran",
+          "surah_no": 3,
+          "ayat_no": 66,
+          "ref": "3:66"
+        },
+        {
+          "label": "B",
+          "surah": "Ali 'Imran",
+          "surah_no": 3,
+          "ayat_no": 119,
+          "ref": "3:119"
+        },
+        {
+          "label": "C",
+          "surah": "An-Nisa",
+          "surah_no": 4,
+          "ayat_no": 109,
+          "ref": "4:109"
+        },
+        {
+          "label": "D",
+          "surah": "Muhammad",
+          "surah_no": 47,
+          "ayat_no": 38,
+          "ref": "47:38"
+        }
+      ]
+    },
+    {
+      "id": "3.29",
+      "halaman": 13,
+      "judul": "Ya ahlal kitabi lima takfuruna bi-ayatillah",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Ayat 70 tanpa qul, ditutup \"padahal kalian menyaksikan\" (wa antum tasyhadun). Ayat 98 dengan qul, ditutup \"Allah Maha Menyaksikan\" (wallahu syahidun). Keduanya bicara soal kesaksian, tapi siapa yang bersaksi bertukar.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ali 'Imran",
+          "surah_no": 3,
+          "ayat_no": 70,
+          "ref": "3:70"
+        },
+        {
+          "label": "B",
+          "surah": "Ali 'Imran",
+          "surah_no": 3,
+          "ayat_no": 98,
+          "ref": "3:98"
+        }
+      ]
+    },
+    {
+      "id": "3.30",
+      "halaman": 13,
+      "judul": "Lima talbisuna … / lima tashudduna …",
+      "jumlah_ayat": 2,
+      "catatan": null,
+      "kunci_ingatan": "Pasangan tanpa qul (70–71) ditutup tasyhadun lalu ta'lamun. Pasangan dengan qul (98–99) ditutup ma ta'malun lalu wa antum syuhada'.",
+      "ayat": [
+        {
+          "label": "A",
+          "surah": "Ali 'Imran",
+          "surah_no": 3,
+          "ayat_no": 71,
+          "ref": "3:71"
+        },
+        {
+          "label": "B",
+          "surah": "Ali 'Imran",
+          "surah_no": 3,
+          "ayat_no": 99,
+          "ref": "3:99"
+        }
+      ]
+    }
+  ]
+}
