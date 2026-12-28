@@ -75,13 +75,11 @@
     <div class="clean-card" id="createProfileCard">
       <h2 class="card-heading">+ Buat Profil Baru</h2>
       <div class="profile-center-form">
-        <div class="emoji-notes-wrap">
-          <div class="emoji-notes-tooltip">Ketuk emoji untuk ganti</div>
-          <label class="emoji-circle-picker" for="profileEmojiInput">
-            <input type="text" id="profileEmojiInput" class="input-emoji-circle" value="🙂" maxlength="4" aria-label="Emoji avatar" />
-            <span class="emoji-edit-badge" aria-hidden="true">✎</span>
-          </label>
-        </div>
+        <div class="avatar-petunjuk">Geser untuk ganti tema, ketuk untuk memilih</div>
+        <div class="avatar-panggung" id="profileAvatarStage"></div>
+        <small class="avatar-tema-label" id="profileAvatarTema">Tema Wajah</small>
+        <input type="hidden" id="profileEmojiInput" value="🙂" />
+
         <input type="text" id="profileNameInput" class="input-name input-name-centered" placeholder="Ketik nama santri..." maxlength="18" />
         <button type="button" class="btn-primary-navy" onclick="app.createProfile()">Simpan &amp; Masuk Menu</button>
       </div>
