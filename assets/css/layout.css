@@ -1585,3 +1585,121 @@ main {
   border-color: rgba(158, 42, 43, 0.35);
   background: #fdf3f2;
 }
+
+/* === Avatar Roda Mekar (meniru apk hijau.html) === */
+.avatar-petunjuk {
+  width: max-content;
+  margin: 6px auto 10px;
+  padding: 4px 14px;
+  border-radius: 20px;
+  background: var(--navy-deep, #0f5c4d);
+  color: #fff;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+.avatar-tema-label {
+  display: block;
+  text-align: center;
+  font-size: 0.85rem;
+  font-weight: 700;
+  opacity: 0.8;
+  margin-bottom: 12px;
+}
+.avatar-panggung {
+  position: relative;
+  height: 150px;
+  touch-action: pan-y;
+  user-select: none;
+  transition: height 0.35s ease;
+  margin: 4px 0 6px;
+}
+.avatar-panggung.mekar {
+  height: 324px;
+}
+.avatar-panggung button {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  margin: 0;
+  padding: 0;
+  line-height: 1;
+  border-radius: 50%;
+  background: #fff;
+  cursor: pointer;
+}
+.avatar-panggung .bingkai {
+  width: 112px;
+  height: 112px;
+  font-size: 3.4rem;
+  border: 3px dashed #d5a63a;
+  transition: transform 0.35s ease, opacity 0.35s ease;
+  display: grid;
+  place-items: center;
+}
+.avatar-panggung .bingkai[data-pos="tengah"] {
+  z-index: 3;
+  transform: translate(-50%, -50%);
+}
+.avatar-panggung .bingkai[data-pos="kiri"] {
+  z-index: 2;
+  opacity: 0.6;
+  transform: translate(-138%, -50%) scale(0.66);
+}
+.avatar-panggung .bingkai[data-pos="kanan"] {
+  z-index: 2;
+  opacity: 0.6;
+  transform: translate(38%, -50%) scale(0.66);
+}
+.avatar-panggung .kelopak {
+  z-index: 1;
+  width: 52px;
+  height: 52px;
+  font-size: 1.65rem;
+  border: 2px solid #d5a63a;
+  border-radius: 50% 50% 6px 50%;
+  opacity: 0;
+  visibility: hidden;
+  display: grid;
+  place-items: center;
+  transform: translate(-50%, -50%) rotate(var(--s)) scale(0.2);
+  transition: transform 0.45s cubic-bezier(0.2, 1.4, 0.4, 1), opacity 0.3s, visibility 0.45s;
+}
+.avatar-panggung .kelopak span {
+  display: block;
+  transform: rotate(calc(-1 * var(--s)));
+}
+.avatar-panggung.mekar .kelopak {
+  opacity: 1;
+  visibility: visible;
+  transform: translate(calc(-50% + var(--x)), calc(-50% + var(--y))) rotate(var(--s));
+}
+.avatar-panggung .kelopak.pilih {
+  background: var(--navy-deep, #0f5c4d);
+}
+.avatar-panggung.mekar .bingkai:not([data-pos="tengah"]),
+.avatar-panggung.mekar .panah {
+  opacity: 0;
+  visibility: hidden;
+}
+.avatar-panggung .panah {
+  z-index: 4;
+  width: 36px;
+  height: 36px;
+  font-size: 1.7rem;
+  border: 2px solid var(--mist-gray, #cbdccf);
+  color: var(--navy-deep, #14342b);
+  display: grid;
+  place-items: center;
+}
+.avatar-panggung .panah.kiri {
+  left: 4px;
+  transform: translateY(-50%);
+}
+.avatar-panggung .panah.kanan {
+  left: auto;
+  right: 4px;
+  transform: translateY(-50%);
+}
+@media (prefers-reduced-motion: reduce) {
+  .avatar-panggung, .avatar-panggung button { transition: none !important; }
+}
