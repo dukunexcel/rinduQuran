@@ -105,7 +105,7 @@ function isWordMatched(spoken, targetNorm, fullSpokenNorm) {
   if (matchMuqattaat(targetNorm, fullSpokenNorm)) return true;
   if (spoken === targetNorm) return true;
 
-  if (targetNorm.length >= 2 && spoken.length >= 2) {
+  if (targetNorm.length >= 3 && spoken.length >= 3) {
     if (spoken.includes(targetNorm) || targetNorm.includes(spoken)) return true;
   }
 

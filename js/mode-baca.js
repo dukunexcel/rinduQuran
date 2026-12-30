@@ -297,10 +297,11 @@ function createBacaTikrarController(deps) {
 
     if (sess.isBonusDoa) {
       const entry = storage.getPageEntry(profile, 'baca', lvl, sess.pageNum);
-      entry.linesDone = Math.max(entry.linesDone || 0, linesDone);
+      entry.linePoints = Math.max(entry.linePoints || 0, linesDone);
       entry.stars = forceComplete ? 3 : Math.max(entry.stars || 0, Math.floor(linesDone / 5));
       if (forceComplete) {
         entry.tikrarCount = (Number(entry.tikrarCount) || 0) + 1;
+        entry.completed = true;
       }
       storage.saveProfiles();
     } else {

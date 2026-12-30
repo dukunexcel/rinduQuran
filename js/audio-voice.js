@@ -127,8 +127,9 @@ function createAudioVoiceController(deps) {
     rec.onresult = (event) => {
       const ar = state.arena;
       if (!ar) return;
-      if (!isArtiPhase && ar.cursor >= ar.tokens.length) return;
-      if (isArtiPhase && ar.artiCursor >= ar.artiWords.length) return;
+      const nowArtiPhase = Boolean(ar.isBonusDoa && ar.bonusPhase === 'arti');
+      if (!nowArtiPhase && ar.cursor >= ar.tokens.length) return;
+      if (nowArtiPhase && ar.artiCursor >= ar.artiWords.length) return;
 
       let latestTranscript = '';
       let hasFinal = false;
@@ -155,8 +156,10 @@ function createAudioVoiceController(deps) {
 
     rec.onend = () => {
       const ar = state.arena;
+      const nowArtiPhase = Boolean(ar && ar.isBonusDoa && ar.bonusPhase === 'arti');
+      rec.lang = nowArtiPhase ? 'id-ID' : 'ar-SA';
       const stillHasMore = ar && (
-        isArtiPhase
+        nowArtiPhase
           ? ar.artiCursor < ar.artiWords.length
           : ar.cursor < ar.tokens.length
       );

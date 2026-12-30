@@ -168,9 +168,9 @@ a.hub-btn {
 }
 
 .hub-icon {
-  width: 34px;
-  height: 34px;
-  padding: 8px 12px;
+  width: 40px;
+  height: 40px;
+  padding: 0;
   border-radius: 12px;
   background: rgba(75, 99, 130, 0.14);
   display: flex;
@@ -1186,10 +1186,6 @@ a.hub-btn {
 }
 
 /* Elemen pertama tepat setelah .top-bar didorong ke 1/3 layar bawah */
-#view-games > .top-bar + *,
-#view-bonus > .top-bar + * {
-  margin-top: calc(33dvh - 54px); /* 33dvh dikurangi perkiraan tinggi .top-bar */
-}
 
 /* =========================================================
    PENYESUAIAN MOCKUP MIHRAB EMAS & BIRU PASTEL
@@ -1687,4 +1683,71 @@ a.hub-btn {
 }
 @media (prefers-reduced-motion: reduce) {
   .avatar-panggung, .avatar-panggung button { transition: none !important; }
+}
+
+.hub-icon.hub-icon-img {
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  overflow: visible;
+  flex-shrink: 0;
+}
+
+.hub-icon.hub-icon-img img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  display: block;
+  filter: drop-shadow(0 2px 5px rgba(7, 23, 57, 0.16));
+}
+
+/* Tombol promo/iklan dibuat lebih ringkas daripada menu utama */
+.hub-btn.hub-btn-promo {
+  padding: 8px 12px;
+  border-radius: 14px;
+  min-height: 0;
+  margin-top: 4px;
+  width: 94%;
+  margin-left: auto;
+  margin-right: auto;
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px dashed rgba(110, 62, 34, 0.28);
+  box-shadow: 0 2px 8px rgba(7, 23, 57, 0.05);
+}
+
+.hub-btn.hub-btn-promo .hub-btn-left {
+  gap: 10px;
+}
+
+.hub-btn.hub-btn-promo .hub-icon.hub-icon-img {
+  width: 34px;
+  height: 34px;
+}
+
+.hub-btn.hub-btn-promo .hub-icon.hub-icon-img img {
+  width: 34px;
+  height: 34px;
+}
+
+.hub-btn.hub-btn-promo .hub-title {
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.hub-btn.hub-btn-promo .hub-desc {
+  font-size: 0.67rem;
+  line-height: 1.28;
+}
+
+.hub-btn.hub-btn-promo .hub-badge {
+  font-size: 0.56rem;
+  padding: 2px 6px;
+}
+
+[data-theme="dark"] .hub-btn.hub-btn-promo {
+  background: rgba(30, 39, 51, 0.68);
+  border-color: rgba(200, 159, 132, 0.35);
 }

@@ -140,10 +140,20 @@ function createStorageManager(state) {
     if (!profile.progressByMode) profile.progressByMode = createEmptyProgressByMode();
 
     if (mode === 'baca') {
-      if (!profile.progressByMode.baca || typeof profile.progressByMode.baca !== 'object') {
-        profile.progressByMode.baca = {};
+      const lvlNum = Number(level) || 1;
+      if (lvlNum <= 1) {
+        if (!profile.progressByMode.baca || typeof profile.progressByMode.baca !== 'object') {
+          profile.progressByMode.baca = {};
+        }
+        return profile.progressByMode.baca;
       }
-      return profile.progressByMode.baca;
+      if (!profile.progressByMode.bacaLevels || typeof profile.progressByMode.bacaLevels !== 'object') {
+        profile.progressByMode.bacaLevels = {};
+      }
+      if (!profile.progressByMode.bacaLevels[lvlNum] || typeof profile.progressByMode.bacaLevels[lvlNum] !== 'object') {
+        profile.progressByMode.bacaLevels[lvlNum] = {};
+      }
+      return profile.progressByMode.bacaLevels[lvlNum];
     }
 
     const modeKey = GAME_MODES.includes(mode) ? mode : 'ayat';
@@ -186,6 +196,14 @@ function createStorageManager(state) {
     Object.values(bacaMap).forEach(item => {
       total += Math.max(0, Math.min(3, Number(item && item.stars) || 0));
     });
+    if (profile.progressByMode.bacaLevels && typeof profile.progressByMode.bacaLevels === 'object') {
+      Object.values(profile.progressByMode.bacaLevels).forEach(lvlMap => {
+        if (!lvlMap || typeof lvlMap !== 'object') return;
+        Object.values(lvlMap).forEach(item => {
+          total += Math.max(0, Math.min(3, Number(item && item.stars) || 0));
+        });
+      });
+    }
 
     GAME_MODES.forEach(m => {
       const modeObj = profile.progressByMode[m] || {};
@@ -203,10 +221,20 @@ function createStorageManager(state) {
   function getTotalTikrar(profile) {
     if (!profile || !profile.progressByMode) return 0;
     const bacaMap = profile.progressByMode.baca || {};
-    return Object.values(bacaMap).reduce(
+    let total = Object.values(bacaMap).reduce(
       (sum, item) => sum + Math.max(0, Number(item && item.tikrarCount) || 0),
       0
     );
+    if (profile.progressByMode.bacaLevels && typeof profile.progressByMode.bacaLevels === 'object') {
+      Object.values(profile.progressByMode.bacaLevels).forEach(lvlMap => {
+        if (!lvlMap || typeof lvlMap !== 'object') return;
+        total += Object.values(lvlMap).reduce(
+          (sum, item) => sum + Math.max(0, Number(item && item.tikrarCount) || 0),
+          0
+        );
+      });
+    }
+    return total;
   }
 
   function recordGamePageStars(profile, mode, level, sysPage, earnedStars) {
@@ -246,7 +274,9 @@ function createStorageManager(state) {
   function getSavedPageState(profile, mode, level, sysPage) {
     if (!profile || !profile.savedArenaByMode) return null;
     if (mode === 'baca') {
-      return profile.savedArenaByMode.baca ? (profile.savedArenaByMode.baca[String(sysPage)] || null) : null;
+      const lvlNum = Number(level) || 1;
+      const key = lvlNum <= 1 ? String(sysPage) : `${sysPage}_L${lvlNum}`;
+      return profile.savedArenaByMode.baca ? (profile.savedArenaByMode.baca[key] || null) : null;
     }
     const modeBucket = profile.savedArenaByMode[mode];
     const lvlKey = level === 2 ? 2 : 1;
@@ -259,7 +289,9 @@ function createStorageManager(state) {
     if (!profile.savedArenaByMode) profile.savedArenaByMode = createEmptySavedArenaByMode();
     if (mode === 'baca') {
       if (!profile.savedArenaByMode.baca) profile.savedArenaByMode.baca = {};
-      profile.savedArenaByMode.baca[String(sysPage)] = payload;
+      const lvlNum = Number(level) || 1;
+      const key = lvlNum <= 1 ? String(sysPage) : `${sysPage}_L${lvlNum}`;
+      profile.savedArenaByMode.baca[key] = payload;
     } else {
       const modeKey = GAME_MODES.includes(mode) ? mode : 'ayat';
       const lvlKey = level === 2 ? 2 : 1;
@@ -273,7 +305,9 @@ function createStorageManager(state) {
   function clearSavedPageState(profile, mode, level, sysPage) {
     if (!profile || !profile.savedArenaByMode) return;
     if (mode === 'baca') {
-      if (profile.savedArenaByMode.baca) delete profile.savedArenaByMode.baca[String(sysPage)];
+      const lvlNum = Number(level) || 1;
+      const key = lvlNum <= 1 ? String(sysPage) : `${sysPage}_L${lvlNum}`;
+      if (profile.savedArenaByMode.baca) delete profile.savedArenaByMode.baca[key];
     } else {
       const modeBucket = profile.savedArenaByMode[mode];
       const lvlKey = level === 2 ? 2 : 1;
@@ -282,21 +316,27 @@ function createStorageManager(state) {
     saveProfiles();
   }
 
-  function getSavedSambungState(profile, juzNum) {
+  function getSavedSambungState(profile, juzNum, level = 1) {
     if (!profile || !profile.savedSambungByJuz) return null;
-    return profile.savedSambungByJuz[String(juzNum)] || null;
+    const lvlKey = Number(level) === 2 ? 2 : 1;
+    const key = `${juzNum}_L${lvlKey}`;
+    if (profile.savedSambungByJuz[key]) return profile.savedSambungByJuz[key];
+    return lvlKey === 1 ? (profile.savedSambungByJuz[String(juzNum)] || null) : null;
   }
 
-  function saveSambungState(profile, juzNum, payload) {
+  function saveSambungState(profile, juzNum, payload, level = 1) {
     if (!profile) return;
     if (!profile.savedSambungByJuz) profile.savedSambungByJuz = {};
-    profile.savedSambungByJuz[String(juzNum)] = payload;
+    const lvlKey = Number(level) === 2 ? 2 : 1;
+    profile.savedSambungByJuz[`${juzNum}_L${lvlKey}`] = payload;
     saveProfiles();
   }
 
-  function clearSavedSambungState(profile, juzNum) {
+  function clearSavedSambungState(profile, juzNum, level = 1) {
     if (!profile || !profile.savedSambungByJuz) return;
-    delete profile.savedSambungByJuz[String(juzNum)];
+    const lvlKey = Number(level) === 2 ? 2 : 1;
+    delete profile.savedSambungByJuz[`${juzNum}_L${lvlKey}`];
+    if (lvlKey === 1) delete profile.savedSambungByJuz[String(juzNum)];
     saveProfiles();
   }
 
@@ -308,7 +348,7 @@ function createStorageManager(state) {
       clearSavedPageState(profile, mode, level, pgItem.sysPage);
     });
     if (mode === 'sambung' && juzNum != null) {
-      clearSavedSambungState(profile, juzNum);
+      clearSavedSambungState(profile, juzNum, level);
     }
     saveProfiles();
   }

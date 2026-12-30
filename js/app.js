@@ -1058,7 +1058,9 @@ const app = {
       const p = this.getActiveProfile();
       if (p) {
         p.totalSeconds = (p.totalSeconds || 0) + 1;
-        this.storage.saveProfiles();
+        if (this.state.elapsedSeconds % 10 === 0) {
+          this.storage.saveProfiles();
+        }
       }
     }, 1000);
   },
@@ -1575,7 +1577,7 @@ const app = {
       pagesGridEl.classList.add('hidden');
       pagesGridEl.innerHTML = '';
       if (sambungJumpEl) {
-        const savedSambung = this.storage.getSavedSambungState(profile, juzObj.juz);
+        const savedSambung = this.storage.getSavedSambungState(profile, juzObj.juz, activeLevel);
         const hasPaused = savedSambung && savedSambung.activeRowIdx > 0;
         const lvlLabel = activeLevel === 1 ? 'Level 1 (Dengan Bayangan)' : 'Level 2 (Tanpa Bayangan)';
         sambungJumpEl.classList.remove('hidden');
@@ -2016,7 +2018,7 @@ const app = {
     });
 
     if (matchedMenus.length === 0 && matchedItems.length === 0) {
-      listEl.innerHTML = `<div class="bonus-empty-state">Tidak ditemukan bacaan untuk "<strong>${rawQuery}</strong>".</div>`;
+      listEl.innerHTML = `<div class="bonus-empty-state">Tidak ditemukan bacaan untuk "<strong>${this._escapeHtml(rawQuery)}</strong>".</div>`;
       return;
     }
 
@@ -2068,7 +2070,10 @@ const app = {
   startDailyOpenTracker() {
     const TARGET_SECONDS = 6 * 3600; // 6 jam
     const KEY = 'fun_tahfidh_daily_time';
-    const getToday = () => new Date().toISOString().slice(0, 10);
+    const getToday = () => {
+      const d = new Date();
+      return `${d.getFullYear()}-${pad2(d.getMonth() + 1)}-${pad2(d.getDate())}`;
+    };
 
     const load = () => {
       try {
@@ -2100,7 +2105,9 @@ const app = {
       const savedRaw = JSON.parse(localStorage.getItem(KEY) || 'null');
       if (!savedRaw || savedRaw.date !== getToday()) secs = 0; // otomatis reset saat ganti hari
       secs += 1;
-      localStorage.setItem(KEY, JSON.stringify({ date: getToday(), seconds: secs }));
+      if (secs % 10 === 0) {
+        localStorage.setItem(KEY, JSON.stringify({ date: getToday(), seconds: secs }));
+      }
       render(secs);
     }, 1000);
   },
@@ -2150,8 +2157,9 @@ const app = {
 };
 
 window.addEventListener('DOMContentLoaded', () => app.init());
-if ('serviceWorker' in navigator) {
-  window.addEventListener('load', () => {
-    navigator.serviceWorker.register('./sw.js').catch(() => {});
-  });
-}
+window.addEventListener('beforeunload', () => {
+  if (app.storage) app.storage.saveProfiles();
+});
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden && app.storage) app.storage.saveProfiles();
+});

@@ -361,3 +361,235 @@ body {
   fill: currentColor !important;
   stroke: none !important;
 }
+
+/* =========================================================
+   PERBAIKAN KONTRAS DARK MODE & KOMPONEN PWA DINAMIS
+   ========================================================= */
+[data-theme="dark"] .icon-btn.pause-active,
+[data-theme="dark"] .pill-timer.running,
+[data-theme="dark"] .info-version-pill,
+[data-theme="dark"] .info-cta-btn,
+[data-theme="dark"] .emoji-notes-tooltip,
+[data-theme="dark"] .avatar-petunjuk,
+[data-theme="dark"] .qari-pill.playing,
+[data-theme="dark"] .nadhom-bait.active-bait .nadhom-center-badge {
+  background: #2C5282;
+  color: #fff;
+  border-color: #3B6AA0;
+}
+
+[data-theme="dark"] .emoji-notes-tooltip::after {
+  border-color: #2C5282 transparent transparent transparent;
+}
+
+[data-theme="dark"] .page-card.paused-card {
+  background: linear-gradient(145deg, #2B241E 0%, #1F1B17 100%);
+  border-color: #C89F84;
+}
+
+[data-theme="dark"] .page-card.paused-card .paused-tag {
+  color: #F0C49A;
+}
+
+[data-theme="dark"] .info-promo-card {
+  background: linear-gradient(135deg, #2A2418 0%, #1C1F26 100%);
+  border-color: #D9A043;
+}
+
+[data-theme="dark"] .info-promo-tag {
+  background: rgba(245, 176, 65, 0.2);
+  color: #F7D186;
+}
+
+[data-theme="dark"] .info-promo-title {
+  color: #EDF2F7;
+}
+
+[data-theme="dark"] .info-promo-sub {
+  color: #CBD5E0;
+}
+
+[data-theme="dark"] .page-card.current-new {
+  background: linear-gradient(180deg, #355C8A 0%, #1E3A5F 100%);
+  color: #fff;
+  border-color: #4B79B0;
+}
+
+[data-theme="dark"] .combo-toast {
+  background: linear-gradient(135deg, #1E3A5F 0%, #132C5E 100%);
+  color: #fff;
+}
+
+[data-theme="dark"] .avatar-panggung button {
+  background: var(--surface);
+  color: var(--navy-deep);
+}
+
+[data-theme="dark"] .offline-banner {
+  background: rgba(192, 57, 43, 0.18);
+  border-color: rgba(224, 90, 77, 0.55);
+  color: #ffd5d1;
+}
+
+/* IKON STATUS SERVICE WORKER DINAMIS */
+.pwa-sw-btn {
+  position: relative;
+}
+
+.pwa-sw-btn.is-ready {
+  color: #15803d;
+  border-color: rgba(21, 128, 61, 0.35);
+}
+
+.pwa-sw-btn.is-installed {
+  color: #0f766e;
+  border-color: rgba(15, 118, 110, 0.35);
+}
+
+.pwa-sw-btn.is-installable {
+  color: var(--navy-deep);
+  border-color: var(--terracotta);
+  background: #FFFDF7;
+}
+
+.pwa-sw-btn.is-update {
+  color: #92400e;
+  border-color: var(--star-yellow);
+  background: #FFF7DE;
+}
+
+.pwa-sw-btn.is-offline {
+  color: var(--red-alert);
+  border-color: rgba(192, 57, 43, 0.45);
+  background: #FDECEA;
+}
+
+.pwa-sw-dot {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--star-bright);
+  border: 1.5px solid #fff;
+  animation: pwaPulse 1.6s infinite;
+}
+
+@keyframes pwaPulse {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.25); opacity: 0.72; }
+}
+
+[data-theme="dark"] .pwa-sw-btn.is-ready { color: #4ade80; border-color: rgba(74, 222, 128, 0.4); }
+[data-theme="dark"] .pwa-sw-btn.is-installed { color: #2dd4bf; border-color: rgba(45, 212, 191, 0.4); }
+[data-theme="dark"] .pwa-sw-btn.is-installable { background: #1E2D40; color: #EDF2F7; border-color: #4B79B0; }
+[data-theme="dark"] .pwa-sw-btn.is-update { background: #3B2F12; color: #FCD34D; border-color: #F5B041; }
+[data-theme="dark"] .pwa-sw-btn.is-offline { background: rgba(192, 57, 43, 0.25); color: #FCA5A5; }
+
+/* BANNER INSTAL & UPDATE PWA DINAMIS */
+.pwa-banner {
+  position: fixed;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: calc(76px + env(safe-area-inset-bottom, 0px));
+  width: min(492px, calc(100vw - 24px));
+  z-index: 950;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.97);
+  border: 1.5px solid var(--terracotta);
+  box-shadow: 0 10px 28px rgba(7, 23, 57, 0.16);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.pwa-banner.pwa-banner-update {
+  border-color: var(--star-yellow);
+  background: #FFFDF5;
+}
+
+.pwa-banner-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  flex-shrink: 0;
+  object-fit: cover;
+}
+
+.pwa-banner-copy {
+  flex: 1;
+  min-width: 0;
+}
+
+.pwa-banner-title {
+  font-size: 0.84rem;
+  font-weight: 800;
+  color: var(--navy-deep);
+  line-height: 1.2;
+}
+
+.pwa-banner-desc {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--slate-blue);
+  line-height: 1.3;
+  margin-top: 2px;
+}
+
+.pwa-banner-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.pwa-banner-cta {
+  background: var(--navy-deep);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 7px 11px;
+  font-family: inherit;
+  font-size: 0.74rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.pwa-banner-close {
+  background: rgba(7, 23, 57, 0.08);
+  color: var(--navy-deep);
+  border: none;
+  border-radius: 50%;
+  width: 26px;
+  height: 26px;
+  font-size: 0.75rem;
+  font-weight: 800;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+[data-theme="dark"] .pwa-banner {
+  background: rgba(27, 35, 46, 0.97);
+  border-color: #3B6AA0;
+}
+
+[data-theme="dark"] .pwa-banner.pwa-banner-update {
+  background: #2A2416;
+  border-color: #F5B041;
+}
+
+[data-theme="dark"] .pwa-banner-cta {
+  background: #2C5282;
+  color: #fff;
+}
+
+[data-theme="dark"] .pwa-banner-close {
+  background: rgba(255, 255, 255, 0.12);
+  color: #EDF2F7;
+}

@@ -105,37 +105,11 @@ function createOfflineManager(state, callbacks) {
     const juzJson = await juzRes.clone().json();
     await cache.put(bundleUrl, juzRes);
 
-    const audioUrls = new Set();
-    (juzJson.pages || []).forEach(pg => {
-      (pg.lines || []).forEach(ln => {
-        if (ln.s && ln.a) {
-          const vKey = `${ln.s}:${ln.a}`;
-          const mapped = pg.audioMap && pg.audioMap[vKey];
-          audioUrls.add(mapped || `https://verses.quran.com/Alafasy/mp3/${pad3(ln.s)}${pad3(ln.a)}.mp3`);
-        }
-      });
-    });
-
-    audioUrls.forEach(u => urlsToCache.push(u));
-    const uniqueUrls = Array.from(new Set(urlsToCache));
-    let done = 0;
-
-    for (const url of uniqueUrls) {
-      try {
-        const resp = await fetch(url, { mode: 'cors' });
-        if (resp && resp.ok) {
-          await cache.put(url, resp);
-        }
-      } catch (e) {
-        // Lewati URL eksternal jika gagal saat batch unduh
-      }
-      done++;
-      if (typeof onProgress === 'function') {
-        onProgress(done, uniqueUrls.length);
-      }
+    // Simpan paket teks, halaman & terjemahan saja (audio streaming tetap online via verses.quran.com)
+    if (typeof onProgress === 'function') {
+      onProgress(1, 1);
     }
-
-    return uniqueUrls.length;
+    return 1;
   }
 
   function setupListeners() {

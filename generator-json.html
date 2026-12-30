@@ -1,0 +1,707 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Generator JSON Fun Tahfidh — BUQ Betengan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --cream: #F3ECE1;
+      --surface: #FAF6F0;
+      --terracotta: #C89F84;
+      --teak: #6E3E22;
+      --navy-deep: #071739;
+      --slate-blue: #4B6382;
+      --mist-gray: #CDD5DB;
+      --star-yellow: #F5B041;
+      --red-alert: #C0392B;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background: var(--cream);
+      color: var(--navy-deep);
+      min-height: 100vh;
+      padding: 20px 14px 40px;
+    }
+
+    .wrap { max-width: 760px; margin: 0 auto; }
+
+    .card {
+      background: var(--surface);
+      border: 1.5px solid var(--terracotta);
+      border-radius: 20px;
+      padding: 18px;
+      box-shadow: 0 8px 24px rgba(7, 23, 57, 0.06);
+      margin-bottom: 14px;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.7rem;
+      font-weight: 800;
+      letter-spacing: 1.2px;
+      color: var(--teak);
+      background: rgba(227, 195, 157, 0.35);
+      border: 1px solid rgba(200, 159, 132, 0.7);
+      padding: 3px 10px;
+      border-radius: 99px;
+      margin-bottom: 8px;
+    }
+
+    h1 { font-size: 1.35rem; font-weight: 800; margin-bottom: 4px; }
+    .sub { font-size: 0.84rem; color: var(--slate-blue); line-height: 1.5; margin-bottom: 14px; }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    label {
+      display: block;
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--navy-deep);
+      margin-bottom: 4px;
+    }
+
+    input[type="number"], input[type="text"], select {
+      width: 100%;
+      height: 40px;
+      padding: 0 10px;
+      border-radius: 11px;
+      border: 1.5px solid var(--mist-gray);
+      background: #fff;
+      color: var(--navy-deep);
+      font-family: inherit;
+      font-size: 0.86rem;
+      font-weight: 600;
+    }
+
+    .qari-box {
+      background: #fff;
+      border: 1.5px solid var(--mist-gray);
+      border-radius: 14px;
+      padding: 12px;
+      margin-bottom: 14px;
+    }
+
+    .qari-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+
+    .qari-list {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      max-height: 250px;
+      overflow-y: auto;
+      margin-bottom: 10px;
+      padding-right: 2px;
+    }
+
+    .qari-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 7px 10px;
+      background: var(--surface);
+      border: 1px solid var(--mist-gray);
+      border-radius: 10px;
+      font-size: 0.82rem;
+    }
+
+    .qari-item-left { display: flex; align-items: center; gap: 8px; cursor: pointer; font-weight: 700; }
+    .qari-meta { font-size: 0.72rem; color: var(--slate-blue); font-weight: 600; }
+    .qari-actions { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+
+    .btn-mini {
+      padding: 5px 9px;
+      border-radius: 8px;
+      font-size: 0.74rem;
+      background: #fff;
+      border: 1px solid var(--mist-gray);
+      color: var(--navy-deep);
+    }
+
+    .qari-add-row {
+      display: grid;
+      grid-template-columns: 1fr 1.6fr auto;
+      gap: 6px;
+    }
+
+    .btn-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+
+    button {
+      border: none;
+      border-radius: 12px;
+      padding: 10px 14px;
+      font-family: inherit;
+      font-size: 0.84rem;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .btn-primary { background: var(--navy-deep); color: #fff; flex: 1; min-width: 190px; }
+    .btn-secondary { background: #fff; color: var(--navy-deep); border: 1.5px solid var(--mist-gray); }
+    .btn-stop { background: var(--red-alert); color: #fff; }
+    button:disabled { opacity: 0.5; cursor: not-allowed; }
+
+    .progress-wrap { margin-top: 12px; background: #e6dfd3; border-radius: 99px; height: 12px; overflow: hidden; }
+    .progress-bar { height: 100%; width: 0%; background: linear-gradient(90deg, var(--slate-blue), var(--navy-deep)); transition: width 0.2s ease; }
+    .status-text { margin-top: 8px; font-size: 0.82rem; font-weight: 700; color: var(--teak); }
+
+    .download-list { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+    .dl-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: #fff;
+      border: 1px solid var(--star-yellow);
+      color: var(--navy-deep);
+      padding: 6px 10px;
+      border-radius: 10px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .log-box {
+      background: #0b1936;
+      color: #e8eef8;
+      border-radius: 14px;
+      padding: 12px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.76rem;
+      line-height: 1.5;
+      max-height: 230px;
+      overflow-y: auto;
+      white-space: pre-wrap;
+    }
+
+    @media (max-width: 600px) {
+      .form-grid, .qari-add-row { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <div class="badge">FUN TAHFIDH • BUQ BETENGAN</div>
+      <h1>Generator JSON per Juz &amp; Pemeriksa Qari</h1>
+      <p class="sub">
+        Menggabungkan alur API Quran.com v4 (<code>header</code> surah, <code>bismillah</code>, angka Arab <code>۝</code>, terjemahan Kemenag RI, dan <code>recitations/{id}</code>) ke paket <code>data/juz/juz-XX.json</code>, <code>master-index.json</code>, serta <code>qaris.json</code>.
+      </p>
+
+      <div class="form-grid">
+        <div>
+          <label for="startJuz">Dari Juz</label>
+          <input type="number" id="startJuz" min="1" max="30" value="30" />
+        </div>
+        <div>
+          <label for="endJuz">Sampai Juz</label>
+          <input type="number" id="endJuz" min="1" max="30" value="30" />
+        </div>
+        <div>
+          <label for="delayMs">Jeda Antar Halaman</label>
+          <select id="delayMs">
+            <option value="120" selected>120 ms (Aman)</option>
+            <option value="220">220 ms (Sangat Aman)</option>
+            <option value="60">60 ms (Cepat)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="qari-box">
+        <div class="qari-toolbar">
+          <label style="margin:0;flex:1;min-width:180px;">Panel Kontrol Qari</label>
+          <button type="button" class="btn-secondary" id="checkQariBtn" onclick="checkApiQaris()">🔍 Periksa Qari API</button>
+          <button type="button" class="btn-mini" onclick="stopTestAudio()">⏹ Stop Tes</button>
+        </div>
+
+        <input type="text" id="qariFilterInput" placeholder="Filter nama / gaya / ID qari..." oninput="renderQariChecklist()" style="margin-bottom:8px;" />
+        <div class="qari-list" id="qariChecklistBox"></div>
+
+        <div class="qari-add-row">
+          <input type="text" id="customQariName" placeholder="Nama Qari kustom" />
+          <input type="text" id="customQariUrl" placeholder="Base URL MP3 (mis. https://verses.quran.com/Husary/mp3/)" />
+          <button type="button" class="btn-secondary" onclick="addCustomQari()">+ Tambah</button>
+        </div>
+      </div>
+
+      <div class="btn-row">
+        <button type="button" class="btn-primary" id="startBtn" onclick="startGeneration()">▶ Proses &amp; Unduh JSON</button>
+        <button type="button" class="btn-secondary" id="dlMasterBtn" onclick="downloadMasterIndex()" disabled>⬇ master-index.json</button>
+        <button type="button" class="btn-secondary" id="dlQarisBtn" onclick="downloadQarisJson()">⬇ qaris.json</button>
+        <button type="button" class="btn-stop" id="stopBtn" onclick="stopGeneration()" disabled>⏹ Stop</button>
+      </div>
+
+      <div class="progress-wrap"><div class="progress-bar" id="progressBar"></div></div>
+      <div class="status-text" id="statusText">Siap. Klik "Periksa Qari API" untuk melihat daftar qari atau langsung proses Juz.</div>
+      <div class="download-list" id="downloadList"></div>
+    </div>
+
+    <div class="card">
+      <label>Log Proses</label>
+      <div class="log-box" id="logBox">Menunggu proses dimulai...</div>
+    </div>
+  </div>
+
+  <script>
+    const API_BASE = 'https://api.quran.com/api/v4';
+    const INDONESIAN_TRANSLATION_ID = 33;
+    const ARABIC_NUMS = ['٠','١','٢','٣','٤','٥','٦','٧','٨','٩'];
+    const toArabicNum = n => String(n).split('').map(d => ARABIC_NUMS[d]).join('');
+    const pad2 = n => String(n).padStart(2, '0');
+    const pad3 = n => String(n).padStart(3, '0');
+    const sleep = ms => new Promise(r => setTimeout(r, ms));
+
+    async function fetchJsonWithRetry(url, retries = 3, baseDelayMs = 700) {
+      let lastErr = null;
+      for (let attempt = 1; attempt <= retries; attempt++) {
+        try {
+          const res = await fetch(url);
+          if (res.ok) return await res.json();
+          const retryable = res.status === 429 || res.status >= 500;
+          lastErr = new Error(`HTTP ${res.status} (${url})`);
+          if (!retryable || attempt === retries) throw lastErr;
+          const retryAfter = Number(res.headers.get('Retry-After'));
+          const waitMs = Number.isFinite(retryAfter) && retryAfter > 0
+            ? retryAfter * 1000
+            : baseDelayMs * attempt;
+          appendLog(`! HTTP ${res.status}, ulangi (${attempt}/${retries}) dalam ${Math.round(waitMs)}ms...`);
+          await sleep(waitMs);
+        } catch (err) {
+          lastErr = err;
+          if (attempt === retries) throw lastErr;
+          const waitMs = baseDelayMs * attempt;
+          appendLog(`! Gangguan jaringan (${err.message}), ulangi (${attempt}/${retries})...`);
+          await sleep(waitMs);
+        }
+      }
+      throw lastErr || new Error('Gagal mengambil data API');
+    }
+
+    const JUZ_PAGES = [
+      [1, 1, 21], [2, 22, 41], [3, 42, 61], [4, 62, 81], [5, 82, 101],
+      [6, 102, 120], [7, 121, 141], [8, 142, 161], [9, 162, 181], [10, 182, 200],
+      [11, 201, 221], [12, 222, 241], [13, 242, 261], [14, 262, 281], [15, 282, 301],
+      [16, 302, 321], [17, 322, 341], [18, 342, 361], [19, 362, 381], [20, 382, 401],
+      [21, 402, 421], [22, 422, 441], [23, 442, 461], [24, 462, 481], [25, 482, 501],
+      [26, 502, 521], [27, 522, 541], [28, 542, 561], [29, 562, 581], [30, 582, 604]
+    ];
+
+    let qariOptions = [
+      { id: 'reciter_7', reciterId: 7, name: 'Mishary Rashid Alafasy', style: 'Murattal', baseUrl: 'https://verses.quran.com/Alafasy/mp3/', checked: true },
+      { id: 'reciter_6', reciterId: 6, name: 'Mahmoud Khalil Al-Husary', style: 'Mujawwad/Tartil', baseUrl: 'https://verses.quran.com/Husary/mp3/', checked: false },
+      { id: 'reciter_3', reciterId: 3, name: 'Abdurrahman As-Sudais', style: 'Murattal', baseUrl: 'https://verses.quran.com/Sudais/mp3/', checked: false },
+      { id: 'reciter_2', reciterId: 2, name: 'Abdul Basit Abdul Samad', style: 'Murattal', baseUrl: 'https://verses.quran.com/Abdul_Basit_Murattal_192kbps/', checked: false }
+    ];
+    let defaultQariId = 'reciter_7';
+    let chaptersCache = null;
+    let testAudio = null;
+    let abortFlag = false;
+    let latestMasterIndex = { juzList: [] };
+
+    function appendLog(msg) {
+      const box = document.getElementById('logBox');
+      if (box.textContent === 'Menunggu proses dimulai...') box.textContent = '';
+      box.textContent += msg + '\n';
+      box.scrollTop = box.scrollHeight;
+    }
+
+    function setStatus(msg, pct = null) {
+      document.getElementById('statusText').textContent = msg;
+      if (typeof pct === 'number') {
+        document.getElementById('progressBar').style.width = `${Math.max(0, Math.min(100, pct))}%`;
+      }
+    }
+
+    function formatAudioUrl(rawUrl) {
+      if (!rawUrl) return '';
+      if (rawUrl.startsWith('http')) return rawUrl;
+      return `https://verses.quran.com/${rawUrl.replace(/^\/+/, '')}`;
+    }
+
+    function stripHtml(html) {
+      return String(html || '')
+        .replace(/<sup[^>]*>.*?<\/sup>/gi, '')
+        .replace(/<[^>]+>/g, '')
+        .replace(/&quot;/g, '"')
+        .replace(/&#39;/g, "'")
+        .replace(/&amp;/g, '&')
+        .trim();
+    }
+
+    function stopTestAudio() {
+      if (testAudio) {
+        testAudio.pause();
+        testAudio = null;
+      }
+    }
+
+    async function testQariAudio(idx) {
+      const q = qariOptions[idx];
+      if (!q) return;
+      stopTestAudio();
+      let url = `${q.baseUrl}001001.mp3`;
+      if (q.reciterId) {
+        try {
+          const data = await fetchJsonWithRetry(`${API_BASE}/recitations/${q.reciterId}/by_ayah/1:1`, 2, 500);
+          const first = data.audio_files && data.audio_files[0];
+          if (first && first.url) url = formatAudioUrl(first.url);
+        } catch (e) {}
+      }
+      appendLog(`🔊 Tes audio ${q.name} -> ${url}`);
+      testAudio = new Audio(url);
+      testAudio.play().catch(() => appendLog(`! Gagal memutar sampel ${q.name} di browser.`));
+    }
+
+    async function checkApiQaris() {
+      const btn = document.getElementById('checkQariBtn');
+      btn.disabled = true;
+      setStatus('Memeriksa daftar qari dari Quran.com API...');
+      try {
+        const data = await fetchJsonWithRetry(`${API_BASE}/resources/recitations?language=id`);
+        const apiList = Array.isArray(data.recitations) ? data.recitations : [];
+        if (apiList.length === 0) throw new Error('Daftar recitations kosong.');
+
+        const checkedIds = new Set(qariOptions.filter(q => q.checked).map(q => q.reciterId));
+        const merged = apiList.map(r => {
+          const rid = Number(r.id);
+          const name = r.translated_name?.name || r.reciter_name || `Qari #${rid}`;
+          const style = r.style || 'Murattal';
+          const existing = qariOptions.find(q => q.reciterId === rid);
+          return {
+            id: `reciter_${rid}`,
+            reciterId: rid,
+            name,
+            style,
+            baseUrl: existing ? existing.baseUrl : '',
+            checked: checkedIds.has(rid) || rid === 7
+          };
+        });
+
+        qariOptions = merged;
+        if (!qariOptions.some(q => q.id === defaultQariId)) {
+          defaultQariId = qariOptions[0].id;
+        }
+        renderQariChecklist();
+        setStatus(`Berhasil memuat ${qariOptions.length} qari dari API.`);
+        appendLog(`✓ Ditemukan ${qariOptions.length} qari dari API.`);
+      } catch (err) {
+        setStatus(`Gagal memuat API qari (${err.message}). Menggunakan daftar bawaan.`);
+        appendLog(`! Fallback daftar qari bawaan: ${err.message}`);
+      } finally {
+        btn.disabled = false;
+      }
+    }
+
+    function renderQariChecklist() {
+      const box = document.getElementById('qariChecklistBox');
+      const filter = (document.getElementById('qariFilterInput')?.value || '').trim().toLowerCase();
+      const rows = qariOptions
+        .map((q, idx) => ({ q, idx }))
+        .filter(({ q }) => !filter || `${q.name} ${q.style} ${q.reciterId || ''}`.toLowerCase().includes(filter));
+
+      box.innerHTML = rows.map(({ q, idx }) => `
+        <div class="qari-item">
+          <div>
+            <label class="qari-item-left" style="margin:0;">
+              <input type="checkbox" ${q.checked ? 'checked' : ''} onchange="qariOptions[${idx}].checked = this.checked" />
+              <span>${q.name}</span>
+            </label>
+            <div class="qari-meta">ID: ${q.reciterId || 'custom'} • ${q.style || 'Murattal'}</div>
+          </div>
+          <div class="qari-actions">
+            <button type="button" class="btn-mini" onclick="testQariAudio(${idx})">▶ Tes</button>
+            <label style="display:flex;align-items:center;gap:4px;margin:0;font-size:0.74rem;cursor:pointer;">
+              <input type="radio" name="defaultQari" ${q.id === defaultQariId ? 'checked' : ''} onchange="defaultQariId = '${q.id}'" />
+              <span>Default</span>
+            </label>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function addCustomQari() {
+      const nameEl = document.getElementById('customQariName');
+      const urlEl = document.getElementById('customQariUrl');
+      const name = (nameEl.value || '').trim();
+      let baseUrl = (urlEl.value || '').trim();
+      if (!name || !baseUrl) return alert('Isi nama qari dan base URL MP3 terlebih dahulu.');
+      if (!baseUrl.endsWith('/')) baseUrl += '/';
+      const id = 'custom_' + Date.now().toString().slice(-4);
+      qariOptions.unshift({ id, reciterId: null, name, style: 'Custom', baseUrl, checked: true });
+      nameEl.value = '';
+      urlEl.value = '';
+      renderQariChecklist();
+    }
+
+    function getSelectedDefaultQari() {
+      const selected = qariOptions.filter(q => q.checked);
+      return selected.find(q => q.id === defaultQariId) || selected[0] || qariOptions[0];
+    }
+
+    function buildQarisPayload() {
+      const checkedRaw = qariOptions.filter(q => q.checked);
+      const emptyUrlCount = checkedRaw.filter(q => !q.baseUrl || !q.baseUrl.trim()).length;
+      if (emptyUrlCount > 0) {
+        appendLog(`! ${emptyUrlCount} qari dilewati saat ekspor karena baseUrl kosong.`);
+      }
+      const selected = checkedRaw.filter(q => q.baseUrl && q.baseUrl.trim()).map(q => ({
+        id: q.id,
+        reciterId: q.reciterId || null,
+        name: q.name,
+        style: q.style || 'Murattal',
+        baseUrl: q.baseUrl
+      }));
+      const def = getSelectedDefaultQari();
+      return {
+        defaultQariId: def ? def.id : 'reciter_7',
+        qaris: selected
+      };
+    }
+
+    function triggerDownload(filename, jsonString) {
+      const blob = new Blob([jsonString], { type: 'application/json;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      window._dlObjectUrls = window._dlObjectUrls || []; window._dlObjectUrls.push(url);
+
+      const chip = document.createElement('a');
+      chip.className = 'dl-chip';
+      chip.href = url;
+      chip.download = filename;
+      chip.textContent = `⬇ ${filename}`;
+      document.getElementById('downloadList').appendChild(chip);
+    }
+
+    function downloadMasterIndex() {
+      triggerDownload('master-index.json', JSON.stringify(latestMasterIndex, null, 2));
+    }
+
+    function downloadQarisJson() {
+      triggerDownload('qaris.json', JSON.stringify(buildQarisPayload(), null, 2));
+    }
+
+    function stopGeneration() {
+      abortFlag = true;
+      setStatus('Menghentikan proses...');
+    }
+
+    async function getChapters() {
+      if (chaptersCache) return chaptersCache;
+      const data = await fetchJsonWithRetry(`${API_BASE}/chapters?language=id`);
+      chaptersCache = {};
+      (data.chapters || []).forEach(c => { chaptersCache[c.id] = c; });
+      return chaptersCache;
+    }
+
+    async function buildPageData(pageNum, seqNum, totalInJuz, chapters, defaultQari, translationsBucket) {
+      const reciterId = (defaultQari && defaultQari.reciterId) || 7;
+      const [verseData, audioData] = await Promise.all([
+        fetchJsonWithRetry(`${API_BASE}/verses/by_page/${pageNum}?words=true&word_fields=text_uthmani,line_number&translations=${INDONESIAN_TRANSLATION_ID}&per_page=50`),
+        fetchJsonWithRetry(`${API_BASE}/recitations/${reciterId}/by_page/${pageNum}?per_page=50`)
+      ]);
+
+      const audioMap = {};
+      (audioData.audio_files || []).forEach(af => {
+        audioMap[af.verse_key] = formatAudioUrl(af.url);
+      });
+
+      const lineMap = {};
+      const surahsOnPage = new Set();
+
+      (verseData.verses || []).forEach(v => {
+        const [surahId, ayahNum] = v.verse_key.split(':').map(Number);
+        surahsOnPage.add(surahId);
+
+        const transObj = Array.isArray(v.translations) && v.translations[0] ? v.translations[0] : null;
+        const idText = transObj ? stripHtml(transObj.text) : '';
+        if (!translationsBucket[String(surahId)]) translationsBucket[String(surahId)] = {};
+        if (!translationsBucket[String(surahId)][String(ayahNum)]) {
+          translationsBucket[String(surahId)][String(ayahNum)] = { id: idText, tafsir: idText };
+        }
+
+        if (ayahNum === 1 && v.words && v.words.length > 0) {
+          const firstWordLine = v.words[0].line_number;
+          const ch = chapters[surahId];
+          if (ch) {
+            if (surahId === 1) {
+              lineMap[1] = { line: 1, type: 'header', text: `سُورَةُ ${ch.name_arabic}` };
+            } else if (surahId === 9) {
+              lineMap[firstWordLine - 1] = { line: firstWordLine - 1, type: 'header', text: `سُورَةُ ${ch.name_arabic}` };
+            } else {
+              if (firstWordLine - 2 >= 1) lineMap[firstWordLine - 2] = { line: firstWordLine - 2, type: 'header', text: `سُورَةُ ${ch.name_arabic}` };
+              if (firstWordLine - 1 >= 1) lineMap[firstWordLine - 1] = { line: firstWordLine - 1, type: 'bismillah', text: 'بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ' };
+            }
+          }
+        }
+
+        (v.words || []).forEach(w => {
+          const ln = w.line_number;
+          if (!lineMap[ln]) lineMap[ln] = { line: ln, type: 'text', s: surahId, a: ayahNum, words: [] };
+          lineMap[ln].words.push(w.char_type_name === 'end' ? `۝${toArabicNum(ayahNum)}` : w.text_uthmani);
+        });
+      });
+
+      const sortedLines = Object.values(lineMap)
+        .sort((a, b) => a.line - b.line)
+        .map(item => item.type === 'text'
+          ? { line: item.line, type: 'text', s: item.s, a: item.a, text: item.words.join(' ') }
+          : item
+        );
+
+      const sList = Array.from(surahsOnPage);
+      const firstCh = chapters[sList[0]] || { id: 1, name_simple: 'Al-Fatihah', name_arabic: 'الفاتحة' };
+      const lastCh = chapters[sList[sList.length - 1]] || firstCh;
+      const surahTitle = sList.length > 1 ? `${firstCh.name_simple} — ${lastCh.name_simple}` : firstCh.name_simple;
+      const surahAr = sList.length > 1 ? `${firstCh.name_arabic} - ${lastCh.name_arabic}` : firstCh.name_arabic;
+
+      const textOnlyLines = sortedLines.filter(x => x.type === 'text');
+      const cleanFirst = textOnlyLines.length > 0 ? textOnlyLines[0].text.replace(/۝[٠-٩]+/g, '').trim() : '';
+      const cleanLast = textOnlyLines.length > 0 ? textOnlyLines[textOnlyLines.length - 1].text.replace(/۝[٠-٩]+/g, '').trim() : '';
+
+      return {
+        surahNum: firstCh.id,
+        surahTitle,
+        surahAr,
+        pageEntry: {
+          page: pageNum,
+          globalLabel: pageNum - 1,
+          juzPage: `${seqNum}/${totalInJuz}`,
+          surahTitle,
+          surahAr,
+          reciterId,
+          audioMap,
+          lines: sortedLines
+        },
+        sambungRow: {
+          p: pageNum,
+          globalLabel: pageNum - 1,
+          juzPage: `${seqNum}/${totalInJuz}`,
+          awal: cleanFirst,
+          akhir: cleanLast
+        }
+      };
+    }
+
+    async function startGeneration() {
+      const startJuz = Math.max(1, Math.min(30, Number(document.getElementById('startJuz').value) || 1));
+      const endJuz = Math.max(startJuz, Math.min(30, Number(document.getElementById('endJuz').value) || 30));
+      const delayMs = Number(document.getElementById('delayMs').value) || 120;
+      const defaultQari = getSelectedDefaultQari();
+
+      abortFlag = false;
+      document.getElementById('startBtn').disabled = true;
+      document.getElementById('stopBtn').disabled = false;
+      document.getElementById('downloadList').innerHTML = '';
+      appendLog(`=== Mulai Juz ${startJuz}–${endJuz} | Qari: ${defaultQari ? defaultQari.name : '-'} ===`);
+
+      try {
+        const chapters = await getChapters();
+        const selected = JUZ_PAGES.filter(([j]) => j >= startJuz && j <= endJuz);
+        const totalPagesAll = selected.reduce((acc, [, s, e]) => acc + (e - s + 1), 0);
+        let donePages = 0;
+        const indexMap = new Map(latestMasterIndex.juzList.map(j => [j.juz, j]));
+
+        for (const [juzNum, startPage, endPage] of selected) {
+          if (abortFlag) break;
+          const totalInJuz = endPage - startPage + 1;
+          const pages = [];
+          const sambungRows = [];
+          const translations = {};
+          let juzMeta = null;
+
+          for (let i = 0; i < totalInJuz; i++) {
+            if (abortFlag) break;
+            const pg = startPage + i;
+            setStatus(`Juz ${juzNum} • Hal ${pg} (${i + 1}/${totalInJuz})`, (donePages / Math.max(1, totalPagesAll)) * 100);
+            const built = await buildPageData(pg, i + 1, totalInJuz, chapters, defaultQari, translations);
+            if (!juzMeta) {
+              juzMeta = {
+                juz: juzNum,
+                startPage,
+                totalPages: totalInJuz,
+                surahNum: built.surahNum,
+                surahName: built.surahTitle,
+                surahAr: built.surahAr
+              };
+            }
+            pages.push(built.pageEntry);
+            sambungRows.push(built.sambungRow);
+            donePages++;
+            await sleep(delayMs);
+          }
+
+          if (abortFlag) break;
+
+          const bundle = {
+            juz: juzNum,
+            startPage,
+            endPage,
+            totalPages: totalInJuz,
+            reciterId: defaultQari ? defaultQari.reciterId : 7,
+            surahNum: juzMeta.surahNum,
+            surahName: juzMeta.surahName,
+            surahAr: juzMeta.surahAr,
+            pages,
+            sambungRows,
+            translations
+          };
+
+          const fileName = `juz-${pad2(juzNum)}.json`;
+          triggerDownload(fileName, JSON.stringify(bundle, null, 2));
+          indexMap.set(juzNum, {
+            juz: juzMeta.juz,
+            startPage: juzMeta.startPage,
+            totalPages: totalInJuz,
+            surahNum: juzMeta.surahNum,
+            surahName: juzMeta.surahName,
+            surahAr: juzMeta.surahAr
+          });
+          appendLog(`✓ Diunduh ${fileName} (${pages.length} halaman)`);
+          await sleep(220);
+        }
+
+        latestMasterIndex = { juzList: Array.from(indexMap.values()).sort((a, b) => a.juz - b.juz) };
+        document.getElementById('dlMasterBtn').disabled = latestMasterIndex.juzList.length === 0;
+
+        if (abortFlag) {
+          setStatus('Proses dihentikan.');
+        } else {
+          setStatus('Selesai! Pindahkan juz-XX.json ke data/juz/ serta master-index.json & qaris.json ke data/.', 100);
+          appendLog('=== Selesai ===');
+        }
+      } catch (err) {
+        setStatus(`Gagal: ${err.message}`);
+        appendLog(`✗ Error: ${err.message}`);
+      } finally {
+        document.getElementById('startBtn').disabled = false;
+        document.getElementById('stopBtn').disabled = true;
+      }
+    }
+
+    window.addEventListener('beforeunload', () => (window._dlObjectUrls || []).forEach(u => URL.revokeObjectURL(u)));
+    renderQariChecklist();
+  </script>
+</body>
+</html>

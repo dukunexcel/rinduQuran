@@ -531,7 +531,7 @@ function renderArena() {
       hearts: sb.hearts,
       solvedIndices: sb.rows.map(r => Boolean(r.solved)),
       elapsedSeconds: state.elapsedSeconds
-    });
+    }, sb.level);
   }
 
   async function openSambungHalaman(preferredStartIdx = null) {
@@ -545,7 +545,7 @@ function renderArena() {
     document.getElementById('sambungHeaderTitle').textContent = `Sambung Halaman • Juz ${juzObj.juz}`;
     document.getElementById('sambungHeaderAr').textContent = juzObj.surahAr;
 
-    const saved = storage.getSavedSambungState(profile, juzObj.juz);
+    const saved = storage.getSavedSambungState(profile, juzObj.juz, state.level === 2 ? 2 : 1);
     resetPageTimer(saved ? (saved.elapsedSeconds || 0) : 0, 'sambung');
 
     const errBox = document.getElementById('sambungErrorArea');
@@ -611,7 +611,7 @@ function renderArena() {
     const sb = state.sambung;
     const profile = getActiveProfile();
     if (!sb) return;
-    storage.clearSavedSambungState(profile, sb.juzObj.juz);
+    storage.clearSavedSambungState(profile, sb.juzObj.juz, sb.level);
     sb.rows.forEach(r => { r.solved = false; });
     sb.activeRowIdx = 0;
     sb.hearts = 5;
@@ -665,7 +665,7 @@ function renderArena() {
 
     if (sb.hearts <= 0) {
       stopPageTimer();
-      storage.clearSavedSambungState(profile, sb.juzObj.juz);
+      storage.clearSavedSambungState(profile, sb.juzObj.juz, sb.level);
       label.textContent = '💔 Nyawa habis! Yuk ulangi halaman.';
       pool.innerHTML = `
         <button type="button" class="btn-reset-pill" style="padding:9px;justify-content:center;grid-column:span 3;" onclick="app.games.resetSambungHalaman()">↻ Ulangi Sambung Halaman</button>
@@ -675,7 +675,7 @@ function renderArena() {
 
     if (sb.activeRowIdx >= total) {
       stopPageTimer();
-      storage.clearSavedSambungState(profile, sb.juzObj.juz);
+      storage.clearSavedSambungState(profile, sb.juzObj.juz, sb.level);
       if (typeof app !== 'undefined' && app.playSfx) app.playSfx('done');
       const earnedStars = sb.hearts >= 5 ? 3 : (sb.hearts >= 3 ? 2 : 1);
       if (profile) {

@@ -1,13 +1,20 @@
 {
-  "appVersion": "v1.2.0 • BUQ Betengan",
+  "appVersion": "v1.3.0 • BUQ Betengan",
   "developerNote": "Aplikasi latihan membaca, tikrar, menyusun ayat, tasmi' suara, dan menyambung halaman mushaf 15 baris yang disesuaikan dengan penomoran ganda Qur'an Kudus (0–603 & 1/20 per juz).",
   "announcements": [
+    {
+      "id": "upd-2026-12-30",
+      "badge": "PEMBARUAN",
+      "title": "Banner Instal PWA, Ikon Status SW & Perbaikan Inti",
+      "date": "30 Desember 2026",
+      "body": "Penambahan banner instal dinamis (Android/Desktop & panduan iOS), ikon status Service Worker dinamis, perbaikan kontras mode gelap, perlindungan cache offline saat pembaruan versi, serta penyelarasan halaman Juz 6, 7, 10, dan 11."
+    },
     {
       "id": "upd-2026-12-18",
       "badge": "RILIS AWAL",
       "title": "Paket Data Terpadu per Juz & Multi-Qari",
       "date": "18 Desember 2026",
-      "body": "Data mushaf 15 baris, sambung halaman, dan terjemahan kini disatukan dalam data/juz/juz-XX.json. Pilihan qari murottal dikelola terpisah melalui data/qaris.json sehingga mudah diganti."
+      "body": "Data mushaf 15 baris, sambung halaman, dan terjemahan disatukan dalam data/juz/juz-XX.json. Pilihan qari murottal dikelola terpisah melalui data/qaris.json sehingga mudah diganti."
     },
     {
       "id": "upd-2026-12-17",
@@ -24,13 +31,13 @@
       "body": "Setiap mode (Baca & Tikrar, Susun Ayat, Tasmi' Suara, Sambung Hal.), Level 1/2, dan halaman menyimpan progresnya masing-masing secara lokal di perangkat."
     }
   ],
-    "promos": [
+  "promos": [
     {
       "id": "promo-funfan",
       "tag": "APLIKASI LAIN",
-      "title": "Coba Juga FunFan!",
+      "title": "Coba Juga Fun Fann!",
       "subtitle": "Jelajahi aplikasi web edukasi lainnya yang kami kembangkan untuk menemani belajarmu.",
-      "ctaText": "Buka FunFan ↗",
+      "ctaText": "Buka Fun Fann ↗",
       "url": "https://madinbuq.github.io/funfan/"
     },
     {

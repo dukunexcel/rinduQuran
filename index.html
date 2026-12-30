@@ -33,13 +33,14 @@
     <button type="button" class="icon-btn sound-toggle-btn" onclick="app.toggleSound()" title="Suara"></button>
     <button type="button" class="icon-btn vibrate-toggle-btn" onclick="app.toggleVibrate()" title="Getar Aktif"></button>
     <button type="button" class="icon-btn theme-toggle-btn" onclick="app.toggleTheme()" title="Ganti ke Tema Gelap"></button>
-    <button type="button" class="icon-btn" onclick="app.openInfoPage()" title="Info & Pembaruan">i</button>
+    <button type="button" class="icon-btn pwa-sw-btn" onclick="pwaController.handleSwIconClick()" title="Status aplikasi &amp; offline" aria-label="Status aplikasi &amp; offline"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></button>
+    <button type="button" class="icon-btn" onclick="app.openInfoPage()" title="Info &amp; Pembaruan"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><line x1="12" y1="10" x2="12" y2="16"/><circle cx="12" cy="7" r="0.8" fill="currentColor"/></svg></button>
   </div>
 </div>
 
     <div class="profile-logo-wrap">
       <img
-        src="https://github.com/dukunexcel/rinduQuran/blob/main/icon-512.png?raw=true"
+        src="icon-512.png"
         alt="Logo Fun Tahfidh"
         class="profile-app-logo"
       />
@@ -97,7 +98,8 @@
         <button type="button" class="icon-btn sound-toggle-btn" id="soundToggleBtn" onclick="app.toggleSound()" title="Suara">🔊</button>
         <button type="button" class="icon-btn vibrate-toggle-btn" onclick="app.toggleVibrate()" title="Getar Aktif">📳</button>
         <button type="button" class="icon-btn theme-toggle-btn" onclick="app.toggleTheme()" title="Ganti ke Tema Gelap">🌙</button>
-        <button type="button" class="icon-btn" onclick="app.openInfoPage()" title="Info & Pembaruan">ℹ</button>
+        <button type="button" class="icon-btn pwa-sw-btn" onclick="pwaController.handleSwIconClick()" title="Status aplikasi &amp; offline" aria-label="Status aplikasi &amp; offline"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></button>
+        <button type="button" class="icon-btn" onclick="app.openInfoPage()" title="Info &amp; Pembaruan"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><line x1="12" y1="10" x2="12" y2="16"/><circle cx="12" cy="7" r="0.8" fill="currentColor"/></svg></button>
       </div>
     </div>
 
@@ -141,24 +143,7 @@
       </div>
     </div>
 
-    <!-- TOMBOL PROMOSI APLIKASI LAIN (FUNFAN) -->
-    <div class="hub-stack" style="margin-top:8px;">
-      <a href="https://madinbuq.github.io/funfan/" target="_blank" rel="noopener noreferrer" class="hub-btn" style="text-decoration:none;">
-        <div class="hub-btn-left">
-          <div class="hub-icon">✨</div>
-          <div>
-            <div class="hub-title">Coba Aplikasi Kami Lainnya</div>
-            <div class="hub-desc">FunFan — belajar &amp; hiburan seru dari BUQ Betengan</div>
-          </div>
-        </div>
-        <div class="hub-right-meta">
-          <span class="hub-badge">BARU</span>
-          <span>↗</span>
-        </div>
-      </a>
-    </div>
-
-    <!-- PINTU MASUK UTAMA: BACA & TIKRAR -->
+    <!-- PINTU MASUK UTAMA: BACA & TIKRAR, AL-FURQON, APLIKASI LAINNYA -->
     <div class="hub-stack" style="margin-top:10px;">
       <button type="button" class="hub-btn primary-mode" onclick="app.selectHubMode('baca')">
         <div class="hub-btn-left">
@@ -174,16 +159,34 @@
         </div>
       </button>
 
-      <a href="https://dukunexcel.github.io/loveQuran/" target="_blank" rel="noopener noreferrer" class="hub-btn primary-mode">
+      <a href="https://dukunexcel.github.io/loveQuran/" target="_blank" rel="noopener noreferrer" class="hub-btn primary-mode" style="text-decoration:none;">
         <div class="hub-btn-left">
-          <div class="hub-icon">📚</div>
+          <div class="hub-icon hub-icon-img">
+            <img src="assets/img/icon-alfurqon.png" alt="Ikon Al-Qur'an Digital Al-Furqon" width="48" height="48" loading="lazy">
+          </div>
           <div>
-            <div class="hub-title">Ayat Mutasyabihat</div>
-            <div class="hub-desc">Ensiklopedia ayat mutasyabihat (Ibnul Fadani)</div>
+            <div class="hub-title">Al-Qur'an Digital Al-Furqon</div>
+            <div class="hub-desc">Disertai ensiklopedia ayat mutasyabihat</div>
           </div>
         </div>
         <div class="hub-right-meta">
-          <span>›</span>
+          <span>↗</span>
+        </div>
+      </a>
+
+      <a href="https://dukunexcel.github.io/home/" target="_blank" rel="noopener noreferrer" class="hub-btn hub-btn-promo" style="text-decoration:none;">
+        <div class="hub-btn-left">
+          <div class="hub-icon hub-icon-img">
+            <img src="assets/img/icon-dukun-apps.png" alt="Ikon Dukun Apps" width="48" height="48" loading="lazy">
+          </div>
+          <div>
+            <div class="hub-title">Lihat aplikasi saya lainnya</div>
+            <div class="hub-desc">Aplikasi untuk Al-Qur’an, Pendidikan, Administrasi, dan Keuangan Anda.</div>
+          </div>
+        </div>
+        <div class="hub-right-meta">
+          <span class="hub-badge">BARU</span>
+          <span>↗</span>
         </div>
       </a>
     </div>
@@ -523,6 +526,32 @@
   </div>
 </div>
 
+<!-- BANNER INSTAL PWA DINAMIS -->
+<div class="pwa-banner hidden" id="pwaInstallBanner" role="dialog" aria-label="Pasang Fun Tahfidh">
+  <img src="icon-192.png" alt="Fun Tahfidh" class="pwa-banner-icon" />
+  <div class="pwa-banner-copy">
+    <div class="pwa-banner-title">Pasang Fun Tahfidh</div>
+    <div class="pwa-banner-desc" id="pwaInstallDesc">Pasang ke layar utama agar lebih cepat &amp; nyaman saat offline.</div>
+  </div>
+  <div class="pwa-banner-actions">
+    <button type="button" class="pwa-banner-cta" id="pwaInstallBtn" onclick="pwaController.triggerInstall()">Pasang</button>
+    <button type="button" class="pwa-banner-close" onclick="pwaController.dismissInstallBanner()" aria-label="Tutup banner instal">✕</button>
+  </div>
+</div>
+
+<!-- BANNER PEMBARUAN SERVICE WORKER -->
+<div class="pwa-banner pwa-banner-update hidden" id="pwaUpdateBanner" role="status" aria-live="polite">
+  <img src="icon-192.png" alt="Fun Tahfidh" class="pwa-banner-icon" />
+  <div class="pwa-banner-copy">
+    <div class="pwa-banner-title">Versi baru tersedia</div>
+    <div class="pwa-banner-desc">Muat ulang untuk memakai pembaruan terbaru Fun Tahfidh.</div>
+  </div>
+  <div class="pwa-banner-actions">
+    <button type="button" class="pwa-banner-cta" onclick="pwaController.applyUpdate()">Perbarui</button>
+    <button type="button" class="pwa-banner-close" onclick="pwaController.dismissUpdateBanner()" aria-label="Tutup pemberitahuan">✕</button>
+  </div>
+</div>
+
 <script src="js/utils.js"></script>
 <script src="js/storage.js"></script>
 <script src="js/data-loader.js"></script>
@@ -530,6 +559,7 @@
 <script src="js/audio-voice.js"></script>
 <script src="js/mode-baca.js"></script>
 <script src="js/mode-games.js"></script>
+<script src="js/pwa-install.js"></script>
 <script src="js/app.js"></script>
 </body>
 </html>

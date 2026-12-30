@@ -15,12 +15,12 @@ const JUZ_RANGES = [
   { juz: 3, startPage: 42, endPage: 61 },
   { juz: 4, startPage: 62, endPage: 81 },
   { juz: 5, startPage: 82, endPage: 101 },
-  { juz: 6, startPage: 102, endPage: 121 },
-  { juz: 7, startPage: 122, endPage: 141 },
+  { juz: 6, startPage: 102, endPage: 120 },
+  { juz: 7, startPage: 121, endPage: 141 },
   { juz: 8, startPage: 142, endPage: 161 },
   { juz: 9, startPage: 162, endPage: 181 },
-  { juz: 10, startPage: 182, endPage: 201 },
-  { juz: 11, startPage: 202, endPage: 221 },
+  { juz: 10, startPage: 182, endPage: 200 },
+  { juz: 11, startPage: 201, endPage: 221 },
   { juz: 12, startPage: 222, endPage: 241 },
   { juz: 13, startPage: 242, endPage: 261 },
   { juz: 14, startPage: 262, endPage: 281 },
@@ -55,12 +55,16 @@ function stripHtml(html) {
     .trim();
 }
 
-async function fetchJson(url) {
-  const res = await fetch(url);
-  if (!res.ok) {
+async function fetchJson(url, retries = 3) {
+  for (let attempt = 1; attempt <= retries; attempt++) {
+    const res = await fetch(url);
+    if (res.ok) return res.json();
+    if ((res.status === 429 || res.status >= 500) && attempt < retries) {
+      await sleep(400 * attempt);
+      continue;
+    }
     throw new Error(`HTTP ${res.status} saat mengambil ${url}`);
   }
-  return res.json();
 }
 
 async function fetchChaptersMeta() {
@@ -77,7 +81,7 @@ async function fetchChaptersMeta() {
 }
 
 async function buildPageData(pageNum, seqNum, totalInJuz, chaptersMap, translationsBucket) {
-  const url = `${API_BASE}/verses/by_page/${pageNum}?language=id&words=true&translations=${INDONESIAN_TRANSLATION_ID}&fields=text_uthmani,chapter_id,verse_number,verse_key&word_fields=text_uthmani,line_number,char_type_name`;
+  const url = `${API_BASE}/verses/by_page/${pageNum}?language=id&words=true&per_page=50&translations=${INDONESIAN_TRANSLATION_ID}&fields=text_uthmani,chapter_id,verse_number,verse_key&word_fields=text_uthmani,line_number,char_type_name`;
   const data = await fetchJson(url);
   const verses = data.verses || [];
 
