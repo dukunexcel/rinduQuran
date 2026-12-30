@@ -1,106 +1,97 @@
-const CACHE_NAME = 'fun-tahfidh-v14';
-const OFFLINE_CACHE_NAME = 'fun-tahfidh-offline-v1';
-
+const CACHE_NAME = 'peta-ayat-mirip-v19';
 const CORE_ASSETS = [
   './',
   './index.html',
   './manifest.json',
-  './icon-192.png',
-  './icon-512.png',
-  './icon-512-maskable.png',
-  './assets/css/theme.css',
-  './assets/css/layout.css',
-  './assets/css/modes.css',
-  './assets/css/ornamental_mosque_frame.svg',
-  './assets/img/icon-alfurqon.png',
-  './assets/img/icon-dukun-apps.png',
-  './js/utils.js',
-  './js/storage.js',
-  './js/data-loader.js',
-  './js/offline-manager.js',
-  './js/audio-voice.js',
-  './js/mode-baca.js',
-  './js/mode-games.js',
-  './js/pwa-install.js',
-  './js/app.js',
-  './data/master-index.json',
-  './data/page-labels.json',
-  './data/qaris.json',
-  './data/bonus-menu.json',
-  './data/info-updates.json',
-  './data/doa-khotmil-quran.json'
+  './icons/icon-192.png',
+  './icons/icon-512.png',
+  './icons/icon-maskable-512.png',
+  './icons/apple-touch-icon.png',
+  './icons/favicon-32.png',
+  './data/index.json'
+];
+const JUZ_FILES = [
+  "./data/juz_01.json",
+  "./data/juz_02.json",
+  "./data/juz_03.json",
+  "./data/juz_04.json",
+  "./data/juz_05.json",
+  "./data/juz_06.json",
+  "./data/juz_07.json",
+  "./data/juz_08.json",
+  "./data/juz_09.json",
+  "./data/juz_10.json",
+  "./data/juz_11.json",
+  "./data/juz_12.json",
+  "./data/juz_13.json",
+  "./data/juz_14.json",
+  "./data/juz_15.json",
+  "./data/juz_16.json",
+  "./data/juz_17.json",
+  "./data/juz_18.json",
+  "./data/juz_19.json",
+  "./data/juz_20.json",
+  "./data/juz_21.json",
+  "./data/juz_22.json",
+  "./data/juz_23.json",
+  "./data/juz_24.json",
+  "./data/juz_25.json",
+  "./data/juz_26.json",
+  "./data/juz_27.json",
+  "./data/juz_28.json",
+  "./data/juz_29.json",
+  "./data/juz_30.json"
 ];
 
 self.addEventListener('install', (event) => {
-  event.waitUntil(
-    caches.open(CACHE_NAME).then((cache) =>
-      Promise.allSettled(
-        CORE_ASSETS.map((asset) => cache.add(asset).catch(() => null))
-      )
-    )
-  );
-  self.skipWaiting();
+  event.waitUntil((async () => {
+    const cache = await caches.open(CACHE_NAME);
+    await cache.addAll(CORE_ASSETS);
+    // Cache all 30 juz JSON files in the background without blocking install if one fails
+    await Promise.allSettled(JUZ_FILES.map((url) => cache.add(url)));
+    self.skipWaiting();
+  })());
 });
 
 self.addEventListener('activate', (event) => {
-  event.waitUntil(
-    caches.keys().then((keys) =>
-      Promise.all(
-        keys
-          .filter((k) => k !== CACHE_NAME && k !== OFFLINE_CACHE_NAME)
-          .map((k) => caches.delete(k))
-      )
-    )
-  );
-  self.clients.claim();
-});
-
-self.addEventListener('message', (event) => {
-  if (event.data && event.data.type === 'SKIP_WAITING') {
-    self.skipWaiting();
-  }
+  event.waitUntil((async () => {
+    const keys = await caches.keys();
+    await Promise.all(keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k)));
+    self.clients.claim();
+  })());
 });
 
 self.addEventListener('fetch', (event) => {
-  const req = event.request;
-  if (req.method !== 'GET') return;
+  if (event.request.method !== 'GET') return;
+  const url = new URL(event.request.url);
 
-  const urlStr = req.url || '';
-  if (urlStr.includes('verses.quran.com')) return;
-
-  let parsedUrl;
-  try {
-    parsedUrl = new URL(urlStr);
-  } catch (e) {
+  // Cache-first for same-origin app shell, icons, and data/*.json
+  if (url.origin === self.location.origin) {
+    event.respondWith(
+      caches.match(event.request).then((cached) => {
+        const networkFetch = fetch(event.request).then((res) => {
+          if (res && res.ok) {
+            const clone = res.clone();
+            caches.open(CACHE_NAME).then((c) => c.put(event.request, clone));
+          }
+          return res;
+        }).catch(() => cached);
+        return cached || networkFetch;
+      })
+    );
     return;
   }
-  if (!parsedUrl.protocol.startsWith('http')) return;
 
-  const isSameOrigin = parsedUrl.origin === self.location.origin;
-
-  event.respondWith(
-    fetch(req)
-      .then((networkRes) => {
-        if (isSameOrigin && networkRes && networkRes.ok) {
-          const resClone = networkRes.clone();
-          caches.open(CACHE_NAME).then((cache) => cache.put(req, resClone));
+  // Cache-first for api.alquran.cloud responses so loaded surahs stay available offline
+  if ((url.hostname === 'api.alquran.cloud' || url.hostname === 'api.quran.com')) {
+    event.respondWith(
+      caches.match(event.request).then((cached) => cached || fetch(event.request).then((res) => {
+        if (res && res.ok) {
+          const clone = res.clone();
+          caches.open(CACHE_NAME).then((c) => c.put(event.request, clone));
         }
-        return networkRes;
-      })
-      .catch(async () => {
-        const exactMatch = await caches.match(req);
-        if (exactMatch) return exactMatch;
-
-        const ignoredSearchMatch = await caches.match(req, { ignoreSearch: true });
-        if (ignoredSearchMatch) return ignoredSearchMatch;
-
-        if (req.mode === 'navigate') {
-          return (
-            (await caches.match('./index.html', { ignoreSearch: true })) ||
-            Response.error()
-          );
-        }
-        return Response.error();
-      })
-  );
+        return res;
+      }))
+    );
+  }
 });
